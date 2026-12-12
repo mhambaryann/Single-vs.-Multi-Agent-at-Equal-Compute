@@ -1,16 +1,93 @@
 # Single vs. Multi-Agent at Equal Compute
 
-This project compares single-agent and multi-agent LLM setups that are given the same compute budget (tokens and calls).
+AUA NLP course final project (Project E, group of 3). Multi-agent LLM systems (debate, orchestrator with sub-agents, critic-refiner) are popular, but their gains shrink when single-agent baselines get the same token budget. This project measures **when multi-agent designs actually help** at equal compute. Full brief: [docs/PROJECT_BRIEF.md](docs/PROJECT_BRIEF.md).
+
+## Status
+
+- **Done:** model-call layer (`llm.py`), math task (GSM8K loader, grader, 34 unit tests), chain-of-thought pilot (20/20).
+- **Next:** harder math set, multi-hop QA task (HotpotQA), single-agent baselines (self-consistency, best-of-N), three multi-agent designs (LangGraph), ablations, confidence intervals and accuracy-vs-tokens plots.
 
 ## Setup
 
-Requires Python 3.13 (tested with 3.13.18; NeMo Gym needs 3.13.14 or newer). Uses [uv](https://docs.astral.sh/uv/).
+Requires Python 3.13 and [uv](https://docs.astral.sh/uv/).
 
 ```bash
 uv venv --python 3.13 .venv
 source .venv/bin/activate
 uv pip install -r requirements.txt
-cp .env.example .env   # then fill in BASE_URL, MODEL_ID, API_KEY
+cp .env.example .env
 ```
 
-See [CLAUDE.md](CLAUDE.md) for project rules: all model calls go through `llm.chat()`, concurrency stays low, every run is dated, and only public data is used.
+Fill in `.env` (git-ignored; never commit it or put its values in code):
+
+| Variable | Meaning | Examples |
+|---|---|---|
+| `BASE_URL` | OpenAI-compatible endpoint | `https://integrate.api.nvidia.com/v1`, `https://openrouter.ai/api/v1`, `http://localhost:11434/v1` (Ollama) |
+| `MODEL_ID` | exact model name at that endpoint | an OpenRouter `:free` model, or `qwen3:4b` on Ollama |
+| `API_KEY` | key for that endpoint | any non-empty text for Ollama |
+
+The uv venv has no `pip`: install packages with `uv pip install ...`. Dependency versions are pinned in `requirements.txt`.
+
+## Usage
+
+```bash
+python smoke.py        # one test call; run it twice to see the cache
+pytest                 # unit tests for the math task (no network, no model)
+python pilot_cot.py    # chain-of-thought pilot on the first 20 GSM8K items
+python pilot_cot.py 5  # ... or on the first 5
+```
+
+`pilot_cot.py` prints accuracy, tokens, calls and wall-clock time, and saves everything to `results/pilot_cot.json`.
+
+## Project structure
+
+```
+llm.py                 # chat(): the only way to call a model
+smoke.py               # one test call through chat()
+pilot_cot.py           # chain-of-thought pilot
+tasks/math_task.py     # Task 1: load_items, build_messages, extract_answer, verify
+tests/                 # pytest cases
+results/               # calls.jsonl (call log), pilot_cot.json
+docs/PROJECT_BRIEF.md  # assignment brief
+cache/                 # cached model responses (git-ignored)
+```
+
+## Model calls
+
+Every model call goes through `chat()` in `llm.py`:
+
+```python
+from llm import chat
+
+r = chat(messages, tag="gsm8k/debate/judge", sample_id=0)
+r.text, r.prompt_tokens, r.completion_tokens, r.seconds, r.cached
+```
+
+- **Cache:** responses are stored in `cache/` by a hash of the request and `sample_id`. Use different `sample_id` values for independent samples of the same prompt (self-consistency, best-of-N).
+- **Throttling and retries:** requests are spaced to stay under about 37 per minute. Rate-limit, connection and timeout errors are retried with exponential backoff.
+- **Call log:** one line per call in `results/calls.jsonl` (date, tag, model, cached, tokens, seconds). Cached calls keep their original token counts, so budgets stay correct when experiments are re-run.
+- **Overrides:** `model=` (for mixed-model ablations) and extra API parameters can be passed per call.
+
+## Results so far
+
+Chain-of-thought pilot on GSM8K (2026-12-12, `results/pilot_cot.json`):
+
+| Model | Items | Accuracy | Mean completion tokens | Total tokens |
+|---|---|---|---|---|
+| `nvidia/nemotron-3-ultra-550b-a55b:free` | 20 | 100% (20/20) | 309.8 | 8,499 |
+
+The brief's rule: above 90% on the pilot, GSM8K leaves no room to see differences between methods. Next step: a harder MATH subset for Task 1 (or a weaker base model).
+
+## Project rules
+
+- Base URL, model ID and API key come from `.env`, never from code.
+- Every model call goes through `llm.chat()`.
+- Package versions and exact model IDs are pinned; every run records its date.
+- Model-call concurrency stays at 1 or 2.
+- Every experiment reports tokens, number of model calls and wall-clock time.
+- Free APIs only (NVIDIA about 40 requests/min, OpenRouter `:free` 50 requests/day per account); local Ollama for debugging; public data only.
+
+## Known issues
+
+- Local `qwen3:4b` on Ollama takes about 90-120 s per GSM8K reply (thinking tokens), close to the request timeout. Use the hosted APIs for real runs.
+- The 20 pilot items are part of the 300-item evaluation sample. Do not use them to tune prompts.

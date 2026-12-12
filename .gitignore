@@ -3,3 +3,4 @@ cache/
 __pycache__/
 .venv/
 CLAUDE.md
+.idea/
