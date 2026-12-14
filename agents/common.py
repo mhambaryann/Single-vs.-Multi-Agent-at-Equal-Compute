@@ -42,6 +42,7 @@ def call_agent(
         "cached": result.cached,
         "model": result.model,
         "max_tokens": max_tokens,
+        "finish_reason": getattr(result, "finish_reason", None),   # "length" = cut off by max_tokens
     }
 
 

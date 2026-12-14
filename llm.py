@@ -9,6 +9,11 @@ chat() handles:
 
 A cached call is logged with cached=true and with the token counts and seconds
 of the original API call, so token budgets stay correct when you re-run.
+
+finish_reason says why a reply ended: "stop" (the model finished) or "length"
+(it hit max_tokens and was cut off). It is returned, logged and cached.
+Empty replies are cached only when they were cut off (the budget was spent, so
+a retry would only spend it again); other empty replies are retried next run.
 """
 
 from __future__ import annotations
@@ -57,6 +62,7 @@ class ChatResult:
     seconds: float   # latency of the original successful API request
     cached: bool
     model: str
+    finish_reason: str | None = None   # "stop", "length" (cut off by max_tokens), ...
 
 
 def _env(name: str) -> str:
@@ -135,6 +141,7 @@ def _log_call(tag: str, result: ChatResult) -> None:
         "prompt_tokens": result.prompt_tokens,
         "completion_tokens": result.completion_tokens,
         "seconds": round(result.seconds, 3),
+        "finish_reason": result.finish_reason,
     }
     with _log_lock:
         LOG_PATH.parent.mkdir(parents=True, exist_ok=True)
@@ -181,6 +188,7 @@ def chat(
             seconds=hit["seconds"],
             cached=True,
             model=hit["model"],
+            finish_reason=hit.get("finish_reason"),   # None for entries cached before it was recorded
         )
         _log_call(tag, result)
         return result
@@ -201,17 +209,20 @@ def chat(
     seconds = time.perf_counter() - start
 
     usage = response.usage
+    choice = response.choices[0]
     result = ChatResult(
-        text=response.choices[0].message.content or "",
+        text=choice.message.content or "",
         prompt_tokens=getattr(usage, "prompt_tokens", None),
         completion_tokens=getattr(usage, "completion_tokens", None),
         seconds=seconds,
         cached=False,
         model=response.model or model,
+        finish_reason=getattr(choice, "finish_reason", None),
     )
 
-    # Only cache real answers, so an empty or failed reply is retried next run.
-    if response.choices[0].message.content:
+    # Cache real answers, and empty replies that were cut off by max_tokens.
+    # Any other empty reply is not cached, so it is retried next run.
+    if result.text or result.finish_reason == "length":
         _write_cache(key, {
             "date": datetime.now(timezone.utc).isoformat(timespec="seconds"),
             "request": params,
@@ -221,6 +232,7 @@ def chat(
             "completion_tokens": result.completion_tokens,
             "seconds": result.seconds,
             "model": result.model,
+            "finish_reason": result.finish_reason,
         })
     _log_call(tag, result)
     return result
