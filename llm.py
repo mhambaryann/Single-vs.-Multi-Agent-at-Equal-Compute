@@ -1,4 +1,4 @@
-"""Single entry point for every model call in this project (see CLAUDE.md).
+"""Single entry point for every model call in this project.
 
 chat() handles:
   - config: BASE_URL, MODEL_ID and API_KEY are read from .env

@@ -3,7 +3,7 @@
 Decides between GSM8K and a harder MATH subset: if CoT accuracy is above 90%
 there is no room to see differences between methods.
 
-Usage: python pilot_cot.py [N]
+Usage (from the project root): python -m scripts.pilot_cot [N]
 """
 
 from __future__ import annotations
@@ -19,7 +19,8 @@ from tasks.math_task import build_messages, extract_answer, load_items, verify
 
 SEED = 0
 POOL_SIZE = 300
-OUT_PATH = Path(__file__).resolve().parent / "results" / "pilot_cot.json"
+ROOT = Path(__file__).resolve().parent.parent  # project root (this file is in scripts/)
+OUT_PATH = ROOT / "results" / "pilot_cot.json"
 
 
 def main() -> None:

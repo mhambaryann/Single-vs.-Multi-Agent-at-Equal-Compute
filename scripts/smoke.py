@@ -1,4 +1,7 @@
-"""Smoke test: one call through llm.chat(). Run again to check the cache."""
+"""Smoke test: one call through llm.chat(). Run again to check the cache.
+
+Usage (from the project root): python -m scripts.smoke
+"""
 
 import time
 from datetime import datetime
