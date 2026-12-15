@@ -1,0 +1,6 @@
+task,label,method,budget,models,shared_items,accuracy_difference,difference_low,difference_high,verdict,extra_tokens_per_run
+hotpotqa,SC k=3,self_consistency,8000,nvidia/nemotron-3.5-lightning-30b-a3b,22,0.09090909090909091,-0.09090909090909091,0.2727272727272727,no clear difference,4670.136363636364
+hotpotqa,BoN k=3,best_of_n,8000,nvidia/nemotron-3.5-lightning-30b-a3b,22,0.13636363636363635,0.0,0.2727272727272727,no clear difference,11421.318181818182
+hotpotqa,Debate r=1,debate,8000,nvidia/nemotron-3.5-lightning-30b-a3b,22,0.045454545454545456,-0.18181818181818182,0.2727272727272727,no clear difference,10517.0
+hotpotqa,Orch. w=2,orchestrator,8000,nvidia/nemotron-3.5-lightning-30b-a3b,22,0.13636363636363635,-0.045454545454545456,0.3181818181818182,no clear difference,8887.954545454546
+hotpotqa,Critic standard,critic_refiner,8000,nvidia/nemotron-3.5-lightning-30b-a3b,22,0.045454545454545456,-0.09090909090909091,0.18181818181818182,no clear difference,6179.090909090909

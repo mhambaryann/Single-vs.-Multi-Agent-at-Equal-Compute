@@ -1,0 +1,363 @@
+[
+  {
+    "group": "main_hotpotqa",
+    "task": "hotpotqa",
+    "method": "cot",
+    "n": 12,
+    "offset": 30,
+    "budget": 8000,
+    "options": {
+      "k": 3,
+      "verifier-share": 0.4,
+      "rounds": 1,
+      "workers": 2,
+      "concurrency": 1,
+      "strictness": "standard"
+    },
+    "status": "completed",
+    "files": [
+      "results/runs/20261216-010924_hotpotqa_cot-b8000.json"
+    ]
+  },
+  {
+    "group": "main_hotpotqa",
+    "task": "hotpotqa",
+    "method": "self_consistency",
+    "n": 12,
+    "offset": 30,
+    "budget": 8000,
+    "options": {
+      "k": 3,
+      "verifier-share": 0.4,
+      "rounds": 1,
+      "workers": 2,
+      "concurrency": 1,
+      "strictness": "standard"
+    },
+    "status": "completed",
+    "files": [
+      "results/runs/20261216-011045_hotpotqa_self_consistency-k3-b8000.json"
+    ]
+  },
+  {
+    "group": "main_hotpotqa",
+    "task": "hotpotqa",
+    "method": "best_of_n",
+    "n": 12,
+    "offset": 30,
+    "budget": 8000,
+    "options": {
+      "k": 3,
+      "verifier-share": 0.4,
+      "rounds": 1,
+      "workers": 2,
+      "concurrency": 1,
+      "strictness": "standard"
+    },
+    "status": "completed",
+    "files": [
+      "results/runs/20261216-011441_hotpotqa_best_of_n-k3-v0.4-b8000.json"
+    ]
+  },
+  {
+    "group": "main_hotpotqa",
+    "task": "hotpotqa",
+    "method": "debate",
+    "n": 12,
+    "offset": 30,
+    "budget": 8000,
+    "options": {
+      "k": 3,
+      "verifier-share": 0.4,
+      "rounds": 1,
+      "workers": 2,
+      "concurrency": 1,
+      "strictness": "standard"
+    },
+    "status": "completed",
+    "files": [
+      "results/runs/20261216-012412_hotpotqa_debate-r1-b8000.json"
+    ]
+  },
+  {
+    "group": "main_hotpotqa",
+    "task": "hotpotqa",
+    "method": "orchestrator",
+    "n": 12,
+    "offset": 30,
+    "budget": 8000,
+    "options": {
+      "k": 3,
+      "verifier-share": 0.4,
+      "rounds": 1,
+      "workers": 2,
+      "concurrency": 1,
+      "strictness": "standard"
+    },
+    "status": "completed",
+    "files": [
+      "results/runs/20261216-013514_hotpotqa_orchestrator-w2-c1-b8000.json"
+    ]
+  },
+  {
+    "group": "main_hotpotqa",
+    "task": "hotpotqa",
+    "method": "critic_refiner",
+    "n": 12,
+    "offset": 30,
+    "budget": 8000,
+    "options": {
+      "k": 3,
+      "verifier-share": 0.4,
+      "rounds": 1,
+      "workers": 2,
+      "concurrency": 1,
+      "strictness": "standard"
+    },
+    "status": "completed",
+    "files": [
+      "results/runs/20261216-014307_hotpotqa_critic_refiner-standard-b8000.json"
+    ]
+  },
+  {
+    "group": "main_math",
+    "task": "math",
+    "method": "cot",
+    "n": 8,
+    "offset": 23,
+    "budget": 8000,
+    "options": {
+      "k": 3,
+      "verifier-share": 0.4,
+      "rounds": 1,
+      "workers": 2,
+      "concurrency": 1,
+      "strictness": "standard"
+    },
+    "status": "completed",
+    "files": [
+      "results/runs/20261216-014841_math_cot-b8000.json"
+    ]
+  },
+  {
+    "group": "main_math",
+    "task": "math",
+    "method": "self_consistency",
+    "n": 8,
+    "offset": 23,
+    "budget": 8000,
+    "options": {
+      "k": 3,
+      "verifier-share": 0.4,
+      "rounds": 1,
+      "workers": 2,
+      "concurrency": 1,
+      "strictness": "standard"
+    },
+    "status": "completed",
+    "files": [
+      "results/runs/20261216-015153_math_self_consistency-k3-b8000.json"
+    ]
+  },
+  {
+    "group": "main_math",
+    "task": "math",
+    "method": "best_of_n",
+    "n": 8,
+    "offset": 23,
+    "budget": 8000,
+    "options": {
+      "k": 3,
+      "verifier-share": 0.4,
+      "rounds": 1,
+      "workers": 2,
+      "concurrency": 1,
+      "strictness": "standard"
+    },
+    "status": "completed",
+    "files": [
+      "results/runs/20261216-015652_math_best_of_n-k3-v0.4-b8000.json"
+    ]
+  },
+  {
+    "group": "main_math",
+    "task": "math",
+    "method": "debate",
+    "n": 8,
+    "offset": 23,
+    "budget": 8000,
+    "options": {
+      "k": 3,
+      "verifier-share": 0.4,
+      "rounds": 1,
+      "workers": 2,
+      "concurrency": 1,
+      "strictness": "standard"
+    },
+    "status": "completed",
+    "files": [
+      "results/runs/20261216-020241_math_debate-r1-b8000.json"
+    ]
+  },
+  {
+    "group": "main_math",
+    "task": "math",
+    "method": "orchestrator",
+    "n": 8,
+    "offset": 23,
+    "budget": 8000,
+    "options": {
+      "k": 3,
+      "verifier-share": 0.4,
+      "rounds": 1,
+      "workers": 2,
+      "concurrency": 1,
+      "strictness": "standard"
+    },
+    "status": "completed",
+    "files": [
+      "results/runs/20261216-020836_math_orchestrator-w2-c1-b8000.json"
+    ]
+  },
+  {
+    "group": "main_math",
+    "task": "math",
+    "method": "critic_refiner",
+    "n": 8,
+    "offset": 23,
+    "budget": 8000,
+    "options": {
+      "k": 3,
+      "verifier-share": 0.4,
+      "rounds": 1,
+      "workers": 2,
+      "concurrency": 1,
+      "strictness": "standard"
+    },
+    "status": "failed",
+    "files": []
+  },
+  {
+    "group": "ablation",
+    "task": "hotpotqa",
+    "method": "self_consistency",
+    "n": 10,
+    "offset": 20,
+    "budget": 8000,
+    "options": {
+      "k": 5,
+      "verifier-share": 0.4,
+      "rounds": 1,
+      "workers": 2,
+      "concurrency": 1,
+      "strictness": "standard"
+    },
+    "status": "completed",
+    "files": [
+      "results/runs/20261216-021520_hotpotqa_self_consistency-k5-b8000.json"
+    ]
+  },
+  {
+    "group": "ablation",
+    "task": "hotpotqa",
+    "method": "debate",
+    "n": 3,
+    "offset": 20,
+    "budget": 8000,
+    "options": {
+      "k": 3,
+      "verifier-share": 0.4,
+      "rounds": 2,
+      "workers": 2,
+      "concurrency": 1,
+      "strictness": "standard"
+    },
+    "status": "completed",
+    "files": [
+      "results/runs/20261216-022105_hotpotqa_debate-r2-b8000.json"
+    ]
+  },
+  {
+    "group": "ablation",
+    "task": "hotpotqa",
+    "method": "critic_refiner",
+    "n": 3,
+    "offset": 20,
+    "budget": 8000,
+    "options": {
+      "k": 3,
+      "verifier-share": 0.4,
+      "rounds": 1,
+      "workers": 2,
+      "concurrency": 1,
+      "strictness": "strict"
+    },
+    "status": "completed",
+    "files": [
+      "results/runs/20261216-022323_hotpotqa_critic_refiner-strict-b8000.json"
+    ]
+  },
+  {
+    "group": "ablation",
+    "task": "hotpotqa",
+    "method": "orchestrator",
+    "n": 3,
+    "offset": 20,
+    "budget": 8000,
+    "options": {
+      "k": 3,
+      "verifier-share": 0.4,
+      "rounds": 1,
+      "workers": 3,
+      "concurrency": 1,
+      "strictness": "standard"
+    },
+    "status": "completed",
+    "files": [
+      "results/runs/20261216-022404_hotpotqa_orchestrator-w3-c1-b8000.json"
+    ]
+  },
+  {
+    "group": "ablation",
+    "task": "hotpotqa",
+    "method": "best_of_n",
+    "n": 3,
+    "offset": 20,
+    "budget": 8000,
+    "options": {
+      "k": 3,
+      "verifier-share": 0.25,
+      "rounds": 1,
+      "workers": 2,
+      "concurrency": 1,
+      "strictness": "standard"
+    },
+    "status": "completed",
+    "files": [
+      "results/runs/20261216-022600_hotpotqa_best_of_n-k3-v0.25-b8000.json"
+    ]
+  },
+  {
+    "group": "ablation",
+    "task": "hotpotqa",
+    "method": "debate",
+    "n": 3,
+    "offset": 20,
+    "budget": 8000,
+    "options": {
+      "k": 3,
+      "verifier-share": 0.4,
+      "rounds": 1,
+      "workers": 2,
+      "concurrency": 1,
+      "strictness": "standard",
+      "role-models": {
+        "judge": "nvidia/nemotron-3-ultra-550b-a55b"
+      }
+    },
+    "status": "completed",
+    "files": [
+      "results/runs/20261216-022730_hotpotqa_debate-r1-mixed-0b547cc0779b-b8000.json"
+    ]
+  }
+]

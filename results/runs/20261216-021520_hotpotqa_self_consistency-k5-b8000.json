@@ -1,0 +1,921 @@
+{
+ "summary": {
+  "run_date": "2026-12-16T02:15:20+04:00",
+  "task": "hotpotqa",
+  "task_options": {},
+  "method": "self_consistency",
+  "config": {
+   "k": 5
+  },
+  "completion_budget": 8000,
+  "temperature": 0.7,
+  "model_override": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "seed": 0,
+  "offset": 20,
+  "n_items": 10,
+  "repeats": 1,
+  "git_commit": "6471561",
+  "finished": true,
+  "runs": 10,
+  "accuracy": 0.7,
+  "no_answer": 0,
+  "cut_off_calls": 6,
+  "runs_with_cut_off_calls": 2,
+  "prompt_tokens": 77940,
+  "completion_tokens": 42721,
+  "total_tokens": 120661,
+  "mean_total_tokens_per_run": 12066.1,
+  "runs_missing_token_counts": 0,
+  "calls": 50,
+  "cached_calls": 0,
+  "wall_clock_seconds": 340.93,
+  "models": [
+   "nvidia/nemotron-3.5-lightning-30b-a3b"
+  ],
+  "mean_f1": 0.8357142857142857
+ },
+ "runs": [
+  {
+   "id": "hotpotqa-5ae1faf15542997f29b3c1e3",
+   "repeat": 0,
+   "gold": "1919",
+   "predicted": "1919",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 6835,
+   "completion_tokens": 2200,
+   "total_tokens": 9035,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 17.963529417000245,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 5,
+    "temperature": 0.7,
+    "sample_answers": [
+     "1919",
+     "1919",
+     "1919",
+     "1919",
+     "1919"
+    ],
+    "votes": {
+     "1919": 5
+    },
+    "agreement": 1.0
+   },
+   "text": "William Davis Ticknor, Sr. served as president and chairman of the board of Commercial Solvents Corporation. According to the provided documents, that company was created in 1919.\n\nAnswer: 1919",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "William Davis Ticknor, Sr. served as president and chairman of the board of Commercial Solvents Corporation. According to the provided documents, that company was created in 1919.\n\nAnswer: 1919",
+     "prompt_tokens": 1367,
+     "completion_tokens": 404,
+     "seconds": 3.504221334005706,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "William Davis Ticknor, Sr. served as president and chairman of the board of Commercial Solvents Corporation, which was created in 1919.\n\nAnswer: 1919",
+     "prompt_tokens": 1367,
+     "completion_tokens": 483,
+     "seconds": 3.1932082919956883,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "William Davis Ticknor, Sr. served as president and chairman of the board of Commercial Solvents Corporation, which was created in 1919.\n\nAnswer: 1919",
+     "prompt_tokens": 1367,
+     "completion_tokens": 455,
+     "seconds": 3.377369583991822,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_4",
+     "text": "Commercial Solvents Corporation was created in 1919, as stated in document [10]. William Davis Ticknor, Sr. served as president and chairman of its board, as noted in document [4].\n\nAnswer: 1919",
+     "prompt_tokens": 1367,
+     "completion_tokens": 308,
+     "seconds": 4.056491082999855,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_5",
+     "text": "William Davis Ticknor, Sr. served as president and chairman of the board of Commercial Solvents Corporation, which was created in 1919.\n\nAnswer: 1919",
+     "prompt_tokens": 1367,
+     "completion_tokens": 550,
+     "seconds": 3.8219435420032823,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ab29956554299194fa9342d",
+   "repeat": 0,
+   "gold": "Mandalay Entertainment",
+   "predicted": "Mandalay Entertainment",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 8295,
+   "completion_tokens": 1826,
+   "total_tokens": 10121,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 16.264099250009167,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 5,
+    "temperature": 0.7,
+    "sample_answers": [
+     "mandalay entertainment",
+     "mandalay entertainment",
+     "mandalay entertainment",
+     "mandalay entertainment",
+     "mandalay entertainment"
+    ],
+    "votes": {
+     "mandalay entertainment": 5
+    },
+    "agreement": 1.0
+   },
+   "text": "The 1989 Batman film was produced by Jon Peters and Peter Guber, who is identified in document [9] as Chairman and CEO of Mandalay Entertainment.\n\nAnswer: Mandalay Entertainment",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The 1989 Batman film was produced by Jon Peters and Peter Guber, who is identified in document [9] as Chairman and CEO of Mandalay Entertainment.\n\nAnswer: Mandalay Entertainment",
+     "prompt_tokens": 1659,
+     "completion_tokens": 359,
+     "seconds": 2.557793500003754,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The 1989 Batman film was produced by Jon Peters and Peter Guber. According to document [9], Peter Guber is Chairman and CEO of Mandalay Entertainment.\n\nAnswer: Mandalay Entertainment",
+     "prompt_tokens": 1659,
+     "completion_tokens": 318,
+     "seconds": 5.982751707997522,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The 1989 Batman film was produced by Jon Peters and Peter Guber, who is Chairman and CEO of Mandalay Entertainment. \n\nAnswer: Mandalay Entertainment",
+     "prompt_tokens": 1659,
+     "completion_tokens": 325,
+     "seconds": 2.2352691249980126,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_4",
+     "text": "The 1989 Batman film was produced by Jon Peters and Peter Guber. According to document [9], Peter Guber is Chairman and CEO of Mandalay Entertainment.\n\nAnswer: Mandalay Entertainment",
+     "prompt_tokens": 1659,
+     "completion_tokens": 366,
+     "seconds": 2.190101541011245,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_5",
+     "text": "The 1989 film \"Batman\" was produced by Jon Peters and Peter Guber. According to document [9], Howard Peter Guber is Chairman and CEO of Mandalay Entertainment.\n\nAnswer: Mandalay Entertainment",
+     "prompt_tokens": 1659,
+     "completion_tokens": 458,
+     "seconds": 3.289262999998755,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a8cfa2e554299585d9e378b",
+   "repeat": 0,
+   "gold": "professional footballer",
+   "predicted": "professional footballer",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 5115,
+   "completion_tokens": 4632,
+   "total_tokens": 9747,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 33.936486958991736,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 5,
+    "temperature": 0.7,
+    "sample_answers": [
+     "former professional footballer",
+     "professional footballer",
+     "professional footballer",
+     "former professional footballer",
+     "professional footballer"
+    ],
+    "votes": {
+     "professional footballer": 3,
+     "former professional footballer": 2
+    },
+    "agreement": 0.6
+   },
+   "text": "The British actor born in 1965 who stars in *Lock, Stock and Two Smoking Barrels* is Vinnie Jones. According to the documents, before becoming an actor, he was a professional footballer.\n\nAnswer: professional footballer",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The British actor born in 1965 who starred in *Lock, Stock and Two Smoking Barrels* is Vinnie Jones. According to the documents, he had no acting career prior to the film; his previous career was as a professional footballer.\n\nAnswer: former professional footballer",
+     "prompt_tokens": 1023,
+     "completion_tokens": 1101,
+     "seconds": 8.576387542008888,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The British actor born in 1965 who stars in *Lock, Stock and Two Smoking Barrels* is Vinnie Jones. According to the documents, before becoming an actor, he was a professional footballer.\n\nAnswer: professional footballer",
+     "prompt_tokens": 1023,
+     "completion_tokens": 1065,
+     "seconds": 7.543750208002166,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The British actor born in 1965 who stars in *Lock, Stock and Two Smoking Barrels* is Vinnie Jones. According to the documents, he is \"a British actor and former professional footballer who played as a midfielder from 1984 to 1999 notably for Wimbledon, Leeds United, Sheffield United, Chelsea and Wales.\" Before his acting career, his profession was professional footballer.\n\nAnswer: professional footballer",
+     "prompt_tokens": 1023,
+     "completion_tokens": 1079,
+     "seconds": 7.446455415993114,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_4",
+     "text": "The British actor born in 1965 who stars in *Lock, Stock and Two Smoking Barrels* is Vinnie Jones. According to the documents, before becoming an actor, he was a professional footballer who played as a midfielder from 1984 to 1999 for clubs including Wimbledon, Leeds United, Sheffield United, and Chelsea.\n\nAnswer: former professional footballer",
+     "prompt_tokens": 1023,
+     "completion_tokens": 801,
+     "seconds": 5.318843291999656,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_5",
+     "text": "The British actor born in 1965 who stars in *Lock, Stock and Two Smoking Barrels* is Vinnie Jones. According to the documents, he was a former professional footballer who played as a midfielder from 1984 to 1999 for clubs including Wimbledon, Leeds United, Sheffield United, and Chelsea.\n\nAnswer: professional footballer",
+     "prompt_tokens": 1023,
+     "completion_tokens": 586,
+     "seconds": 5.037701708992245,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ac51a055542994611c8b390",
+   "repeat": 0,
+   "gold": "Mossad",
+   "predicted": "Mossad",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 9505,
+   "completion_tokens": 4538,
+   "total_tokens": 14043,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 31.667335584003013,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 5,
+    "temperature": 0.7,
+    "sample_answers": [
+     "mossad",
+     "mossad",
+     "mossad",
+     "mossad",
+     "mossad"
+    ],
+    "votes": {
+     "mossad": 5
+    },
+    "agreement": 1.0
+   },
+   "text": "Mossad is the Israeli intelligence agency whose name literally means \"The Institute,\" and it is one of the main entities (alongside Aman and Shin Bet) represented in the ex-senior security officials movement described in the documents.\n\nAnswer: Mossad",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Mossad is the Israeli intelligence agency whose name literally means \"The Institute,\" and it is one of the main entities (alongside Aman and Shin Bet) represented in the ex-senior security officials movement described in the documents.\n\nAnswer: Mossad",
+     "prompt_tokens": 1901,
+     "completion_tokens": 1174,
+     "seconds": 7.903036167001119,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Mossad is listed among the ex-senior security officials in Doc 2 and is defined in Doc 8 as literally meaning \"the Institute.\"\n\nAnswer: Mossad",
+     "prompt_tokens": 1901,
+     "completion_tokens": 721,
+     "seconds": 4.662967124997522,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Answer: Mossad",
+     "prompt_tokens": 1901,
+     "completion_tokens": 728,
+     "seconds": 6.697218915986014,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_4",
+     "text": "The question asks for the name of an ex-security official/entity that means \"The Institute.\" Document [2] identifies \"Commanders for Israel's Security\" as an Israeli movement of ex-senior security officials, listing \"Mossad\" among them. Document [8] explicitly states that Mossad \"literally meaning 'the Institute'\" and is short for \"HaMossad leModiʿin uleTafkidim Meyuḥadim\" (Institute for Intelligence and Special Operations). Thus, Mossad is the entity whose name directly translates to \"The Institute.\"\n\nAnswer: Mossad",
+     "prompt_tokens": 1901,
+     "completion_tokens": 1300,
+     "seconds": 7.9651154589955695,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_5",
+     "text": "Mossad is the Israeli intelligence agency whose name literally means \"the Institute,\" and it is listed among the security organizations (alongside IDF, Shin Bet, and Israel Police) whose ex-senior officials founded \"Commanders for Israel's Security.\"\n\nAnswer: Mossad",
+     "prompt_tokens": 1901,
+     "completion_tokens": 615,
+     "seconds": 4.424979167000856,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a7415cf55429979e28828a6",
+   "repeat": 0,
+   "gold": "1940",
+   "predicted": "1940 to 1944",
+   "correct": false,
+   "f1": 0.5,
+   "prompt_tokens": 9170,
+   "completion_tokens": 4938,
+   "total_tokens": 14108,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 33.96972691701376,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 5,
+    "temperature": 0.7,
+    "sample_answers": [
+     "1940 to 1944",
+     "1940 to 1944",
+     "1940 to 1944",
+     "1940 to 1944",
+     "1940 to 1944"
+    ],
+    "votes": {
+     "1940 to 1944": 5
+    },
+    "agreement": 1.0
+   },
+   "text": "Fulgencio Batista claimed Fidel Castro was killed during the 26th of July Movement's landing, but Herbert Matthews proved him wrong. According to the documents, Batista \"was the elected President of Cuba from 1940 to 1944.\"\n\nAnswer: 1940 to 1944",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Fulgencio Batista claimed Fidel Castro was killed during the 26th of July Movement's landing, but Herbert Matthews proved him wrong. According to the documents, Batista \"was the elected President of Cuba from 1940 to 1944.\"\n\nAnswer: 1940 to 1944",
+     "prompt_tokens": 1834,
+     "completion_tokens": 1076,
+     "seconds": 6.285232750000432,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The person who claimed Fidel Castro was killed but was proven wrong by Herbert Matthews was Fulgencio Batista. According to Document [10], he \"was the elected President of Cuba from 1940 to 1944.\"\n\nAnswer: 1940 to 1944",
+     "prompt_tokens": 1834,
+     "completion_tokens": 820,
+     "seconds": 5.214469875005307,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Fulgencio Batista publicly claimed Fidel Castro was killed during the 26th of July Movement's landing, but Herbert Matthews revealed Castro was still alive. Batista first served as elected President of Cuba from 1940 to 1944.\n\nAnswer: 1940 to 1944",
+     "prompt_tokens": 1834,
+     "completion_tokens": 585,
+     "seconds": 3.9531603749928763,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_4",
+     "text": "Fulgencio Batista claimed Fidel Castro was killed during the 26th of July Movement's landing, but Herbert Matthews proved Castro was alive. Batista first served as President of Cuba from 1940 to 1944.\n\nAnswer: 1940 to 1944",
+     "prompt_tokens": 1834,
+     "completion_tokens": 1568,
+     "seconds": 12.99171975000354,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_5",
+     "text": "Fulgencio Batista publicly claimed Fidel Castro was killed during the 26th of July Movement's landing, but Herbert Lionel Matthews proved this wrong by revealing Castro was alive in the Sierra Maestra mountains. According to Document 10, Batista first served as elected President of Cuba from 1940 to 1944.\n\nAnswer: 1940 to 1944",
+     "prompt_tokens": 1834,
+     "completion_tokens": 889,
+     "seconds": 5.513559332990553,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a861c0d5542994775f606f7",
+   "repeat": 0,
+   "gold": "Edward James Olmos",
+   "predicted": "Edward James Olmos",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 8330,
+   "completion_tokens": 1806,
+   "total_tokens": 10136,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 15.073673457998666,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 5,
+    "temperature": 0.7,
+    "sample_answers": [
+     "edward james olmos",
+     "edward james olmos",
+     "edward james olmos",
+     "edward james olmos",
+     "edward james olmos"
+    ],
+    "votes": {
+     "edward james olmos": 5
+    },
+    "agreement": 1.0
+   },
+   "text": "Edward James Olmos, who played Lieutenant Martin \"Marty\" Castillo in \"Miami Vice,\" had his career nurtured by the Inner City Cultural Center founded by C. Bernard Jackson.\n\nAnswer: Edward James Olmos",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Edward James Olmos, who played Lieutenant Martin \"Marty\" Castillo in \"Miami Vice,\" had his career nurtured by the Inner City Cultural Center founded by C. Bernard Jackson.\n\nAnswer: Edward James Olmos",
+     "prompt_tokens": 1666,
+     "completion_tokens": 521,
+     "seconds": 3.8580124589934712,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Edward James Olmos\n\nAnswer: Edward James Olmos",
+     "prompt_tokens": 1666,
+     "completion_tokens": 234,
+     "seconds": 1.7607519999874057,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Edward James Olmos\n\nAnswer: Edward James Olmos",
+     "prompt_tokens": 1666,
+     "completion_tokens": 319,
+     "seconds": 2.162941333008348,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_4",
+     "text": "Answer: Edward James Olmos",
+     "prompt_tokens": 1666,
+     "completion_tokens": 399,
+     "seconds": 4.968007584000588,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_5",
+     "text": "Edward James Olmos\n\nAnswer: Edward James Olmos",
+     "prompt_tokens": 1666,
+     "completion_tokens": 333,
+     "seconds": 2.3148157499963418,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ade99ad554299728e26c75d",
+   "repeat": 0,
+   "gold": "two or three acts",
+   "predicted": "two or three",
+   "correct": false,
+   "f1": 0.8571428571428571,
+   "prompt_tokens": 7495,
+   "completion_tokens": 7791,
+   "total_tokens": 15286,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 63.9272340000025,
+   "cut_off_calls": 4,
+   "details": {
+    "n": 5,
+    "temperature": 0.7,
+    "sample_answers": [
+     null,
+     null,
+     "two or three",
+     null,
+     null
+    ],
+    "votes": {
+     "two or three": 1
+    },
+    "agreement": 0.2
+   },
+   "text": "The ballet Sylvia, which Rita Sangalli performed in 1876 (specifically on June 14, 1876 according to Document 1), is described in Document 9 as \"a full-length ballet in two or three acts.\" Since the documents do not specify a definitive single number, the answer reflects this description.\n\nAnswer: two or three",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 1499,
+     "completion_tokens": 1600,
+     "seconds": 14.31233158300165,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 1499,
+     "completion_tokens": 1600,
+     "seconds": 15.747220916004153,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "The ballet Sylvia, which Rita Sangalli performed in 1876 (specifically on June 14, 1876 according to Document 1), is described in Document 9 as \"a full-length ballet in two or three acts.\" Since the documents do not specify a definitive single number, the answer reflects this description.\n\nAnswer: two or three",
+     "prompt_tokens": 1499,
+     "completion_tokens": 1391,
+     "seconds": 10.501384791990859,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_4",
+     "text": "",
+     "prompt_tokens": 1499,
+     "completion_tokens": 1600,
+     "seconds": 10.578219167000498,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_5",
+     "text": "",
+     "prompt_tokens": 1499,
+     "completion_tokens": 1600,
+     "seconds": 12.780701374998898,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a8f0986554299458435d535",
+   "repeat": 0,
+   "gold": "Laban Movement Analysis",
+   "predicted": "Laban Movement Analysis",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 8000,
+   "completion_tokens": 5160,
+   "total_tokens": 13160,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 37.08868679100124,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 5,
+    "temperature": 0.7,
+    "sample_answers": [
+     "laban movement analysis",
+     "laban movement analysis",
+     "laban movement analysis",
+     "laban movement analysis",
+     "laban movement analysis"
+    ],
+    "votes": {
+     "laban movement analysis": 5
+    },
+    "agreement": 1.0
+   },
+   "text": "Gerd Neggo trained under Rudolf von Laban, as stated in Document [9]. Document [2] identifies him as the founder of Laban Movement Analysis (and Labanotation), which is the type of dance analysis referenced.\n\nAnswer: Laban Movement Analysis",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Gerd Neggo trained under Rudolf von Laban, as stated in Document [9]. Document [2] identifies him as the founder of Laban Movement Analysis (and Labanotation), which is the type of dance analysis referenced.\n\nAnswer: Laban Movement Analysis",
+     "prompt_tokens": 1600,
+     "completion_tokens": 808,
+     "seconds": 6.3778698749956675,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Gerd Neggo trained under Rudolf von Laban, who is known as the founder of Laban Movement Analysis, as stated in Document 2: \"His work laid the foundations for Laban Movement Analysis, Labanotation (Kinetography Laban)...\"\n\nAnswer: Laban Movement Analysis",
+     "prompt_tokens": 1600,
+     "completion_tokens": 1564,
+     "seconds": 11.89653670800908,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Gerd Neggo trained under Rudolf von Laban, whose work laid the foundations for Laban Movement Analysis (alongside Labanotation). The documents directly link her training to him and identify his foundational contribution to that specific dance analysis method.\n\nAnswer: Laban Movement Analysis",
+     "prompt_tokens": 1600,
+     "completion_tokens": 798,
+     "seconds": 5.311144209001213,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_4",
+     "text": "Gerd Neggo trained under Rudolf von Laban, who is known as the founder of Laban Movement Analysis. Document [2] states that his work \"laid the foundations for Laban Movement Analysis, Labanotation (Kinetography Laban),\" and document [6] refers to her as \"a student of Rudolf Laban\" who applied his concepts.\n\nAnswer: Laban Movement Analysis",
+     "prompt_tokens": 1600,
+     "completion_tokens": 1036,
+     "seconds": 6.817405082998448,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_5",
+     "text": "Gerd Neggo trained under Rudolf von Laban, as stated in document [9]. Document [2] identifies Rudolf von Laban as the founder of Laban Movement Analysis (alongside Labanotation and other dance notation developments). Therefore, the type of dance analysis in question is Laban Movement Analysis.\n\nAnswer: Laban Movement Analysis",
+     "prompt_tokens": 1600,
+     "completion_tokens": 954,
+     "seconds": 6.675663000001805,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a7a4f335542990198eaf11e",
+   "repeat": 0,
+   "gold": "Belle and Sebastian",
+   "predicted": "Kings of Convenience",
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 9065,
+   "completion_tokens": 6181,
+   "total_tokens": 15246,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 59.380194292010856,
+   "cut_off_calls": 2,
+   "details": {
+    "n": 5,
+    "temperature": 0.7,
+    "sample_answers": [
+     null,
+     "kings of convenience",
+     "kings of convenience",
+     null,
+     "belle and sebastian"
+    ],
+    "votes": {
+     "kings of convenience": 2,
+     "belle and sebastian": 1
+    },
+    "agreement": 0.4
+   },
+   "text": "Kings of Convenience are from Bergen, Norway, while Belle and Sebastian are from Glasgow, Scotland. Norway is geographically west of Scotland, so Kings of Convenience are from farther west.\n\nAnswer: Kings of Convenience",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 1813,
+     "completion_tokens": 1600,
+     "seconds": 13.24919333300204,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "Kings of Convenience are from Bergen, Norway, while Belle and Sebastian are from Glasgow, Scotland. Norway is geographically west of Scotland, so Kings of Convenience are from farther west.\n\nAnswer: Kings of Convenience",
+     "prompt_tokens": 1813,
+     "completion_tokens": 1183,
+     "seconds": 12.934339125000406,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Based on the documents, Kings of Convenience are from Bergen, Norway, while Belle and Sebastian are from Glasgow, Scotland. Bergen is located slightly farther west than Glasgow. \n\nAnswer: Kings of Convenience",
+     "prompt_tokens": 1813,
+     "completion_tokens": 789,
+     "seconds": 6.6018859169998905,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_4",
+     "text": "",
+     "prompt_tokens": 1813,
+     "completion_tokens": 1600,
+     "seconds": 16.22698441700777,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_5",
+     "text": "Based on the documents: Kings of Convenience are from Bergen, Norway (approximately 5.3°E), while Belle and Sebastian are from Glasgow, Scotland (approximately 4.3°W). Since Glasgow lies west of the prime meridian and Bergen lies east of it, Belle and Sebastian are from farther west.\n\nAnswer: Belle and Sebastian",
+     "prompt_tokens": 1813,
+     "completion_tokens": 1009,
+     "seconds": 10.353535292000743,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ab4da5b55429942dd415f96",
+   "repeat": 0,
+   "gold": "no",
+   "predicted": "No",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 6130,
+   "completion_tokens": 3649,
+   "total_tokens": 9779,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 31.645225250002113,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 5,
+    "temperature": 0.7,
+    "sample_answers": [
+     "no",
+     "no",
+     "no",
+     "no",
+     "no"
+    ],
+    "votes": {
+     "no": 5
+    },
+    "agreement": 1.0
+   },
+   "text": "Floor Jansen is the Dutch lead vocalist of the Finnish symphonic metal band Nightwish (Docs [1], [5], [8], [9]), while John McCrea is the American founding member and vocalist of the alternative rock band Cake (Docs [2], [7]). The documents clearly place them in different bands, with different nationalities and musical styles, and there is no connection indicating they shared a band.\n\nAnswer: No",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Floor Jansen is the Dutch lead vocalist of the Finnish symphonic metal band Nightwish (Docs [1], [5], [8], [9]), while John McCrea is the American founding member and vocalist of the alternative rock band Cake (Docs [2], [7]). The documents clearly place them in different bands, with different nationalities and musical styles, and there is no connection indicating they shared a band.\n\nAnswer: No",
+     "prompt_tokens": 1226,
+     "completion_tokens": 845,
+     "seconds": 8.836201875004917,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "No. Floor Jansen is the Dutch lead vocalist of Nightwish (and previously ReVamp), while John McCrea is the American founding member and vocalist of the band Cake. They have no band affiliation in common.\n\nAnswer: No",
+     "prompt_tokens": 1226,
+     "completion_tokens": 544,
+     "seconds": 3.635609040997224,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Floor Jansen is a Dutch singer best known as the lead vocalist of the Finnish symphonic metal band Nightwish and the Dutch progressive metal band ReVamp (docs [1], [4], [5], [8], [10]). John McCrea is an American singer and musician who is a founding member of the alternative rock band Cake (docs [2], [7]). The documents show no connection between them being in the same band; they are from different countries, different musical genres, and belong to separate groups. \n\nAnswer: No",
+     "prompt_tokens": 1226,
+     "completion_tokens": 631,
+     "seconds": 5.802070499994443,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_4",
+     "text": "Floor Jansen is identified in the documents as the Dutch lead vocalist of Nightwish and founder of the progressive metal band ReVamp (Doc [1], [4]). John McCrea is identified as an American singer and founding member of the band Cake, an alternative rock group from Sacramento (Doc [2], [7]). The two musicians belong to completely different bands, genres, and nationalities, with no connection placing them in the same group.\n\nAnswer: no",
+     "prompt_tokens": 1226,
+     "completion_tokens": 1059,
+     "seconds": 8.797385083002155,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_5",
+     "text": "No. Floor Jansen is the lead vocalist of the Finnish symphonic metal band Nightwish, while John McCrea is an American singer and founding member of the alternative rock band Cake. The two musicians belong to completely different bands, genres, and nationalities, with no documented collaboration or shared membership.\n\nAnswer: No",
+     "prompt_tokens": 1226,
+     "completion_tokens": 570,
+     "seconds": 4.561720334007987,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    }
+   ]
+  }
+ ]
+}

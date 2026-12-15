@@ -1,0 +1,731 @@
+{
+ "summary": {
+  "run_date": "2026-12-16T01:56:52+04:00",
+  "task": "math",
+  "task_options": {
+   "min_level": 3
+  },
+  "method": "best_of_n",
+  "config": {
+   "k": 3,
+   "verifier_share": 0.4
+  },
+  "completion_budget": 8000,
+  "temperature": 0.7,
+  "model_override": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "seed": 0,
+  "offset": 23,
+  "n_items": 8,
+  "repeats": 1,
+  "git_commit": "6471561",
+  "finished": true,
+  "runs": 8,
+  "accuracy": 0.5,
+  "no_answer": 3,
+  "cut_off_calls": 18,
+  "runs_with_cut_off_calls": 8,
+  "prompt_tokens": 10531,
+  "completion_tokens": 41571,
+  "total_tokens": 52102,
+  "mean_total_tokens_per_run": 6512.75,
+  "runs_missing_token_counts": 0,
+  "calls": 38,
+  "cached_calls": 0,
+  "wall_clock_seconds": 344.54,
+  "models": [
+   "nvidia/nemotron-3.5-lightning-30b-a3b"
+  ]
+ },
+ "runs": [
+  {
+   "id": "test/intermediate_algebra/1849.json",
+   "repeat": 0,
+   "gold": "501",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 396,
+   "completion_tokens": 4800,
+   "total_tokens": 5196,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 40.34368612499384,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     null,
+     null,
+     null
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 0,
+    "chosen_index": 0
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 132,
+     "completion_tokens": 1600,
+     "seconds": 16.948419833002845,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 132,
+     "completion_tokens": 1600,
+     "seconds": 12.54566779200104,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 132,
+     "completion_tokens": 1600,
+     "seconds": 10.843295250000665,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/intermediate_algebra/956.json",
+   "repeat": 0,
+   "gold": "(6,31,-1)",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 414,
+   "completion_tokens": 4800,
+   "total_tokens": 5214,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 39.30303329099843,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     null,
+     null,
+     null
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 0,
+    "chosen_index": 0
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 138,
+     "completion_tokens": 1600,
+     "seconds": 12.518050583996228,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 138,
+     "completion_tokens": 1600,
+     "seconds": 16.559970749993226,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 138,
+     "completion_tokens": 1600,
+     "seconds": 10.221427917000256,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/algebra/1143.json",
+   "repeat": 0,
+   "gold": "17",
+   "predicted": "17",
+   "correct": true,
+   "prompt_tokens": 1893,
+   "completion_tokens": 5963,
+   "total_tokens": 7856,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 49.1883950420015,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "17",
+     "17",
+     "17"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 3,
+    "chosen_index": 0
+   },
+   "text": "The smallest distance from the origin to a point on the graph of \\(y = \\frac{1}{2}x^2 - 9\\) is found by minimizing the squared distance \\(D = x^2 + y^2\\). Substituting \\(y\\) gives:\n\n\\[\nD(x) = x^2 + \\left(\\frac{1}{2}x^2 - 9\\right)^2 = x^2 + \\frac{1}{4}x^4 - 9x^2 + 81 = \\frac{1}{4}x^4 - 8x^2 + 81.\n\\]\n\nLet \\(u = x^2 \\ge 0\\), then \\(D(u) = \\frac{1}{4}u^2 - 8u + 81\\). This quadratic in \\(u\\) has its minimum at \\(u = \\frac{-(-8)}{2 \\cdot \\frac{1}{4}} = 16\\). Substituting \\(u = 16\\):\n\n\\[\nD(16) = \\frac{1}{4}(16)^2 - 8(16) + 81 = 64 - 128 + 81 = 17.\n\\]\n\nThus the minimum squared distance is \\(a^2 = 17\\).\n\nAnswer: \\boxed{17}",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The smallest distance from the origin to a point on the graph of \\(y = \\frac{1}{2}x^2 - 9\\) is found by minimizing the squared distance \\(D = x^2 + y^2\\). Substituting \\(y\\) gives:\n\n\\[\nD(x) = x^2 + \\left(\\frac{1}{2}x^2 - 9\\right)^2 = x^2 + \\frac{1}{4}x^4 - 9x^2 + 81 = \\frac{1}{4}x^4 - 8x^2 + 81.\n\\]\n\nLet \\(u = x^2 \\ge 0\\), then \\(D(u) = \\frac{1}{4}u^2 - 8u + 81\\). This quadratic in \\(u\\) has its minimum at \\(u = \\frac{-(-8)}{2 \\cdot \\frac{1}{4}} = 16\\). Substituting \\(u = 16\\):\n\n\\[\nD(16) = \\frac{1}{4}(16)^2 - 8(16) + 81 = 64 - 128 + 81 = 17.\n\\]\n\nThus the minimum squared distance is \\(a^2 = 17\\).\n\nAnswer: \\boxed{17}",
+     "prompt_tokens": 128,
+     "completion_tokens": 781,
+     "seconds": 4.634051957997144,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The smallest distance from the origin to the parabola \\(y = \\frac{1}{2}x^2 - 9\\) occurs at the point where the squared distance \\(x^2 + y^2\\) is minimized. Substituting \\(y\\) gives the distance squared function:\n\n\\[\nf(x) = x^2 + \\left(\\frac{1}{2}x^2 - 9\\right)^2 = x^2 + \\frac{1}{4}x^4 - 9x^2 + 81 = \\frac{1}{4}x^4 - 8x^2 + 81.\n\\]\n\nTaking the derivative and setting it to zero:\n\n\\[\nf'(x) = x^3 - 16x = x(x^2 - 16) = x(x - 4)(x + 4) = 0,\n\\]\n\nyields critical points at \\(x = 0, 4, -4\\). The second derivative \\(f''(x) = 3x^2 - 16\\) shows that \\(x = 0\\) is a local maximum, while \\(x = \\pm 4\\) are local minima. Evaluating \\(f(4)\\):\n\n\\[\nf(4) = \\frac{1}{4}(256) - 8(16) + 81 = 64 - 128 + 81 = 17.\n\\]\n\nThus the minimum distance squared is 17, so \\(a = \\sqrt{17}\\) and \\(a^2 = 17\\).\n\nAnswer: 17",
+     "prompt_tokens": 128,
+     "completion_tokens": 922,
+     "seconds": 9.467876624999917,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The smallest distance from the origin to a point on the graph \\(y = \\frac{1}{2}x^2 - 9\\) corresponds to minimizing the squared distance \\(d^2 = x^2 + y^2\\). Substituting the parabola equation gives:\n\n\\[\nd^2 = x^2 + \\left(\\frac{1}{2}x^2 - 9\\right)^2 = x^2 + \\frac{1}{4}x^4 - 9x^2 + 81 = \\frac{1}{4}x^4 - 8x^2 + 81.\n\\]\n\nLet \\(u = x^2 \\ge 0\\). Then \\(d^2 = \\frac{1}{4}u^2 - 8u + 81\\), a quadratic in \\(u\\). Its minimum occurs at the vertex:\n\n\\[\nu = -\\frac{-8}{2 \\cdot \\frac{1}{4}} = \\frac{8}{\\frac{1}{2}} = 16.\n\\]\n\nSince \\(u = 16 \\ge 0\\), the minimum squared distance is:\n\n\\[\nd^2 = \\frac{1}{4}(16)^2 - 8(16) + 81 = 64 - 128 + 81 = 17.\n\\]\n\nThus the smallest distance \\(a\\) satisfies \\(a^2 = 17\\).\n\nAnswer: \\boxed{17}",
+     "prompt_tokens": 128,
+     "completion_tokens": 1062,
+     "seconds": 11.551363833990763,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "The solution correctly minimizes the squared distance from the origin to a point on the parabola \\(y = \\frac{1}{2}x^2 - 9\\). Substituting \\(y\\) into \\(D = x^2 + y^2\\) yields \\(D(x) = \\frac{1}{4}x^4 - 8x^2 + 81\\). Letting \\(u = x^2 \\ge 0\\) gives \\(D(u) = \\frac{1}{4}u^2 - 8u + 81\\), a quadratic with vertex at \\(u = 16\\). Evaluating at \\(u = 16\\) gives \\(D(16",
+     "prompt_tokens": 477,
+     "completion_tokens": 1066,
+     "seconds": 8.948967249991256,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 531,
+     "completion_tokens": 1066,
+     "seconds": 7.353134707998834,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 501,
+     "completion_tokens": 1066,
+     "seconds": 7.219019708005362,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/intermediate_algebra/190.json",
+   "repeat": 0,
+   "gold": "2",
+   "predicted": "2",
+   "correct": true,
+   "prompt_tokens": 1607,
+   "completion_tokens": 6202,
+   "total_tokens": 7809,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 43.061233915999765,
+   "cut_off_calls": 1,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "2",
+     null,
+     "2"
+    ],
+    "verifier_scores": [
+     10.0,
+     null,
+     10.0
+    ],
+    "verifier_parse_failures": 0,
+    "chosen_index": 0
+   },
+   "text": "The given condition is \\(xyz(x + y + z) = 1\\) with \\(x, y, z > 0\\). We want to minimize \\((x + y)(y + z)\\).\n\nExpand the expression:\n\\[\n(x + y)(y + z) = xy + xz + y^2 + yz = y(x + y + z) + xz.\n\\]\nLet \\(S = x + y + z\\). Then the expression becomes \\(yS + xz\\). From the condition \\(xyz S = 1\\), we have \\(xz = \\frac{1}{yS}\\). Substituting this in, the expression simplifies to\n\\[\nyS + \\frac{1}{yS}.\n\\]\nLet \\(t = yS > 0\\). By the AM-GM inequality, \\(t + \\frac{1}{t} \\ge 2\\) for all \\(t > 0\\), with equality if and only if \\(t = 1\\).\n\nNow we check if \\(t = 1\\) is achievable. We need \\(yS = 1\\) and \\(xyz S = 1\\), which implies \\(xz = 1\\). Choose \\(x = z = 1\\). Then \\(S = 1 + y + 1 = y + 2\\). The condition \\(yS = 1\\) becomes \\(y(y + 2) = 1\\), i.e., \\(y^2 + 2y - 1 = 0\\). The positive solution is \\(y = \\sqrt{2} - 1\\). Then \\(S = \\sqrt{2} + 1\\) and \\(yS = (\\sqrt{2} - 1)(\\sqrt{2} + 1) = 1\\), satisfying the original condition. For these values, \\((x + y)(y + z) = 2\\).\n\nThus the minimum value is \\(2\\).\n\nAnswer: \\boxed{2}",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The given condition is \\(xyz(x + y + z) = 1\\) with \\(x, y, z > 0\\). We want to minimize \\((x + y)(y + z)\\).\n\nExpand the expression:\n\\[\n(x + y)(y + z) = xy + xz + y^2 + yz = y(x + y + z) + xz.\n\\]\nLet \\(S = x + y + z\\). Then the expression becomes \\(yS + xz\\). From the condition \\(xyz S = 1\\), we have \\(xz = \\frac{1}{yS}\\). Substituting this in, the expression simplifies to\n\\[\nyS + \\frac{1}{yS}.\n\\]\nLet \\(t = yS > 0\\). By the AM-GM inequality, \\(t + \\frac{1}{t} \\ge 2\\) for all \\(t > 0\\), with equality if and only if \\(t = 1\\).\n\nNow we check if \\(t = 1\\) is achievable. We need \\(yS = 1\\) and \\(xyz S = 1\\), which implies \\(xz = 1\\). Choose \\(x = z = 1\\). Then \\(S = 1 + y + 1 = y + 2\\). The condition \\(yS = 1\\) becomes \\(y(y + 2) = 1\\), i.e., \\(y^2 + 2y - 1 = 0\\). The positive solution is \\(y = \\sqrt{2} - 1\\). Then \\(S = \\sqrt{2} + 1\\) and \\(yS = (\\sqrt{2} - 1)(\\sqrt{2} + 1) = 1\\), satisfying the original condition. For these values, \\((x + y)(y + z) = 2\\).\n\nThus the minimum value is \\(2\\).\n\nAnswer: \\boxed{2}",
+     "prompt_tokens": 133,
+     "completion_tokens": 1458,
+     "seconds": 8.759567083005095,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 133,
+     "completion_tokens": 1600,
+     "seconds": 13.448248583998065,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "The expression \\((x + y)(y + z)\\) can be rewritten using the given condition. Expand the product:\n\n\\[\n(x + y)(y + z) = xy + xz + y^2 + yz = y(x + y + z) + xz.\n\\]\n\nFrom the constraint \\(xyz(x + y + z) = 1\\), we have \\(x + y + z = \\frac{1}{xyz}\\). Substituting this into the expression gives:\n\n\\[\ny(x + y + z) = y \\cdot \\frac{1}{xyz} = \\frac{1}{xz}.\n\\]\n\nThus,\n\n\\[\n(x + y)(y + z) = \\frac{1}{xz} + xz.\n\\]\n\nLet \\(t = xz > 0\\). The expression becomes \\(t + \\frac{1}{t}\\). By the AM-GM inequality, for any positive real number \\(t\\),\n\n\\[\nt + \\frac{1}{t} \\ge 2,\n\\]\n\nwith equality if and only if \\(t = 1\\). We must check whether \\(t = 1\\) is attainable under the constraint. If \\(xz = 1\\), then the constraint becomes \\(y(x + y + z) = 1\\). Choosing \\(x = 1\\), \\(z = 1\\) satisfies \\(xz = 1\\), and the constraint reduces to \\(y(y + 2) = 1\\), which gives \\(y = \\sqrt{2} - 1 > 0\\). With these values,\n\n\\[\n(x + y)(y + z) = (1 + \\sqrt{2} - 1)(\\sqrt{2} - 1 + 1) = \\sqrt{2} \\cdot \\sqrt{2} = 2.\n\\]\n\nSince the expression is always at least 2 and 2 is achieved, the minimum value is 2.\n\nAnswer: \\boxed{2}",
+     "prompt_tokens": 133,
+     "completion_tokens": 1503,
+     "seconds": 9.771857457992155,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "The solution correctly expands \\((x+y)(y+z) = y(x+y+z) + xz\\) and uses the condition \\(xyz(x+y+z)=1\\) to rewrite \\(xz = \\frac{1}{y(x+y+z)}\\). Letting \\(t = y(x+y+z) > 0\\) gives the expression \\(t + \\frac{1}{t} \\ge 2\\) by AM-GM, with equality when \\(t = 1\\). The candidate then verifies that \\(t = 1\\) is achievable with positive \\(x, y, z\\) (e.g., \\(x = z = 1\\), \\(y = \\sqrt{2} - 1\\)), yielding a value of 2. Since the lower bound is attained, the minimum value is indeed 2.\n\nAnswer: \\boxed{2}\n\nScore: 10",
+     "prompt_tokens": 602,
+     "completion_tokens": 880,
+     "seconds": 6.045625041995663,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_3",
+     "text": "The solution correctly rewrites the expression, uses the given constraint to simplify it to \\(t + \\frac{1}{t}\\) with \\(t = xz > 0\\), and applies AM-GM to find a lower bound of 2. It then verifies that the bound is attainable by choosing \\(x = 1\\), \\(z = 1\\), and \\(y = \\sqrt{2} - 1\\), which satisfy the constraint and yield the value 2. The reasoning and calculations are sound.\n\nAnswer: \\boxed{2}\n\nScore: 10",
+     "prompt_tokens": 606,
+     "completion_tokens": 761,
+     "seconds": 5.024252915987745,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "test/precalculus/902.json",
+   "repeat": 0,
+   "gold": "\\sqrt{66}",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 1116,
+   "completion_tokens": 4800,
+   "total_tokens": 5916,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 42.637581417002366,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     null,
+     null,
+     null
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 0,
+    "chosen_index": 0
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 372,
+     "completion_tokens": 1600,
+     "seconds": 11.197117165997042,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 372,
+     "completion_tokens": 1600,
+     "seconds": 17.32734362500196,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 372,
+     "completion_tokens": 1600,
+     "seconds": 14.106804082999588,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/algebra/1035.json",
+   "repeat": 0,
+   "gold": "3",
+   "predicted": "3",
+   "correct": true,
+   "prompt_tokens": 1607,
+   "completion_tokens": 4254,
+   "total_tokens": 5861,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 37.805146792001324,
+   "cut_off_calls": 1,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "3",
+     "3",
+     "3"
+    ],
+    "verifier_scores": [
+     10.0,
+     null,
+     10.0
+    ],
+    "verifier_parse_failures": 1,
+    "chosen_index": 0
+   },
+   "text": "We are given two relationships between the weights of treeks, squigs, and goolees. Let \\( T \\) be the weight of one treek, \\( S \\) be the weight of one squig, and \\( G \\) be the weight of one goolee.\n\nFrom the problem:\n1. \\( 10T = 3S + G \\)\n2. \\( 2T + G = S \\)\n\nWe want to find how many treeks equal one squig, i.e., solve for \\( x \\) such that \\( xT = S \\).\n\nFrom equation (2), express \\( G \\) in terms of \\( S \\) and \\( T \\):\n\\[ G = S - 2T \\]\n\nSubstitute this into equation (1):\n\\[ 10T = 3S + (S - 2T) \\]\n\\[ 10T = 4S - 2T \\]\n\\[ 12T = 4S \\]\n\\[ 3T = S \\]\n\nThus, the weight of one squig equals the weight of three treeks.\n\nAnswer: \\boxed{3}",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "We are given two relationships between the weights of treeks, squigs, and goolees. Let \\( T \\) be the weight of one treek, \\( S \\) be the weight of one squig, and \\( G \\) be the weight of one goolee.\n\nFrom the problem:\n1. \\( 10T = 3S + G \\)\n2. \\( 2T + G = S \\)\n\nWe want to find how many treeks equal one squig, i.e., solve for \\( x \\) such that \\( xT = S \\).\n\nFrom equation (2), express \\( G \\) in terms of \\( S \\) and \\( T \\):\n\\[ G = S - 2T \\]\n\nSubstitute this into equation (1):\n\\[ 10T = 3S + (S - 2T) \\]\n\\[ 10T = 4S - 2T \\]\n\\[ 12T = 4S \\]\n\\[ 3T = S \\]\n\nThus, the weight of one squig equals the weight of three treeks.\n\nAnswer: \\boxed{3}",
+     "prompt_tokens": 136,
+     "completion_tokens": 607,
+     "seconds": 8.038560707995202,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "We define the weights as follows:  \n- \\( T \\) = weight of one treek  \n- \\( S \\) = weight of one squig  \n- \\( G \\) = weight of one goolee  \n\nFrom the problem:  \n1. \\( 10T = 3S + G \\)  \n2. \\( 2T + G = S \\)  \n\nSolve equation (2) for \\( G \\):  \n\\( G = S - 2T \\)  \n\nSubstitute into equation (1):  \n\\( 10T = 3S + (S - 2T) \\)  \n\\( 10T = 4S - 2T \\)  \n\\( 12T = 4S \\)  \n\\( S = 3T \\)  \n\nThus, 3 treeks weigh as much as one squig.\n\nAnswer: \\boxed{3}",
+     "prompt_tokens": 136,
+     "completion_tokens": 522,
+     "seconds": 4.369778749998659,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "We are given two equations based on the weights of treeks (T), squigs (S), and goolees (G):\n\n1. \\(10T = 3S + G\\)\n2. \\(2T + G = S\\)\n\nFrom equation (2), solve for \\(G\\):\n\\(G = S - 2T\\)\n\nSubstitute this into equation (1):\n\\(10T = 3S + (S - 2T)\\)\n\\(10T = 4S - 2T\\)\n\\(12T = 4S\\)\nDivide by 4: \\(3T = S\\)\n\nThus, the combined weight of 3 treeks equals the weight of one squig.\n\nAnswer: 3",
+     "prompt_tokens": 136,
+     "completion_tokens": 525,
+     "seconds": 4.470463499994366,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "Score: 10  \nAnswer: \\boxed{3}",
+     "prompt_tokens": 436,
+     "completion_tokens": 642,
+     "seconds": 5.257802375010215,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 406,
+     "completion_tokens": 1066,
+     "seconds": 9.125257291001617,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "Score: 10\nAnswer: 3",
+     "prompt_tokens": 357,
+     "completion_tokens": 892,
+     "seconds": 6.530356749994098,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "test/prealgebra/1995.json",
+   "repeat": 0,
+   "gold": "\\frac{8}{21}",
+   "predicted": "\\frac{8}{21}",
+   "correct": true,
+   "prompt_tokens": 1642,
+   "completion_tokens": 5329,
+   "total_tokens": 6971,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 50.061102958003175,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "8/21",
+     "8/21",
+     "8/21"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 3,
+    "chosen_index": 0
+   },
+   "text": "The expression is \\(\\frac{1}{5} \\cdot \\frac{8}{7} \\div \\frac{12}{20}\\). Division by a fraction is multiplication by its reciprocal, so rewrite as:\n\n\\[\n\\frac{1}{5} \\cdot \\frac{8}{7} \\cdot \\frac{20}{12}\n\\]\n\nNow simplify by canceling common factors. The 5 and 20 share a factor of 5: \\(20 \\div 5 = 4\\), leaving \\(\\frac{4}{12}\\). The expression becomes:\n\n\\[\n1 \\cdot \\frac{8}{7} \\cdot \\frac{4}{12} = \\frac{8 \\cdot 4}{7 \\cdot 12} = \\frac{32}{84}\n\\]\n\nReduce \\(\\frac{32}{84}\\) by dividing numerator and denominator by 4:\n\n\\[\n\\frac{32 \\div 4}{84 \\div 4} = \\frac{8}{21}\n\\]\n\n8 and 21 have no further common factors.\n\nAnswer: \\frac{8}{21}",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The expression is \\(\\frac{1}{5} \\cdot \\frac{8}{7} \\div \\frac{12}{20}\\). Division by a fraction is multiplication by its reciprocal, so rewrite as:\n\n\\[\n\\frac{1}{5} \\cdot \\frac{8}{7} \\cdot \\frac{20}{12}\n\\]\n\nNow simplify by canceling common factors. The 5 and 20 share a factor of 5: \\(20 \\div 5 = 4\\), leaving \\(\\frac{4}{12}\\). The expression becomes:\n\n\\[\n1 \\cdot \\frac{8}{7} \\cdot \\frac{4}{12} = \\frac{8 \\cdot 4}{7 \\cdot 12} = \\frac{32}{84}\n\\]\n\nReduce \\(\\frac{32}{84}\\) by dividing numerator and denominator by 4:\n\n\\[\n\\frac{32 \\div 4}{84 \\div 4} = \\frac{8}{21}\n\\]\n\n8 and 21 have no further common factors.\n\nAnswer: \\frac{8}{21}",
+     "prompt_tokens": 115,
+     "completion_tokens": 742,
+     "seconds": 6.416039874995477,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "To simplify \\(\\frac{1}{5}\\cdot \\frac{8}{7}\\div \\frac{12}{20}\\), we first rewrite the division as multiplication by the reciprocal:\n\n\\[\n\\frac{1}{5}\\cdot \\frac{8}{7}\\cdot \\frac{20}{12}\n\\]\n\nNow multiply the numerators and denominators, simplifying common factors:\n\n\\[\n\\frac{1 \\cdot 8 \\cdot 20}{5 \\cdot 7 \\cdot 12} = \\frac{160}{420}\n\\]\n\nCancel common factors. Divide numerator and denominator by 20:\n\n\\[\n\\frac{160 \\div 20}{420 \\div 20} = \\frac{8}{21}\n\\]\n\nAlternatively, cancel step-by-step: \\(20 \\div 5 = 4\\) gives \\(\\frac{8 \\cdot 4}{7 \\cdot 12} = \\frac{32}{84}\\), and dividing by 4 yields \\(\\frac{8}{21}\\).\n\nAnswer: \\frac{8}{21}",
+     "prompt_tokens": 115,
+     "completion_tokens": 755,
+     "seconds": 5.8896609590010485,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "To simplify \\(\\frac{1}{5} \\cdot \\frac{8}{7} \\div \\frac{12}{20}\\):\n\n1. Rewrite division as multiplication by the reciprocal:  \n   \\(\\frac{1}{5} \\cdot \\frac{8}{7} \\cdot \\frac{20}{12}\\).\n\n2. Multiply the numerators and denominators:  \n   Numerators: \\(1 \\cdot 8 \\cdot 20 = 160\\)  \n   Denominators: \\(5 \\cdot 7 \\cdot 12 = 420\\)  \n   So the expression is \\(\\frac{160}{420}\\).\n\n3. Simplify the fraction by dividing numerator and denominator by their greatest common divisor (20):  \n   \\(\\frac{160 \\div 20}{420 \\div 20} = \\frac{8}{21}\\).\n\nAlternatively, cancel factors before multiplying:  \n\\(\\frac{1}{5} \\cdot \\frac{20}{12} = \\frac{20}{60} = \\frac{1}{3}\\), then \\(\\frac{1}{3} \\cdot \\frac{8}{7} = \\frac{8}{21}\\).\n\nAnswer: \\frac{8}{21}",
+     "prompt_tokens": 115,
+     "completion_tokens": 634,
+     "seconds": 7.1628487080015475,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 419,
+     "completion_tokens": 1066,
+     "seconds": 8.829798375008977,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 415,
+     "completion_tokens": 1066,
+     "seconds": 14.927224416998797,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 463,
+     "completion_tokens": 1066,
+     "seconds": 6.8239135410112794,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/algebra/2257.json",
+   "repeat": 0,
+   "gold": "\\frac9{19}",
+   "predicted": "\\frac{9}{19}",
+   "correct": false,
+   "prompt_tokens": 1856,
+   "completion_tokens": 5423,
+   "total_tokens": 7279,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 42.13550674999715,
+   "cut_off_calls": 1,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "9/19",
+     "9/19",
+     "9/19"
+    ],
+    "verifier_scores": [
+     10.0,
+     10.0,
+     null
+    ],
+    "verifier_parse_failures": 1,
+    "chosen_index": 0
+   },
+   "text": "To solve the equation \\(\\frac{\\sqrt{2x}}{\\sqrt{3x-1}} = \\frac{3}{2}\\), we first simplify the left side:\n\n\\[\n\\frac{\\sqrt{2x}}{\\sqrt{3x-1}} = \\sqrt{\\frac{2x}{3x-1}}\n\\]\n\nThus the equation becomes:\n\n\\[\n\\sqrt{\\frac{2x}{3x-1}} = \\frac{3}{2}\n\\]\n\nSquare both sides (noting that \\(x > \\frac{1}{3}\\) from the domain):\n\n\\[\n\\frac{2x}{3x-1} = \\left(\\frac{3}{2}\\right)^2 = \\frac{9}{4}\n\\]\n\nCross-multiply:\n\n\\[\n4 \\cdot 2x = 9 \\cdot (3x - 1) \\implies 8x = 27x - 9\n\\]\n\nSolve for \\(x\\):\n\n\\[\n8x - 27x = -9 \\implies -19x = -9 \\implies x = \\frac{9}{19}\n\\]\n\nCheck the domain: \\(\\frac{9}{19} \\approx 0.473 > \\frac{1}{3}\\) and \\(3x - 1 = \\frac{8}{19} > 0\\), so the solution is valid.\n\nAnswer: \\(\\frac{9}{19}\\)\n\nAnswer: \\frac{9}{19}",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "To solve the equation \\(\\frac{\\sqrt{2x}}{\\sqrt{3x-1}} = \\frac{3}{2}\\), we first simplify the left side:\n\n\\[\n\\frac{\\sqrt{2x}}{\\sqrt{3x-1}} = \\sqrt{\\frac{2x}{3x-1}}\n\\]\n\nThus the equation becomes:\n\n\\[\n\\sqrt{\\frac{2x}{3x-1}} = \\frac{3}{2}\n\\]\n\nSquare both sides (noting that \\(x > \\frac{1}{3}\\) from the domain):\n\n\\[\n\\frac{2x}{3x-1} = \\left(\\frac{3}{2}\\right)^2 = \\frac{9}{4}\n\\]\n\nCross-multiply:\n\n\\[\n4 \\cdot 2x = 9 \\cdot (3x - 1) \\implies 8x = 27x - 9\n\\]\n\nSolve for \\(x\\):\n\n\\[\n8x - 27x = -9 \\implies -19x = -9 \\implies x = \\frac{9}{19}\n\\]\n\nCheck the domain: \\(\\frac{9}{19} \\approx 0.473 > \\frac{1}{3}\\) and \\(3x - 1 = \\frac{8}{19} > 0\\), so the solution is valid.\n\nAnswer: \\(\\frac{9}{19}\\)\n\nAnswer: \\frac{9}{19}",
+     "prompt_tokens": 120,
+     "completion_tokens": 806,
+     "seconds": 9.81657012499636,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The given equation is \\(\\frac{\\sqrt{2x}}{\\sqrt{3x-1}} = \\frac{3}{2}\\).\n\nFirst, determine the domain:  \n- \\(\\sqrt{2x}\\) requires \\(2x \\ge 0 \\Rightarrow x \\ge 0\\).  \n- \\(\\sqrt{3x-1}\\) in the denominator requires \\(3x-1 > 0 \\Rightarrow x > \\frac{1}{3}\\).  \nThus \\(x > \\frac{1}{3}\\).\n\nSquare both sides (both sides are positive for \\(x > \\frac{1}{3}\\)):\n\\[\n\\frac{2x}{3x-1} = \\frac{9}{4}.\n\\]\n\nCross-multiply:\n\\[\n4(2x) = 9(3x-1) \\implies 8x = 27x - 9.\n\\]\n\nSolve for \\(x\\):\n\\[\n8x - 27x = -9 \\implies -19x = -9 \\implies x = \\frac{9}{19}.\n\\]\n\nCheck the domain: \\(\\frac{9}{19} \\approx 0.4737 > \\frac{1}{3}\\), so it is valid. Substituting back confirms the solution.\n\nAnswer: \\(\\frac{9}{19}\\)\n\nAnswer: \\frac{9}{19}",
+     "prompt_tokens": 120,
+     "completion_tokens": 861,
+     "seconds": 5.7443707499915035,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "To solve the equation \\(\\frac{\\sqrt{2x}}{\\sqrt{3x-1}}=\\frac{3}{2}\\), follow these steps:\n\n1. **Determine the domain:** The expressions under the square roots must be non-negative, and the denominator cannot be zero. Thus, \\(2x \\ge 0 \\Rightarrow x \\ge 0\\), and \\(3x - 1 > 0 \\Rightarrow x > \\frac{1}{3}\\). The domain is \\(x > \\frac{1}{3}\\).\n\n2. **Square both sides** to eliminate the square roots:\n   \\[\n   \\left(\\frac{\\sqrt{2x}}{\\sqrt{3x-1}}\\right)^2 = \\left(\\frac{3}{2}\\right)^2 \\quad\\Rightarrow\\quad \\frac{2x}{3x-1} = \\frac{9}{4}.\n   \\]\n\n3. **Cross-multiply** to solve for \\(x\\):\n   \\[\n   2x \\cdot 4 = 9 \\cdot (3x - 1) \\quad\\Rightarrow\\quad 8x = 27x - 9.\n   \\]\n\n4. **Isolate \\(x\\):**\n   \\[\n   8x - 27x = -9 \\quad\\Rightarrow\\quad -19x = -9 \\quad\\Rightarrow\\quad x = \\frac{9}{19}.\n   \\]\n\n5. **Verify the solution:** \\(\\frac{9}{19} \\approx 0.474\\) satisfies \\(x > \\frac{1}{3}\\). Substituting back confirms the equation holds true.\n\nAnswer: \\frac{9}{19}",
+     "prompt_tokens": 120,
+     "completion_tokens": 924,
+     "seconds": 5.9526747909985716,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "Score: 10  \nAnswer: \\frac{9}{19}",
+     "prompt_tokens": 490,
+     "completion_tokens": 853,
+     "seconds": 5.859166542009916,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_2",
+     "text": "Score: 10  \nAnswer: \\frac{9}{19}",
+     "prompt_tokens": 472,
+     "completion_tokens": 913,
+     "seconds": 7.254158374998951,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 534,
+     "completion_tokens": 1066,
+     "seconds": 7.49308500000916,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "length"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,677 @@
+{
+ "summary": {
+  "run_date": "2026-12-16T00:25:43+04:00",
+  "task": "hotpotqa",
+  "task_options": {},
+  "method": "self_consistency",
+  "config": {
+   "k": 3
+  },
+  "completion_budget": 8000,
+  "temperature": 0.7,
+  "model_override": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "seed": 0,
+  "offset": 20,
+  "n_items": 10,
+  "repeats": 1,
+  "git_commit": "6471561",
+  "finished": true,
+  "runs": 10,
+  "accuracy": 0.8,
+  "no_answer": 1,
+  "cut_off_calls": 3,
+  "runs_with_cut_off_calls": 1,
+  "prompt_tokens": 46764,
+  "completion_tokens": 29102,
+  "total_tokens": 75866,
+  "mean_total_tokens_per_run": 7586.6,
+  "runs_missing_token_counts": 0,
+  "calls": 30,
+  "cached_calls": 0,
+  "wall_clock_seconds": 349.14,
+  "models": [
+   "nvidia/nemotron-3.5-lightning-30b-a3b"
+  ],
+  "mean_f1": 0.85
+ },
+ "runs": [
+  {
+   "id": "hotpotqa-5ae1faf15542997f29b3c1e3",
+   "repeat": 0,
+   "gold": "1919",
+   "predicted": "1919",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 4101,
+   "completion_tokens": 1273,
+   "total_tokens": 5374,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 15.131159332988318,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "1919",
+     "1919",
+     "1919"
+    ],
+    "votes": {
+     "1919": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "William Davis Ticknor, Sr. was president and chairman of the board of Commercial Solvents Corporation, which was created in 1919.\n\nAnswer: 1919",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "William Davis Ticknor, Sr. was president and chairman of the board of Commercial Solvents Corporation, which was created in 1919.\n\nAnswer: 1919",
+     "prompt_tokens": 1367,
+     "completion_tokens": 275,
+     "seconds": 3.992435791005846,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The documents state that William Davis Ticknor, Sr. was president and chairman of the board of Commercial Solvents Corporation, which was created in 1919.\n\nAnswer: 1919",
+     "prompt_tokens": 1367,
+     "completion_tokens": 512,
+     "seconds": 6.300156165991211,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "William Davis Ticknor, Sr. served as president and chairman of the board of Commercial Solvents Corporation. According to the documents, Commercial Solvents Corporation was created in 1919.\n\nAnswer: 1919",
+     "prompt_tokens": 1367,
+     "completion_tokens": 486,
+     "seconds": 4.829999624998891,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ab29956554299194fa9342d",
+   "repeat": 0,
+   "gold": "Mandalay Entertainment",
+   "predicted": "Mandalay Entertainment",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 4977,
+   "completion_tokens": 1122,
+   "total_tokens": 6099,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 9.498497291002423,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "mandalay entertainment",
+     "mandalay entertainment",
+     "mandalay entertainment"
+    ],
+    "votes": {
+     "mandalay entertainment": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "The 1989 film \"Batman\" was produced by Jon Peters and Peter Guber. According to document [9], Peter Guber is Chairman and CEO of Mandalay Entertainment.\n\nAnswer: Mandalay Entertainment",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The 1989 film \"Batman\" was produced by Jon Peters and Peter Guber. According to document [9], Peter Guber is Chairman and CEO of Mandalay Entertainment.\n\nAnswer: Mandalay Entertainment",
+     "prompt_tokens": 1659,
+     "completion_tokens": 334,
+     "seconds": 3.2872948750009527,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The 1989 Batman film was produced by Jon Peters and Peter Guber. According to the documents, Peter Guber is Chairman and CEO of Mandalay Entertainment.\n\nAnswer: Mandalay Entertainment",
+     "prompt_tokens": 1659,
+     "completion_tokens": 433,
+     "seconds": 3.2677517910051392,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The 1989 Batman film was produced by Jon Peters and Peter Guber. According to Document [9], Peter Guber is the Chairman and CEO of Mandalay Entertainment.\n\nAnswer: Mandalay Entertainment",
+     "prompt_tokens": 1659,
+     "completion_tokens": 355,
+     "seconds": 2.934895875005168,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a8cfa2e554299585d9e378b",
+   "repeat": 0,
+   "gold": "professional footballer",
+   "predicted": "professional footballer",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 3069,
+   "completion_tokens": 2850,
+   "total_tokens": 5919,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 26.9297913749906,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "professional footballer",
+     "professional footballer",
+     "professional footballer"
+    ],
+    "votes": {
+     "professional footballer": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "The British actor born in 1965 who stars in *Lock, Stock and Two Smoking Barrels* is Vinnie Jones. According to the documents, he was a former professional footballer who played as a midfielder.\n\nAnswer: professional footballer",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The British actor born in 1965 who stars in *Lock, Stock and Two Smoking Barrels* is Vinnie Jones. According to the documents, he was a former professional footballer who played as a midfielder.\n\nAnswer: professional footballer",
+     "prompt_tokens": 1023,
+     "completion_tokens": 941,
+     "seconds": 6.744099916002597,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The British actor born in 1965 who starred in *Lock, Stock and Two Smoking Barrels* is Vinnie Jones. According to the documents, he is \"a British actor and former professional footballer who played as a midfielder from 1984 to 1999.\"\n\nAnswer: professional footballer",
+     "prompt_tokens": 1023,
+     "completion_tokens": 918,
+     "seconds": 6.109638207999524,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The British actor born in 1965 who stars in *Lock, Stock and Two Smoking Barrels* is Vinnie Jones. According to the documents, he is described as \"a British actor and former professional footballer who played as a midfielder from 1984 to 1999 notably for Wimbledon, Leeds United, Sheffield United, Chelsea and Wales.\"\n\nAnswer: professional footballer",
+     "prompt_tokens": 1023,
+     "completion_tokens": 991,
+     "seconds": 14.069541291988571,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ac51a055542994611c8b390",
+   "repeat": 0,
+   "gold": "Mossad",
+   "predicted": "Mossad",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 5703,
+   "completion_tokens": 2708,
+   "total_tokens": 8411,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 22.787792082992382,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "mossad",
+     "mossad",
+     "mossad"
+    ],
+    "votes": {
+     "mossad": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "Mossad (Hebrew: המוסד), literally meaning \"the Institute,\" is named in document [8] and listed among ex-security officials in document [2].\n\nAnswer: Mossad",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Mossad (Hebrew: המוסד), literally meaning \"the Institute,\" is named in document [8] and listed among ex-security officials in document [2].\n\nAnswer: Mossad",
+     "prompt_tokens": 1901,
+     "completion_tokens": 996,
+     "seconds": 7.779535166002461,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The question asks for the name of one of the ex-security officials that means \"The Institute.\" Document [8] explicitly defines Mossad as the national intelligence agency of Israel and states its name literally means \"the Institute.\" Document [2] lists Mossad among the ex-senior security officials (alongside IDF, Shin Bet, and Israel Police) who founded \"Commanders for Israel's Security.\" Therefore, Mossad is the entity whose name directly translates to \"The Institute.\"\n\nAnswer: Mossad",
+     "prompt_tokens": 1901,
+     "completion_tokens": 722,
+     "seconds": 5.255892208006117,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The question asks for the name of an ex-security official that means \"The Institute.\" Document [2] lists Mossad among the Israeli security organizations (IDF, Mossad, Shin Bet, Israel Police) whose ex-senior officials founded \"Commanders for Israel's Security.\" Document [8] explicitly states: \"Mossad... literally meaning 'the Institute'.\" This directly matches both parts of the question.\n\nAnswer: Mossad",
+     "prompt_tokens": 1901,
+     "completion_tokens": 990,
+     "seconds": 9.746244416994159,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a7415cf55429979e28828a6",
+   "repeat": 0,
+   "gold": "1940",
+   "predicted": "1940 to 1944",
+   "correct": false,
+   "f1": 0.5,
+   "prompt_tokens": 5502,
+   "completion_tokens": 2339,
+   "total_tokens": 7841,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 19.936174292000942,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "1940 to 1944",
+     "1940 to 1944",
+     "1940 to 1944"
+    ],
+    "votes": {
+     "1940 to 1944": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "Fulgencio Batista first served as President of Cuba from 1940 to 1944, as stated in document [10].\n\nAnswer: 1940 to 1944",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Fulgencio Batista first served as President of Cuba from 1940 to 1944, as stated in document [10].\n\nAnswer: 1940 to 1944",
+     "prompt_tokens": 1834,
+     "completion_tokens": 755,
+     "seconds": 7.182239667003159,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Fulgencio Batista claimed Fidel Castro was killed during the 26th of July Movement's landing, but Herbert Matthews proved this false. According to Document 10, Batista first served as elected President of Cuba from 1940 to 1944.\n\nAnswer: 1940 to 1944",
+     "prompt_tokens": 1834,
+     "completion_tokens": 786,
+     "seconds": 6.5941581670049345,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Fulgencio Batista claimed Fidel Castro was killed during the 26th of July Movement's landing, but Herbert Matthews proved Castro was alive. Batista first served as President of Cuba from 1940 to 1944.\n\nAnswer: 1940 to 1944",
+     "prompt_tokens": 1834,
+     "completion_tokens": 798,
+     "seconds": 6.1510771670000395,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a861c0d5542994775f606f7",
+   "repeat": 0,
+   "gold": "Edward James Olmos",
+   "predicted": "Edward James Olmos",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 4998,
+   "completion_tokens": 1288,
+   "total_tokens": 6286,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 13.24935812500189,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "edward james olmos",
+     "edward james olmos",
+     "edward james olmos"
+    ],
+    "votes": {
+     "edward james olmos": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "The actor who played Lieutenant Martin \"Marty\" Castillo in *Miami Vice* is Edward James Olmos. According to the documents, C. Bernard Jackson founded the Inner City Cultural Center in Los Angeles, which nurtured the careers of numerous performers, including Edward James Olmos.\n\nAnswer: Edward James Olmos",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The actor who played Lieutenant Martin \"Marty\" Castillo in *Miami Vice* is Edward James Olmos. According to the documents, C. Bernard Jackson founded the Inner City Cultural Center in Los Angeles, which nurtured the careers of numerous performers, including Edward James Olmos.\n\nAnswer: Edward James Olmos",
+     "prompt_tokens": 1666,
+     "completion_tokens": 579,
+     "seconds": 5.269489084006636,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Edward James Olmos\n\nAnswer: Edward James Olmos",
+     "prompt_tokens": 1666,
+     "completion_tokens": 396,
+     "seconds": 5.165530541999033,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Edward James Olmos\n\nAnswer: Edward James Olmos",
+     "prompt_tokens": 1666,
+     "completion_tokens": 313,
+     "seconds": 2.806285917002242,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ade99ad554299728e26c75d",
+   "repeat": 0,
+   "gold": "two or three acts",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 4497,
+   "completion_tokens": 7998,
+   "total_tokens": 12495,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 100.32956533299875,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     null,
+     null,
+     null
+    ],
+    "votes": {},
+    "agreement": 0.0
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 1499,
+     "completion_tokens": 2666,
+     "seconds": 23.69635883299634,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 1499,
+     "completion_tokens": 2666,
+     "seconds": 53.47100037500786,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 1499,
+     "completion_tokens": 2666,
+     "seconds": 23.154487332998542,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a8f0986554299458435d535",
+   "repeat": 0,
+   "gold": "Laban Movement Analysis",
+   "predicted": "Laban Movement Analysis",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 4800,
+   "completion_tokens": 3298,
+   "total_tokens": 8098,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 24.03251612499298,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "laban movement analysis",
+     "laban movement analysis",
+     "laban movement analysis"
+    ],
+    "votes": {
+     "laban movement analysis": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "Gerd Neggo trained under Rudolf von Laban, who founded Laban Movement Analysis (and Labanotation). The question asks for the type of dance analysis he founded, and the document explicitly lists Laban Movement Analysis as one of the foundations of his work.\n\nAnswer: Laban Movement Analysis",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Gerd Neggo trained under Rudolf von Laban, who founded Laban Movement Analysis (and Labanotation). The question asks for the type of dance analysis he founded, and the document explicitly lists Laban Movement Analysis as one of the foundations of his work.\n\nAnswer: Laban Movement Analysis",
+     "prompt_tokens": 1600,
+     "completion_tokens": 1908,
+     "seconds": 13.179877749993466,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Gerd Neggo trained under Rudolf von Laban, who is known for founding Laban Movement Analysis (alongside Labanotation and other dance notation systems). \n\nAnswer: Laban Movement Analysis",
+     "prompt_tokens": 1600,
+     "completion_tokens": 737,
+     "seconds": 5.7318609159992775,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Rudolf von Laban, under whom Gerd Neggo trained (as stated in document [9]), is known for founding Laban Movement Analysis (also referred to as Labanotation or Kinetography Laban), as noted in document [2].\n\nAnswer: Laban Movement Analysis",
+     "prompt_tokens": 1600,
+     "completion_tokens": 653,
+     "seconds": 5.112842959002592,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a7a4f335542990198eaf11e",
+   "repeat": 0,
+   "gold": "Belle and Sebastian",
+   "predicted": "Belle and Sebastian",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 5439,
+   "completion_tokens": 4628,
+   "total_tokens": 10067,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 41.05557900000713,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "belle and sebastian",
+     "belle and sebastian",
+     "belle and sebastian"
+    ],
+    "votes": {
+     "belle and sebastian": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "Kings of Convenience are from Bergen, Norway, while Belle and Sebastian are from Glasgow, Scotland. Geographically, Glasgow (approximately 4° west longitude) lies west of Bergen (approximately 5° east longitude), making Belle and Sebastian the band from farther west.\n\nAnswer: Belle and Sebastian",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Kings of Convenience are from Bergen, Norway, while Belle and Sebastian are from Glasgow, Scotland. Geographically, Glasgow (approximately 4° west longitude) lies west of Bergen (approximately 5° east longitude), making Belle and Sebastian the band from farther west.\n\nAnswer: Belle and Sebastian",
+     "prompt_tokens": 1813,
+     "completion_tokens": 2481,
+     "seconds": 18.751889874998596,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "From document [2], Kings of Convenience are from Bergen, Norway. From document [4], Belle and Sebastian are a Scottish band formed in Glasgow. Geographically, Glasgow (approximately 4° west longitude) is west of Bergen (approximately 5° east longitude). Therefore, Belle and Sebastian are from farther west.\n\nAnswer: Belle and Sebastian",
+     "prompt_tokens": 1813,
+     "completion_tokens": 1189,
+     "seconds": 10.931604166995385,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Based on the documents: Kings of Convenience are from Bergen, Norway, while Belle and Sebastian are from Glasgow, Scotland. Glasgow lies west of the prime meridian, whereas Bergen lies east of it, making Belle and Sebastian the band from farther west.\n\nAnswer: Belle and Sebastian",
+     "prompt_tokens": 1813,
+     "completion_tokens": 958,
+     "seconds": 11.363906500002486,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ab4da5b55429942dd415f96",
+   "repeat": 0,
+   "gold": "no",
+   "predicted": "No",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 3678,
+   "completion_tokens": 1598,
+   "total_tokens": 5276,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 76.18123812499107,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "no",
+     "no",
+     "no"
+    ],
+    "votes": {
+     "no": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "Floor Jansen is the lead vocalist of the Finnish symphonic metal band Nightwish (and previously fronted the Dutch progressive metal band ReVamp). John McCrea is an American singer and musician who is the founding member and vocalist of the alternative rock band Cake. The documents clearly place them in separate bands with different nationalities and musical genres.\n\nAnswer: No",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Floor Jansen is the lead vocalist of the Finnish symphonic metal band Nightwish (and previously fronted the Dutch progressive metal band ReVamp). John McCrea is an American singer and musician who is the founding member and vocalist of the alternative rock band Cake. The documents clearly place them in separate bands with different nationalities and musical genres.\n\nAnswer: No",
+     "prompt_tokens": 1226,
+     "completion_tokens": 583,
+     "seconds": 62.47768625000026,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Floor Jansen is the Dutch lead vocalist of Nightwish (and previously ReVamp), while John McCrea is the American founding member and singer of the band Cake. There is no indication they have ever been in the same band.\n\nAnswer: no",
+     "prompt_tokens": 1226,
+     "completion_tokens": 505,
+     "seconds": 8.716791957995156,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Floor Jansen is a Dutch vocalist known for Nightwish, After Forever, and ReVamp, while John McCrea is an American singer and founding member of the band Cake. The documents show no connection between them as bandmates; they belong to different countries, genres, and musical groups.\n\nAnswer: No",
+     "prompt_tokens": 1226,
+     "completion_tokens": 510,
+     "seconds": 4.976664916990558,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  }
+ ]
+}

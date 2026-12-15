@@ -1,0 +1,209 @@
+{
+  "files_checked": 25,
+  "observations_checked": 148,
+  "changed_grades": 6,
+  "original_files_preserved": true,
+  "inference_metrics_preserved": true,
+  "experiments": [
+    {
+      "file": "20261214-222108_math_cot-b3000.json",
+      "method": "cot",
+      "observations": 20,
+      "original_accuracy": 0.9,
+      "corrected_accuracy": 0.9,
+      "changed_grades": 0
+    },
+    {
+      "file": "20261214-231938_math_cot-b8000.json",
+      "method": "cot",
+      "observations": 20,
+      "original_accuracy": 0.85,
+      "corrected_accuracy": 0.85,
+      "changed_grades": 0
+    },
+    {
+      "file": "20261215-005454_math_cot-b8000.json",
+      "method": "cot",
+      "observations": 20,
+      "original_accuracy": 0.85,
+      "corrected_accuracy": 0.85,
+      "changed_grades": 0
+    },
+    {
+      "file": "20261215-013728_math_cot-b8000.json",
+      "method": "cot",
+      "observations": 3,
+      "original_accuracy": 0.6666666666666666,
+      "corrected_accuracy": 0.6666666666666666,
+      "changed_grades": 0
+    },
+    {
+      "file": "20261215-013732_math_self_consistency-k5-b8000.json",
+      "method": "self_consistency",
+      "observations": 3,
+      "original_accuracy": 0.0,
+      "corrected_accuracy": 0.0,
+      "changed_grades": 0
+    },
+    {
+      "file": "20261215-014834_math_best_of_n-k5-v0.25-b8000.json",
+      "method": "best_of_n",
+      "observations": 3,
+      "original_accuracy": 0.0,
+      "corrected_accuracy": 0.0,
+      "changed_grades": 0
+    },
+    {
+      "file": "20261215-015726_math_debate-r1-b8000.json",
+      "method": "debate",
+      "observations": 3,
+      "original_accuracy": 0.0,
+      "corrected_accuracy": 0.0,
+      "changed_grades": 0
+    },
+    {
+      "file": "20261215-021723_math_orchestrator-w2-c2-b8000.json",
+      "method": "orchestrator",
+      "observations": 3,
+      "original_accuracy": 0.3333333333333333,
+      "corrected_accuracy": 0.3333333333333333,
+      "changed_grades": 0
+    },
+    {
+      "file": "20261215-022530_math_critic_refiner-standard-b8000.json",
+      "method": "critic_refiner",
+      "observations": 3,
+      "original_accuracy": 0.0,
+      "corrected_accuracy": 0.0,
+      "changed_grades": 0
+    },
+    {
+      "file": "20261215-232427_math_debate-r1-b24000.json",
+      "method": "debate",
+      "observations": 1,
+      "original_accuracy": 1.0,
+      "corrected_accuracy": 1.0,
+      "changed_grades": 0
+    },
+    {
+      "file": "20261215-232959_math_cot-b24000.json",
+      "method": "cot",
+      "observations": 1,
+      "original_accuracy": 1.0,
+      "corrected_accuracy": 1.0,
+      "changed_grades": 0
+    },
+    {
+      "file": "20261215-233151_math_self_consistency-k5-b24000.json",
+      "method": "self_consistency",
+      "observations": 1,
+      "original_accuracy": 1.0,
+      "corrected_accuracy": 1.0,
+      "changed_grades": 0
+    },
+    {
+      "file": "20261215-234423_math_cot-b24000.json",
+      "method": "cot",
+      "observations": 1,
+      "original_accuracy": 1.0,
+      "corrected_accuracy": 1.0,
+      "changed_grades": 0
+    },
+    {
+      "file": "20261215-235700_math_cot-b8000.json",
+      "method": "cot",
+      "observations": 3,
+      "original_accuracy": 0.6666666666666666,
+      "corrected_accuracy": 0.6666666666666666,
+      "changed_grades": 0
+    },
+    {
+      "file": "20261216-000209_math_self_consistency-k3-b8000.json",
+      "method": "self_consistency",
+      "observations": 3,
+      "original_accuracy": 0.6666666666666666,
+      "corrected_accuracy": 0.6666666666666666,
+      "changed_grades": 0
+    },
+    {
+      "file": "20261216-000452_math_best_of_n-k3-v0.4-b8000.json",
+      "method": "best_of_n",
+      "observations": 3,
+      "original_accuracy": 0.3333333333333333,
+      "corrected_accuracy": 0.3333333333333333,
+      "changed_grades": 0
+    },
+    {
+      "file": "20261216-000703_math_debate-r1-b8000.json",
+      "method": "debate",
+      "observations": 3,
+      "original_accuracy": 0.3333333333333333,
+      "corrected_accuracy": 0.3333333333333333,
+      "changed_grades": 0
+    },
+    {
+      "file": "20261216-000942_math_orchestrator-w2-c1-b8000.json",
+      "method": "orchestrator",
+      "observations": 3,
+      "original_accuracy": 0.3333333333333333,
+      "corrected_accuracy": 0.3333333333333333,
+      "changed_grades": 0
+    },
+    {
+      "file": "20261216-001304_math_critic_refiner-standard-b8000.json",
+      "method": "critic_refiner",
+      "observations": 3,
+      "original_accuracy": 0.3333333333333333,
+      "corrected_accuracy": 0.3333333333333333,
+      "changed_grades": 0
+    },
+    {
+      "file": "20261216-014841_math_cot-b8000.json",
+      "method": "cot",
+      "observations": 8,
+      "original_accuracy": 0.625,
+      "corrected_accuracy": 0.75,
+      "changed_grades": 1
+    },
+    {
+      "file": "20261216-015153_math_self_consistency-k3-b8000.json",
+      "method": "self_consistency",
+      "observations": 8,
+      "original_accuracy": 0.5,
+      "corrected_accuracy": 0.625,
+      "changed_grades": 1
+    },
+    {
+      "file": "20261216-015652_math_best_of_n-k3-v0.4-b8000.json",
+      "method": "best_of_n",
+      "observations": 8,
+      "original_accuracy": 0.5,
+      "corrected_accuracy": 0.625,
+      "changed_grades": 1
+    },
+    {
+      "file": "20261216-020241_math_debate-r1-b8000.json",
+      "method": "debate",
+      "observations": 8,
+      "original_accuracy": 0.375,
+      "corrected_accuracy": 0.5,
+      "changed_grades": 1
+    },
+    {
+      "file": "20261216-020836_math_orchestrator-w2-c1-b8000.json",
+      "method": "orchestrator",
+      "observations": 8,
+      "original_accuracy": 0.5,
+      "corrected_accuracy": 0.625,
+      "changed_grades": 1
+    },
+    {
+      "file": "20261216-023054_math_critic_refiner-standard-b8000.json",
+      "method": "critic_refiner",
+      "observations": 8,
+      "original_accuracy": 0.5,
+      "corrected_accuracy": 0.625,
+      "changed_grades": 1
+    }
+  ]
+}

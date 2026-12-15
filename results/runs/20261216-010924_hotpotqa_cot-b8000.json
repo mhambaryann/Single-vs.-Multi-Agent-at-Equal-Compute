@@ -1,0 +1,397 @@
+{
+ "summary": {
+  "run_date": "2026-12-16T01:09:24+04:00",
+  "task": "hotpotqa",
+  "task_options": {},
+  "method": "cot",
+  "config": {},
+  "completion_budget": 8000,
+  "temperature": 0.0,
+  "model_override": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "seed": 0,
+  "offset": 30,
+  "n_items": 12,
+  "repeats": 1,
+  "git_commit": "6471561",
+  "finished": true,
+  "runs": 12,
+  "accuracy": 0.75,
+  "no_answer": 0,
+  "cut_off_calls": 0,
+  "runs_with_cut_off_calls": 0,
+  "prompt_tokens": 18852,
+  "completion_tokens": 8178,
+  "total_tokens": 27030,
+  "mean_total_tokens_per_run": 2252.5,
+  "runs_missing_token_counts": 0,
+  "calls": 12,
+  "cached_calls": 0,
+  "wall_clock_seconds": 75.26,
+  "models": [
+   "nvidia/nemotron-3.5-lightning-30b-a3b"
+  ],
+  "mean_f1": 0.8888888888888888
+ },
+ "runs": [
+  {
+   "id": "hotpotqa-5abe67ae5542991f6610616b",
+   "repeat": 0,
+   "gold": "Seacoast Region",
+   "predicted": "Seacoast Region",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 1846,
+   "completion_tokens": 554,
+   "total_tokens": 2400,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 6.216151833010372,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "The Seacoast Region of New Hampshire is the region that includes both Dover and Portsmouth. Document [3] explicitly describes it as \"the southeast area of the U.S. state of New Hampshire that includes the eastern portion of Rockingham County and the southern portion of Strafford County,\" and notes that Portsmouth is \"the largest municipality and only city in Rockingham County.\" Document [5] also refers to Dover as \"the largest in the New Hampshire Seacoast region.\"\n\nAnswer: Seacoast Region",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "The Seacoast Region of New Hampshire is the region that includes both Dover and Portsmouth. Document [3] explicitly describes it as \"the southeast area of the U.S. state of New Hampshire that includes the eastern portion of Rockingham County and the southern portion of Strafford County,\" and notes that Portsmouth is \"the largest municipality and only city in Rockingham County.\" Document [5] also refers to Dover as \"the largest in the New Hampshire Seacoast region.\"\n\nAnswer: Seacoast Region",
+     "prompt_tokens": 1846,
+     "completion_tokens": 554,
+     "seconds": 6.2137930000026245,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 8000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a81418455429903bc27b95f",
+   "repeat": 0,
+   "gold": "Barbara Bush",
+   "predicted": "Barbara Bush",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 1515,
+   "completion_tokens": 451,
+   "total_tokens": 1966,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 3.7940688749949913,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "The Texas businessman who co-founded Ignite! Learning, Inc. is Neil Bush, as stated in document [8]. Document [6] identifies his mother as Barbara Bush.\n\nAnswer: Barbara Bush",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "The Texas businessman who co-founded Ignite! Learning, Inc. is Neil Bush, as stated in document [8]. Document [6] identifies his mother as Barbara Bush.\n\nAnswer: Barbara Bush",
+     "prompt_tokens": 1515,
+     "completion_tokens": 451,
+     "seconds": 3.792679666992626,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 8000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a7982435542994bb945701f",
+   "repeat": 0,
+   "gold": "Folkets",
+   "predicted": "Folkets Hus",
+   "correct": false,
+   "f1": 0.6666666666666666,
+   "prompt_tokens": 1511,
+   "completion_tokens": 503,
+   "total_tokens": 2014,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 3.51341370800219,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "The band Hjertestop formed in Copenhagen within the scene around Ungdomshuset, whose formal name was Folkets Hus (\"House of the People\").\n\nAnswer: Folkets Hus",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "The band Hjertestop formed in Copenhagen within the scene around Ungdomshuset, whose formal name was Folkets Hus (\"House of the People\").\n\nAnswer: Folkets Hus",
+     "prompt_tokens": 1511,
+     "completion_tokens": 503,
+     "seconds": 3.5113031250075437,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 8000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ac2509755429951e9e68543",
+   "repeat": 0,
+   "gold": "British",
+   "predicted": "British",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 968,
+   "completion_tokens": 506,
+   "total_tokens": 1474,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 4.140512375000981,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "The 2016 Pau Grand Prix results are documented in [5], which states that George Russell finished third. Document [4] identifies George Russell as \"a British racing driver.\" Therefore, his nationality is British.\n\nAnswer: British",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "The 2016 Pau Grand Prix results are documented in [5], which states that George Russell finished third. Document [4] identifies George Russell as \"a British racing driver.\" Therefore, his nationality is British.\n\nAnswer: British",
+     "prompt_tokens": 968,
+     "completion_tokens": 506,
+     "seconds": 4.1383874579914846,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 8000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ab576dc5542997d4ad1f13d",
+   "repeat": 0,
+   "gold": "Carnatic music",
+   "predicted": "Carnatic music",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 1365,
+   "completion_tokens": 763,
+   "total_tokens": 2128,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 5.87971574999392,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "Both Radha Jayalakshmi and the Priya Sisters are described in the documents as performers of Carnatic music. Document [8] identifies Radha Jayalakshmi as an \"Indian Carnatic music vocalist duo,\" and Document [4] refers to the Priya Sisters as \"eminent Carnatic music singers.\"\n\nAnswer: Carnatic music",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "Both Radha Jayalakshmi and the Priya Sisters are described in the documents as performers of Carnatic music. Document [8] identifies Radha Jayalakshmi as an \"Indian Carnatic music vocalist duo,\" and Document [4] refers to the Priya Sisters as \"eminent Carnatic music singers.\"\n\nAnswer: Carnatic music",
+     "prompt_tokens": 1365,
+     "completion_tokens": 763,
+     "seconds": 5.876814709001337,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 8000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5adbd1d25542994650320bf6",
+   "repeat": 0,
+   "gold": "She currently works as a coach and choreographer",
+   "predicted": "coach and choreographer in Bloomfield Hills, Michigan",
+   "correct": false,
+   "f1": 0.42857142857142855,
+   "prompt_tokens": 1340,
+   "completion_tokens": 1178,
+   "total_tokens": 2518,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 8.666670334001537,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "From document [4], Vladimir Fedorov's 1993 World bronze medalist partner was Anjelika Krylova. Document [1] states that Krylova \"currently works as a coach and choreographer in Bloomfield Hills, Michigan.\" Thus, the current job of Fedorov's former skating partner is coach and choreographer in Bloomfield Hills, Michigan.\n\nAnswer: coach and choreographer in Bloomfield Hills, Michigan",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "From document [4], Vladimir Fedorov's 1993 World bronze medalist partner was Anjelika Krylova. Document [1] states that Krylova \"currently works as a coach and choreographer in Bloomfield Hills, Michigan.\" Thus, the current job of Fedorov's former skating partner is coach and choreographer in Bloomfield Hills, Michigan.\n\nAnswer: coach and choreographer in Bloomfield Hills, Michigan",
+     "prompt_tokens": 1340,
+     "completion_tokens": 1178,
+     "seconds": 8.665262249996886,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 8000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ab865235542992aa3b8c8db",
+   "repeat": 0,
+   "gold": "500 metres",
+   "predicted": "500 metres",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 1088,
+   "completion_tokens": 998,
+   "total_tokens": 2086,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 12.735020832988084,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "The document states Lucas da Silva Carvalho was an unused reserve runner for the Brazilian 4 × 400 metres relay at the 2016 Summer Olympics. Document [3] specifies that at top class events, \"the first 500 metres is run in lanes.\"\n\nAnswer: 500 metres",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "The document states Lucas da Silva Carvalho was an unused reserve runner for the Brazilian 4 × 400 metres relay at the 2016 Summer Olympics. Document [3] specifies that at top class events, \"the first 500 metres is run in lanes.\"\n\nAnswer: 500 metres",
+     "prompt_tokens": 1088,
+     "completion_tokens": 998,
+     "seconds": 12.732706833005068,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 8000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a86ed6155429960ec39b6d9",
+   "repeat": 0,
+   "gold": "1966",
+   "predicted": "1966",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 2646,
+   "completion_tokens": 445,
+   "total_tokens": 3091,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 3.5153874170064228,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "The album \"What If?\" by Emerson Drive includes a cover of the Nitty Gritty Dirt Band's number one hit \"Fishin' in the Dark.\" According to document [10], the Nitty Gritty Dirt Band was founded in Long Beach, California in 1966.\n\nAnswer: 1966",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "The album \"What If?\" by Emerson Drive includes a cover of the Nitty Gritty Dirt Band's number one hit \"Fishin' in the Dark.\" According to document [10], the Nitty Gritty Dirt Band was founded in Long Beach, California in 1966.\n\nAnswer: 1966",
+     "prompt_tokens": 2646,
+     "completion_tokens": 445,
+     "seconds": 3.512979749997612,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 8000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae361d15542990afbd1e126",
+   "repeat": 0,
+   "gold": "Lipshitz",
+   "predicted": "Lipshitz",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 1682,
+   "completion_tokens": 305,
+   "total_tokens": 1987,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 6.288540207999176,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "Hal Linden, who sang \"It's De-Lovely\" in the 1962 revival, was born Harold Lipshitz. His original surname was Lipshitz.\n\nAnswer: Lipshitz",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "Hal Linden, who sang \"It's De-Lovely\" in the 1962 revival, was born Harold Lipshitz. His original surname was Lipshitz.\n\nAnswer: Lipshitz",
+     "prompt_tokens": 1682,
+     "completion_tokens": 305,
+     "seconds": 6.285518750009942,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 8000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a7d93945542990b8f5039b8",
+   "repeat": 0,
+   "gold": "Washington",
+   "predicted": "Washington",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 1718,
+   "completion_tokens": 366,
+   "total_tokens": 2084,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 3.155145625001751,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "Kurt Cobain: Montage of Heck documents the life of Cobain until his suicide in Washington. Document [2] states he died \"in Seattle at the age of 27,\" and Document [3] confirms his home was at \"171 Lake Washington Boulevard East in Seattle, Washington.\"\n\nAnswer: Washington",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "Kurt Cobain: Montage of Heck documents the life of Cobain until his suicide in Washington. Document [2] states he died \"in Seattle at the age of 27,\" and Document [3] confirms his home was at \"171 Lake Washington Boulevard East in Seattle, Washington.\"\n\nAnswer: Washington",
+     "prompt_tokens": 1718,
+     "completion_tokens": 366,
+     "seconds": 3.1524499590013875,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 8000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a760dcd5542994ccc9186a1",
+   "repeat": 0,
+   "gold": "Retina Display",
+   "predicted": "Retina Display",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 1505,
+   "completion_tokens": 1482,
+   "total_tokens": 2987,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 12.58813000000373,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "The iPad 4 was marketed with a \"Retina Display\" (Doc. 6), and Apple had registered the term \"Retina\" as a trademark in Jamaica for computer equipment (Doc. 1). The display component is therefore the one tied to that Jamaican trademark.\n\nAnswer: Retina Display",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "The iPad 4 was marketed with a \"Retina Display\" (Doc. 6), and Apple had registered the term \"Retina\" as a trademark in Jamaica for computer equipment (Doc. 1). The display component is therefore the one tied to that Jamaican trademark.\n\nAnswer: Retina Display",
+     "prompt_tokens": 1505,
+     "completion_tokens": 1482,
+     "seconds": 12.585698166993097,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 8000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a8367c1554299334474600e",
+   "repeat": 0,
+   "gold": "Bayern Munich of West Germany",
+   "predicted": "Bayern Munich",
+   "correct": false,
+   "f1": 0.5714285714285715,
+   "prompt_tokens": 1668,
+   "completion_tokens": 627,
+   "total_tokens": 2295,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 4.758010541001568,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "Based on Document [8], Lars Lunde played for Bayern Munich when he came on as a late substitute in the 1987 European Cup Final, where Bayern lost to FC Porto. Document [1] confirms this match as \"Porto of Portugal defeat Bayern Munich of West Germany 2–1.\"\n\nAnswer: Bayern Munich",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "Based on Document [8], Lars Lunde played for Bayern Munich when he came on as a late substitute in the 1987 European Cup Final, where Bayern lost to FC Porto. Document [1] confirms this match as \"Porto of Portugal defeat Bayern Munich of West Germany 2–1.\"\n\nAnswer: Bayern Munich",
+     "prompt_tokens": 1668,
+     "completion_tokens": 627,
+     "seconds": 4.75715587499144,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 8000,
+     "finish_reason": "stop"
+    }
+   ]
+  }
+ ]
+}

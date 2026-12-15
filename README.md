@@ -249,3 +249,218 @@ What this shows:
 - The 20 pilot items are part of the 300-item evaluation sample. Do not use them to tune prompts.
 - Debate: in `role_models`, `solver_1` and `solver_2` apply only to the first answers. The debate rounds use the roles `debater_1_round_<n>` and `debater_2_round_<n>`, which fall back to the default model unless they are listed too.
 - Replies cut off by `max_tokens` are common on hard problems (see the MATH pilots). They are recorded: `finish_reason` is `"length"` for each such call, and every results file counts `cut_off_calls`. Check that count before trusting a comparison. Entries cached before 2026-12-14 have no `finish_reason`.
+
+# Final experimental evaluation — December 16, 2026
+
+## Evaluation coverage
+
+The completed deadline-limited evaluation contains:
+
+- 6 reasoning architectures
+- 22 unique HotpotQA questions
+- 11 unique MATH-500 questions (difficulty level 3+)
+- 33 unique questions in total
+- 198 main method-question observations
+- 24 main experiment files
+- 6 additional architectural ablations
+- 188 passing automated software tests
+
+The main evaluation uses:
+
+- Model: `nvidia/nemotron-3.5-lightning-30b-a3b`
+- Nominal completion-token budget: 8000
+- Dataset seed: 0
+- Identical questions across methods within each task
+
+The original 300-item evaluation remains the planned
+larger-scale benchmark, not the completed sample size.
+
+## Final results
+
+### HotpotQA
+
+| Method | Accuracy | F1 | Mean total tokens |
+|---|---:|---:|---:|
+| Chain-of-Thought | 68.2% | 0.833 | 2483 |
+| Self-Consistency | 77.3% | 0.871 | 7153 |
+| Best-of-N | 81.8% | 0.894 | 13904 |
+| Debate | 72.7% | 0.833 | 13000 |
+| Orchestrator | 81.8% | 0.894 | 11371 |
+| Critic-Refiner | 72.7% | 0.873 | 8662 |
+
+### MATH-500 (Level 3+)
+
+| Method | Accuracy | Mean total tokens |
+|---|---:|---:|
+| Chain-of-Thought | 72.7% | 3409 |
+| Self-Consistency | 63.6% | 5851 |
+| Best-of-N | 54.5% | 6337 |
+| Debate | 45.5% | 7971 |
+| Orchestrator | 54.5% | 7980 |
+| Critic-Refiner | 54.5% | 6830 |
+
+## Approximately matched compute
+
+Realized prompt and completion tokens are used as a proxy
+for computational consumption. Cross-family comparisons
+are considered approximately token-matched when their
+mean token difference is within 10% relative to the
+single-agent baseline.
+
+| Task | Single-agent | Multi-agent | Token gap | Accuracy |
+|---|---|---|---:|---|
+| HotpotQA | Best-of-N | Debate | 6.5% | 81.8% vs 72.7% |
+| MATH | Best-of-N | Critic-Refiner | 7.78% | 54.5% vs 54.5% |
+
+The HotpotQA Best-of-N versus Debate comparison produced:
+
+- Accuracy difference: +9.09 percentage points
+- Paired bootstrap 95% CI: [-9.09, 27.27]
+- Exact McNemar p-value: 0.625
+
+The observed difference is not statistically significant.
+
+## Main findings
+
+- CoT achieved the highest observed MATH accuracy while
+  consuming the fewest tokens.
+- Best-of-N and Orchestrator achieved the highest observed
+  HotpotQA accuracy.
+- Additional architectural complexity did not consistently
+  improve accuracy in the ablation experiments.
+- Strong single-agent baselines remained competitive in
+  approximately token-matched comparisons.
+- No method established a statistically significant
+  accuracy advantage over CoT in the reported paired
+  bootstrap comparisons.
+
+## NeMo Gym integration
+
+The `nemo_gym_integration/` directory contains:
+
+- Resource-server verifier
+- Benchmark scoring bridge
+- Agent adapter for the existing reasoning methods
+- Verifier and agent smoke tests
+- Live NVIDIA inference smoke test
+- Offline experiment replay
+
+The final replay verified all 198 main observations:
+
+- Matching observations: 198
+- Mismatches: 0
+- Scoring agreement: 100%
+
+This establishes scoring consistency between the original
+benchmark evaluator and the NeMo Gym verifier integration.
+It is not a measure of model accuracy.
+
+A full native NeMo Gym benchmark campaign was not run.
+
+### NeMo Gym environment
+
+NeMo Gym 0.4.0 was installed separately using Python 3.12
+to avoid conflicts with the project's primary environment.
+
+With Python 3.12 and uv available:
+
+```bash
+uv venv --python 3.12 "$HOME/nemo-gym-env"
+
+uv pip install \
+  --python "$HOME/nemo-gym-env/bin/python" \
+  "nemo-gym==0.4.0"
+```
+
+Run the following from the repository root, with the
+primary project environment already configured:
+
+```bash
+"$HOME/nemo-gym-env/bin/python" \
+  -m nemo_gym_integration.smoke_verify
+
+"$HOME/nemo-gym-env/bin/python" \
+  -m nemo_gym_integration.smoke_agent
+```
+
+The live inference smoke test requires a configured
+NVIDIA API endpoint and credentials:
+
+```bash
+"$HOME/nemo-gym-env/bin/python" \
+  -m nemo_gym_integration.smoke_live
+```
+
+## Reproducing the final analysis
+
+The saved experimental responses can be analyzed without
+making new model inference requests.
+
+From the primary project environment:
+
+```bash
+python -m pytest tests -q
+
+python -m scripts.ablation_analysis
+
+python -m scripts.final_math_analysis
+
+python -m scripts.finalize_results
+```
+
+The final consolidation command also requires the
+separate NeMo Gym environment described above.
+
+These analysis commands use existing experiment files
+and the corrected MATH result copies.
+
+## Evaluation integrity
+
+A LaTeX fraction normalization defect was corrected.
+The regression-tested correction recognizes equivalent
+fraction representations.
+
+- 25 completed MATH experiment files audited
+- 148 observations regraded
+- 6 incorrect grades corrected
+- Original experiment files preserved
+- Original inference metrics preserved
+
+Corrected copies are stored under `results/math_regraded/`.
+
+One extended MATH Critic-Refiner experiment failed due
+to a provider HTTP 502 error and was successfully retried.
+The successful retry is included in the final evaluation
+manifest.
+
+## Research artifacts
+
+- [Final research findings](results/final/RESEARCH_FINDINGS.md)
+- [Evaluation manifest](results/final/evaluation_manifest.json)
+- [NeMo Gym verification](results/final/nemo_verification_summary.json)
+- [MATH combined results](results/math_combined/)
+- [HotpotQA combined results](results/hotpotqa_combined/)
+- [HotpotQA token matching](results/token_matching_combined/)
+- [MATH token matching](results/token_matching_math/)
+- [Paired ablations](results/ablation_analysis/paired_ablations.csv)
+- [Final error analysis](results/final/error_analysis/)
+- [Regrading audit](results/math_regraded/regrading_audit.json)
+
+## Limitations
+
+This is an exploratory, deadline-limited evaluation.
+
+- The completed sample is smaller than the planned benchmark.
+- Combined results include calibration questions.
+- Most ablations contain only three questions.
+- Sampling temperatures differ between methods.
+- Equal allocated completion budgets do not guarantee
+  equal actual token consumption.
+- Token consumption is not an exact FLOP measurement.
+- Mixed-model experiments introduce model-size confounding.
+- Only two cross-family comparisons meet the chosen
+  approximate token-matching tolerance.
+- Full native NeMo Gym evaluation remains future work.
+
+The results motivate larger controlled experiments rather
+than establishing universal architectural superiority.

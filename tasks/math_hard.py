@@ -154,6 +154,7 @@ def normalize(ans: str) -> str:
         lhs, rhs = s.split("=")
         if 0 < len(lhs) <= 2 and rhs:
             s = rhs
+    s = re.sub(r"\\frac(\d)\{", r"\\frac{\1}{", s)
     s = re.sub(r"\\frac(\d)(\d)", r"\\frac{\1}{\2}", s)       # \frac12
     s = re.sub(r"\\frac\{([^{}]*)\}(\d)", r"\\frac{\1}{\2}", s)
     s = re.sub(r"\\sqrt(\w)", r"\\sqrt{\1}", s)                # \sqrt3

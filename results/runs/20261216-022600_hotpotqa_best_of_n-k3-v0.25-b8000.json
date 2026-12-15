@@ -1,0 +1,343 @@
+{
+ "summary": {
+  "run_date": "2026-12-16T02:26:00+04:00",
+  "task": "hotpotqa",
+  "task_options": {},
+  "method": "best_of_n",
+  "config": {
+   "k": 3,
+   "verifier_share": 0.25
+  },
+  "completion_budget": 8000,
+  "temperature": 0.7,
+  "model_override": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "seed": 0,
+  "offset": 20,
+  "n_items": 3,
+  "repeats": 1,
+  "git_commit": "6471561",
+  "finished": true,
+  "runs": 3,
+  "accuracy": 1.0,
+  "no_answer": 0,
+  "cut_off_calls": 8,
+  "runs_with_cut_off_calls": 3,
+  "prompt_tokens": 25265,
+  "completion_tokens": 11535,
+  "total_tokens": 36800,
+  "mean_total_tokens_per_run": 12266.666666666666,
+  "runs_missing_token_counts": 0,
+  "calls": 18,
+  "cached_calls": 0,
+  "wall_clock_seconds": 85.38,
+  "models": [
+   "nvidia/nemotron-3.5-lightning-30b-a3b"
+  ],
+  "mean_f1": 1.0
+ },
+ "runs": [
+  {
+   "id": "hotpotqa-5ae1faf15542997f29b3c1e3",
+   "repeat": 0,
+   "gold": "1919",
+   "predicted": "1919",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 8505,
+   "completion_tokens": 3726,
+   "total_tokens": 12231,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 26.809878000000026,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.25,
+    "sample_answers": [
+     "1919",
+     "1919",
+     "1919"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 3,
+    "chosen_index": 0
+   },
+   "text": "The document states that Commercial Solvents Corporation was created in 1919. William Davis Ticknor, Sr. served as its president and chairman of the board.\n\nAnswer: 1919",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The document states that Commercial Solvents Corporation was created in 1919. William Davis Ticknor, Sr. served as its president and chairman of the board.\n\nAnswer: 1919",
+     "prompt_tokens": 1367,
+     "completion_tokens": 548,
+     "seconds": 3.8109439170075348,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "William Davis Ticknor, Sr. served as president and chairman of the board of Commercial Solvents Corporation, as stated in Document [4]. Document [10] identifies Commercial Solvents Corporation as a chemical and biotechnology company created in 1919. \n\nAnswer: 1919",
+     "prompt_tokens": 1367,
+     "completion_tokens": 628,
+     "seconds": 4.263499416993,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "William Davis Ticknor, Sr. served as president and chairman of the board of Commercial Solvents Corporation, which was created in 1919. \n\nAnswer: 1919",
+     "prompt_tokens": 1367,
+     "completion_tokens": 552,
+     "seconds": 4.11221312500129,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 1461,
+     "completion_tokens": 666,
+     "seconds": 4.754400165998959,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 666,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 1483,
+     "completion_tokens": 666,
+     "seconds": 4.802606249999371,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 666,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 1460,
+     "completion_tokens": 666,
+     "seconds": 5.0530331669870066,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 666,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ab29956554299194fa9342d",
+   "repeat": 0,
+   "gold": "Mandalay Entertainment",
+   "predicted": "Mandalay Entertainment",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 10238,
+   "completion_tokens": 2862,
+   "total_tokens": 13100,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 22.379141792000155,
+   "cut_off_calls": 2,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.25,
+    "sample_answers": [
+     "mandalay entertainment",
+     "mandalay entertainment",
+     "mandalay entertainment"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     10.0
+    ],
+    "verifier_parse_failures": 2,
+    "chosen_index": 2
+   },
+   "text": "The 1989 Batman film was produced by Jon Peters and Peter Guber. According to Document [9], Peter Guber is Chairman and CEO of Mandalay Entertainment.\n\nAnswer: Mandalay Entertainment",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The 1989 film \"Batman\" was produced by Jon Peters and Peter Guber. According to document [9], Peter Guber is the Chairman and CEO of Mandalay Entertainment.\n\nAnswer: Mandalay Entertainment",
+     "prompt_tokens": 1659,
+     "completion_tokens": 347,
+     "seconds": 2.542017500003567,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The 1989 Batman film was produced by Jon Peters and Peter Guber, who is identified in Document [9] as Chairman and CEO of Mandalay Entertainment.\n\nAnswer: Mandalay Entertainment",
+     "prompt_tokens": 1659,
+     "completion_tokens": 336,
+     "seconds": 2.709581500006607,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The 1989 Batman film was produced by Jon Peters and Peter Guber. According to Document [9], Peter Guber is Chairman and CEO of Mandalay Entertainment.\n\nAnswer: Mandalay Entertainment",
+     "prompt_tokens": 1659,
+     "completion_tokens": 272,
+     "seconds": 3.7980181250022724,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 1756,
+     "completion_tokens": 666,
+     "seconds": 4.194413333010743,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 666,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 1752,
+     "completion_tokens": 666,
+     "seconds": 4.334020291993511,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 666,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "The 1989 Batman film was produced by Jon Peters and Peter Guber, as confirmed in Document [3]. Document [9] explicitly states that Howard Peter Guber is Chairman and CEO of Mandalay Entertainment. The reasoning and answer are directly supported by the provided texts.\n\nScore: 10  \nAnswer: Mandalay Entertainment",
+     "prompt_tokens": 1753,
+     "completion_tokens": 575,
+     "seconds": 4.785782292005024,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a8cfa2e554299585d9e378b",
+   "repeat": 0,
+   "gold": "professional footballer",
+   "predicted": "professional footballer",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 6522,
+   "completion_tokens": 4947,
+   "total_tokens": 11469,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 36.181004875004874,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.25,
+    "sample_answers": [
+     "professional footballer",
+     "professional footballer",
+     "professional footballer"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 3,
+    "chosen_index": 0
+   },
+   "text": "The British actor born in 1965 who stars in *Lock, Stock and Two Smoking Barrels* is Vinnie Jones. According to the documents, before becoming an actor, he was a professional footballer who played as a midfielder from 1984 to 1999 for clubs including Wimbledon, Leeds United, Sheffield United, Chelsea, and Wales.\n\nAnswer: professional footballer",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The British actor born in 1965 who stars in *Lock, Stock and Two Smoking Barrels* is Vinnie Jones. According to the documents, before becoming an actor, he was a professional footballer who played as a midfielder from 1984 to 1999 for clubs including Wimbledon, Leeds United, Sheffield United, Chelsea, and Wales.\n\nAnswer: professional footballer",
+     "prompt_tokens": 1023,
+     "completion_tokens": 1142,
+     "seconds": 8.344364500007941,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The actor born in 1965 who stars in *Lock, Stock and Two Smoking Barrels* is Vinnie Jones (doc. [3] and doc. [10]). Document [3] explicitly states his career before acting was as a professional footballer.\n\nAnswer: professional footballer",
+     "prompt_tokens": 1023,
+     "completion_tokens": 1001,
+     "seconds": 7.199618500002543,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The actor born in 1965 who starred in *Lock, Stock and Two Smoking Barrels* is Vinnie Jones. According to the documents, he is \"a British actor and former professional footballer who played as a midfielder from 1984 to 1999 notably for Wimbledon, Leeds United, Sheffield United, Chelsea and Wales.\" His career before acting was as a professional footballer.\n\nAnswer: professional footballer",
+     "prompt_tokens": 1023,
+     "completion_tokens": 806,
+     "seconds": 6.7310684170079185,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 1156,
+     "completion_tokens": 666,
+     "seconds": 4.93565966701135,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 666,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 1134,
+     "completion_tokens": 666,
+     "seconds": 4.981360250007128,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 666,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 1163,
+     "completion_tokens": 666,
+     "seconds": 3.9769139169948176,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 666,
+     "finish_reason": "length"
+    }
+   ]
+  }
+ ]
+}

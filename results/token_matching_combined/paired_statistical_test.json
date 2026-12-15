@@ -1,0 +1,16 @@
+{
+  "task": "hotpotqa",
+  "shared_questions": 22,
+  "comparison": "best_of_n vs debate",
+  "both_correct": 15,
+  "both_wrong": 3,
+  "best_of_n_only_correct": 3,
+  "debate_only_correct": 1,
+  "accuracy_difference_pp": 9.09,
+  "bootstrap_95_ci_pp": [
+    -9.09,
+    27.27
+  ],
+  "exact_mcnemar_p_value": 0.625,
+  "significant_at_0.05": false
+}

@@ -1,0 +1,271 @@
+{
+ "summary": {
+  "run_date": "2026-12-16T02:27:30+04:00",
+  "task": "hotpotqa",
+  "task_options": {},
+  "method": "debate",
+  "config": {
+   "rounds": 1,
+   "role_models": {
+    "judge": "nvidia/nemotron-3-ultra-550b-a55b"
+   }
+  },
+  "completion_budget": 8000,
+  "temperature": 0.0,
+  "model_override": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "seed": 0,
+  "offset": 20,
+  "n_items": 3,
+  "repeats": 1,
+  "git_commit": "6471561",
+  "finished": true,
+  "runs": 3,
+  "accuracy": 1.0,
+  "no_answer": 0,
+  "cut_off_calls": 0,
+  "runs_with_cut_off_calls": 0,
+  "prompt_tokens": 21467,
+  "completion_tokens": 9622,
+  "total_tokens": 31089,
+  "mean_total_tokens_per_run": 10363.0,
+  "runs_missing_token_counts": 0,
+  "calls": 15,
+  "cached_calls": 12,
+  "wall_clock_seconds": 21.64,
+  "models": [
+   "nvidia/nemotron-3-ultra-550b-a55b",
+   "nvidia/nemotron-3.5-lightning-30b-a3b"
+  ],
+  "mean_f1": 1.0
+ },
+ "runs": [
+  {
+   "id": "hotpotqa-5ae1faf15542997f29b3c1e3",
+   "repeat": 0,
+   "gold": "1919",
+   "predicted": "1919",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 7154,
+   "completion_tokens": 2851,
+   "total_tokens": 10005,
+   "calls": 5,
+   "cached_calls": 4,
+   "wall_seconds": 9.745702166997944,
+   "cut_off_calls": 0,
+   "details": {
+    "rounds": 1
+   },
+   "text": "Answer: 1919",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "William Davis Ticknor, Sr. served as president and chairman of the board of Commercial Solvents Corporation, which the documents state was \"an American chemical and biotechnology company created in 1919.\"\n\nAnswer: 1919",
+     "prompt_tokens": 1377,
+     "completion_tokens": 774,
+     "seconds": 7.491233792010462,
+     "cached": true,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "solver_2",
+     "text": "Answer: 1919",
+     "prompt_tokens": 1370,
+     "completion_tokens": 633,
+     "seconds": 4.570699707997846,
+     "cached": true,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "The documents clearly link William Davis Ticknor, Sr. to Commercial Solvents Corporation, where he served as president and chairman of the board. Document [10] explicitly states that Commercial Solvents Corporation \"was an American chemical and biotechnology company created in 1919.\" There are no discrepancies or alternative years provided in the source material.\n\nAnswer: 1919",
+     "prompt_tokens": 1459,
+     "completion_tokens": 595,
+     "seconds": 4.597533167005167,
+     "cached": true,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "Answer: 1919",
+     "prompt_tokens": 1459,
+     "completion_tokens": 459,
+     "seconds": 20.877984791994095,
+     "cached": true,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "judge",
+     "text": "Answer: 1919",
+     "prompt_tokens": 1489,
+     "completion_tokens": 390,
+     "seconds": 9.736368375000893,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ab29956554299194fa9342d",
+   "repeat": 0,
+   "gold": "Mandalay Entertainment",
+   "predicted": "Mandalay Entertainment",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 8685,
+   "completion_tokens": 3179,
+   "total_tokens": 11864,
+   "calls": 5,
+   "cached_calls": 4,
+   "wall_seconds": 5.819105957998545,
+   "cut_off_calls": 0,
+   "details": {
+    "rounds": 1
+   },
+   "text": "The 1989 Batman film was produced by Jon Peters and Peter Guber. According to the provided documents, Peter Guber is the Chairman and CEO of Mandalay Entertainment.\n\nAnswer: Mandalay Entertainment",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "The 1989 Batman film was produced by Jon Peters and Peter Guber. According to the documents, Howard Peter Guber is the Chairman and CEO of Mandalay Entertainment.\n\nAnswer: Mandalay Entertainment",
+     "prompt_tokens": 1669,
+     "completion_tokens": 897,
+     "seconds": 7.922427165991394,
+     "cached": true,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "solver_2",
+     "text": "The 1989 *Batman* film was produced by Jon Peters and Peter Guber. According to the provided documents, Peter Guber is the Chairman and CEO of Mandalay Entertainment.\n\nAnswer: Mandalay Entertainment",
+     "prompt_tokens": 1662,
+     "completion_tokens": 894,
+     "seconds": 7.4946800409961725,
+     "cached": true,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "The 1989 *Batman* film was produced by Jon Peters and Peter Guber. According to the provided documents, Howard Peter Guber is Chairman and CEO of Mandalay Entertainment.\n\nAnswer: Mandalay Entertainment",
+     "prompt_tokens": 1783,
+     "completion_tokens": 463,
+     "seconds": 3.4851627919997554,
+     "cached": true,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "The 1989 *Batman* film was produced by Jon Peters and Howard Peter Guber. According to the provided documents, Howard Peter Guber is the Chairman and CEO of Mandalay Entertainment.\n\nAnswer: Mandalay Entertainment",
+     "prompt_tokens": 1783,
+     "completion_tokens": 567,
+     "seconds": 5.9081619159987895,
+     "cached": true,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "judge",
+     "text": "The 1989 Batman film was produced by Jon Peters and Peter Guber. According to the provided documents, Peter Guber is the Chairman and CEO of Mandalay Entertainment.\n\nAnswer: Mandalay Entertainment",
+     "prompt_tokens": 1788,
+     "completion_tokens": 358,
+     "seconds": 5.811043207999319,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a8cfa2e554299585d9e378b",
+   "repeat": 0,
+   "gold": "professional footballer",
+   "predicted": "professional footballer",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 5628,
+   "completion_tokens": 3592,
+   "total_tokens": 9220,
+   "calls": 5,
+   "cached_calls": 4,
+   "wall_seconds": 6.060791333002271,
+   "cut_off_calls": 0,
+   "details": {
+    "rounds": 1
+   },
+   "text": "The British actor born in 1965 who starred in *Lock, Stock and Two Smoking Barrels* is Vinnie Jones. According to the provided documents, he was a former professional footballer before transitioning to acting.\n\nAnswer: professional footballer",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "The British actor born in 1965 who starred in *Lock, Stock and Two Smoking Barrels* is Vinnie Jones. According to the provided documents, he was a former professional footballer before transitioning to acting.\n\nAnswer: professional footballer",
+     "prompt_tokens": 1033,
+     "completion_tokens": 691,
+     "seconds": 6.390464583993889,
+     "cached": true,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "solver_2",
+     "text": "The British actor born in 1965 who starred in *Lock, Stock and Two Smoking Barrels* is Vinnie Jones. According to the provided documents, he was a \"former professional footballer who played as a midfielder from 1984 to 1999 notably for Wimbledon, Leeds United, Sheffield United, Chelsea and Wales.\"\n\nAnswer: professional footballer",
+     "prompt_tokens": 1026,
+     "completion_tokens": 838,
+     "seconds": 5.988001584002632,
+     "cached": true,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "The British actor born in 1965 who starred in *Lock, Stock and Two Smoking Barrels* is Vinnie Jones. According to the provided documents, he was a former professional footballer before transitioning to acting.\n\nAnswer: professional footballer",
+     "prompt_tokens": 1186,
+     "completion_tokens": 812,
+     "seconds": 6.52231749999919,
+     "cached": true,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "The British actor born in 1965 who starred in *Lock, Stock and Two Smoking Barrels* is Vinnie Jones. According to the provided documents, he was a \"former professional footballer who played as a midfielder from 1984 to 1999 notably for Wimbledon, Leeds United, Sheffield United, Chelsea and Wales.\" His career before acting was as a professional footballer.\n\nAnswer: professional footballer",
+     "prompt_tokens": 1186,
+     "completion_tokens": 957,
+     "seconds": 7.291619208001066,
+     "cached": true,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "judge",
+     "text": "The British actor born in 1965 who starred in *Lock, Stock and Two Smoking Barrels* is Vinnie Jones. According to the provided documents, he was a former professional footballer before transitioning to acting.\n\nAnswer: professional footballer",
+     "prompt_tokens": 1197,
+     "completion_tokens": 294,
+     "seconds": 6.052534957998432,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    }
+   ]
+  }
+ ]
+}

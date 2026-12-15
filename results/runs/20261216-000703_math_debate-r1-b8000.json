@@ -1,0 +1,265 @@
+{
+ "summary": {
+  "run_date": "2026-12-16T00:07:03+04:00",
+  "task": "math",
+  "task_options": {
+   "min_level": 3
+  },
+  "method": "debate",
+  "config": {
+   "rounds": 1
+  },
+  "completion_budget": 8000,
+  "temperature": 0.0,
+  "model_override": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "seed": 0,
+  "offset": 20,
+  "n_items": 3,
+  "repeats": 1,
+  "git_commit": "6471561",
+  "finished": true,
+  "runs": 3,
+  "accuracy": 0.3333333333333333,
+  "no_answer": 2,
+  "cut_off_calls": 11,
+  "runs_with_cut_off_calls": 3,
+  "prompt_tokens": 4523,
+  "completion_tokens": 21359,
+  "total_tokens": 25882,
+  "mean_total_tokens_per_run": 8627.333333333334,
+  "runs_missing_token_counts": 0,
+  "calls": 15,
+  "cached_calls": 0,
+  "wall_clock_seconds": 155.19,
+  "models": [
+   "nvidia/nemotron-3.5-lightning-30b-a3b"
+  ]
+ },
+ "runs": [
+  {
+   "id": "test/precalculus/1202.json",
+   "repeat": 0,
+   "gold": "27",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 1141,
+   "completion_tokens": 8000,
+   "total_tokens": 9141,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 56.219599458010634,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 215,
+     "completion_tokens": 1600,
+     "seconds": 12.172870292008156,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 208,
+     "completion_tokens": 1600,
+     "seconds": 10.677981792003266,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 239,
+     "completion_tokens": 1600,
+     "seconds": 12.224153999995906,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 239,
+     "completion_tokens": 1600,
+     "seconds": 10.129845250005019,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 240,
+     "completion_tokens": 1600,
+     "seconds": 10.995068292002543,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/intermediate_algebra/232.json",
+   "repeat": 0,
+   "gold": "81",
+   "predicted": "81",
+   "correct": true,
+   "prompt_tokens": 2104,
+   "completion_tokens": 5359,
+   "total_tokens": 7463,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 41.97089958300057,
+   "cut_off_calls": 1,
+   "details": {
+    "rounds": 1
+   },
+   "text": "The condition \\(|a + bi| \\le 5\\) is equivalent to \\(a^2 + b^2 \\le 25\\) for integers \\(a, b\\). Counting all integer lattice points inside or on the circle of radius 5:\n\n- \\(a = 0\\): \\(b^2 \\le 25\\) → 11 values (\\(b = -5,\\dots,5\\))\n- \\(a = \\pm 1\\): \\(b^2 \\le 24\\) → 9 values each → 18\n- \\(a = \\pm 2\\): \\(b^2 \\le 21\\) → 9 values each → 18\n- \\(a = \\pm 3\\): \\(b^2 \\le 16\\) → 9 values each → 18\n- \\(a = \\pm 4\\): \\(b^2 \\le 9\\) → 7 values each → 14\n- \\(a = \\pm 5\\): \\(b^2 \\le 0\\) → 1 value each → 2\n\nTotal = \\(11 + 18 + 18 + 18 + 14 + 2 = 81\\).\n\nAnswer: 81",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "The condition \\(|a + bi| \\le 5\\) is equivalent to \\(a^2 + b^2 \\le 25\\) for integers \\(a, b\\). We count all integer pairs \\((a, b)\\) satisfying this inequality.\n\n- For \\(a = 0\\): \\(b^2 \\le 25\\) gives \\(b \\in \\{-5, -4, -3, -2, -1, 0, 1, 2, 3, 4, 5\\}\\) → 11 pairs.\n- For \\(a = \\pm 1\\): \\(b^2 \\le 24\\) gives \\(b \\in \\{-4, -3, -2, -1, 0, 1, 2, 3, 4\\}\\) → 9 pairs each, total 18.\n- For \\(a = \\pm 2\\): \\(b^2 \\le 21\\) gives the same 9 values → 18 pairs.\n- For \\(a = \\pm 3\\): \\(b^2 \\le 16\\) gives the same 9 values → 18 pairs.\n- For \\(a = \\pm 4\\): \\(b^2 \\le 9\\) gives \\(b \\in \\{-3, -2, -1, 0, 1, 2, 3\\}\\) → 7 pairs each, total 14.\n- For \\(a = \\pm 5\\): \\(b^2 \\le 0\\) gives \\(b = 0\\) → 1 pair each, total 2.\n\nSumming: \\(11 + 18 + 18 + 18 + 14 + 2 = 81\\).\n\nAnswer: 81",
+     "prompt_tokens": 137,
+     "completion_tokens": 1001,
+     "seconds": 6.241618458996527,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "solver_2",
+     "text": "The condition \\(|a + bi| \\le 5\\) is equivalent to \\(a^2 + b^2 \\le 25\\) for integers \\(a, b\\). We count all integer lattice points inside or on the circle of radius 5 centered at the origin.\n\n- For \\(a = 0\\): \\(b^2 \\le 25\\) gives 11 values (\\(b = -5, \\dots, 5\\)).\n- For \\(a = \\pm 1\\): \\(b^2 \\le 24\\) gives 9 values each, total 18.\n- For \\(a = \\pm 2\\): \\(b^2 \\le 21\\) gives 9 values each, total 18.\n- For \\(a = \\pm 3\\): \\(b^2 \\le 16\\) gives 9 values each, total 18.\n- For \\(a = \\pm 4\\): \\(b^2 \\le 9\\) gives 7 values each, total 14.\n- For \\(a = \\pm 5\\): \\(b^2 \\le 0\\) gives 1 value each, total 2.\n\nSumming these: \\(11 + 18 + 18 + 18 + 14 + 2 = 81\\).\n\nAnswer: 81",
+     "prompt_tokens": 130,
+     "completion_tokens": 885,
+     "seconds": 7.759432374994503,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "Both solutions correctly count the integer lattice points satisfying \\(a^2 + b^2 \\le 25\\). The counts for each \\(a\\) are accurate, and the total sum is \\(81\\). There are no errors in either solution.\n\nAnswer: 81",
+     "prompt_tokens": 810,
+     "completion_tokens": 638,
+     "seconds": 8.336134459008463,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 810,
+     "completion_tokens": 1600,
+     "seconds": 10.576738666000892,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "The condition \\(|a + bi| \\le 5\\) is equivalent to \\(a^2 + b^2 \\le 25\\) for integers \\(a, b\\). Counting all integer lattice points inside or on the circle of radius 5:\n\n- \\(a = 0\\): \\(b^2 \\le 25\\) → 11 values (\\(b = -5,\\dots,5\\))\n- \\(a = \\pm 1\\): \\(b^2 \\le 24\\) → 9 values each → 18\n- \\(a = \\pm 2\\): \\(b^2 \\le 21\\) → 9 values each → 18\n- \\(a = \\pm 3\\): \\(b^2 \\le 16\\) → 9 values each → 18\n- \\(a = \\pm 4\\): \\(b^2 \\le 9\\) → 7 values each → 14\n- \\(a = \\pm 5\\): \\(b^2 \\le 0\\) → 1 value each → 2\n\nTotal = \\(11 + 18 + 18 + 18 + 14 + 2 = 81\\).\n\nAnswer: 81",
+     "prompt_tokens": 217,
+     "completion_tokens": 1235,
+     "seconds": 9.03863475000253,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "test/precalculus/1056.json",
+   "repeat": 0,
+   "gold": "288 \\pi",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 1278,
+   "completion_tokens": 8000,
+   "total_tokens": 9278,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 56.989949666007305,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 227,
+     "completion_tokens": 1600,
+     "seconds": 9.756074000004446,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 220,
+     "completion_tokens": 1600,
+     "seconds": 14.487235458000214,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "The distances from a point \\(P = (x, y, z)\\) to the given planes are:\n\n\\[\nd_1 = \\frac{|x - z|}{\\sqrt{2}}, \\quad\nd_2 = \\frac{|x - 2y + z|}{\\sqrt{6}}, \\quad\nd_3 = \\frac{|x + y + z",
+     "prompt_tokens": 251,
+     "completion_tokens": 1600,
+     "seconds": 12.921423541003605,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 251,
+     "completion_tokens": 1600,
+     "seconds": 11.046081209002296,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 329,
+     "completion_tokens": 1600,
+     "seconds": 8.76296187499247,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    }
+   ]
+  }
+ ]
+}

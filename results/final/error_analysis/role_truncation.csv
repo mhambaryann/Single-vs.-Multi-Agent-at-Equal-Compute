@@ -1,0 +1,88 @@
+file,task,method,models,budget,config,seed,offset,role,calls,cut_off_calls,unknown_finish_reason,cutoff_rate
+20261215-235700_math_cot-b8000.json,math,cot,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,{},0,20,solver,3,1,0,0.3333333333333333
+20261216-000209_math_self_consistency-k3-b8000.json,math,self_consistency,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""k"": 3}",0,20,sample_1,3,1,0,0.3333333333333333
+20261216-000209_math_self_consistency-k3-b8000.json,math,self_consistency,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""k"": 3}",0,20,sample_2,3,1,0,0.3333333333333333
+20261216-000209_math_self_consistency-k3-b8000.json,math,self_consistency,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""k"": 3}",0,20,sample_3,3,1,0,0.3333333333333333
+20261216-000452_math_best_of_n-k3-v0.4-b8000.json,math,best_of_n,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""k"": 3, ""verifier_share"": 0.4}",0,20,sample_1,3,2,0,0.6666666666666666
+20261216-000452_math_best_of_n-k3-v0.4-b8000.json,math,best_of_n,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""k"": 3, ""verifier_share"": 0.4}",0,20,sample_2,3,2,0,0.6666666666666666
+20261216-000452_math_best_of_n-k3-v0.4-b8000.json,math,best_of_n,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""k"": 3, ""verifier_share"": 0.4}",0,20,sample_3,3,3,0,1.0
+20261216-000452_math_best_of_n-k3-v0.4-b8000.json,math,best_of_n,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""k"": 3, ""verifier_share"": 0.4}",0,20,verifier_1,1,0,0,0.0
+20261216-000452_math_best_of_n-k3-v0.4-b8000.json,math,best_of_n,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""k"": 3, ""verifier_share"": 0.4}",0,20,verifier_2,1,0,0,0.0
+20261216-000703_math_debate-r1-b8000.json,math,debate,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""rounds"": 1}",0,20,solver_1,3,2,0,0.6666666666666666
+20261216-000703_math_debate-r1-b8000.json,math,debate,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""rounds"": 1}",0,20,solver_2,3,2,0,0.6666666666666666
+20261216-000703_math_debate-r1-b8000.json,math,debate,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""rounds"": 1}",0,20,debater_1_round_1,3,2,0,0.6666666666666666
+20261216-000703_math_debate-r1-b8000.json,math,debate,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""rounds"": 1}",0,20,debater_2_round_1,3,3,0,1.0
+20261216-000703_math_debate-r1-b8000.json,math,debate,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""rounds"": 1}",0,20,judge,3,2,0,0.6666666666666666
+20261216-000942_math_orchestrator-w2-c1-b8000.json,math,orchestrator,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""concurrency"": 1, ""workers"": 2}",0,20,planner,3,3,0,1.0
+20261216-000942_math_orchestrator-w2-c1-b8000.json,math,orchestrator,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""concurrency"": 1, ""workers"": 2}",0,20,worker_1,3,2,0,0.6666666666666666
+20261216-000942_math_orchestrator-w2-c1-b8000.json,math,orchestrator,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""concurrency"": 1, ""workers"": 2}",0,20,worker_2,3,2,0,0.6666666666666666
+20261216-000942_math_orchestrator-w2-c1-b8000.json,math,orchestrator,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""concurrency"": 1, ""workers"": 2}",0,20,synthesizer,3,2,0,0.6666666666666666
+20261216-001304_math_critic_refiner-standard-b8000.json,math,critic_refiner,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""strictness"": ""standard""}",0,20,solver,3,2,0,0.6666666666666666
+20261216-001304_math_critic_refiner-standard-b8000.json,math,critic_refiner,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""strictness"": ""standard""}",0,20,critic,3,2,0,0.6666666666666666
+20261216-001304_math_critic_refiner-standard-b8000.json,math,critic_refiner,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""strictness"": ""standard""}",0,20,refiner,3,2,0,0.6666666666666666
+20261216-014841_math_cot-b8000.json,math,cot,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,{},0,23,solver,8,2,0,0.25
+20261216-015153_math_self_consistency-k3-b8000.json,math,self_consistency,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""k"": 3}",0,23,sample_1,8,4,0,0.5
+20261216-015153_math_self_consistency-k3-b8000.json,math,self_consistency,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""k"": 3}",0,23,sample_2,8,4,0,0.5
+20261216-015153_math_self_consistency-k3-b8000.json,math,self_consistency,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""k"": 3}",0,23,sample_3,8,3,0,0.375
+20261216-015652_math_best_of_n-k3-v0.4-b8000.json,math,best_of_n,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""k"": 3, ""verifier_share"": 0.4}",0,23,sample_1,8,3,0,0.375
+20261216-015652_math_best_of_n-k3-v0.4-b8000.json,math,best_of_n,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""k"": 3, ""verifier_share"": 0.4}",0,23,sample_2,8,4,0,0.5
+20261216-015652_math_best_of_n-k3-v0.4-b8000.json,math,best_of_n,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""k"": 3, ""verifier_share"": 0.4}",0,23,sample_3,8,3,0,0.375
+20261216-015652_math_best_of_n-k3-v0.4-b8000.json,math,best_of_n,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""k"": 3, ""verifier_share"": 0.4}",0,23,verifier_1,5,2,0,0.4
+20261216-015652_math_best_of_n-k3-v0.4-b8000.json,math,best_of_n,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""k"": 3, ""verifier_share"": 0.4}",0,23,verifier_2,4,3,0,0.75
+20261216-015652_math_best_of_n-k3-v0.4-b8000.json,math,best_of_n,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""k"": 3, ""verifier_share"": 0.4}",0,23,verifier_3,5,3,0,0.6
+20261216-020241_math_debate-r1-b8000.json,math,debate,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""rounds"": 1}",0,23,solver_1,8,3,0,0.375
+20261216-020241_math_debate-r1-b8000.json,math,debate,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""rounds"": 1}",0,23,solver_2,8,4,0,0.5
+20261216-020241_math_debate-r1-b8000.json,math,debate,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""rounds"": 1}",0,23,debater_1_round_1,8,4,0,0.5
+20261216-020241_math_debate-r1-b8000.json,math,debate,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""rounds"": 1}",0,23,debater_2_round_1,8,5,0,0.625
+20261216-020241_math_debate-r1-b8000.json,math,debate,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""rounds"": 1}",0,23,judge,8,4,0,0.5
+20261216-020836_math_orchestrator-w2-c1-b8000.json,math,orchestrator,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""concurrency"": 1, ""workers"": 2}",0,23,planner,8,7,0,0.875
+20261216-020836_math_orchestrator-w2-c1-b8000.json,math,orchestrator,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""concurrency"": 1, ""workers"": 2}",0,23,worker_1,8,6,0,0.75
+20261216-020836_math_orchestrator-w2-c1-b8000.json,math,orchestrator,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""concurrency"": 1, ""workers"": 2}",0,23,worker_2,8,4,0,0.5
+20261216-020836_math_orchestrator-w2-c1-b8000.json,math,orchestrator,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""concurrency"": 1, ""workers"": 2}",0,23,synthesizer,8,3,0,0.375
+20261216-023054_math_critic_refiner-standard-b8000.json,math,critic_refiner,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""strictness"": ""standard""}",0,23,solver,8,2,0,0.25
+20261216-023054_math_critic_refiner-standard-b8000.json,math,critic_refiner,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""strictness"": ""standard""}",0,23,critic,8,5,0,0.625
+20261216-023054_math_critic_refiner-standard-b8000.json,math,critic_refiner,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""strictness"": ""standard""}",0,23,refiner,8,3,0,0.375
+20261216-002327_hotpotqa_cot-b8000.json,hotpotqa,cot,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,{},0,20,solver,10,0,0,0.0
+20261216-002543_hotpotqa_self_consistency-k3-b8000.json,hotpotqa,self_consistency,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""k"": 3}",0,20,sample_1,10,1,0,0.1
+20261216-002543_hotpotqa_self_consistency-k3-b8000.json,hotpotqa,self_consistency,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""k"": 3}",0,20,sample_2,10,1,0,0.1
+20261216-002543_hotpotqa_self_consistency-k3-b8000.json,hotpotqa,self_consistency,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""k"": 3}",0,20,sample_3,10,1,0,0.1
+20261216-003143_hotpotqa_best_of_n-k3-v0.4-b8000.json,hotpotqa,best_of_n,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""k"": 3, ""verifier_share"": 0.4}",0,20,sample_1,10,2,0,0.2
+20261216-003143_hotpotqa_best_of_n-k3-v0.4-b8000.json,hotpotqa,best_of_n,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""k"": 3, ""verifier_share"": 0.4}",0,20,sample_2,10,1,0,0.1
+20261216-003143_hotpotqa_best_of_n-k3-v0.4-b8000.json,hotpotqa,best_of_n,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""k"": 3, ""verifier_share"": 0.4}",0,20,sample_3,10,1,0,0.1
+20261216-003143_hotpotqa_best_of_n-k3-v0.4-b8000.json,hotpotqa,best_of_n,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""k"": 3, ""verifier_share"": 0.4}",0,20,verifier_1,8,5,0,0.625
+20261216-003143_hotpotqa_best_of_n-k3-v0.4-b8000.json,hotpotqa,best_of_n,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""k"": 3, ""verifier_share"": 0.4}",0,20,verifier_2,9,4,0,0.4444444444444444
+20261216-003143_hotpotqa_best_of_n-k3-v0.4-b8000.json,hotpotqa,best_of_n,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""k"": 3, ""verifier_share"": 0.4}",0,20,verifier_3,9,8,0,0.8888888888888888
+20261216-003939_hotpotqa_debate-r1-b8000.json,hotpotqa,debate,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""rounds"": 1}",0,20,solver_1,10,2,0,0.2
+20261216-003939_hotpotqa_debate-r1-b8000.json,hotpotqa,debate,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""rounds"": 1}",0,20,solver_2,10,0,0,0.0
+20261216-003939_hotpotqa_debate-r1-b8000.json,hotpotqa,debate,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""rounds"": 1}",0,20,debater_1_round_1,10,1,0,0.1
+20261216-003939_hotpotqa_debate-r1-b8000.json,hotpotqa,debate,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""rounds"": 1}",0,20,debater_2_round_1,10,1,0,0.1
+20261216-003939_hotpotqa_debate-r1-b8000.json,hotpotqa,debate,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""rounds"": 1}",0,20,judge,10,1,0,0.1
+20261216-004655_hotpotqa_orchestrator-w2-c1-b8000.json,hotpotqa,orchestrator,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""concurrency"": 1, ""workers"": 2}",0,20,planner,10,8,0,0.8
+20261216-004655_hotpotqa_orchestrator-w2-c1-b8000.json,hotpotqa,orchestrator,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""concurrency"": 1, ""workers"": 2}",0,20,worker_1,10,1,0,0.1
+20261216-004655_hotpotqa_orchestrator-w2-c1-b8000.json,hotpotqa,orchestrator,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""concurrency"": 1, ""workers"": 2}",0,20,worker_2,10,1,0,0.1
+20261216-004655_hotpotqa_orchestrator-w2-c1-b8000.json,hotpotqa,orchestrator,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""concurrency"": 1, ""workers"": 2}",0,20,synthesizer,10,0,0,0.0
+20261216-005353_hotpotqa_critic_refiner-standard-b8000.json,hotpotqa,critic_refiner,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""strictness"": ""standard""}",0,20,solver,10,0,0,0.0
+20261216-005353_hotpotqa_critic_refiner-standard-b8000.json,hotpotqa,critic_refiner,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""strictness"": ""standard""}",0,20,critic,10,6,0,0.6
+20261216-005353_hotpotqa_critic_refiner-standard-b8000.json,hotpotqa,critic_refiner,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""strictness"": ""standard""}",0,20,refiner,10,1,0,0.1
+20261216-010924_hotpotqa_cot-b8000.json,hotpotqa,cot,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,{},0,30,solver,12,0,0,0.0
+20261216-011045_hotpotqa_self_consistency-k3-b8000.json,hotpotqa,self_consistency,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""k"": 3}",0,30,sample_1,12,0,0,0.0
+20261216-011045_hotpotqa_self_consistency-k3-b8000.json,hotpotqa,self_consistency,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""k"": 3}",0,30,sample_2,12,1,0,0.08333333333333333
+20261216-011045_hotpotqa_self_consistency-k3-b8000.json,hotpotqa,self_consistency,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""k"": 3}",0,30,sample_3,12,0,0,0.0
+20261216-011441_hotpotqa_best_of_n-k3-v0.4-b8000.json,hotpotqa,best_of_n,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""k"": 3, ""verifier_share"": 0.4}",0,30,sample_1,12,2,0,0.16666666666666666
+20261216-011441_hotpotqa_best_of_n-k3-v0.4-b8000.json,hotpotqa,best_of_n,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""k"": 3, ""verifier_share"": 0.4}",0,30,sample_2,12,0,0,0.0
+20261216-011441_hotpotqa_best_of_n-k3-v0.4-b8000.json,hotpotqa,best_of_n,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""k"": 3, ""verifier_share"": 0.4}",0,30,sample_3,12,1,0,0.08333333333333333
+20261216-011441_hotpotqa_best_of_n-k3-v0.4-b8000.json,hotpotqa,best_of_n,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""k"": 3, ""verifier_share"": 0.4}",0,30,verifier_2,12,7,0,0.5833333333333334
+20261216-011441_hotpotqa_best_of_n-k3-v0.4-b8000.json,hotpotqa,best_of_n,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""k"": 3, ""verifier_share"": 0.4}",0,30,verifier_3,11,8,0,0.7272727272727273
+20261216-011441_hotpotqa_best_of_n-k3-v0.4-b8000.json,hotpotqa,best_of_n,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""k"": 3, ""verifier_share"": 0.4}",0,30,verifier_1,9,3,0,0.3333333333333333
+20261216-012412_hotpotqa_debate-r1-b8000.json,hotpotqa,debate,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""rounds"": 1}",0,30,solver_1,12,1,0,0.08333333333333333
+20261216-012412_hotpotqa_debate-r1-b8000.json,hotpotqa,debate,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""rounds"": 1}",0,30,solver_2,12,1,0,0.08333333333333333
+20261216-012412_hotpotqa_debate-r1-b8000.json,hotpotqa,debate,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""rounds"": 1}",0,30,debater_1_round_1,12,3,0,0.25
+20261216-012412_hotpotqa_debate-r1-b8000.json,hotpotqa,debate,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""rounds"": 1}",0,30,debater_2_round_1,12,2,0,0.16666666666666666
+20261216-012412_hotpotqa_debate-r1-b8000.json,hotpotqa,debate,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""rounds"": 1}",0,30,judge,12,1,0,0.08333333333333333
+20261216-013514_hotpotqa_orchestrator-w2-c1-b8000.json,hotpotqa,orchestrator,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""concurrency"": 1, ""workers"": 2}",0,30,planner,12,8,0,0.6666666666666666
+20261216-013514_hotpotqa_orchestrator-w2-c1-b8000.json,hotpotqa,orchestrator,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""concurrency"": 1, ""workers"": 2}",0,30,worker_1,12,1,0,0.08333333333333333
+20261216-013514_hotpotqa_orchestrator-w2-c1-b8000.json,hotpotqa,orchestrator,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""concurrency"": 1, ""workers"": 2}",0,30,worker_2,12,1,0,0.08333333333333333
+20261216-013514_hotpotqa_orchestrator-w2-c1-b8000.json,hotpotqa,orchestrator,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""concurrency"": 1, ""workers"": 2}",0,30,synthesizer,12,1,0,0.08333333333333333
+20261216-014307_hotpotqa_critic_refiner-standard-b8000.json,hotpotqa,critic_refiner,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""strictness"": ""standard""}",0,30,solver,12,0,0,0.0
+20261216-014307_hotpotqa_critic_refiner-standard-b8000.json,hotpotqa,critic_refiner,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""strictness"": ""standard""}",0,30,critic,12,3,0,0.25
+20261216-014307_hotpotqa_critic_refiner-standard-b8000.json,hotpotqa,critic_refiner,"[""nvidia/nemotron-3.5-lightning-30b-a3b""]",8000,"{""strictness"": ""standard""}",0,30,refiner,12,0,0,0.0

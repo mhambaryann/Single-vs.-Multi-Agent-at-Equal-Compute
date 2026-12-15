@@ -1,0 +1,95 @@
+{
+  "responses_create_params": {
+    "background": null,
+    "include": null,
+    "input": [
+      {
+        "content": "Calculate 19 multiplied by 23.",
+        "role": "user",
+        "type": "message"
+      }
+    ],
+    "instructions": null,
+    "max_output_tokens": null,
+    "max_tool_calls": null,
+    "metadata": null,
+    "model": null,
+    "parallel_tool_calls": true,
+    "previous_response_id": null,
+    "prompt": null,
+    "reasoning": null,
+    "service_tier": null,
+    "store": null,
+    "temperature": null,
+    "text": null,
+    "tool_choice": "auto",
+    "tools": [],
+    "top_logprobs": null,
+    "top_p": null,
+    "truncation": null,
+    "user": null,
+    "stream": null
+  },
+  "response": {
+    "id": "resp_c74f1ee0697e49ea815caaffae422fa9",
+    "created_at": 0.0,
+    "error": null,
+    "incomplete_details": null,
+    "instructions": null,
+    "metadata": null,
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "object": "response",
+    "output": [
+      {
+        "id": "msg_c563aedc88214f2082a1180a3b72622b",
+        "content": [
+          {
+            "annotations": [],
+            "text": "To calculate \\(19 \\times 23\\), we can break it down using the distributive property:\n\n\\[\n19 \\times 23 = 19 \\times (20 + 3) = (19 \\times 20) + (19 \\times 3)\n\\]\n\n\\[\n19 \\times 20 = 380\n\\]\n\\[\n19 \\times 3 = 57\n\\]\n\\[\n380 + 57 = 437\n\\]\n\nAlternatively, using \\(20 \\times 23 - 23\\):\n\\[\n20 \\times 23 = 460,\\quad 460 - 23 = 437\n\\]\n\nBoth methods give the same result.\n\nAnswer: 437",
+            "type": "output_text",
+            "logprobs": null
+          }
+        ],
+        "role": "assistant",
+        "status": "completed",
+        "type": "message"
+      }
+    ],
+    "parallel_tool_calls": false,
+    "temperature": null,
+    "tool_choice": "auto",
+    "tools": [],
+    "top_p": null,
+    "background": null,
+    "conversation": null,
+    "max_output_tokens": null,
+    "max_tool_calls": null,
+    "previous_response_id": null,
+    "prompt": null,
+    "prompt_cache_key": null,
+    "reasoning": null,
+    "safety_identifier": null,
+    "service_tier": null,
+    "status": "completed",
+    "text": null,
+    "top_logprobs": null,
+    "truncation": null,
+    "usage": null,
+    "user": null
+  },
+  "reward": 1.0,
+  "task": "math",
+  "gold": "437",
+  "predicted": "437",
+  "correct": true,
+  "f1": null,
+  "experiment_metrics": {
+    "prompt_tokens": 97,
+    "completion_tokens": 541,
+    "total_tokens": 638,
+    "calls": 1,
+    "cut_off_calls": 0,
+    "method": "cot",
+    "budget": 1024
+  }
+}

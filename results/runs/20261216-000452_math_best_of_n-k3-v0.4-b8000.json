@@ -1,0 +1,264 @@
+{
+ "summary": {
+  "run_date": "2026-12-16T00:04:52+04:00",
+  "task": "math",
+  "task_options": {
+   "min_level": 3
+  },
+  "method": "best_of_n",
+  "config": {
+   "k": 3,
+   "verifier_share": 0.4
+  },
+  "completion_budget": 8000,
+  "temperature": 0.7,
+  "model_override": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "seed": 0,
+  "offset": 20,
+  "n_items": 3,
+  "repeats": 1,
+  "git_commit": "6471561",
+  "finished": true,
+  "runs": 3,
+  "accuracy": 0.3333333333333333,
+  "no_answer": 2,
+  "cut_off_calls": 7,
+  "runs_with_cut_off_calls": 3,
+  "prompt_tokens": 2639,
+  "completion_tokens": 14962,
+  "total_tokens": 17601,
+  "mean_total_tokens_per_run": 5867.0,
+  "runs_missing_token_counts": 0,
+  "calls": 11,
+  "cached_calls": 0,
+  "wall_clock_seconds": 126.14,
+  "models": [
+   "nvidia/nemotron-3.5-lightning-30b-a3b"
+  ]
+ },
+ "runs": [
+  {
+   "id": "test/precalculus/1202.json",
+   "repeat": 0,
+   "gold": "27",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 567,
+   "completion_tokens": 4800,
+   "total_tokens": 5367,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 46.80113245800021,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     null,
+     null,
+     null
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 0,
+    "chosen_index": 0
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 189,
+     "completion_tokens": 1600,
+     "seconds": 14.654339333006646,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 189,
+     "completion_tokens": 1600,
+     "seconds": 19.29364087501017,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 189,
+     "completion_tokens": 1600,
+     "seconds": 12.846580833007465,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/intermediate_algebra/232.json",
+   "repeat": 0,
+   "gold": "81",
+   "predicted": "81",
+   "correct": true,
+   "prompt_tokens": 1469,
+   "completion_tokens": 5362,
+   "total_tokens": 6831,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 43.644169999999576,
+   "cut_off_calls": 1,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "81",
+     "81",
+     null
+    ],
+    "verifier_scores": [
+     10.0,
+     10.0,
+     null
+    ],
+    "verifier_parse_failures": 0,
+    "chosen_index": 0
+   },
+   "text": "The condition \\(|a + bi| \\le 5\\) is equivalent to \\(\\sqrt{a^2 + b^2} \\le 5\\), or \\(a^2 + b^2 \\le 25\\) with \\(a, b \\in \\mathbb{Z}\\). We count the integer lattice points inside or on the circle of radius 5.\n\nFor each integer \\(a\\) from \\(-5\\) to \\(5\\), we find the integer \\(b\\) satisfying \\(b^2 \\le 25 - a^2\\):\n\n- \\(a = 0\\): \\(b^2 \\le 25\\) → \\(b = -5,-4,\\dots,5\\) → 11 points  \n- \\(a = \\pm 1\\): \\(b^2 \\le 24\\) → \\(b = -4,\\dots,4\\) → 9 points each → \\(2 \\times 9 = 18\\)  \n- \\(a = \\pm 2\\): \\(b^2 \\le 21\\) → \\(b = -4,\\dots,4\\) → 9 each → \\(18\\)  \n- \\(a = \\pm 3\\): \\(b^2 \\le 16\\) → \\(b = -4,\\dots,4\\) → 9 each → \\(18\\)  \n- \\(a = \\pm 4\\): \\(b^2 \\le 9\\) → \\(b = -3,\\dots,3\\) → 7 each → \\(14\\)  \n- \\(a = \\pm 5\\): \\(b^2 \\le 0\\) → \\(b = 0\\) → 1 each → \\(2\\)\n\nSumming these gives \\(11 + 18 + 18 + 18 + 14 + 2 = 81\\).\n\nAnswer: 81",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The condition \\(|a + bi| \\le 5\\) is equivalent to \\(\\sqrt{a^2 + b^2} \\le 5\\), or \\(a^2 + b^2 \\le 25\\) with \\(a, b \\in \\mathbb{Z}\\). We count the integer lattice points inside or on the circle of radius 5.\n\nFor each integer \\(a\\) from \\(-5\\) to \\(5\\), we find the integer \\(b\\) satisfying \\(b^2 \\le 25 - a^2\\):\n\n- \\(a = 0\\): \\(b^2 \\le 25\\) → \\(b = -5,-4,\\dots,5\\) → 11 points  \n- \\(a = \\pm 1\\): \\(b^2 \\le 24\\) → \\(b = -4,\\dots,4\\) → 9 points each → \\(2 \\times 9 = 18\\)  \n- \\(a = \\pm 2\\): \\(b^2 \\le 21\\) → \\(b = -4,\\dots,4\\) → 9 each → \\(18\\)  \n- \\(a = \\pm 3\\): \\(b^2 \\le 16\\) → \\(b = -4,\\dots,4\\) → 9 each → \\(18\\)  \n- \\(a = \\pm 4\\): \\(b^2 \\le 9\\) → \\(b = -3,\\dots,3\\) → 7 each → \\(14\\)  \n- \\(a = \\pm 5\\): \\(b^2 \\le 0\\) → \\(b = 0\\) → 1 each → \\(2\\)\n\nSumming these gives \\(11 + 18 + 18 + 18 + 14 + 2 = 81\\).\n\nAnswer: 81",
+     "prompt_tokens": 111,
+     "completion_tokens": 1098,
+     "seconds": 7.595182832999853,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The condition \\(|a + bi| \\le 5\\) is equivalent to \\(a^2 + b^2 \\le 25\\). We count all integer ordered pairs \\((a,b)\\) satisfying this inequality.\n\nFor each integer \\(a\\) from \\(-5\\) to \\(5\\), the allowed values of \\(b\\) are those with \\(b^2 \\le 25 - a^2\\):\n\n- \\(a = 0\\): \\(b^2 \\le 25\\) \\(\\Rightarrow\\) \\(b \\in \\{-5,-4,\\dots,5\\}\\) \\(\\Rightarrow\\) 11 pairs.\n- \\(a = \\pm 1\\): \\(b^2 \\le 24\\) \\(\\Rightarrow\\) \\(b \\in \\{-4,\\dots,4\\}\\) \\(\\Rightarrow\\) 9 pairs each, total \\(2 \\times 9 = 18\\).\n- \\(a = \\pm 2\\): \\(b^2 \\le 21\\) \\(\\Rightarrow\\) \\(b \\in \\{-4,\\dots,4\\}\\) \\(\\Rightarrow\\) 9 pairs each, total 18.\n- \\(a = \\pm 3\\): \\(b^2 \\le 16\\) \\(\\Rightarrow\\) \\(b \\in \\{-4,\\dots,4\\}\\) \\(\\Rightarrow\\) 9 pairs each, total 18.\n- \\(a = \\pm 4\\): \\(b^2 \\le 9\\) \\(\\Rightarrow\\) \\(b \\in \\{-3,\\dots,3\\}\\) \\(\\Rightarrow\\) 7 pairs each, total 14.\n- \\(a = \\pm 5\\): \\(b^2 \\le 0\\) \\(\\Rightarrow\\) \\(b = 0\\) \\(\\Rightarrow\\) 1 pair each, total 2.\n\nSumming these gives \\(11 + 18 + 18 + 18 + 14 + 2 = 81\\).\n\nAnswer: 81",
+     "prompt_tokens": 111,
+     "completion_tokens": 1443,
+     "seconds": 10.501505500011262,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The condition \\(|a + bi| \\le 5\\) means the modulus of the complex number is at most 5, which translates to \\(\\sqrt{a^2 + b^2} \\le 5\\) or \\(a^2 + b^2 \\le 25\\). We need to count all integer ordered pairs \\((a,b)\\) satisfying this inequality.\n\nWe count the number of integer points inside or on the circle of radius 5 centered at the origin. We can iterate over possible values of \\(a\\) from \\(-5\\) to \\(5\\) and count the corresponding integer \\(b\\) values such that \\(b^2 \\le 25 - a^2\\):\n\n- For \\(a = \\pm 5\\): \\(25 - 25 = 0 \\Rightarrow b = 0\\). Total: 2 points.\n- For \\(a = \\pm 4\\): \\(25 - 16 = 9 \\Rightarrow b \\in \\{-3,-2,-1,0,1,2,3\\}\\). Total: \\(2 \\times 7 = 14\\) points.\n- For \\(a = \\pm 3\\): \\(25 - 9 = 16 \\Rightarrow b \\in \\{-4,-3,-2,-1,0,1,2,3,4\\}\\). Total: \\(2 \\times 9 = 18\\) points.\n",
+     "prompt_tokens": 111,
+     "completion_tokens": 1600,
+     "seconds": 12.268437000006088,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_1",
+     "text": "The solution correctly counts all integer lattice points \\((a,b)\\) satisfying \\(a^2 + b^2 \\le 25\\). The counts for each \\(a\\) are accurate, and the sum \\(11 + 18 + 18 + 18 + 14 + 2 = 81\\) is correct.\n\nScore: 10\n\nAnswer: 81",
+     "prompt_tokens": 564,
+     "completion_tokens": 647,
+     "seconds": 6.652821832991322,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_2",
+     "text": "The solution correctly counts all integer pairs \\((a,b)\\) satisfying \\(a^2 + b^2 \\le 25\\). The counts for each \\(a\\) are accurate, and the sum \\(11 + 18 + 18 + 18 + 14 + 2 = 81\\) is correct.\n\nScore: 10\n\nAnswer: 81",
+     "prompt_tokens": 572,
+     "completion_tokens": 574,
+     "seconds": 6.612873167003272,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "test/precalculus/1056.json",
+   "repeat": 0,
+   "gold": "288 \\pi",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 603,
+   "completion_tokens": 4800,
+   "total_tokens": 5403,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 35.69547279199469,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     null,
+     null,
+     null
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 0,
+    "chosen_index": 0
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 201,
+     "completion_tokens": 1600,
+     "seconds": 12.2699850420031,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 201,
+     "completion_tokens": 1600,
+     "seconds": 10.057960209000157,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 201,
+     "completion_tokens": 1600,
+     "seconds": 13.360485791999963,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    }
+   ]
+  }
+ ]
+}

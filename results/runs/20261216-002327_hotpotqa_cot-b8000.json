@@ -1,0 +1,337 @@
+{
+ "summary": {
+  "run_date": "2026-12-16T00:23:27+04:00",
+  "task": "hotpotqa",
+  "task_options": {},
+  "method": "cot",
+  "config": {},
+  "completion_budget": 8000,
+  "temperature": 0.0,
+  "model_override": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "seed": 0,
+  "offset": 20,
+  "n_items": 10,
+  "repeats": 1,
+  "git_commit": "6471561",
+  "finished": true,
+  "runs": 10,
+  "accuracy": 0.6,
+  "no_answer": 1,
+  "cut_off_calls": 0,
+  "runs_with_cut_off_calls": 0,
+  "prompt_tokens": 15588,
+  "completion_tokens": 12009,
+  "total_tokens": 27597,
+  "mean_total_tokens_per_run": 2759.7,
+  "runs_missing_token_counts": 0,
+  "calls": 10,
+  "cached_calls": 0,
+  "wall_clock_seconds": 131.5,
+  "models": [
+   "nvidia/nemotron-3.5-lightning-30b-a3b"
+  ],
+  "mean_f1": 0.7657142857142858
+ },
+ "runs": [
+  {
+   "id": "hotpotqa-5ae1faf15542997f29b3c1e3",
+   "repeat": 0,
+   "gold": "1919",
+   "predicted": "1919",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 1367,
+   "completion_tokens": 443,
+   "total_tokens": 1810,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 3.8618477919953875,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "Answer: 1919",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "Answer: 1919",
+     "prompt_tokens": 1367,
+     "completion_tokens": 443,
+     "seconds": 3.859392416998162,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 8000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ab29956554299194fa9342d",
+   "repeat": 0,
+   "gold": "Mandalay Entertainment",
+   "predicted": "Mandalay Entertainment",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 1659,
+   "completion_tokens": 345,
+   "total_tokens": 2004,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 2.5196006249898346,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "The 1989 Batman film was produced by Jon Peters and Peter Guber. According to Document [9], Peter Guber is the Chairman and CEO of Mandalay Entertainment.\n\nAnswer: Mandalay Entertainment",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "The 1989 Batman film was produced by Jon Peters and Peter Guber. According to Document [9], Peter Guber is the Chairman and CEO of Mandalay Entertainment.\n\nAnswer: Mandalay Entertainment",
+     "prompt_tokens": 1659,
+     "completion_tokens": 345,
+     "seconds": 2.516882291994989,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 8000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a8cfa2e554299585d9e378b",
+   "repeat": 0,
+   "gold": "professional footballer",
+   "predicted": "Professional footballer (midfielder)",
+   "correct": false,
+   "f1": 0.8,
+   "prompt_tokens": 1023,
+   "completion_tokens": 883,
+   "total_tokens": 1906,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 7.429081709007733,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "The British actor born in 1965 who stars in *Lock, Stock and Two Smoking Barrels* is Vinnie Jones, who was a professional footballer (midfielder) before transitioning to acting.\n\nAnswer: Professional footballer (midfielder)",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "The British actor born in 1965 who stars in *Lock, Stock and Two Smoking Barrels* is Vinnie Jones, who was a professional footballer (midfielder) before transitioning to acting.\n\nAnswer: Professional footballer (midfielder)",
+     "prompt_tokens": 1023,
+     "completion_tokens": 883,
+     "seconds": 7.426491792008164,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 8000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ac51a055542994611c8b390",
+   "repeat": 0,
+   "gold": "Mossad",
+   "predicted": "Mossad",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 1901,
+   "completion_tokens": 1228,
+   "total_tokens": 3129,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 11.452243249994353,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "Mossad is explicitly described in Document [8] as literally meaning \"the Institute,\" and Document [2] lists Mossad alongside other ex-senior security officials (IDF, Shin Bet, Israel Police) as part of the \"Commanders for Israel's Security\" movement.\n\nAnswer: Mossad",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "Mossad is explicitly described in Document [8] as literally meaning \"the Institute,\" and Document [2] lists Mossad alongside other ex-senior security officials (IDF, Shin Bet, Israel Police) as part of the \"Commanders for Israel's Security\" movement.\n\nAnswer: Mossad",
+     "prompt_tokens": 1901,
+     "completion_tokens": 1228,
+     "seconds": 11.4506550829974,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 8000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a7415cf55429979e28828a6",
+   "repeat": 0,
+   "gold": "1940",
+   "predicted": "1940",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 1834,
+   "completion_tokens": 688,
+   "total_tokens": 2522,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 4.400481541000772,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "Fulgencio Batista claimed Fidel Castro was killed during the 26th of July Movement's landing, but Herbert Matthews revealed Castro was alive. According to Document 10, Batista first served as elected President of Cuba from 1940 to 1944.\n\nAnswer: 1940",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "Fulgencio Batista claimed Fidel Castro was killed during the 26th of July Movement's landing, but Herbert Matthews revealed Castro was alive. According to Document 10, Batista first served as elected President of Cuba from 1940 to 1944.\n\nAnswer: 1940",
+     "prompt_tokens": 1834,
+     "completion_tokens": 688,
+     "seconds": 4.397456666993094,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 8000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a861c0d5542994775f606f7",
+   "repeat": 0,
+   "gold": "Edward James Olmos",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 1666,
+   "completion_tokens": 441,
+   "total_tokens": 2107,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 3.954784917004872,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "Edward James Olmos",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "Edward James Olmos",
+     "prompt_tokens": 1666,
+     "completion_tokens": 441,
+     "seconds": 3.952034250003635,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 8000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ade99ad554299728e26c75d",
+   "repeat": 0,
+   "gold": "two or three acts",
+   "predicted": "two or three",
+   "correct": false,
+   "f1": 0.8571428571428571,
+   "prompt_tokens": 1499,
+   "completion_tokens": 4670,
+   "total_tokens": 6169,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 33.62927012500586,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "Rita Sangalli performed the role of \"Sylvia\" on June 14, 1876, as stated in Document 1. Document 9 describes \"Sylvia\" as \"a full-length ballet in two or three acts, first choreographed by Louis Mérante to music by Léo Delibes in 1876.\" Therefore, the ballet she premiered in 1876 has two or three acts.\n\nAnswer: two or three",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "Rita Sangalli performed the role of \"Sylvia\" on June 14, 1876, as stated in Document 1. Document 9 describes \"Sylvia\" as \"a full-length ballet in two or three acts, first choreographed by Louis Mérante to music by Léo Delibes in 1876.\" Therefore, the ballet she premiered in 1876 has two or three acts.\n\nAnswer: two or three",
+     "prompt_tokens": 1499,
+     "completion_tokens": 4670,
+     "seconds": 33.62638945800427,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 8000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a8f0986554299458435d535",
+   "repeat": 0,
+   "gold": "Laban Movement Analysis",
+   "predicted": "Laban Movement Analysis",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 1600,
+   "completion_tokens": 685,
+   "total_tokens": 2285,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 6.09616020800604,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "Gerd Neggo trained under Rudolf von Laban, who is renowned as the founder of Laban Movement Analysis (alongside related systems like Labanotation). \n\nAnswer: Laban Movement Analysis",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "Gerd Neggo trained under Rudolf von Laban, who is renowned as the founder of Laban Movement Analysis (alongside related systems like Labanotation). \n\nAnswer: Laban Movement Analysis",
+     "prompt_tokens": 1600,
+     "completion_tokens": 685,
+     "seconds": 6.093544875009684,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 8000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a7a4f335542990198eaf11e",
+   "repeat": 0,
+   "gold": "Belle and Sebastian",
+   "predicted": "Kings of Convenience",
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 1813,
+   "completion_tokens": 2145,
+   "total_tokens": 3958,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 40.911116667004535,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "Based on the documents: [2] states Kings of Convenience is from Bergen, Norway, and [4] states Belle and Sebastian is from Glasgow, Scotland. Comparing their approximate longitudes, Bergen (~5° W) is slightly farther west than Glasgow (~4° W). \n\nAnswer: Kings of Convenience",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "Based on the documents: [2] states Kings of Convenience is from Bergen, Norway, and [4] states Belle and Sebastian is from Glasgow, Scotland. Comparing their approximate longitudes, Bergen (~5° W) is slightly farther west than Glasgow (~4° W). \n\nAnswer: Kings of Convenience",
+     "prompt_tokens": 1813,
+     "completion_tokens": 2145,
+     "seconds": 40.90901891699468,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 8000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ab4da5b55429942dd415f96",
+   "repeat": 0,
+   "gold": "no",
+   "predicted": "No",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 1226,
+   "completion_tokens": 481,
+   "total_tokens": 1707,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 17.235662708990276,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "No\n\nAnswer: No",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "No\n\nAnswer: No",
+     "prompt_tokens": 1226,
+     "completion_tokens": 481,
+     "seconds": 17.232767667010194,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 8000,
+     "finish_reason": "stop"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,286 @@
+{
+ "summary": {
+  "run_date": "2026-12-16T02:24:04+04:00",
+  "task": "hotpotqa",
+  "task_options": {},
+  "method": "orchestrator",
+  "config": {
+   "workers": 3,
+   "concurrency": 1
+  },
+  "completion_budget": 8000,
+  "temperature": 0.0,
+  "model_override": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "seed": 0,
+  "offset": 20,
+  "n_items": 3,
+  "repeats": 1,
+  "git_commit": "6471561",
+  "finished": true,
+  "runs": 3,
+  "accuracy": 1.0,
+  "no_answer": 0,
+  "cut_off_calls": 2,
+  "runs_with_cut_off_calls": 2,
+  "prompt_tokens": 21219,
+  "completion_tokens": 13171,
+  "total_tokens": 34390,
+  "mean_total_tokens_per_run": 11463.333333333334,
+  "runs_missing_token_counts": 0,
+  "calls": 15,
+  "cached_calls": 0,
+  "wall_clock_seconds": 112.67,
+  "models": [
+   "nvidia/nemotron-3.5-lightning-30b-a3b"
+  ],
+  "mean_f1": 1.0
+ },
+ "runs": [
+  {
+   "id": "hotpotqa-5ae1faf15542997f29b3c1e3",
+   "repeat": 0,
+   "gold": "1919",
+   "predicted": "1919",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 7219,
+   "completion_tokens": 3839,
+   "total_tokens": 11058,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 28.25178083300125,
+   "cut_off_calls": 0,
+   "details": {
+    "n_workers": 3,
+    "tasks": [
+     "Identify William Davis Ticknor, Sr.'s board membership and the associated chemical and biotechnology company from the documents.",
+     "Determine the creation or founding year of the identified chemical and biotechnology company.",
+     "Verify the company's description as a chemical and biotechnology company and confirm its creation year from the source documents."
+    ],
+    "planner_fallback": false
+   },
+   "text": "Answer: 1919",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "[\n  \"Identify William Davis Ticknor, Sr.'s board membership and the associated chemical and biotechnology company from the documents.\",\n  \"Determine the creation or founding year of the identified chemical and biotechnology company.\",\n  \"Verify the company's description as a chemical and biotechnology company and confirm its creation year from the source documents.\"\n]\nAnswer: 1919",
+     "prompt_tokens": 1396,
+     "completion_tokens": 1500,
+     "seconds": 11.244633249996696,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "worker_1",
+     "text": "William Davis Ticknor, Sr. served as president and chairman of the board of Commercial Solvents Corporation, which the documents explicitly state was \"an American chemical and biotechnology company created in 1919.\"\n\nAnswer: 1919",
+     "prompt_tokens": 1408,
+     "completion_tokens": 464,
+     "seconds": 3.258695333992364,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "worker_2",
+     "text": "Answer: 1919",
+     "prompt_tokens": 1399,
+     "completion_tokens": 576,
+     "seconds": 4.084025792006287,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "worker_3",
+     "text": "The documents link William Davis Ticknor, Sr. to Commercial Solvents Corporation, which is explicitly described as \"an American chemical and biotechnology company created in 1919\" (Doc [10]). His role as president and chairman of the board confirms his service on the board.\n\nAnswer: 1919",
+     "prompt_tokens": 1405,
+     "completion_tokens": 712,
+     "seconds": 5.186057083992637,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "synthesizer",
+     "text": "Answer: 1919",
+     "prompt_tokens": 1611,
+     "completion_tokens": 587,
+     "seconds": 4.458771542005707,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ab29956554299194fa9342d",
+   "repeat": 0,
+   "gold": "Mandalay Entertainment",
+   "predicted": "Mandalay Entertainment",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 8569,
+   "completion_tokens": 4424,
+   "total_tokens": 12993,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 48.1642810839985,
+   "cut_off_calls": 1,
+   "details": {
+    "n_workers": 3,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations.",
+     "Subtask 3: Check assumptions, supporting evidence and alternative interpretations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "The 1989 film *Batman* was produced by Jon Peters and Peter Guber. According to the provided documents, Peter Guber is identified as the Chairman and CEO of Mandalay Entertainment.\n\nAnswer: Mandalay Entertainment",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 1688,
+     "completion_tokens": 1600,
+     "seconds": 16.20622537500458,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "The 1989 film *Batman* was produced by Jon Peters and Peter Guber. According to the provided documents, Peter Guber is identified as the Chairman and CEO of Mandalay Entertainment.\n\nAnswer: Mandalay Entertainment",
+     "prompt_tokens": 1688,
+     "completion_tokens": 793,
+     "seconds": 7.536135916991043,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "worker_2",
+     "text": "Answer: Mandalay Entertainment",
+     "prompt_tokens": 1689,
+     "completion_tokens": 708,
+     "seconds": 13.577693750004983,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "worker_3",
+     "text": "Answer: Mandalay Entertainment",
+     "prompt_tokens": 1689,
+     "completion_tokens": 805,
+     "seconds": 6.792450291002751,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "synthesizer",
+     "text": "The 1989 film *Batman* was produced by Jon Peters and Peter Guber. According to the provided documents, Peter Guber is identified as the Chairman and CEO of Mandalay Entertainment.\n\nAnswer: Mandalay Entertainment",
+     "prompt_tokens": 1815,
+     "completion_tokens": 518,
+     "seconds": 4.030747750002774,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a8cfa2e554299585d9e378b",
+   "repeat": 0,
+   "gold": "professional footballer",
+   "predicted": "professional footballer",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 5431,
+   "completion_tokens": 4908,
+   "total_tokens": 10339,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 36.238180291999015,
+   "cut_off_calls": 1,
+   "details": {
+    "n_workers": 3,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations.",
+     "Subtask 3: Check assumptions, supporting evidence and alternative interpretations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "The British actor born in 1965 who starred in *Lock, Stock and Two Smoking Barrels* is Vinnie Jones. According to the documents, he was a professional footballer before transitioning to acting.\n\nAnswer: professional footballer",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 1052,
+     "completion_tokens": 1600,
+     "seconds": 11.60957891700673,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "Answer: professional footballer",
+     "prompt_tokens": 1052,
+     "completion_tokens": 863,
+     "seconds": 5.712541999993846,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "worker_2",
+     "text": "The British actor born in 1965 who starred in *Lock, Stock and Two Smoking Barrels* is Vinnie Jones. According to the provided documents, his career before acting was as a professional footballer.\n\nAnswer: professional footballer",
+     "prompt_tokens": 1053,
+     "completion_tokens": 878,
+     "seconds": 7.65121883401298,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "worker_3",
+     "text": "The British actor born in 1965 who starred in *Lock, Stock and Two Smoking Barrels* is Vinnie Jones. According to the documents, he was a professional footballer before transitioning to acting.\n\nAnswer: professional footballer",
+     "prompt_tokens": 1053,
+     "completion_tokens": 701,
+     "seconds": 4.937959542003227,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "synthesizer",
+     "text": "The British actor born in 1965 who starred in *Lock, Stock and Two Smoking Barrels* is Vinnie Jones. According to the documents, he was a professional footballer before transitioning to acting.\n\nAnswer: professional footballer",
+     "prompt_tokens": 1221,
+     "completion_tokens": 866,
+     "seconds": 6.308846334010013,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    }
+   ]
+  }
+ ]
+}

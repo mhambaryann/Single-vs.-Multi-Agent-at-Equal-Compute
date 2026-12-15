@@ -1,0 +1,205 @@
+{
+ "summary": {
+  "run_date": "2026-12-15T02:25:30+04:00",
+  "task": "math",
+  "task_options": {
+   "min_level": 5
+  },
+  "method": "critic_refiner",
+  "config": {
+   "strictness": "standard"
+  },
+  "completion_budget": 8000,
+  "temperature": 0.0,
+  "model_override": null,
+  "seed": 0,
+  "offset": 0,
+  "n_items": 3,
+  "repeats": 1,
+  "git_commit": "4c8b1f0",
+  "finished": true,
+  "runs": 3,
+  "accuracy": 0.0,
+  "no_answer": 3,
+  "cut_off_calls": 9,
+  "runs_with_cut_off_calls": 3,
+  "prompt_tokens": 2475,
+  "completion_tokens": 24000,
+  "total_tokens": 26475,
+  "mean_total_tokens_per_run": 8825.0,
+  "runs_missing_token_counts": 0,
+  "calls": 9,
+  "cached_calls": 0,
+  "wall_clock_seconds": 567.61,
+  "models": [
+   "nvidia/nemotron-3-ultra-550b-a55b"
+  ],
+  "regrades": [
+   {
+    "date": "2026-12-16T02:41:43+04:00",
+    "changed": []
+   }
+  ]
+ },
+ "runs": [
+  {
+   "id": "test/precalculus/902.json",
+   "repeat": 0,
+   "gold": "\\sqrt{66}",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 1211,
+   "completion_tokens": 8000,
+   "total_tokens": 9211,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 153.48490659800882,
+   "cut_off_calls": 3,
+   "details": {
+    "critic_strictness": "standard"
+   },
+   "text": "The distances from point \\(P\\) to the vertices of a regular octahedron satisfy the property that the sum of",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "",
+     "prompt_tokens": 391,
+     "completion_tokens": 3200,
+     "seconds": 55.50474470900372,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 3200,
+     "finish_reason": "length"
+    },
+    {
+     "role": "critic",
+     "text": "",
+     "prompt_tokens": 405,
+     "completion_tokens": 1600,
+     "seconds": 36.7805631539959,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "refiner",
+     "text": "The distances from point \\(P\\) to the vertices of a regular octahedron satisfy the property that the sum of",
+     "prompt_tokens": 415,
+     "completion_tokens": 3200,
+     "seconds": 61.187882689002436,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 3200,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/intermediate_algebra/2015.json",
+   "repeat": 0,
+   "gold": "\\{1\\pm\\sqrt{5},-2\\}",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 665,
+   "completion_tokens": 8000,
+   "total_tokens": 8665,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 252.43353816799936,
+   "cut_off_calls": 3,
+   "details": {
+    "critic_strictness": "standard"
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "",
+     "prompt_tokens": 209,
+     "completion_tokens": 3200,
+     "seconds": 73.37436115999299,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 3200,
+     "finish_reason": "length"
+    },
+    {
+     "role": "critic",
+     "text": "",
+     "prompt_tokens": 223,
+     "completion_tokens": 1600,
+     "seconds": 57.01009507301205,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "refiner",
+     "text": "",
+     "prompt_tokens": 233,
+     "completion_tokens": 3200,
+     "seconds": 122.04298472899245,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 3200,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/intermediate_algebra/1454.json",
+   "repeat": 0,
+   "gold": "70 \\sqrt{2}",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 599,
+   "completion_tokens": 8000,
+   "total_tokens": 8599,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 161.6768383430026,
+   "cut_off_calls": 3,
+   "details": {
+    "critic_strictness": "standard"
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "",
+     "prompt_tokens": 187,
+     "completion_tokens": 3200,
+     "seconds": 75.46004502801225,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 3200,
+     "finish_reason": "length"
+    },
+    {
+     "role": "critic",
+     "text": "",
+     "prompt_tokens": 201,
+     "completion_tokens": 1600,
+     "seconds": 35.670869270994444,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "refiner",
+     "text": "",
+     "prompt_tokens": 211,
+     "completion_tokens": 3200,
+     "seconds": 50.538608903996646,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 3200,
+     "finish_reason": "length"
+    }
+   ]
+  }
+ ]
+}

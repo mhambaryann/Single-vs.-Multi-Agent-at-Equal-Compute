@@ -4,3 +4,9 @@ __pycache__/
 .venv/
 CLAUDE.md
 .idea/
+
+# Generated runtime artifacts
+/outputs/
+/nemo_gym_integration/outputs/
+.pytest_cache/
+.DS_Store

@@ -1,0 +1,326 @@
+{
+ "summary": {
+  "run_date": "2026-12-15T01:48:34+04:00",
+  "task": "math",
+  "task_options": {
+   "min_level": 5
+  },
+  "method": "best_of_n",
+  "config": {
+   "k": 5,
+   "verifier_share": 0.25
+  },
+  "completion_budget": 8000,
+  "temperature": 0.7,
+  "model_override": null,
+  "seed": 0,
+  "offset": 0,
+  "n_items": 3,
+  "repeats": 1,
+  "git_commit": "4c8b1f0",
+  "finished": true,
+  "runs": 3,
+  "accuracy": 0.0,
+  "no_answer": 3,
+  "cut_off_calls": 15,
+  "runs_with_cut_off_calls": 3,
+  "prompt_tokens": 3650,
+  "completion_tokens": 18000,
+  "total_tokens": 21650,
+  "mean_total_tokens_per_run": 7216.666666666667,
+  "runs_missing_token_counts": 0,
+  "calls": 15,
+  "cached_calls": 0,
+  "wall_clock_seconds": 526.87,
+  "models": [
+   "nvidia/nemotron-3-ultra-550b-a55b"
+  ],
+  "regrades": [
+   {
+    "date": "2026-12-16T02:41:43+04:00",
+    "changed": []
+   }
+  ]
+ },
+ "runs": [
+  {
+   "id": "test/precalculus/902.json",
+   "repeat": 0,
+   "gold": "\\sqrt{66}",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 1860,
+   "completion_tokens": 6000,
+   "total_tokens": 7860,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 164.47030060998804,
+   "cut_off_calls": 5,
+   "details": {
+    "n": 5,
+    "temperature": 0.7,
+    "verifier_share": 0.25,
+    "sample_answers": [
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 0,
+    "chosen_index": 0
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 372,
+     "completion_tokens": 1200,
+     "seconds": 23.053156419991865,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 1200,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 372,
+     "completion_tokens": 1200,
+     "seconds": 28.665860496999812,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 1200,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 372,
+     "completion_tokens": 1200,
+     "seconds": 49.587669400993036,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 1200,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_4",
+     "text": "",
+     "prompt_tokens": 372,
+     "completion_tokens": 1200,
+     "seconds": 34.355647588003194,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 1200,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_5",
+     "text": "",
+     "prompt_tokens": 372,
+     "completion_tokens": 1200,
+     "seconds": 28.80253195799014,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 1200,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/intermediate_algebra/2015.json",
+   "repeat": 0,
+   "gold": "\\{1\\pm\\sqrt{5},-2\\}",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 950,
+   "completion_tokens": 6000,
+   "total_tokens": 6950,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 163.85192785899562,
+   "cut_off_calls": 5,
+   "details": {
+    "n": 5,
+    "temperature": 0.7,
+    "verifier_share": 0.25,
+    "sample_answers": [
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 0,
+    "chosen_index": 0
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 190,
+     "completion_tokens": 1200,
+     "seconds": 23.861102740003844,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 1200,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 190,
+     "completion_tokens": 1200,
+     "seconds": 29.077266245003557,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 1200,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 190,
+     "completion_tokens": 1200,
+     "seconds": 35.02031846699538,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 1200,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_4",
+     "text": "",
+     "prompt_tokens": 190,
+     "completion_tokens": 1200,
+     "seconds": 39.93771753499459,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 1200,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_5",
+     "text": "",
+     "prompt_tokens": 190,
+     "completion_tokens": 1200,
+     "seconds": 35.9492717020039,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 1200,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/intermediate_algebra/1454.json",
+   "repeat": 0,
+   "gold": "70 \\sqrt{2}",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 840,
+   "completion_tokens": 6000,
+   "total_tokens": 6840,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 198.54213091400743,
+   "cut_off_calls": 5,
+   "details": {
+    "n": 5,
+    "temperature": 0.7,
+    "verifier_share": 0.25,
+    "sample_answers": [
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 0,
+    "chosen_index": 0
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 168,
+     "completion_tokens": 1200,
+     "seconds": 44.58107823300816,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 1200,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 168,
+     "completion_tokens": 1200,
+     "seconds": 36.32758362399181,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 1200,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 168,
+     "completion_tokens": 1200,
+     "seconds": 31.23562433499319,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 1200,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_4",
+     "text": "",
+     "prompt_tokens": 168,
+     "completion_tokens": 1200,
+     "seconds": 29.26298913201026,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 1200,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_5",
+     "text": "",
+     "prompt_tokens": 168,
+     "completion_tokens": 1200,
+     "seconds": 57.12903031599126,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 1200,
+     "finish_reason": "length"
+    }
+   ]
+  }
+ ]
+}

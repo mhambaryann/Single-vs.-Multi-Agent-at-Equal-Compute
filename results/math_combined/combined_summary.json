@@ -1,0 +1,73 @@
+{
+  "unique_questions": 11,
+  "methods": 6,
+  "observations": 66,
+  "grading": "corrected fraction normalization",
+  "calibration_questions_included": 3,
+  "extended_questions": 8,
+  "source_files": [
+    "results/math_regraded/20261215-235700_math_cot-b8000.json",
+    "results/math_regraded/20261216-000209_math_self_consistency-k3-b8000.json",
+    "results/math_regraded/20261216-000452_math_best_of_n-k3-v0.4-b8000.json",
+    "results/math_regraded/20261216-000703_math_debate-r1-b8000.json",
+    "results/math_regraded/20261216-000942_math_orchestrator-w2-c1-b8000.json",
+    "results/math_regraded/20261216-001304_math_critic_refiner-standard-b8000.json",
+    "results/math_regraded/20261216-014841_math_cot-b8000.json",
+    "results/math_regraded/20261216-015153_math_self_consistency-k3-b8000.json",
+    "results/math_regraded/20261216-015652_math_best_of_n-k3-v0.4-b8000.json",
+    "results/math_regraded/20261216-020241_math_debate-r1-b8000.json",
+    "results/math_regraded/20261216-020836_math_orchestrator-w2-c1-b8000.json",
+    "results/math_regraded/20261216-023054_math_critic_refiner-standard-b8000.json"
+  ],
+  "successful_retry": "results/math_regraded/20261216-023054_math_critic_refiner-standard-b8000.json",
+  "results": [
+    {
+      "method": "best_of_n",
+      "questions": 11,
+      "correct": 6,
+      "accuracy": 0.5454545454545454,
+      "mean_total_tokens": 6336.636363636364,
+      "temperature": 0.7
+    },
+    {
+      "method": "cot",
+      "questions": 11,
+      "correct": 8,
+      "accuracy": 0.7272727272727273,
+      "mean_total_tokens": 3409.4545454545455,
+      "temperature": 0.0
+    },
+    {
+      "method": "critic_refiner",
+      "questions": 11,
+      "correct": 6,
+      "accuracy": 0.5454545454545454,
+      "mean_total_tokens": 6829.909090909091,
+      "temperature": 0.0
+    },
+    {
+      "method": "debate",
+      "questions": 11,
+      "correct": 5,
+      "accuracy": 0.45454545454545453,
+      "mean_total_tokens": 7971,
+      "temperature": 0.0
+    },
+    {
+      "method": "orchestrator",
+      "questions": 11,
+      "correct": 6,
+      "accuracy": 0.5454545454545454,
+      "mean_total_tokens": 7980.454545454545,
+      "temperature": 0.0
+    },
+    {
+      "method": "self_consistency",
+      "questions": 11,
+      "correct": 7,
+      "accuracy": 0.6363636363636364,
+      "mean_total_tokens": 5851.363636363636,
+      "temperature": 0.7
+    }
+  ]
+}

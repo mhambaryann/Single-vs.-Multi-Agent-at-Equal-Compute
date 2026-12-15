@@ -1,0 +1,1006 @@
+{
+ "summary": {
+  "run_date": "2026-12-16T00:31:43+04:00",
+  "task": "hotpotqa",
+  "task_options": {},
+  "method": "best_of_n",
+  "config": {
+   "k": 3,
+   "verifier_share": 0.4
+  },
+  "completion_budget": 8000,
+  "temperature": 0.7,
+  "model_override": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "seed": 0,
+  "offset": 20,
+  "n_items": 10,
+  "repeats": 1,
+  "git_commit": "6471561",
+  "finished": true,
+  "runs": 10,
+  "accuracy": 0.9,
+  "no_answer": 1,
+  "cut_off_calls": 21,
+  "runs_with_cut_off_calls": 10,
+  "prompt_tokens": 90341,
+  "completion_tokens": 50474,
+  "total_tokens": 140815,
+  "mean_total_tokens_per_run": 14081.5,
+  "runs_missing_token_counts": 0,
+  "calls": 56,
+  "cached_calls": 0,
+  "wall_clock_seconds": 471.46,
+  "models": [
+   "nvidia/nemotron-3.5-lightning-30b-a3b"
+  ],
+  "mean_f1": 0.9
+ },
+ "runs": [
+  {
+   "id": "hotpotqa-5ae1faf15542997f29b3c1e3",
+   "repeat": 0,
+   "gold": "1919",
+   "predicted": "1919",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 8476,
+   "completion_tokens": 4618,
+   "total_tokens": 13094,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 49.38938641700952,
+   "cut_off_calls": 2,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "1919",
+     "1919",
+     "1919"
+    ],
+    "verifier_scores": [
+     null,
+     10.0,
+     null
+    ],
+    "verifier_parse_failures": 2,
+    "chosen_index": 1
+   },
+   "text": "William Davis Ticknor, Sr. served as president and chairman of the board of Commercial Solvents Corporation, which was created in 1919.\n\nAnswer: 1919",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "William Davis Ticknor, Sr. served as president and chairman of the board of Commercial Solvents Corporation, which was created in 1919. \n\nAnswer: 1919",
+     "prompt_tokens": 1367,
+     "completion_tokens": 533,
+     "seconds": 5.402876749998541,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "William Davis Ticknor, Sr. served as president and chairman of the board of Commercial Solvents Corporation, which was created in 1919.\n\nAnswer: 1919",
+     "prompt_tokens": 1367,
+     "completion_tokens": 437,
+     "seconds": 10.733659959005308,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "William Davis Ticknor, Sr. was president and chairman of the board of Commercial Solvents Corporation, which was created in 1919.\n\nAnswer: 1919",
+     "prompt_tokens": 1367,
+     "completion_tokens": 513,
+     "seconds": 7.535236208990682,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 1460,
+     "completion_tokens": 1066,
+     "seconds": 10.84870212500391,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_2",
+     "text": "Answer: 1919\nScore: 10",
+     "prompt_tokens": 1458,
+     "completion_tokens": 1003,
+     "seconds": 6.969325749989366,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 1457,
+     "completion_tokens": 1066,
+     "seconds": 7.885269917009282,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ab29956554299194fa9342d",
+   "repeat": 0,
+   "gold": "Mandalay Entertainment",
+   "predicted": "Mandalay Entertainment",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 10240,
+   "completion_tokens": 3890,
+   "total_tokens": 14130,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 39.314342083991505,
+   "cut_off_calls": 2,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "mandalay entertainment",
+     "mandalay entertainment",
+     "mandalay entertainment"
+    ],
+    "verifier_scores": [
+     null,
+     10.0,
+     null
+    ],
+    "verifier_parse_failures": 2,
+    "chosen_index": 1
+   },
+   "text": "The 1989 film \"Batman\" was produced by Jon Peters and Peter Guber. According to document [9], Peter Guber is the Chairman and CEO of Mandalay Entertainment.\n\nAnswer: Mandalay Entertainment",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The 1989 Batman film was produced by Jon Peters and Peter Guber. According to document [9], Peter Guber is the Chairman and CEO of Mandalay Entertainment.\n\nAnswer: Mandalay Entertainment",
+     "prompt_tokens": 1659,
+     "completion_tokens": 307,
+     "seconds": 4.835645875005866,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The 1989 film \"Batman\" was produced by Jon Peters and Peter Guber. According to document [9], Peter Guber is the Chairman and CEO of Mandalay Entertainment.\n\nAnswer: Mandalay Entertainment",
+     "prompt_tokens": 1659,
+     "completion_tokens": 275,
+     "seconds": 6.004089750000276,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The 1989 Batman film was produced by Jon Peters and Peter Guber. According to document [8], Peter Guber is Chairman and CEO of Mandalay Entertainment.\n\nAnswer: Mandalay Entertainment",
+     "prompt_tokens": 1659,
+     "completion_tokens": 313,
+     "seconds": 2.5734927080047783,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 1754,
+     "completion_tokens": 1066,
+     "seconds": 8.656185833009658,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_2",
+     "text": "Answer: Mandalay Entertainment  \nScore: 10",
+     "prompt_tokens": 1756,
+     "completion_tokens": 863,
+     "seconds": 7.873723541008076,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 1753,
+     "completion_tokens": 1066,
+     "seconds": 9.357687915995484,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a8cfa2e554299585d9e378b",
+   "repeat": 0,
+   "gold": "professional footballer",
+   "predicted": "professional footballer",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 6543,
+   "completion_tokens": 5905,
+   "total_tokens": 12448,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 62.74688058400352,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "professional footballer",
+     "professional footballer",
+     "professional footballer"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 3,
+    "chosen_index": 0
+   },
+   "text": "The question asks for the pre-acting career of the British actor born in 1965 who starred in *Lock, Stock and Two Smoking Barrels*. From the documents, Vinnie Jones is identified as born on 5 January 1965 and listed in the film's cast. Document [8] explicitly states he is \"a British actor and former professional footballer who played as a midfielder from 1984 to 1999 notably for Wimbledon, Leeds United, Sheffield United, Chelsea and Wales.\" No other cast member born in 1965 fits the film's credits.\n\nAnswer: professional footballer",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The question asks for the pre-acting career of the British actor born in 1965 who starred in *Lock, Stock and Two Smoking Barrels*. From the documents, Vinnie Jones is identified as born on 5 January 1965 and listed in the film's cast. Document [8] explicitly states he is \"a British actor and former professional footballer who played as a midfielder from 1984 to 1999 notably for Wimbledon, Leeds United, Sheffield United, Chelsea and Wales.\" No other cast member born in 1965 fits the film's credits.\n\nAnswer: professional footballer",
+     "prompt_tokens": 1023,
+     "completion_tokens": 912,
+     "seconds": 12.239851792008267,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The British actor born in 1965 who stars in *Lock, Stock and Two Smoking Barrels* is Vinnie Jones, who was a professional footballer (midfielder) before pursuing acting.\n\nAnswer: professional footballer",
+     "prompt_tokens": 1023,
+     "completion_tokens": 646,
+     "seconds": 5.222969375012326,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The British actor born in 1965 who stars in *Lock, Stock and Two Smoking Barrels* is Vinnie Jones. According to the documents, he was a former professional footballer who played as a midfielder from 1984 to 1999 for clubs including Wimbledon, Leeds United, Sheffield United, and Chelsea.\n\nAnswer: professional footballer",
+     "prompt_tokens": 1023,
+     "completion_tokens": 1149,
+     "seconds": 10.08552520799276,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 1204,
+     "completion_tokens": 1066,
+     "seconds": 10.07296104200941,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 1120,
+     "completion_tokens": 1066,
+     "seconds": 16.447567041992443,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 1150,
+     "completion_tokens": 1066,
+     "seconds": 8.662228834000416,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ac51a055542994611c8b390",
+   "repeat": 0,
+   "gold": "Mossad",
+   "predicted": "Mossad",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 11684,
+   "completion_tokens": 5189,
+   "total_tokens": 16873,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 54.85216937500809,
+   "cut_off_calls": 1,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "mossad",
+     "mossad",
+     "mossad"
+    ],
+    "verifier_scores": [
+     null,
+     10.0,
+     null
+    ],
+    "verifier_parse_failures": 2,
+    "chosen_index": 1
+   },
+   "text": "Mossad is listed as part of the ex-senior security officials in Document [2], and Document [8] explicitly states its Hebrew name literally means \"the Institute.\"\n\nAnswer: Mossad",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Mossad, as noted in document [8], literally means \"the Institute\" and is listed among the Israeli security organizations whose ex-senior officials founded the movement in document [2].\n\nAnswer: Mossad",
+     "prompt_tokens": 1901,
+     "completion_tokens": 1065,
+     "seconds": 14.051934917006292,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Mossad is listed as part of the ex-senior security officials in Document [2], and Document [8] explicitly states its Hebrew name literally means \"the Institute.\"\n\nAnswer: Mossad",
+     "prompt_tokens": 1901,
+     "completion_tokens": 782,
+     "seconds": 7.182993791997433,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Mossad, as identified in Document [8], is the Israeli intelligence agency whose name literally means \"the Institute.\" It is also listed among the ex-security officials in Document [2].\n\nAnswer: Mossad",
+     "prompt_tokens": 1901,
+     "completion_tokens": 547,
+     "seconds": 4.522413875005441,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "Mossad, as documented in [8], literally means \"the Institute\" and is listed among the ex-security organizations in [2].\n\nAnswer: Mossad",
+     "prompt_tokens": 1995,
+     "completion_tokens": 922,
+     "seconds": 7.705339584004832,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_2",
+     "text": "Answer: Mossad  \nScore: 10",
+     "prompt_tokens": 1992,
+     "completion_tokens": 807,
+     "seconds": 6.530626708001364,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 1994,
+     "completion_tokens": 1066,
+     "seconds": 14.8426027920068,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a7415cf55429979e28828a6",
+   "repeat": 0,
+   "gold": "1940",
+   "predicted": "1940",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 11508,
+   "completion_tokens": 5645,
+   "total_tokens": 17153,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 43.33378083400021,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "1940",
+     "1940",
+     "1940"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 3,
+    "chosen_index": 0
+   },
+   "text": "The question asks about the person who claimed Fidel Castro was killed during the 26th of July Movement but was proven wrong by Herbert Matthews. From document [4], this person was Fulgencio Batista, who \"had claimed publicly that he was killed during the 26th of July Movement's landing.\" Document [10] states that Batista \"was the elected President of Cuba from 1940 to 1944,\" confirming his first presidential term began in 1940.\n\nAnswer: 1940",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The question asks about the person who claimed Fidel Castro was killed during the 26th of July Movement but was proven wrong by Herbert Matthews. From document [4], this person was Fulgencio Batista, who \"had claimed publicly that he was killed during the 26th of July Movement's landing.\" Document [10] states that Batista \"was the elected President of Cuba from 1940 to 1944,\" confirming his first presidential term began in 1940.\n\nAnswer: 1940",
+     "prompt_tokens": 1834,
+     "completion_tokens": 729,
+     "seconds": 5.471421915994142,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The question asks when the person who claimed Fidel Castro was killed in the 26th July Movement (Fulgencio Batista) first served as President of Cuba. Document [4] states that Batista \"had claimed publicly that [Castro] was killed during the 26th of July Movement's landing,\" and was proven wrong by Herbert Matthews. Document [10] clearly states: \"Fulgencio Batista y Zaldívar... was the elected President of Cuba from 1940 to 1944.\" This establishes his first term as beginning in 1940.\n\nAnswer: 1940",
+     "prompt_tokens": 1834,
+     "completion_tokens": 804,
+     "seconds": 6.9504695830109995,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The person who claimed Fidel Castro was killed was Fulgencio Batista, as revealed in document [4]: \"Fulgencio Batista had claimed publicly that he was killed during the 26th of July Movement's landing.\" Document [10] states Batista \"was the elected President of Cuba from 1940 to 1944,\" and further explains he \"was himself elected President of Cuba on a populist platform\" in 1940 after previously controlling the presidency through puppet presidents.\n\nAnswer: 1940",
+     "prompt_tokens": 1834,
+     "completion_tokens": 914,
+     "seconds": 8.125693624999258,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 1996,
+     "completion_tokens": 1066,
+     "seconds": 8.04674750000413,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 2014,
+     "completion_tokens": 1066,
+     "seconds": 7.013475458996254,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 1996,
+     "completion_tokens": 1066,
+     "seconds": 7.710197250009514,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a861c0d5542994775f606f7",
+   "repeat": 0,
+   "gold": "Edward James Olmos",
+   "predicted": "Edward James Olmos",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 10404,
+   "completion_tokens": 3978,
+   "total_tokens": 14382,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 32.6210696670023,
+   "cut_off_calls": 1,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "edward james olmos",
+     "edward james olmos",
+     "edward james olmos"
+    ],
+    "verifier_scores": [
+     10.0,
+     null,
+     10.0
+    ],
+    "verifier_parse_failures": 1,
+    "chosen_index": 0
+   },
+   "text": "Edward James Olmos\n\nAnswer: Edward James Olmos",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Edward James Olmos\n\nAnswer: Edward James Olmos",
+     "prompt_tokens": 1666,
+     "completion_tokens": 318,
+     "seconds": 2.646379875004641,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The question asks which actor, who played Marty Castillo in Miami Vice, had their career started by the center founded by C. Bernard Jackson. From Document [6], Edward James Olmos played Lieutenant Martin \"Marty\" Castillo in \"Miami Vice.\" Document [2] states that C. Bernard Jackson founded the Inner City Cultural Center, which \"nurtured the careers of numerous performers including Beah Richards, George Takei, Edward James Olmos, Nobu McCarthy and Forest Whitaker.\" Therefore, the center founded by Jackson helped launch Olmos's career.\n\nAnswer: Edward James Olmos",
+     "prompt_tokens": 1666,
+     "completion_tokens": 501,
+     "seconds": 4.765146958001424,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The question asks which actor, who played Marty Castillo in \"Miami Vice,\" had his career started at the center founded by C. Bernard Jackson.\n\nFrom Document [6], Edward James Olmos played Lieutenant Martin \"Marty\" Castillo in \"Miami Vice.\"\n\nFrom Document [2], C. Bernard Jackson founded the Inner City Cultural Center in Los Angeles, and this facility \"nurtured the careers of numerous performers including Beah Richards, George Takei, Edward James Olmos, Nobu McCarthy and Forest Whitaker.\"\n\nTherefore, the actor is Edward James Olmos.\n\nAnswer: Edward James Olmos",
+     "prompt_tokens": 1666,
+     "completion_tokens": 501,
+     "seconds": 3.734477040998172,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "Answer: Edward James Olmos  \nScore: 10",
+     "prompt_tokens": 1728,
+     "completion_tokens": 925,
+     "seconds": 6.961786667001434,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_2",
+     "text": "The actor who played Lieutenant Martin \"Marty\" Castillo in *Miami Vice* is Edward James Olmos, as stated in Document [6]. Document [2] confirms that C. Bernard Jackson founded the Inner City Cultural Center, which \"nurtured the careers of numerous performers including... Edward James Olmos.\" Therefore, the center founded by Jackson helped launch Olmos's career.\n\nAnswer: Edward James Olmos",
+     "prompt_tokens": 1838,
+     "completion_tokens": 667,
+     "seconds": 5.881323167006485,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_3",
+     "text": "The actor who played Lieutenant Martin \"Marty\" Castillo in *Miami Vice* is Edward James Olmos, as confirmed in Document [6]. Document [2] states that C. Bernard Jackson founded the Inner City Cultural Center, which \"nurtured the careers of numerous performers including... Edward James Olmos.\" Therefore, the center founded by Jackson launched Olmos's career.\n\nAnswer: Edward James Olmos  \nScore: 10",
+     "prompt_tokens": 1840,
+     "completion_tokens": 1066,
+     "seconds": 8.618179583005258,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ade99ad554299728e26c75d",
+   "repeat": 0,
+   "gold": "two or three acts",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 4497,
+   "completion_tokens": 4800,
+   "total_tokens": 9297,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 37.77498629099864,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     null,
+     null,
+     null
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 0,
+    "chosen_index": 0
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 1499,
+     "completion_tokens": 1600,
+     "seconds": 12.989333958001225,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 1499,
+     "completion_tokens": 1600,
+     "seconds": 13.213867166996351,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 1499,
+     "completion_tokens": 1600,
+     "seconds": 11.564726500000688,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a8f0986554299458435d535",
+   "repeat": 0,
+   "gold": "Laban Movement Analysis",
+   "predicted": "Laban Movement Analysis",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 9976,
+   "completion_tokens": 5275,
+   "total_tokens": 15251,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 41.30497366600321,
+   "cut_off_calls": 1,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "laban movement analysis",
+     "laban movement analysis",
+     "laban movement analysis"
+    ],
+    "verifier_scores": [
+     10.0,
+     null,
+     10.0
+    ],
+    "verifier_parse_failures": 1,
+    "chosen_index": 0
+   },
+   "text": "Gerd Neggo trained under Rudolf von Laban, who is credited with laying the foundations for Laban Movement Analysis (and Labanotation). Document [2] explicitly identifies him as laying the groundwork for Laban Movement Analysis.\n\nAnswer: Laban Movement Analysis",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Gerd Neggo trained under Rudolf von Laban, who is credited with laying the foundations for Laban Movement Analysis (and Labanotation). Document [2] explicitly identifies him as laying the groundwork for Laban Movement Analysis.\n\nAnswer: Laban Movement Analysis",
+     "prompt_tokens": 1600,
+     "completion_tokens": 917,
+     "seconds": 7.486252832997707,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Gerd Neggo trained under Rudolf von Laban, who founded Laban Movement Analysis. The documents describe his work as laying the foundations for this type of dance analysis, among other developments like Labanotation.\n\nAnswer: Laban Movement Analysis",
+     "prompt_tokens": 1600,
+     "completion_tokens": 594,
+     "seconds": 5.830567500001052,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Gerd Neggo trained under Rudolf von Laban, who is known for founding Laban Movement Analysis. Document [2] states that his work \"laid the foundations for Laban Movement Analysis, Labanotation (Kinetography Laban), other more specific developments in dance notation and the evolution of many varieties of Laban Movement Study.\" Document [9] confirms she \"trained under Rudolf von Laban in Hamburg, Germany,\" and document [6] notes she was \"a student of Rudolf Laban\" who \"pursued cross-cultural dance analysis.\"\n\nAnswer: Laban Movement Analysis",
+     "prompt_tokens": 1600,
+     "completion_tokens": 915,
+     "seconds": 6.986597333001555,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "Answer: Laban Movement Analysis  \nScore: 10",
+     "prompt_tokens": 1705,
+     "completion_tokens": 833,
+     "seconds": 5.785649458004627,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 1700,
+     "completion_tokens": 1066,
+     "seconds": 7.5876718750078,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "Answer: Laban Movement Analysis  \nScore: 10",
+     "prompt_tokens": 1771,
+     "completion_tokens": 950,
+     "seconds": 7.612430416993448,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a7a4f335542990198eaf11e",
+   "repeat": 0,
+   "gold": "Belle and Sebastian",
+   "predicted": "Belle and Sebastian",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 9279,
+   "completion_tokens": 5988,
+   "total_tokens": 15267,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 56.98162004198821,
+   "cut_off_calls": 2,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     null,
+     "belle and sebastian",
+     "belle and sebastian"
+    ],
+    "verifier_scores": [
+     null,
+     10.0,
+     null
+    ],
+    "verifier_parse_failures": 1,
+    "chosen_index": 1
+   },
+   "text": "Based on the documents: Kings of Convenience are from Bergen, Norway, while Belle and Sebastian are a Scottish band formed in Glasgow. Geographically, Glasgow (approx. 4°W) lies west of Bergen (approx. 5°E), making Belle and Sebastian the band from farther west.\n\nAnswer: Belle and Sebastian",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The documents provide the geographic origins of the two musical groups: Kings of Convenience are from Bergen, Norway (Document 2), while Belle and Sebastian are from Glasgow, Scotland (Document 4). Comparing longitudes, Bergen is situated slightly farther west than Glasgow. Therefore, Kings of Convenience",
+     "prompt_tokens": 1813,
+     "completion_tokens": 1600,
+     "seconds": 16.6067179160018,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "Based on the documents: Kings of Convenience are from Bergen, Norway, while Belle and Sebastian are a Scottish band formed in Glasgow. Geographically, Glasgow (approx. 4°W) lies west of Bergen (approx. 5°E), making Belle and Sebastian the band from farther west.\n\nAnswer: Belle and Sebastian",
+     "prompt_tokens": 1813,
+     "completion_tokens": 1471,
+     "seconds": 11.572425125006703,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Based on the documents: Kings of Convenience is from Bergen, Norway, and Belle and Sebastian is from Glasgow, Scotland. Geographically, Glasgow is west of Bergen, so Belle and Sebastian are from farther west.\n\nAnswer: Belle and Sebastian",
+     "prompt_tokens": 1813,
+     "completion_tokens": 1020,
+     "seconds": 10.592876292008441,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_2",
+     "text": "Based on the documents: Kings of Convenience are from Bergen, Norway, while Belle and Sebastian are a Scottish band formed in Glasgow. Glasgow (approx. 4°W) lies west of Bergen (approx. 5°E), making Belle and Sebastian the band from farther west.\n\nAnswer: Belle and Sebastian  \nScore: 10",
+     "prompt_tokens": 1928,
+     "completion_tokens": 831,
+     "seconds": 9.994460083995364,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 1912,
+     "completion_tokens": 1066,
+     "seconds": 8.202239833990461,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ab4da5b55429942dd415f96",
+   "repeat": 0,
+   "gold": "no",
+   "predicted": "No",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 7734,
+   "completion_tokens": 5186,
+   "total_tokens": 12920,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 53.127720167001826,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "no",
+     "no",
+     "no"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 3,
+    "chosen_index": 0
+   },
+   "text": "Floor Jansen is a Dutch singer and the lead vocalist of the Finnish symphonic metal band Nightwish (and previously formed the Dutch progressive metal band ReVamp). John McCrea is an American singer and musician who is the founding member and vocalist of the American alternative rock band Cake. The documents clearly identify them as members of separate bands from different countries and genres, with no connection placing them in the same group.\n\nAnswer: No",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Floor Jansen is a Dutch singer and the lead vocalist of the Finnish symphonic metal band Nightwish (and previously formed the Dutch progressive metal band ReVamp). John McCrea is an American singer and musician who is the founding member and vocalist of the American alternative rock band Cake. The documents clearly identify them as members of separate bands from different countries and genres, with no connection placing them in the same group.\n\nAnswer: No",
+     "prompt_tokens": 1226,
+     "completion_tokens": 661,
+     "seconds": 5.389581166993594,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Floor Jansen is a Dutch singer best known as the lead vocalist of the Finnish symphonic metal band Nightwish (and previously After Forever/ReVamp), while John McCrea is an American singer and founding member of the alternative rock band Cake. The documents clearly place them in different bands, genres, and countries with no overlapping membership.\n\nAnswer: No",
+     "prompt_tokens": 1226,
+     "completion_tokens": 851,
+     "seconds": 8.27215916699788,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Floor Jansen is the lead vocalist of the Finnish symphonic metal band Nightwish (and was also in the Dutch progressive metal band ReVamp). John McCrea is the American founding member and vocalist of the alternative rock band Cake. They perform in completely different bands, genres, and countries.\n\nAnswer: No",
+     "prompt_tokens": 1226,
+     "completion_tokens": 476,
+     "seconds": 9.79798704199493,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 1365,
+     "completion_tokens": 1066,
+     "seconds": 8.215431584001635,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 1350,
+     "completion_tokens": 1066,
+     "seconds": 10.67369958400377,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 1341,
+     "completion_tokens": 1066,
+     "seconds": 10.765721249990747,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "length"
+    }
+   ]
+  }
+ ]
+}
