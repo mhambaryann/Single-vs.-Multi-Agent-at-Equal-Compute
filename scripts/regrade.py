@@ -25,7 +25,7 @@ def regrade(path: Path) -> list[tuple[str, int, bool, bool]]:
     if not summary.get("finished", False):
         raise ValueError(f"{path} is from a run that has not finished; re-grade it when it is done.")
 
-    task = get_task(summary["task"])
+    task = get_task(summary["task"], **summary.get("task_options", {}))
     changed = []
     for run in runs:
         graded = task.score({"gold": run["gold"]}, run["text"])

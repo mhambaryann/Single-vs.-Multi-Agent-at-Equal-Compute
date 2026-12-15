@@ -32,7 +32,11 @@
     "date": "2026-12-14T23:35:35+04:00",
     "changed": []
    }
-  ]
+  ],
+  "task_options": {
+   "min_level": 3
+  },
+  "task_options_note": "added 2026-12-15T00:30:39+04:00: this run predates task_options; min_level 3 is the --min-level the run used"
  },
  "runs": [
   {

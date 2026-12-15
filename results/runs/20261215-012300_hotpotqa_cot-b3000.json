@@ -1,0 +1,127 @@
+{
+ "summary": {
+  "run_date": "2026-12-15T01:23:00+04:00",
+  "task": "hotpotqa",
+  "task_options": {},
+  "method": "cot",
+  "config": {},
+  "completion_budget": 3000,
+  "temperature": 0.0,
+  "model_override": null,
+  "seed": 0,
+  "offset": 0,
+  "n_items": 3,
+  "repeats": 1,
+  "git_commit": "4c8b1f0",
+  "finished": true,
+  "runs": 3,
+  "accuracy": 1.0,
+  "no_answer": 0,
+  "cut_off_calls": 0,
+  "runs_with_cut_off_calls": 0,
+  "prompt_tokens": 4430,
+  "completion_tokens": 855,
+  "total_tokens": 5285,
+  "mean_total_tokens_per_run": 1761.6666666666667,
+  "runs_missing_token_counts": 0,
+  "calls": 3,
+  "cached_calls": 3,
+  "wall_clock_seconds": 0.0,
+  "models": [
+   "nvidia/nemotron-3-ultra-550b-a55b"
+  ],
+  "mean_f1": 1.0
+ },
+ "runs": [
+  {
+   "id": "hotpotqa-5a8fab8c5542995b4424208a",
+   "repeat": 0,
+   "gold": "Richard Strauss",
+   "predicted": "Richard Strauss",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 1353,
+   "completion_tokens": 149,
+   "total_tokens": 1502,
+   "calls": 1,
+   "cached_calls": 1,
+   "wall_seconds": 0.0003391759964870289,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "The tone poem *Also sprach Zarathustra* was composed by Richard Strauss, inspired by Nietzsche’s philosophical novel.  \nAnswer: Richard Strauss",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "The tone poem *Also sprach Zarathustra* was composed by Richard Strauss, inspired by Nietzsche’s philosophical novel.  \nAnswer: Richard Strauss",
+     "prompt_tokens": 1353,
+     "completion_tokens": 149,
+     "seconds": 4.637947187002283,
+     "cached": true,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 3000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ade66e1554299728e26c713",
+   "repeat": 0,
+   "gold": "1970s and 1980s",
+   "predicted": "the 1970s and 1980s",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 2566,
+   "completion_tokens": 405,
+   "total_tokens": 2971,
+   "calls": 1,
+   "cached_calls": 1,
+   "wall_seconds": 0.0003361979906912893,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "The Medellín Cartel, including José Gonzalo Rodríguez Gacha, operated throughout the 1970s and 1980s in those regions.\n\nAnswer: the 1970s and 1980s",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "The Medellín Cartel, including José Gonzalo Rodríguez Gacha, operated throughout the 1970s and 1980s in those regions.\n\nAnswer: the 1970s and 1980s",
+     "prompt_tokens": 2566,
+     "completion_tokens": 405,
+     "seconds": 8.669267762001255,
+     "cached": true,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 3000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ab680d15542995eadef0011",
+   "repeat": 0,
+   "gold": "Pleiospilos",
+   "predicted": "Pleiospilos",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 511,
+   "completion_tokens": 301,
+   "total_tokens": 812,
+   "calls": 1,
+   "cached_calls": 1,
+   "wall_seconds": 0.00020556799427140504,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "Answer: Pleiospilos",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "Answer: Pleiospilos",
+     "prompt_tokens": 511,
+     "completion_tokens": 301,
+     "seconds": 10.087024673994165,
+     "cached": true,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 3000,
+     "finish_reason": "stop"
+    }
+   ]
+  }
+ ]
+}

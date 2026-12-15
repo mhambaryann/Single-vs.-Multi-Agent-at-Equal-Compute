@@ -116,3 +116,29 @@ def test_sample_id_gives_independent_cached_samples(fake_api):
 
     assert len(client.requests) == 2
     assert (a.text, b.text) == ("Answer: 4", "Answer: 5")
+
+
+def test_request_timeout_default_and_override(monkeypatch):
+    monkeypatch.delenv("REQUEST_TIMEOUT", raising=False)
+    assert llm._request_timeout() == 120.0
+    monkeypatch.setenv("REQUEST_TIMEOUT", "")            # empty line in .env: default
+    assert llm._request_timeout() == 120.0
+    monkeypatch.setenv("REQUEST_TIMEOUT", "600")
+    assert llm._request_timeout() == 600.0
+    for bad in ("ten", "0", "-5"):
+        monkeypatch.setenv("REQUEST_TIMEOUT", bad)
+        with pytest.raises(RuntimeError):
+            llm._request_timeout()
+
+
+def test_client_uses_the_timeout(monkeypatch):
+    created = {}
+    monkeypatch.setattr(llm.openai, "OpenAI", lambda **kwargs: created.update(kwargs) or "client")
+    monkeypatch.setattr(llm, "_client", None)
+    monkeypatch.setenv("BASE_URL", "http://fake")
+    monkeypatch.setenv("API_KEY", "key")
+    monkeypatch.setenv("REQUEST_TIMEOUT", "600")
+
+    assert llm._get_client() == "client"
+    assert created["timeout"] == 600.0 and created["max_retries"] == 0
+    monkeypatch.setattr(llm, "_client", None)            # do not leak the fake client into other tests

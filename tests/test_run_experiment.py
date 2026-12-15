@@ -158,3 +158,11 @@ def test_cut_off_calls_are_counted(monkeypatch, tmp_path):
     summary, _ = run_experiment(get_task("gsm8k"), "self_consistency", items=GSM8K_ITEMS[:1],
                                 options={"k": 3}, out_dir=tmp_path, verbose=False)
     assert summary["cut_off_calls"] == 1
+
+
+def test_results_record_the_item_set(fake_model, tmp_path):
+    items = [{"id": "m1", "question": "1+1?", "gold": "2"}]
+    summary, _ = run_experiment(get_task("math", min_level=5), "cot", items=items, out_dir=tmp_path, verbose=False)
+    assert summary["task_options"] == {"min_level": 5}
+    summary, _ = run_experiment(get_task("gsm8k"), "cot", items=GSM8K_ITEMS[:1], out_dir=tmp_path, verbose=False)
+    assert summary["task_options"] == {}

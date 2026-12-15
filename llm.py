@@ -41,7 +41,7 @@ MIN_INTERVAL = 60.0 / REQUESTS_PER_MINUTE  # seconds between request starts
 MAX_RETRIES = 6
 BACKOFF_BASE = 2.0   # seconds; doubles after each failed attempt
 BACKOFF_CAP = 60.0   # seconds
-REQUEST_TIMEOUT = 120.0
+REQUEST_TIMEOUT = 120.0  # seconds; override with REQUEST_TIMEOUT in .env (e.g. 600 for a slow local model)
 
 RETRYABLE = (openai.RateLimitError, openai.APIConnectionError)  # includes APITimeoutError
 
@@ -72,6 +72,20 @@ def _env(name: str) -> str:
     return value
 
 
+def _request_timeout() -> float:
+    """Seconds before a request times out: REQUEST_TIMEOUT from .env, else the default."""
+    value = os.environ.get("REQUEST_TIMEOUT")
+    if not value:
+        return REQUEST_TIMEOUT
+    try:
+        seconds = float(value)
+    except ValueError:
+        raise RuntimeError(f"REQUEST_TIMEOUT must be a number of seconds, not {value!r}.") from None
+    if seconds <= 0:
+        raise RuntimeError("REQUEST_TIMEOUT must be positive.")
+    return seconds
+
+
 def _get_client() -> openai.OpenAI:
     global _client
     with _client_lock:
@@ -81,7 +95,7 @@ def _get_client() -> openai.OpenAI:
                 base_url=_env("BASE_URL"),
                 api_key=_env("API_KEY"),
                 max_retries=0,
-                timeout=REQUEST_TIMEOUT,
+                timeout=_request_timeout(),
             )
         return _client
 

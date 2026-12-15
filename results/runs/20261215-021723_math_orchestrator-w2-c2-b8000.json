@@ -1,0 +1,248 @@
+{
+ "summary": {
+  "run_date": "2026-12-15T02:17:23+04:00",
+  "task": "math",
+  "task_options": {
+   "min_level": 5
+  },
+  "method": "orchestrator",
+  "config": {
+   "workers": 2,
+   "concurrency": 2
+  },
+  "completion_budget": 8000,
+  "temperature": 0.0,
+  "model_override": null,
+  "seed": 0,
+  "offset": 0,
+  "n_items": 3,
+  "repeats": 1,
+  "git_commit": "4c8b1f0",
+  "finished": true,
+  "runs": 3,
+  "accuracy": 0.3333333333333333,
+  "no_answer": 2,
+  "cut_off_calls": 11,
+  "runs_with_cut_off_calls": 3,
+  "prompt_tokens": 3862,
+  "completion_tokens": 23652,
+  "total_tokens": 27514,
+  "mean_total_tokens_per_run": 9171.333333333334,
+  "runs_missing_token_counts": 0,
+  "calls": 12,
+  "cached_calls": 0,
+  "wall_clock_seconds": 480.05,
+  "models": [
+   "nvidia/nemotron-3-ultra-550b-a55b"
+  ]
+ },
+ "runs": [
+  {
+   "id": "test/precalculus/902.json",
+   "repeat": 0,
+   "gold": "\\sqrt{66}",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 1714,
+   "completion_tokens": 8000,
+   "total_tokens": 9714,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 175.2669517179893,
+   "cut_off_calls": 4,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 417,
+     "completion_tokens": 2000,
+     "seconds": 73.29316241100605,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "",
+     "prompt_tokens": 417,
+     "completion_tokens": 2000,
+     "seconds": 45.92283415599377,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_2",
+     "text": "",
+     "prompt_tokens": 418,
+     "completion_tokens": 2000,
+     "seconds": 54.108040412000264,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "synthesizer",
+     "text": "",
+     "prompt_tokens": 462,
+     "completion_tokens": 2000,
+     "seconds": 46.23139616700064,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/intermediate_algebra/2015.json",
+   "repeat": 0,
+   "gold": "\\{1\\pm\\sqrt{5},-2\\}",
+   "predicted": "\\{-2, 1+\\sqrt{5}, 1-\\sqrt{5}\\}",
+   "correct": true,
+   "prompt_tokens": 1250,
+   "completion_tokens": 7652,
+   "total_tokens": 8902,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 160.27085022100073,
+   "cut_off_calls": 3,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "The roots \\(\\alpha_1, \\alpha_2, \\alpha_3, \\alpha_4\\) of \\(x^4 + 2x^3 + 2 = 0\\) satisfy Vieta's formulas:\n\\[\ns_1 = \\sum \\alpha_i = -2,\\quad s_2 = \\sum_{i<j} \\alpha_i\\alpha_j = 0,\\quad s_3 = \\sum_{i<j<k} \\alpha_i\\alpha_j\\alpha_k = 0,\\quad s_4 = \\alpha_1\\alpha_2\\alpha_3\\alpha_4 = 2.\n\\]\nThe three quantities \\(\\alpha_1\\alpha_2 + \\alpha_3\\alpha_4\\), \\(\\alpha_1\\alpha_3 + \\alpha_2\\alpha_4\\), \\(\\alpha_1\\alpha_4 + \\alpha_2\\alpha_3\\) are the roots of the resolvent cubic\n\\[\ny^3 - s_2 y^2 + (s_1 s_3 - 4s_4)y - (s_1^2 s_4 - 4s_2 s_4 + s_3^2) = 0.\n\\]\nSubstituting the symmetric sums gives\n\\[\ny^3 - 0\\cdot y^2 + (0 - 8)y - (4\\cdot 2 - 0 + 0) = y^3 - 8y - 8 = 0.\n\\]\nFactoring, \\(y^3 - 8y - 8 = (y+2)(y^2 - 2y - 4) = 0\\), so the roots are\n\\[\ny = -2,\\quad y = 1 + \\sqrt{5},\\quad y = 1 - \\sqrt{5}.\n\\]\nThus the unordered set is \\(\\{-2, 1+\\sqrt{5}, 1-\\sqrt{5}\\}\\).\n\nAnswer: \\{-2, 1+\\sqrt{5}, 1-\\sqrt{5}\\}",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 235,
+     "completion_tokens": 2000,
+     "seconds": 50.46778217899555,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "",
+     "prompt_tokens": 235,
+     "completion_tokens": 2000,
+     "seconds": 38.81395687699842,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_2",
+     "text": "The roots \\(\\alpha_1, \\alpha_2, \\alpha_3, \\alpha_4\\) satisfy the quartic \\(x^4 + 2x^3 + 2 = 0\\). By Vieta's formulas, the elementary symmetric sums are:\n\\[\ns_1 = -2,\\quad s_2 = 0,\\quad s_3 = 0,\\quad s_4 = 2.\n\\]\nThe three quantities \\(\\alpha_1\\alpha_2 + \\alpha_3\\alpha_4\\), \\(\\alpha_1\\alpha_3 + \\alpha_2\\alpha_4\\), \\(\\alpha_1\\alpha_4 + \\alpha_2\\alpha_3\\) are the roots of the resolvent cubic\n\\[\ny^3 - s_2 y^2 + (s_1 s_3 - 4s_4)y - (s_1^2 s_4 - 4s_2 s_4 + s_3^2) = 0.\n\\]\nSubstituting the values gives\n\\[\ny^3 - 0\\cdot y^2 + (0 - 8)y - (4\\cdot 2 - 0 + 0) = y^3 - 8y - 8 = 0.\n",
+     "prompt_tokens": 236,
+     "completion_tokens": 2000,
+     "seconds": 37.32716485799756,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "synthesizer",
+     "text": "The roots \\(\\alpha_1, \\alpha_2, \\alpha_3, \\alpha_4\\) of \\(x^4 + 2x^3 + 2 = 0\\) satisfy Vieta's formulas:\n\\[\ns_1 = \\sum \\alpha_i = -2,\\quad s_2 = \\sum_{i<j} \\alpha_i\\alpha_j = 0,\\quad s_3 = \\sum_{i<j<k} \\alpha_i\\alpha_j\\alpha_k = 0,\\quad s_4 = \\alpha_1\\alpha_2\\alpha_3\\alpha_4 = 2.\n\\]\nThe three quantities \\(\\alpha_1\\alpha_2 + \\alpha_3\\alpha_4\\), \\(\\alpha_1\\alpha_3 + \\alpha_2\\alpha_4\\), \\(\\alpha_1\\alpha_4 + \\alpha_2\\alpha_3\\) are the roots of the resolvent cubic\n\\[\ny^3 - s_2 y^2 + (s_1 s_3 - 4s_4)y - (s_1^2 s_4 - 4s_2 s_4 + s_3^2) = 0.\n\\]\nSubstituting the symmetric sums gives\n\\[\ny^3 - 0\\cdot y^2 + (0 - 8)y - (4\\cdot 2 - 0 + 0) = y^3 - 8y - 8 = 0.\n\\]\nFactoring, \\(y^3 - 8y - 8 = (y+2)(y^2 - 2y - 4) = 0\\), so the roots are\n\\[\ny = -2,\\quad y = 1 + \\sqrt{5},\\quad y = 1 - \\sqrt{5}.\n\\]\nThus the unordered set is \\(\\{-2, 1+\\sqrt{5}, 1-\\sqrt{5}\\}\\).\n\nAnswer: \\{-2, 1+\\sqrt{5}, 1-\\sqrt{5}\\}",
+     "prompt_tokens": 544,
+     "completion_tokens": 1652,
+     "seconds": 70.84487403400999,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "test/intermediate_algebra/1454.json",
+   "repeat": 0,
+   "gold": "70 \\sqrt{2}",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 898,
+   "completion_tokens": 8000,
+   "total_tokens": 8898,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 144.49851416599995,
+   "cut_off_calls": 4,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 213,
+     "completion_tokens": 2000,
+     "seconds": 43.28308767999988,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "",
+     "prompt_tokens": 213,
+     "completion_tokens": 2000,
+     "seconds": 50.443300468003144,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_2",
+     "text": "",
+     "prompt_tokens": 214,
+     "completion_tokens": 2000,
+     "seconds": 38.31043987500016,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "synthesizer",
+     "text": "",
+     "prompt_tokens": 258,
+     "completion_tokens": 2000,
+     "seconds": 50.76172189701174,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    }
+   ]
+  }
+ ]
+}

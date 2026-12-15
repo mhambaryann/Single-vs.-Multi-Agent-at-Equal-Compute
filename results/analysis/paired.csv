@@ -1,0 +1,11 @@
+task,label,method,budget,models,shared_items,accuracy_difference,difference_low,difference_high,verdict,extra_tokens_per_run
+hotpotqa,SC k=5,self_consistency,3000,nvidia/nemotron-3-ultra-550b-a55b,3,0.0,0.0,0.0,no clear difference,7395.0
+hotpotqa,BoN k=5,best_of_n,3000,nvidia/nemotron-3-ultra-550b-a55b,3,0.0,0.0,0.0,no clear difference,12696.333333333334
+hotpotqa,Debate r=1,debate,3000,nvidia/nemotron-3-ultra-550b-a55b,3,-0.3333333333333333,-1.0,0.0,no clear difference,8117.666666666667
+hotpotqa,Orch. w=2,orchestrator,3000,nvidia/nemotron-3-ultra-550b-a55b,3,0.0,0.0,0.0,no clear difference,5927.333333333333
+hotpotqa,Critic standard,critic_refiner,3000,nvidia/nemotron-3-ultra-550b-a55b,3,-0.3333333333333333,-1.0,0.0,no clear difference,4567.666666666667
+math L5+,SC k=5,self_consistency,8000,nvidia/nemotron-3-ultra-550b-a55b,3,-0.6666666666666666,-1.0,0.0,no clear difference,3628.0
+math L5+,BoN k=5,best_of_n,8000,nvidia/nemotron-3-ultra-550b-a55b,3,-0.6666666666666666,-1.0,0.0,no clear difference,1628.0
+math L5+,Debate r=1,debate,8000,nvidia/nemotron-3-ultra-550b-a55b,3,-0.6666666666666666,-1.0,0.0,no clear difference,3824.0
+math L5+,Orch. w=2,orchestrator,8000,nvidia/nemotron-3-ultra-550b-a55b,3,-0.3333333333333333,-1.0,0.0,no clear difference,3582.6666666666665
+math L5+,Critic standard,critic_refiner,8000,nvidia/nemotron-3-ultra-550b-a55b,3,-0.6666666666666666,-1.0,0.0,no clear difference,3236.3333333333335

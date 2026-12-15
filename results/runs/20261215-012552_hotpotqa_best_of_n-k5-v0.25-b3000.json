@@ -1,0 +1,421 @@
+{
+ "summary": {
+  "run_date": "2026-12-15T01:25:52+04:00",
+  "task": "hotpotqa",
+  "task_options": {},
+  "method": "best_of_n",
+  "config": {
+   "k": 5,
+   "verifier_share": 0.25
+  },
+  "completion_budget": 3000,
+  "temperature": 0.7,
+  "model_override": null,
+  "seed": 0,
+  "offset": 0,
+  "n_items": 3,
+  "repeats": 1,
+  "git_commit": "4c8b1f0",
+  "finished": true,
+  "runs": 3,
+  "accuracy": 1.0,
+  "no_answer": 0,
+  "cut_off_calls": 14,
+  "runs_with_cut_off_calls": 3,
+  "prompt_tokens": 37046,
+  "completion_tokens": 6328,
+  "total_tokens": 43374,
+  "mean_total_tokens_per_run": 14458.0,
+  "runs_missing_token_counts": 0,
+  "calls": 24,
+  "cached_calls": 0,
+  "wall_clock_seconds": 246.05,
+  "models": [
+   "nvidia/nemotron-3-ultra-550b-a55b"
+  ],
+  "mean_f1": 1.0
+ },
+ "runs": [
+  {
+   "id": "hotpotqa-5a8fab8c5542995b4424208a",
+   "repeat": 0,
+   "gold": "Richard Strauss",
+   "predicted": "Richard Strauss",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 12511,
+   "completion_tokens": 1725,
+   "total_tokens": 14236,
+   "calls": 9,
+   "cached_calls": 0,
+   "wall_seconds": 106.00581515599333,
+   "cut_off_calls": 4,
+   "details": {
+    "n": 5,
+    "temperature": 0.7,
+    "verifier_share": 0.25,
+    "sample_answers": [
+     null,
+     "richard strauss",
+     "richard strauss",
+     "richard strauss",
+     "richard strauss"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 4,
+    "chosen_index": 1
+   },
+   "text": "Answer: Richard Strauss",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Richard Strauss",
+     "prompt_tokens": 1353,
+     "completion_tokens": 168,
+     "seconds": 5.05530318399542,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 450,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Answer: Richard Strauss",
+     "prompt_tokens": 1353,
+     "completion_tokens": 207,
+     "seconds": 5.15743055799976,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 450,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The documents state that Richard Strauss composed a tone poem titled *Also sprach Zarathustra* (Op. 30) in 1896, inspired by Friedrich Nietzsche’s philosophical novel *Thus Spoke Zarathustra*. Therefore, the person who set Nietzsche’s novel to music is Richard Strauss.\n\nAnswer: Richard Strauss",
+     "prompt_tokens": 1353,
+     "completion_tokens": 284,
+     "seconds": 8.29400248300226,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 450,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_4",
+     "text": "The question asks who set Nietzsche's philosophical novel to music. Document 7 states that Richard Strauss composed a tone poem titled \"Also sprach Zarathustra\" inspired by Nietzsche's novel \"Thus Spoke Zarathustra.\"\n\nAnswer: Richard Strauss",
+     "prompt_tokens": 1353,
+     "completion_tokens": 246,
+     "seconds": 58.53301253699465,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 450,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_5",
+     "text": "Answer: Richard Strauss",
+     "prompt_tokens": 1353,
+     "completion_tokens": 220,
+     "seconds": 3.713528480991954,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 450,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 1409,
+     "completion_tokens": 150,
+     "seconds": 6.44084573899454,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 150,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "The candidate solution correctly identifies Richard Strauss as the composer who set Nietzsche's philosophical novel *",
+     "prompt_tokens": 1473,
+     "completion_tokens": 150,
+     "seconds": 11.4724855950044,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 150,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_4",
+     "text": "",
+     "prompt_tokens": 1455,
+     "completion_tokens": 150,
+     "seconds": 3.5833018480043393,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 150,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_5",
+     "text": "",
+     "prompt_tokens": 1409,
+     "completion_tokens": 150,
+     "seconds": 3.743985340988729,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 150,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ade66e1554299728e26c713",
+   "repeat": 0,
+   "gold": "1970s and 1980s",
+   "predicted": "the 1970s and 1980s",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 20844,
+   "completion_tokens": 2311,
+   "total_tokens": 23155,
+   "calls": 8,
+   "cached_calls": 0,
+   "wall_seconds": 68.8467149509961,
+   "cut_off_calls": 5,
+   "details": {
+    "n": 5,
+    "temperature": 0.7,
+    "verifier_share": 0.25,
+    "sample_answers": [
+     "1970s and 1980s",
+     null,
+     "1970s and 1980s",
+     "1970s and 1980s",
+     null
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 3,
+    "chosen_index": 0
+   },
+   "text": "The Medellín Cartel, led by José Gonzalo Rodríguez Gacha and others, operated throughout the 1970s and 1980s in Bolivia, Colombia, Central America, Peru, the United States, Canada, and Europe.\n\nAnswer: the 1970s and 1980s",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The Medellín Cartel, led by José Gonzalo Rodríguez Gacha and others, operated throughout the 1970s and 1980s in Bolivia, Colombia, Central America, Peru, the United States, Canada, and Europe.\n\nAnswer: the 1970s and 1980s",
+     "prompt_tokens": 2566,
+     "completion_tokens": 301,
+     "seconds": 8.641461486986373,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 450,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 2566,
+     "completion_tokens": 450,
+     "seconds": 11.978401553002186,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 450,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "The Medellín Cartel, including José Gonzalo Rodríguez Gacha, operated throughout the 1970s and 1980s in the listed regions.\n\nAnswer: the 1970s and 1980s",
+     "prompt_tokens": 2566,
+     "completion_tokens": 338,
+     "seconds": 7.064528656002949,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 450,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_4",
+     "text": "The Medellín Cartel, including José Gonzalo Rodríguez Gacha, operated throughout the 1970s and 1980s in those regions.\n\nAnswer: the 1970s and 1980s",
+     "prompt_tokens": 2566,
+     "completion_tokens": 322,
+     "seconds": 8.978300311995554,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 450,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_5",
+     "text": "",
+     "prompt_tokens": 2566,
+     "completion_tokens": 450,
+     "seconds": 18.91884643099911,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 450,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 2683,
+     "completion_tokens": 150,
+     "seconds": 3.9386989129998256,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 150,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 2666,
+     "completion_tokens": 150,
+     "seconds": 4.854325057996903,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 150,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_4",
+     "text": "",
+     "prompt_tokens": 2665,
+     "completion_tokens": 150,
+     "seconds": 4.4592592580011114,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 150,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ab680d15542995eadef0011",
+   "repeat": 0,
+   "gold": "Pleiospilos",
+   "predicted": "Pleiospilos",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 3691,
+   "completion_tokens": 2292,
+   "total_tokens": 5983,
+   "calls": 7,
+   "cached_calls": 0,
+   "wall_seconds": 71.19897952400788,
+   "cut_off_calls": 5,
+   "details": {
+    "n": 5,
+    "temperature": 0.7,
+    "verifier_share": 0.25,
+    "sample_answers": [
+     null,
+     null,
+     "pleiospilos",
+     null,
+     "pleiospilos"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 2,
+    "chosen_index": 2
+   },
+   "text": "Answer: Pleiospilos",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 511,
+     "completion_tokens": 450,
+     "seconds": 11.671584794006776,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 450,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 511,
+     "completion_tokens": 450,
+     "seconds": 10.301171725004679,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 450,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "Answer: Pleiospilos",
+     "prompt_tokens": 511,
+     "completion_tokens": 298,
+     "seconds": 4.950067277997732,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 450,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_4",
+     "text": "",
+     "prompt_tokens": 511,
+     "completion_tokens": 450,
+     "seconds": 16.893914212996606,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 450,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_5",
+     "text": "Answer: Pleiospilos",
+     "prompt_tokens": 511,
+     "completion_tokens": 344,
+     "seconds": 6.813823206990492,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 450,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 568,
+     "completion_tokens": 150,
+     "seconds": 11.3049964519887,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 150,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_5",
+     "text": "",
+     "prompt_tokens": 568,
+     "completion_tokens": 150,
+     "seconds": 9.223476945000584,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 150,
+     "finish_reason": "length"
+    }
+   ]
+  }
+ ]
+}

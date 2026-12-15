@@ -196,6 +196,7 @@ def run_experiment(
     header = {
         "run_date": run_date.isoformat(timespec="seconds"),
         "task": task.name,
+        "task_options": task.options,
         "method": method,
         "config": method_config(method, options),
         "completion_budget": budget,

@@ -1,0 +1,303 @@
+{
+ "summary": {
+  "run_date": "2026-12-15T01:23:04+04:00",
+  "task": "hotpotqa",
+  "task_options": {},
+  "method": "self_consistency",
+  "config": {
+   "k": 5
+  },
+  "completion_budget": 3000,
+  "temperature": 0.7,
+  "model_override": null,
+  "seed": 0,
+  "offset": 0,
+  "n_items": 3,
+  "repeats": 1,
+  "git_commit": "4c8b1f0",
+  "finished": true,
+  "runs": 3,
+  "accuracy": 1.0,
+  "no_answer": 0,
+  "cut_off_calls": 2,
+  "runs_with_cut_off_calls": 1,
+  "prompt_tokens": 22150,
+  "completion_tokens": 5320,
+  "total_tokens": 27470,
+  "mean_total_tokens_per_run": 9156.666666666666,
+  "runs_missing_token_counts": 0,
+  "calls": 15,
+  "cached_calls": 0,
+  "wall_clock_seconds": 163.44,
+  "models": [
+   "nvidia/nemotron-3-ultra-550b-a55b"
+  ],
+  "mean_f1": 1.0
+ },
+ "runs": [
+  {
+   "id": "hotpotqa-5a8fab8c5542995b4424208a",
+   "repeat": 0,
+   "gold": "Richard Strauss",
+   "predicted": "Richard Strauss",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 6765,
+   "completion_tokens": 1039,
+   "total_tokens": 7804,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 34.5514244960068,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 5,
+    "temperature": 0.7,
+    "sample_answers": [
+     "richard strauss",
+     "richard strauss",
+     "richard strauss",
+     "richard strauss",
+     "richard strauss"
+    ],
+    "votes": {
+     "richard strauss": 5
+    },
+    "agreement": 1.0
+   },
+   "text": "Answer: Richard Strauss",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Answer: Richard Strauss",
+     "prompt_tokens": 1353,
+     "completion_tokens": 154,
+     "seconds": 5.283374462989741,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The tone poem *Also sprach Zarathustra* was composed by Richard Strauss, inspired by Nietzsche’s philosophical novel.  \nAnswer: Richard Strauss",
+     "prompt_tokens": 1353,
+     "completion_tokens": 232,
+     "seconds": 5.166347595004481,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Answer: Richard Strauss",
+     "prompt_tokens": 1353,
+     "completion_tokens": 158,
+     "seconds": 6.3229558630118845,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_4",
+     "text": "Answer: Richard Strauss",
+     "prompt_tokens": 1353,
+     "completion_tokens": 168,
+     "seconds": 4.040827374003129,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_5",
+     "text": "The document [7] states that \"Also sprach Zarathustra, Op. 30 ... is a tone poem by Richard Strauss, composed in 1896 and inspired by Friedrich Nietzsche's philosophical novel of the same name.\" This directly identifies Richard Strauss as the composer who set Nietzsche's novel to music.\n\nAnswer: Richard Strauss",
+     "prompt_tokens": 1353,
+     "completion_tokens": 327,
+     "seconds": 13.70797106999089,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 600,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ade66e1554299728e26c713",
+   "repeat": 0,
+   "gold": "1970s and 1980s",
+   "predicted": "1970s and 1980s",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 12830,
+   "completion_tokens": 1924,
+   "total_tokens": 14754,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 53.52957622600661,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 5,
+    "temperature": 0.7,
+    "sample_answers": [
+     "1970s and 1980s",
+     "1970s and 1980s",
+     "1970s and 1980s",
+     "1970s and 1980s",
+     "1970s and 1980s"
+    ],
+    "votes": {
+     "1970s and 1980s": 5
+    },
+    "agreement": 1.0
+   },
+   "text": "The Medellín Cartel operated throughout the 1970s and 1980s in Bolivia, Colombia, Central America, Peru, the United States, Canada, and Europe. José Gonzalo Rodríguez Gacha was one of its leaders.\n\nAnswer: 1970s and 1980s",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The Medellín Cartel operated throughout the 1970s and 1980s in Bolivia, Colombia, Central America, Peru, the United States, Canada, and Europe. José Gonzalo Rodríguez Gacha was one of its leaders.\n\nAnswer: 1970s and 1980s",
+     "prompt_tokens": 2566,
+     "completion_tokens": 336,
+     "seconds": 10.798369432988693,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The Medellín Cartel operated throughout the 1970s and 1980s in Bolivia, Colombia, Central America, Peru, the United States, Canada, and Europe. José Gonzalo Rodríguez Gacha was one of its leaders until his death in 1989.\n\nAnswer: the 1970s and 1980s",
+     "prompt_tokens": 2566,
+     "completion_tokens": 550,
+     "seconds": 13.800273137007025,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The Medellín Cartel, of which José Gonzalo Rodríguez Gacha was a leader, operated throughout the 1970s and 1980s in Bolivia, Colombia, Central America, Peru, the United States, Canada, and Europe.\n\nAnswer: the 1970s and 1980s",
+     "prompt_tokens": 2566,
+     "completion_tokens": 406,
+     "seconds": 13.469983754010173,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_4",
+     "text": "The Medellín Cartel, including José Gonzalo Rodríguez Gacha, operated throughout the 1970s and 1980s in those regions.\n\nAnswer: the 1970s and 1980s",
+     "prompt_tokens": 2566,
+     "completion_tokens": 313,
+     "seconds": 5.319816148999962,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_5",
+     "text": "The Medellín Cartel, of which José Gonzalo Rodríguez Gacha was a leader, operated throughout the 1970s and 1980s in Bolivia, Colombia, Central America, Peru, the United States, Canada, and Europe.\n\nAnswer: the 1970s and 1980s",
+     "prompt_tokens": 2566,
+     "completion_tokens": 319,
+     "seconds": 10.133320694003487,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 600,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ab680d15542995eadef0011",
+   "repeat": 0,
+   "gold": "Pleiospilos",
+   "predicted": "Pleiospilos",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 2555,
+   "completion_tokens": 2357,
+   "total_tokens": 4912,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 75.35704461899877,
+   "cut_off_calls": 2,
+   "details": {
+    "n": 5,
+    "temperature": 0.7,
+    "sample_answers": [
+     null,
+     "pleiospilos",
+     "pleiospilos",
+     null,
+     "pleiospilos"
+    ],
+    "votes": {
+     "pleiospilos": 3
+    },
+    "agreement": 0.6
+   },
+   "text": "Answer: Pleiospilos",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 511,
+     "completion_tokens": 600,
+     "seconds": 15.765945902996464,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "Answer: Pleiospilos",
+     "prompt_tokens": 511,
+     "completion_tokens": 293,
+     "seconds": 4.913255980995018,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Answer: Pleiospilos",
+     "prompt_tokens": 511,
+     "completion_tokens": 317,
+     "seconds": 10.614495743007865,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_4",
+     "text": "",
+     "prompt_tokens": 511,
+     "completion_tokens": 600,
+     "seconds": 15.389939296990633,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_5",
+     "text": "Document 5 explicitly describes Pleiospilos as \"a genus of succulent flowering plants.\" Document 2 describes Pueraria as a genus of plants and mentions its flower, but does not label it as a flowering plant. Thus, Pleiospilos is the one identified as a flowering plant.\n\nAnswer: Pleiospilos",
+     "prompt_tokens": 511,
+     "completion_tokens": 547,
+     "seconds": 28.667826430988498,
+     "cached": false,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "max_tokens": 600,
+     "finish_reason": "stop"
+    }
+   ]
+  }
+ ]
+}

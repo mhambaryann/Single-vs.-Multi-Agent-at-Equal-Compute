@@ -11,7 +11,7 @@ A Task gives:
 
 from __future__ import annotations
 
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from decimal import Decimal, InvalidOperation
 from functools import partial
 from typing import Callable
@@ -28,6 +28,7 @@ class Task:
     agent_inputs: Callable[[dict], tuple[str, str]]
     answer_key: Callable[[str | None], str | None]
     score: Callable[[dict, str | None], dict]
+    options: dict = field(default_factory=dict)   # what defines the item set, e.g. {"min_level": 5}
 
 
 # ---------------------------------------------------------------- GSM8K adapter (tasks/math_task.py)
@@ -86,6 +87,7 @@ def get_task(name: str, *, min_level: int = math_hard.MIN_LEVEL) -> Task:
             agent_inputs=math_hard.agent_inputs,
             answer_key=math_hard.answer_key,
             score=math_hard.score,
+            options={"min_level": min_level},
         )
     if name == "hotpotqa":
         return Task(

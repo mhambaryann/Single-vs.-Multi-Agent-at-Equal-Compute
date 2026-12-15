@@ -11,14 +11,16 @@ AUA NLP course final project (Project E, group of 3). Multi-agent LLM systems (d
   - three single-agent baselines (`baselines/`): chain-of-thought, self-consistency@N, best-of-N with a verifier
   - three multi-agent designs in LangGraph (`agents/`): debate with a judge, orchestrator with parallel workers, solver-critic-refiner, with settings for the ablations
   - experiment runner (`run_experiment.py`): any method on any task, with accuracy, tokens, calls, wall-clock time and run date
-  - chain-of-thought pilots on MATH-500 (levels 3-5, then level 5)
+  - chain-of-thought pilots on MATH-500 (levels 3-5, then level 5) and HotpotQA, on OpenRouter and the NVIDIA API
+  - a 3-item check of all six methods on HotpotQA and MATH level 5 with the real model
   - cut-off replies are recorded (`finish_reason`) and counted in every results file
-  - 158 unit tests, none of which call a model
+  - analysis (`scripts/analyze.py`): 95% bootstrap confidence intervals, comparisons with chain-of-thought on the same items, accuracy-vs-tokens plots
+  - 174 unit tests, none of which call a model
 - **Next:**
-  - decide the token budget (see the MATH pilots below)
-  - HotpotQA pilot, and a short real-model check of self-consistency and best-of-N
+  - decide the token budget and how to match tokens across methods (see the six-method check below: at 8,000 tokens the multi-call methods are cut off on MATH level 5)
+  - NeMo Gym evaluation
   - full runs of all methods, then ablation runs
-  - 95% bootstrap confidence intervals and accuracy-vs-tokens plots
+  - report figures and tables from `python -m scripts.analyze`
 
 ## Setup
 
@@ -38,6 +40,7 @@ Fill in `.env` (git-ignored; never commit it or put its values in code):
 | `BASE_URL` | OpenAI-compatible endpoint | `https://integrate.api.nvidia.com/v1`, `https://openrouter.ai/api/v1`, `http://localhost:11434/v1` (Ollama) |
 | `MODEL_ID` | exact model name at that endpoint | an OpenRouter `:free` model, or `qwen3:4b` on Ollama |
 | `API_KEY` | key for that endpoint | any non-empty text for Ollama |
+| `REQUEST_TIMEOUT` | optional: seconds before a request times out (default 120) | `600` for a slow local model |
 
 The uv venv has no `pip`: install packages with `uv pip install ...`. Dependency versions are pinned in `requirements.txt`.
 
@@ -53,6 +56,25 @@ python -m scripts.pilot_cot 5    # ... or on the first 5
 ```
 
 `scripts/pilot_cot.py` prints accuracy, tokens, calls and wall-clock time, and saves everything to `results/pilot_cot.json`.
+
+### Analyzing results
+
+`scripts/analyze.py` turns the results files into the numbers and figures for the report. It makes no model calls.
+
+```bash
+python -m scripts.analyze                       # every finished file in results/runs/
+python -m scripts.analyze --include-unfinished  # also runs that stopped early (e.g. on a quota limit)
+```
+
+It writes to `results/analysis/`:
+
+| File | Contents |
+|---|---|
+| `summary.md`, `summary.csv` | one row per condition (task, method, options, budget, model): accuracy and F1 with 95% CIs, mean total tokens per run with 95% CI, calls per run, cut-off calls, no-answer runs, wall-clock time |
+| `paired.md`, `paired.csv` | each method minus chain-of-thought on the same items, with a 95% CI and a verdict (better, worse, or no clear difference) |
+| `accuracy_vs_tokens_<task>_<model>.png` | the main figure: accuracy against tokens per run, single-agent vs multi-agent, 95% CIs on both axes (plus `f1_vs_tokens_...` for HotpotQA) |
+
+Confidence intervals are percentile bootstraps (10,000 resamples, seed 0) that resample items, keeping all repeats of an item together. Files of the same condition are merged; MATH runs with different `--min-level` are kept apart, and so are different models.
 
 After a grader fix, re-grade saved results without any model calls:
 
@@ -120,6 +142,7 @@ scripts/
   smoke.py               # one test call through chat()
   pilot_cot.py           # chain-of-thought pilot
   regrade.py             # re-grade saved results with the current grader (no model calls)
+  analyze.py             # 95% bootstrap CIs, paired comparisons, accuracy-vs-tokens plots
 run_experiment.py        # runs any method on any task, saves results to results/runs/
 tasks/
   math_task.py           # Task 1: GSM8K loader and grader
@@ -138,7 +161,7 @@ agents/                  # multi-agent designs (LangGraph); see agents/README.md
   orchestrator.py        # planner, parallel workers, synthesizer
   critic_refiner.py      # solver, critic (lenient/standard/strict), refiner
 tests/                   # pytest cases (one file per module)
-results/                 # calls.jsonl (call log), pilot_cot.json, runs/ (experiment results)
+results/                 # calls.jsonl (call log), pilot_cot.json, runs/ (experiment results), analysis/
 cache/                   # cached model responses (git-ignored)
 ```
 
@@ -180,6 +203,35 @@ Chain-of-thought pilots on MATH-500 (2026-12-14, same model, 20 items each, `res
 - So on hard problems, accuracy depends mostly on whether a reply finishes within its token limit. Methods that split the budget across several calls (self-consistency, best-of-N, all multi-agent designs) give each call a smaller limit, which matters for how the budget is set.
 - Level 5 (134 problems) is below the 90% limit. With fewer than 300 problems, the brief asks for at least 5 samples per item (`--repeats 5` with a temperature above 0).
 
+Repeat on the NVIDIA API (2026-12-15, `nvidia/nemotron-3-ultra-550b-a55b`, same model without `:free`, 20 items each, `results/runs/`):
+
+| Task | Budget | Accuracy | Mean F1 | Cut off, no answer | Total tokens | Tokens per item | Wall-clock |
+|---|---|---|---|---|---|---|---|
+| MATH level 5 | 8,000 | 85% (17/20) | - | 3 | 63,525 | 3,176 | 1,390 s |
+| HotpotQA (distractor) | 3,000 | 65% (13/20) | 0.764 | 1 | 38,910 | 1,946 | 286 s |
+
+- MATH level 5 gives the same result as on OpenRouter: the same 3 problems are cut off at 8,000 tokens, and there are no wrong answers.
+- HotpotQA: of the 7 exact-match misses, 4 are right in substance (the gold is cut short or is a sentence, e.g. "Colt Express is a railway-themed", "was a rock band"), 2 are wrong (Mozart instead of Spontini; "The Ansonia" for "The Ansonia Hotel" is a partial match) and 1 is cut off. Use F1 as the main HotpotQA metric.
+- About 72% of HotpotQA tokens are prompt tokens (the 10 documents), so prompt tokens matter when comparing methods on it.
+
+Check of all six methods on 3 items (2026-12-15, NVIDIA, default settings; tables and plots in `results/analysis/`). This checks that the code runs end to end; 3 items say nothing about which method is better.
+
+| Method | HotpotQA b3000: accuracy, tokens per run, cut-off calls | MATH L5 b8000: accuracy, tokens per run, cut-off calls |
+|---|---|---|
+| CoT | 3/3, 1,762, 0 | 2/3, 5,589, 1 |
+| Self-consistency k=5 | 3/3, 9,157, 2 | 0/3, 9,217, 15 of 15 |
+| Best-of-N k=5 | 3/3, 14,458, 14 | 0/3, 7,217, 15 of 15 |
+| Debate r=1 | 2/3, 9,879, 6 | 0/3, 9,413, 15 of 15 |
+| Orchestrator w=2 | 3/3, 7,689, 0 | 1/3, 9,171, 11 of 12 |
+| Critic-refiner | 2/3, 6,329, 2 | 0/3, 8,825, 9 of 9 |
+
+What this shows:
+
+- Every method runs and records tokens, calls, wall-clock time and cut-offs. Self-consistency votes, debate rounds, the orchestrator planner (JSON on HotpotQA; the fallback subtasks when the planner reply is cut off on MATH) and the critic all work on real replies.
+- **On MATH level 5, a budget of 8,000 split across calls is too small.** Each call gets 1,200 to 3,200 tokens, while one level-5 solution needs up to about 4,100 completion tokens. Almost every call is cut off before it writes an answer, so these methods score near 0 here. This is a budget-setting problem, not a sign that the methods are bad. The full experiment needs a larger total budget for multi-call methods, fewer calls per method (e.g. k=3), or easier problems (levels 3-5).
+- **Best-of-N's verifier gets 25% of the budget, which here is 150 tokens per verifier call.** The model thinks before it answers, so every verifier reply was cut off before its `Score:` line and no score was parsed; best-of-N then fell back to the majority answer. Give the verifier more (e.g. `--verifier-share 0.4` or a larger budget) and check `verifier_parse_failures` in the results file.
+- The model sometimes writes only the answer without `Answer:` (e.g. "Richard Strauss"). Those samples count as no answer, which lowers agreement in self-consistency and best-of-N.
+
 ## Project rules
 
 - Base URL, model ID and API key come from `.env`, never from code.
@@ -191,7 +243,9 @@ Chain-of-thought pilots on MATH-500 (2026-12-14, same model, 20 items each, `res
 
 ## Known issues
 
-- Local `qwen3:4b` on Ollama takes about 90-120 s per GSM8K reply (thinking tokens), close to the request timeout. Use the hosted APIs for real runs.
+- Local `qwen3:4b` on Ollama (CPU only) writes about 6.5 tokens per second, so a long reply takes over 2 minutes: set `REQUEST_TIMEOUT=600`. Use the hosted APIs for real runs.
+- OpenRouter `:free` allows about 50 requests per day per account (the HotpotQA pilot stopped at 14/20 on this limit; that unfinished file is skipped by the analysis). The full experiments need thousands of calls: use the NVIDIA API (`BASE_URL=https://integrate.api.nvidia.com/v1`, `MODEL_ID=nvidia/nemotron-3-ultra-550b-a55b`, about 40 requests per minute), with `REQUEST_TIMEOUT=600` for long MATH replies.
+- Settings in the environment win over `.env`, so one run can use another endpoint without editing it, e.g. `BASE_URL=http://localhost:11434/v1 MODEL_ID=qwen3:4b API_KEY=ollama REQUEST_TIMEOUT=600 python run_experiment.py ...`.
 - The 20 pilot items are part of the 300-item evaluation sample. Do not use them to tune prompts.
 - Debate: in `role_models`, `solver_1` and `solver_2` apply only to the first answers. The debate rounds use the roles `debater_1_round_<n>` and `debater_2_round_<n>`, which fall back to the default model unless they are listed too.
 - Replies cut off by `max_tokens` are common on hard problems (see the MATH pilots). They are recorded: `finish_reason` is `"length"` for each such call, and every results file counts `cut_off_calls`. Check that count before trusting a comparison. Entries cached before 2026-12-14 have no `finish_reason`.
