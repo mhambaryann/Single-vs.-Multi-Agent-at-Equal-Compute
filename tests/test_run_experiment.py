@@ -166,3 +166,53 @@ def test_results_record_the_item_set(fake_model, tmp_path):
     assert summary["task_options"] == {"min_level": 5}
     summary, _ = run_experiment(get_task("gsm8k"), "cot", items=GSM8K_ITEMS[:1], out_dir=tmp_path, verbose=False)
     assert summary["task_options"] == {}
+
+
+
+@pytest.mark.parametrize(
+    "method, role",
+    [
+        ("debate", "solver_2"),
+        ("critic_refiner", "critic"),
+        ("orchestrator", "worker_2"),
+    ],
+)
+def test_role_models_reach_method(
+    fake_model, tmp_path, method, role
+):
+    overrides = {role: "alternative-model"}
+
+    summary, path = run_experiment(
+        get_task("gsm8k"),
+        method,
+        items=GSM8K_ITEMS[:1],
+        model="base-model",
+        options={"role_models": overrides},
+        out_dir=tmp_path,
+        verbose=False,
+    )
+
+    recorded = {
+        call["tag"].split("/")[-1]: call["model"]
+        for call in fake_model
+    }
+
+    assert recorded[role] == "alternative-model"
+
+    if method == "debate":
+        assert (
+            recorded["debater_2_round_1"]
+            == "alternative-model"
+        )
+
+    assert summary["config"]["role_models"] == overrides
+
+    saved = json.loads(path.read_text())
+
+    assert (
+        saved["summary"]["config"]["role_models"]
+        == overrides
+    )
+
+    assert "mixed-" in path.name
+

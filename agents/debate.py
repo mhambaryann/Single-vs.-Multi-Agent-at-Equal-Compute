@@ -58,8 +58,25 @@ def run_debate(
     if context:
         problem += f"\n\nContext documents:\n{context}"
 
+    
     def ask(role, system_prompt, user_prompt, index):
         """Run one agent through the shared model-call layer."""
+
+        overrides = role_models or {}
+
+        # Preserve each solver's assigned model during debate rounds.
+        if role.startswith("debater_1_round_"):
+            parent_role = "solver_1"
+        elif role.startswith("debater_2_round_"):
+            parent_role = "solver_2"
+        else:
+            parent_role = role
+
+        # Explicit round-specific overrides take priority.
+        selected_model = overrides.get(
+            role,
+            overrides.get(parent_role, model),
+        )
 
         return call_agent(
             method="debate",
@@ -69,8 +86,9 @@ def run_debate(
             max_tokens=budgets[index],
             sample_id=sample_id,
             temperature=temperature,
-            model=(role_models or {}).get(role, model),
+            model=selected_model,
         )
+
 
     def solver_1(state: DebateState):
 

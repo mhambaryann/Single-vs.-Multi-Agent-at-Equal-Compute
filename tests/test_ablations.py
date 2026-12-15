@@ -137,3 +137,51 @@ def test_mixed_models(
             call["model"]
             == recorded_models[call["role"]]
         )
+
+
+
+def test_debate_models_persist_across_rounds(monkeypatch):
+    """Each debater should retain its solver's assigned model."""
+
+    recorded_models = {}
+
+    def fake_chat(messages, **kwargs):
+
+        role = kwargs["tag"].split("/")[-1]
+        recorded_models[role] = kwargs["model"]
+
+        return make_response(
+            "Answer: 42",
+            model=kwargs["model"],
+        )
+
+    monkeypatch.setattr(
+        "agents.common.chat", fake_chat
+    )
+
+    result = run_debate(
+        "Test question",
+        rounds=2,
+        completion_budget=3000,
+        model="base-model",
+        role_models={
+            "solver_1": "model-a",
+            "solver_2": "model-b",
+            "debater_2_round_2": "model-c",
+        },
+    )
+
+    assert recorded_models == {
+        "solver_1": "model-a",
+        "solver_2": "model-b",
+        "debater_1_round_1": "model-a",
+        "debater_2_round_1": "model-b",
+        "debater_1_round_2": "model-a",
+        "debater_2_round_2": "model-c",
+        "judge": "base-model",
+    }
+
+    assert result["calls"] == 7
+
+    for call in result["trace"]:
+        assert call["model"] == recorded_models[call["role"]]

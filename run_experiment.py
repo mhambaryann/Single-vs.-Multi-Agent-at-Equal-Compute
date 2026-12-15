@@ -18,6 +18,7 @@ Examples (from the project root):
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import subprocess
 import time
@@ -48,12 +49,13 @@ DEFAULT_TEMPERATURE = {
 }
 
 DEFAULT_OPTIONS = {
-    "k": 5,                     # samples for self_consistency and best_of_n
-    "verifier_share": 0.25,     # best_of_n: share of the budget for verifier calls
-    "rounds": 1,                # debate
-    "workers": 2,               # orchestrator
-    "concurrency": 2,           # orchestrator: parallel workers (1 or 2)
-    "strictness": "standard",   # critic_refiner
+    "k": 5,
+    "verifier_share": 0.25,
+    "rounds": 1,
+    "workers": 2,
+    "concurrency": 2,
+    "strictness": "standard",
+    "role_models": None,
 }
 
 # Fields every method returns (agents.common.summarize_run); everything else is method-specific.
@@ -84,21 +86,47 @@ def run_method(
     if method == "best_of_n":
         return run_best_of_n(task, item, n=options["k"], verifier_share=options["verifier_share"], **common)
 
+    
     question, context = task.agent_inputs(item)
+
+    common["role_models"] = options.get("role_models")
+
     if method == "debate":
-        return run_debate(question, context=context, rounds=options["rounds"], **common)
+        return run_debate(
+            question,
+            context=context,
+            rounds=options["rounds"],
+            **common,
+        )
+
     if method == "orchestrator":
         return run_orchestrator(
-            question, context=context, n_workers=options["workers"],
-            max_concurrency=options["concurrency"], **common,
+            question,
+            context=context,
+            n_workers=options["workers"],
+            max_concurrency=options["concurrency"],
+            **common,
         )
+
     if method == "critic_refiner":
-        return run_critic_refiner(question, context=context, critic_strictness=options["strictness"], **common)
-    raise ValueError(f"Unknown method {method!r}. Choose from {', '.join(METHODS)}.")
+        return run_critic_refiner(
+            question,
+            context=context,
+            critic_strictness=options["strictness"],
+            **common,
+        )
+
+    raise ValueError(
+        f"Unknown method {method!r}. "
+        f"Choose from {', '.join(METHODS)}."
+    )
+
+
 
 
 def method_config(method: str, options: dict) -> dict:
-    """The options that matter for this method (saved with the results)."""
+    """The options that matter for this method."""
+
     keys = {
         "self_consistency": ("k",),
         "best_of_n": ("k", "verifier_share"),
@@ -106,13 +134,49 @@ def method_config(method: str, options: dict) -> dict:
         "orchestrator": ("workers", "concurrency"),
         "critic_refiner": ("strictness",),
     }.get(method, ())
-    return {key: options[key] for key in keys}
+
+    config = {key: options[key] for key in keys}
+
+    if method in (
+        "debate",
+        "orchestrator",
+        "critic_refiner",
+    ) and options.get("role_models"):
+        config["role_models"] = options["role_models"]
+
+    return config
 
 
 def config_label(method: str, options: dict, budget: int) -> str:
-    """Short file-name label, e.g. 'self_consistency-k5-b3000'."""
-    short = {"k": "k", "verifier_share": "v", "rounds": "r", "workers": "w", "concurrency": "c", "strictness": ""}
-    parts = [method] + [f"{short[key]}{value}" for key, value in method_config(method, options).items()]
+    """Short and filesystem-safe experiment label."""
+
+    short = {
+        "k": "k",
+        "verifier_share": "v",
+        "rounds": "r",
+        "workers": "w",
+        "concurrency": "c",
+        "strictness": "",
+    }
+
+    config = method_config(method, options)
+
+    parts = [method]
+
+    for key, value in config.items():
+        if key == "role_models":
+            encoded = json.dumps(
+                value, sort_keys=True
+            ).encode("utf-8")
+
+            digest = hashlib.sha256(
+                encoded
+            ).hexdigest()[:12]
+
+            parts.append(f"mixed-{digest}")
+        else:
+            parts.append(f"{short[key]}{value}")
+
     return "-".join(parts + [f"b{budget}"])
 
 
@@ -285,7 +349,37 @@ def main() -> None:
                         help="orchestrator: workers run in parallel (1 or 2)")
     parser.add_argument("--strictness", default=DEFAULT_OPTIONS["strictness"],
                         choices=("lenient", "standard", "strict"), help="critic_refiner: critic strictness")
+    
+    parser.add_argument(
+        "--role-models",
+        type=json.loads,
+        default=None,
+        help="JSON mapping of agent roles to model IDs",
+    )
+
     args = parser.parse_args()
+
+    if args.role_models is not None:
+        if args.method not in (
+            "debate",
+            "orchestrator",
+            "critic_refiner",
+        ):
+            parser.error(
+                "--role-models requires a multi-agent method"
+            )
+
+        if not isinstance(args.role_models, dict) or not all(
+            isinstance(role, str)
+            and role.strip()
+            and isinstance(model_id, str)
+            and model_id.strip()
+            for role, model_id in args.role_models.items()
+        ):
+            parser.error(
+                "--role-models must map role names to model IDs"
+            )
+
 
     run_experiment(
         get_task(args.task, min_level=args.min_level),
@@ -304,7 +398,9 @@ def main() -> None:
             "workers": args.workers,
             "concurrency": args.concurrency,
             "strictness": args.strictness,
+            "role_models": args.role_models,
         },
+
     )
 
 
