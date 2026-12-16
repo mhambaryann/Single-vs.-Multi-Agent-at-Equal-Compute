@@ -142,3 +142,27 @@ def test_client_uses_the_timeout(monkeypatch):
     assert llm._get_client() == "client"
     assert created["timeout"] == 600.0 and created["max_retries"] == 0
     monkeypatch.setattr(llm, "_client", None)            # do not leak the fake client into other tests
+
+def test_request_rate_default_and_override(monkeypatch):
+    monkeypatch.delenv(
+        "REQUESTS_PER_MINUTE", raising=False
+    )
+
+    assert llm._requests_per_minute() == 37
+
+    monkeypatch.setenv("REQUESTS_PER_MINUTE", "")
+    assert llm._requests_per_minute() == 37
+
+    monkeypatch.setenv("REQUESTS_PER_MINUTE", "20")
+    assert llm._requests_per_minute() == 20
+
+    monkeypatch.setenv("REQUESTS_PER_MINUTE", "60")
+    assert llm._requests_per_minute() == 60
+
+
+def test_invalid_request_rate(monkeypatch):
+    for bad in ("0", "-10", "abc", "2.5"):
+        monkeypatch.setenv("REQUESTS_PER_MINUTE", bad)
+
+        with pytest.raises(RuntimeError):
+            llm._requests_per_minute()

@@ -216,3 +216,127 @@ def test_role_models_reach_method(
 
     assert "mixed-" in path.name
 
+def test_resume_interrupted_experiment(
+    fake_model, monkeypatch, tmp_path
+):
+    import run_experiment as runner
+
+    original = runner.run_method
+    attempts = 0
+
+    def interrupted(*args, **kwargs):
+        nonlocal attempts
+        attempts += 1
+
+        if attempts == 2:
+            raise RuntimeError("Simulated API interruption")
+
+        return original(*args, **kwargs)
+
+    monkeypatch.setattr(
+        runner, "run_method", interrupted
+    )
+
+    settings = {
+        "items": GSM8K_ITEMS,
+        "temperature": 0.7,
+        "out_dir": tmp_path,
+        "verbose": False,
+        "sample_namespace": "resume-test",
+    }
+
+    with pytest.raises(
+        RuntimeError, match="Simulated API interruption"
+    ):
+        runner.run_experiment(
+            get_task("gsm8k"), "cot", **settings
+        )
+
+    path = next(tmp_path.glob("*.json"))
+    partial = json.loads(path.read_text())
+
+    assert partial["summary"]["finished"] is False
+    assert len(partial["runs"]) == 1
+    assert len(fake_model) == 1
+
+    monkeypatch.setattr(
+        runner, "run_method", original
+    )
+
+    summary, resumed_path = runner.run_experiment(
+        get_task("gsm8k"),
+        "cot",
+        resume_path=path,
+        **settings,
+    )
+
+    assert resumed_path == path
+    assert summary["finished"] is True
+    assert summary["runs"] == 2
+    assert len(fake_model) == 2
+
+    final = json.loads(path.read_text())
+
+    assert final["runs"][0] == partial["runs"][0]
+
+def test_resume_rejects_changed_configuration(
+    fake_model, tmp_path
+):
+    settings = {
+        "items": GSM8K_ITEMS,
+        "out_dir": tmp_path,
+        "verbose": False,
+    }
+
+    _, path = run_experiment(
+        get_task("gsm8k"),
+        "cot",
+        budget=3000,
+        **settings,
+    )
+
+    original_content = path.read_text()
+    calls_before = len(fake_model)
+
+    with pytest.raises(
+        ValueError,
+        match="Resume configuration mismatch",
+    ):
+        run_experiment(
+            get_task("gsm8k"),
+            "cot",
+            budget=4000,
+            resume_path=path,
+            **settings,
+        )
+
+    assert len(fake_model) == calls_before
+    assert path.read_text() == original_content
+
+def test_resume_finished_experiment(
+    fake_model, tmp_path
+):
+    settings = {
+        "items": GSM8K_ITEMS,
+        "out_dir": tmp_path,
+        "verbose": False,
+    }
+
+    first, path = run_experiment(
+        get_task("gsm8k"),
+        "cot",
+        **settings,
+    )
+
+    calls_before = len(fake_model)
+
+    second, resumed_path = run_experiment(
+        get_task("gsm8k"),
+        "cot",
+        resume_path=path,
+        **settings,
+    )
+
+    assert resumed_path == path
+    assert first == second
+    assert len(fake_model) == calls_before

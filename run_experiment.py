@@ -17,6 +17,7 @@ Examples (from the project root):
 
 from __future__ import annotations
 
+import os
 import argparse
 import hashlib
 import json
@@ -86,7 +87,7 @@ def run_method(
     if method == "best_of_n":
         return run_best_of_n(task, item, n=options["k"], verifier_share=options["verifier_share"], **common)
 
-    
+
     question, context = task.agent_inputs(item)
 
     common["role_models"] = options.get("role_models")
@@ -234,6 +235,8 @@ def run_experiment(
     items: list[dict] | None = None,
     out_dir: Path = RUNS_DIR,
     verbose: bool = True,
+    resume_path: Path | None = None,
+    sample_namespace: str | None = None,
 ) -> tuple[dict, Path]:
     """Run method on n items (repeats times each) and save the results. Returns (summary, path).
 
@@ -256,6 +259,19 @@ def run_experiment(
             raise ValueError(f"offset + n = {offset + n} is more than the {task.pool_size}-item pool.")
         items = task.load_items(task.pool_size, seed)[offset:offset + n]
 
+    items_sha256 = hashlib.sha256(
+        json.dumps(
+            items,
+            sort_keys=True,
+            ensure_ascii=False,
+            default=str,
+        ).encode("utf-8")
+    ).hexdigest()
+
+    provider_fingerprint = hashlib.sha256(
+        os.environ.get("BASE_URL", "").encode("utf-8")
+    ).hexdigest()
+
     run_date = datetime.now().astimezone()
     header = {
         "run_date": run_date.isoformat(timespec="seconds"),
@@ -271,24 +287,160 @@ def run_experiment(
         "n_items": len(items),
         "repeats": repeats,
         "git_commit": _git_commit(),
+        "items_sha256": items_sha256,
+        "resolved_model": model or os.environ.get("MODEL_ID"),
+        "provider_fingerprint": provider_fingerprint,
+        "sample_namespace": sample_namespace,
     }
-    out_dir.mkdir(parents=True, exist_ok=True)
-    path = out_dir / f"{run_date.strftime('%Y%m%d-%H%M%S')}_{task.name}_{config_label(method, options, budget)}.json"
-
     rows: list[dict] = []
+    previous_seconds = 0.0
+
+    expected_keys = [
+        (item["id"], repeat)
+        for item in items
+        for repeat in range(repeats)
+    ]
+
+    if len(set(expected_keys)) != len(expected_keys):
+        raise ValueError("Evaluation items must have unique IDs.")
+
+    if resume_path is not None:
+        path = Path(resume_path)
+
+        if not path.is_file():
+            raise FileNotFoundError(
+                f"Resume file does not exist: {path}"
+            )
+
+        saved = json.loads(path.read_text(encoding="utf-8"))
+        old_header = saved["summary"]
+
+        mismatches = [
+            key
+            for key, value in header.items()
+            if key != "run_date"
+            and old_header.get(key) != value
+        ]
+
+        if mismatches:
+            raise ValueError(
+                "Resume configuration mismatch: "
+                + ", ".join(mismatches)
+            )
+
+        rows = saved["runs"]
+
+        saved_keys = [
+            (row["id"], row["repeat"])
+            for row in rows
+        ]
+
+        if saved_keys != expected_keys[:len(rows)]:
+            raise ValueError(
+                "Saved observations do not match "
+                "the expected evaluation sequence."
+            )
+
+        header["run_date"] = old_header["run_date"]
+
+        previous_seconds = float(
+            old_header.get("wall_clock_seconds", 0)
+        )
+
+        if old_header.get("finished"):
+            if len(rows) != len(expected_keys):
+                raise ValueError(
+                    "Finished experiment has missing observations."
+                )
+
+            if verbose:
+                print("Experiment is already complete.")
+                print_summary(old_header, path)
+
+            return old_header, path
+
+        if verbose:
+            print(
+                f"Resuming {path.name}: "
+                f"{len(rows)}/{len(expected_keys)} "
+                "observations already completed."
+            )
+
+    else:
+        out_dir = Path(out_dir)
+        out_dir.mkdir(parents=True, exist_ok=True)
+
+        timestamp = run_date.strftime("%Y%m%d-%H%M%S-%f")
+
+        path = out_dir / (
+            f"{timestamp}_{task.name}_"
+            f"{config_label(method, options, budget)}.json"
+        )
+
+    completed = {
+        (row["id"], row["repeat"])
+        for row in rows
+    }
+
     start = time.perf_counter()
 
     def save(finished: bool) -> dict:
-        summary = summarize(rows, header, time.perf_counter() - start, finished)
-        path.write_text(json.dumps({"summary": summary, "runs": rows}, indent=1, ensure_ascii=False, default=str),
-                        encoding="utf-8")
+        elapsed = (
+            previous_seconds
+            + time.perf_counter()
+            - start
+        )
+
+        summary = summarize(
+            rows, header, elapsed, finished
+        )
+
+        temporary_path = path.with_suffix(".json.tmp")
+
+        temporary_path.write_text(
+            json.dumps(
+                {"summary": summary, "runs": rows},
+                indent=1,
+                ensure_ascii=False,
+                default=str,
+            ),
+            encoding="utf-8",
+        )
+
+        temporary_path.replace(path)
+
         return summary
 
-    total = len(items) * repeats
+    total = len(expected_keys)
+
+    save(finished=False)
+    if verbose:
+        print(f"Checkpoint: {path}", flush=True)
+
     for item in items:
         for repeat in range(repeats):
-            result = run_method(method, task, item, budget=budget, sample_id=repeat,
-                                temperature=temperature, model=model, options=options)
+
+            if (item["id"], repeat) in completed:
+                continue
+
+            sample_id = repeat
+
+            if sample_namespace is not None:
+                sample_id = (
+                    f"{sample_namespace}/"
+                    f"{item['id']}/{repeat}"
+                )
+
+            result = run_method(
+                method,
+                task,
+                item,
+                budget=budget,
+                sample_id=sample_id,
+                temperature=temperature,
+                model=model,
+                options=options,
+            )
             graded = task.score(item, result["text"])
             row = {"id": item["id"], "repeat": repeat, "gold": item["gold"], **graded}
             row.update({key: result[key] for key in (
@@ -349,12 +501,30 @@ def main() -> None:
                         help="orchestrator: workers run in parallel (1 or 2)")
     parser.add_argument("--strictness", default=DEFAULT_OPTIONS["strictness"],
                         choices=("lenient", "standard", "strict"), help="critic_refiner: critic strictness")
-    
+
     parser.add_argument(
         "--role-models",
         type=json.loads,
         default=None,
         help="JSON mapping of agent roles to model IDs",
+    )
+
+    parser.add_argument(
+        "--resume",
+        type=Path,
+        default=None,
+        help="Path to an interrupted experiment JSON file",
+    )
+    parser.add_argument(
+        "--out-dir",
+        type=Path,
+        default=RUNS_DIR,
+        help="Directory for experiment results",
+    )
+    parser.add_argument(
+        "--sample-namespace",
+        default=None,
+        help="Unique namespace for independent experiment samples",
     )
 
     args = parser.parse_args()
@@ -391,6 +561,9 @@ def main() -> None:
         budget=args.budget,
         temperature=args.temperature,
         model=args.model,
+        resume_path=args.resume,
+        out_dir=args.out_dir,
+        sample_namespace=args.sample_namespace,
         options={
             "k": args.k,
             "verifier_share": args.verifier_share,

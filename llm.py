@@ -36,8 +36,7 @@ ROOT = Path(__file__).resolve().parent
 CACHE_DIR = ROOT / "cache"
 LOG_PATH = ROOT / "results" / "calls.jsonl"
 
-REQUESTS_PER_MINUTE = 37
-MIN_INTERVAL = 60.0 / REQUESTS_PER_MINUTE  # seconds between request starts
+DEFAULT_REQUESTS_PER_MINUTE = 37
 MAX_RETRIES = 6
 BACKOFF_BASE = 2.0   # seconds; doubles after each failed attempt
 BACKOFF_CAP = 60.0   # seconds
@@ -46,6 +45,32 @@ REQUEST_TIMEOUT = 120.0  # seconds; override with REQUEST_TIMEOUT in .env (e.g. 
 RETRYABLE = (openai.RateLimitError, openai.APIConnectionError)  # includes APITimeoutError
 
 load_dotenv(ROOT / ".env")
+
+
+def _requests_per_minute() -> int:
+    """Read the configured request limit or use the default."""
+    value = os.environ.get("REQUESTS_PER_MINUTE")
+
+    if not value or not value.strip():
+        return DEFAULT_REQUESTS_PER_MINUTE
+
+    try:
+        limit = int(value)
+    except ValueError:
+        raise RuntimeError(
+            "REQUESTS_PER_MINUTE must be a positive integer."
+        ) from None
+
+    if limit <= 0:
+        raise RuntimeError(
+            "REQUESTS_PER_MINUTE must be positive."
+        )
+
+    return limit
+
+
+REQUESTS_PER_MINUTE = _requests_per_minute()
+MIN_INTERVAL = 60.0 / REQUESTS_PER_MINUTE
 
 _client: openai.OpenAI | None = None
 _client_lock = threading.Lock()
