@@ -1,0 +1,419 @@
+{
+ "summary": {
+  "run_date": "2026-12-16T21:44:09+04:00",
+  "task": "math",
+  "task_options": {
+   "min_level": 3
+  },
+  "method": "debate",
+  "config": {
+   "rounds": 1
+  },
+  "completion_budget": 8000,
+  "temperature": 0.7,
+  "model_override": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "seed": 0,
+  "offset": 0,
+  "n_items": 5,
+  "repeats": 1,
+  "git_commit": "ec5ee40",
+  "items_sha256": "596a12f062d2ed8f9a7f31d768a4e60f2fb3e73df04d50f06750f6c45260088f",
+  "resolved_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "provider_fingerprint": "7ca1fa200f1e82535aa1c0528805a664662797e31b0bb80ac7ad72634c68fa27",
+  "sample_namespace": "calibration-v1/math/debate/b8000",
+  "finished": true,
+  "runs": 5,
+  "accuracy": 0.6,
+  "no_answer": 2,
+  "cut_off_calls": 12,
+  "runs_with_cut_off_calls": 3,
+  "prompt_tokens": 8856,
+  "completion_tokens": 30318,
+  "total_tokens": 39174,
+  "mean_total_tokens_per_run": 7834.8,
+  "runs_missing_token_counts": 0,
+  "calls": 25,
+  "cached_calls": 0,
+  "wall_clock_seconds": 333.21,
+  "models": [
+   "nvidia/nemotron-3.5-lightning-30b-a3b"
+  ]
+ },
+ "runs": [
+  {
+   "id": "test/algebra/1578.json",
+   "repeat": 0,
+   "gold": "10",
+   "predicted": "10",
+   "correct": true,
+   "prompt_tokens": 2712,
+   "completion_tokens": 4675,
+   "total_tokens": 7387,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 44.73662262500147,
+   "cut_off_calls": 0,
+   "details": {
+    "rounds": 1
+   },
+   "text": "The problem sets up three equations based on the given conditions:\n1. Average age is 6 → \\(A + B + C = 18\\).\n2. Four years ago, Chris was the same age as Amy is now → \\(C - 4 = A\\).\n3. In four years, Ben's age will be \\(\\frac{3}{5}\\) of Amy's age at that time → \\(B + 4 = \\frac{3}{5}(A + 4)\\).\n\nSubstituting \\(A = C - 4\\) into the third equation gives \\(B = \\frac{3}{5}C - 4\\). Plugging into the sum equation:\n\\[\n(C - 4) + \\left(\\frac{3}{5}C - 4\\right) + C = 18 \\quad\\Rightarrow\\quad \\frac{13}{5}C - 8 = 18 \\quad\\Rightarrow\\quad \\frac{13}{5}C = 26 \\quad\\Rightarrow\\quad C = 10.\n\\]\nChecking: \\(A = 6\\), \\(B = 2\\). All conditions hold: average = 6, Chris four years ago = 6 = Amy now, Ben in four years = 6 = \\(\\frac{3}{5}\\) of Amy's age 10.\n\nAnswer: 10",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "Let \\(A\\), \\(B\\), and \\(C\\) be the current ages of Amy, Ben, and Chris. We have the following conditions:\n\n1. The average of their ages is 6:\n   \\[\n   \\frac{A + B + C}{3} = 6 \\implies A + B + C = 18.\n   \\]\n\n2. Four years ago, Chris was the same age as Amy is now:\n   \\[\n   C - 4 = A \\implies A = C - 4.\n   \\]\n\n3. In four years, Ben's age will be \\(\\frac{3}{5}\\) of Amy's age at that time:\n   \\[\n   B + 4 = \\frac{3}{5}(A + 4).\n   \\]\n\nSubstitute \\(A = C - 4\\) into the third equation:\n\\[\nB + 4 = \\frac{3}{5}((C - 4) + 4) = \\frac{3}{5}C \\implies B = \\frac{3}{5}C - 4.\n\\]\n\nNow substitute \\(A\\) and \\(B\\) into the first equation:\n\\[\n(C - 4) + \\left(\\frac{3}{5}C - 4\\right) + C = 18.\n\\]\nCombine like terms:\n\\[\nC + \\frac{3}{5}C + C - 8 = 18 \\implies \\frac{13}{5}C = 26 \\implies C = 26 \\cdot \\frac{5}{13} = 10.\n\\]\n\nCheck: \\(C = 10\\), \\(A = 6\\), \\(B = 2\\). The average is \\((6+2+10)/3 = 6\\). Four years ago Chris was 6, same as Amy now. In four years Ben will be 6 and Amy 10; \\(\\frac{3}{5} \\times 10 = 6\\). All conditions hold.\n\nAnswer: 10",
+     "prompt_tokens": 177,
+     "completion_tokens": 1109,
+     "seconds": 9.820735708985012,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "solver_2",
+     "text": "Let the current ages of Amy, Ben, and Chris be \\(A\\), \\(B\\), and \\(C\\) respectively.\n\nFrom the problem:\n1. The average of their ages is 6: \\(\\frac{A + B + C}{3} = 6 \\implies A + B + C = 18\\).\n2. Four years ago, Chris was the same age as Amy is now: \\(C - 4 = A \\implies A = C - 4\\).\n3. In four years, Ben's age will be \\(\\frac{3}{5}\\) of Amy's age at that time: \\(B + 4 = \\frac{3}{5}(A + 4)\\).\n\nSubstitute \\(A = C - 4\\) into the third equation:\n\\[\nB + 4 = \\frac{3}{5}((C - 4) + 4) = \\frac{3}{5}C \\implies B = \\frac{3}{5}C - 4.\n\\]\n\nNow substitute \\(A = C - 4\\) and \\(B = \\frac{3}{5}C - 4\\) into the sum equation:\n\\[\n(C - 4) + \\left(\\frac{3}{5}C - 4\\right) + C = 18.\n\\]\nCombine terms:\n\\[\nC + \\frac{3}{5}C + C - 8 = 18 \\implies \\frac{13}{5}C - 8 = 18 \\implies \\frac{13}{5}C = 26 \\implies C = 10.\n\\]\n\nChris is currently 10 years old.\n\nAnswer: 10",
+     "prompt_tokens": 170,
+     "completion_tokens": 988,
+     "seconds": 7.281316582986619,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "Both solutions follow the same logical steps, set up the equations correctly, and verify the result. There are no algebraic mistakes or misinterpretations of the problem statement. The ages satisfy all given conditions: average 6, Chris four years ago = Amy now, and Ben in four years = 3/5 of Amy in four years. The current age of Chris is 10.\n\nAnswer: 10",
+     "prompt_tokens": 961,
+     "completion_tokens": 701,
+     "seconds": 5.809104375017341,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "Both solutions set up the equations identically and solve them correctly. The equations are:\n\n1. \\(A + B + C = 18\\)  \n2. \\(C - 4 = A\\)  \n3. \\(B + 4 = \\frac{3}{5}(A + 4)\\)\n\nSubstituting \\(A = C - 4\\) into the third equation gives \\(B = \\frac{3}{5}C - 4\\). Plugging into the sum equation yields \\(\\frac{13}{5}C - 8 = 18\\), so \\(C = 10\\). The check confirms \\(A = 6\\), \\(B = 2\\), and all conditions hold. No genuine errors are present.\n\nAnswer: 10",
+     "prompt_tokens": 961,
+     "completion_tokens": 993,
+     "seconds": 14.43348762500682,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "judge",
+     "text": "The problem sets up three equations based on the given conditions:\n1. Average age is 6 → \\(A + B + C = 18\\).\n2. Four years ago, Chris was the same age as Amy is now → \\(C - 4 = A\\).\n3. In four years, Ben's age will be \\(\\frac{3}{5}\\) of Amy's age at that time → \\(B + 4 = \\frac{3}{5}(A + 4)\\).\n\nSubstituting \\(A = C - 4\\) into the third equation gives \\(B = \\frac{3}{5}C - 4\\). Plugging into the sum equation:\n\\[\n(C - 4) + \\left(\\frac{3}{5}C - 4\\right) + C = 18 \\quad\\Rightarrow\\quad \\frac{13}{5}C - 8 = 18 \\quad\\Rightarrow\\quad \\frac{13}{5}C = 26 \\quad\\Rightarrow\\quad C = 10.\n\\]\nChecking: \\(A = 6\\), \\(B = 2\\). All conditions hold: average = 6, Chris four years ago = 6 = Amy now, Ben in four years = 6 = \\(\\frac{3}{5}\\) of Amy's age 10.\n\nAnswer: 10",
+     "prompt_tokens": 443,
+     "completion_tokens": 884,
+     "seconds": 7.367673250002554,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "test/precalculus/1133.json",
+   "repeat": 0,
+   "gold": "3R^2",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 1021,
+   "completion_tokens": 8000,
+   "total_tokens": 9021,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 83.51926749999984,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 191,
+     "completion_tokens": 1600,
+     "seconds": 17.978095166996354,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 184,
+     "completion_tokens": 1600,
+     "seconds": 17.84649712499231,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 215,
+     "completion_tokens": 1600,
+     "seconds": 14.434273582999595,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 215,
+     "completion_tokens": 1600,
+     "seconds": 16.48198912499356,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 216,
+     "completion_tokens": 1600,
+     "seconds": 16.753033290995518,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/counting_and_probability/230.json",
+   "repeat": 0,
+   "gold": "\\frac{2}{21}",
+   "predicted": "\\frac{2}{21}",
+   "correct": true,
+   "prompt_tokens": 1208,
+   "completion_tokens": 7965,
+   "total_tokens": 9173,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 99.25787437500549,
+   "cut_off_calls": 4,
+   "details": {
+    "rounds": 1
+   },
+   "text": "The grid has 9 points arranged in a 3×3 square. The total number of ways to choose 3 points from 9 is \\(\\binom{9}{3} = 84\\). The collinear triples occur only in the 3 horizontal rows, 3 vertical columns, and the 2 main diagonals (slope 1 and −1). No other lines contain exactly 3 points from this grid. Thus the number of favorable outcomes is \\(3 + 3 + 2 = 8\\). The probability is \\(\\frac{8}{84} = \\frac{2}{21}\\).\n\nAnswer: \\frac{2}{21}",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 201,
+     "completion_tokens": 1600,
+     "seconds": 15.418362583004637,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "The grid has 9 points. The total number of ways to choose 3 points",
+     "prompt_tokens": 194,
+     "completion_tokens": 1600,
+     "seconds": 21.055936124990694,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 242,
+     "completion_tokens": 1600,
+     "seconds": 15.763853499985998,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "The grid consists of 9 points arranged in a 3×3 square. The total number of ways to choose 3 points from 9 is \\(\\binom{9}{3} = 84\\).  \n\nCollinear triples occur only in horizontal lines (3 rows), vertical lines (3 columns), and the two main diagonals (slope 1 and −1). No other lines contain exactly 3 points from this grid. Thus there are \\(3 + 3 + 2 = ",
+     "prompt_tokens": 242,
+     "completion_tokens": 1600,
+     "seconds": 16.426141750009265,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "The grid has 9 points arranged in a 3×3 square. The total number of ways to choose 3 points from 9 is \\(\\binom{9}{3} = 84\\). The collinear triples occur only in the 3 horizontal rows, 3 vertical columns, and the 2 main diagonals (slope 1 and −1). No other lines contain exactly 3 points from this grid. Thus the number of favorable outcomes is \\(3 + 3 + 2 = 8\\). The probability is \\(\\frac{8}{84} = \\frac{2}{21}\\).\n\nAnswer: \\frac{2}{21}",
+     "prompt_tokens": 329,
+     "completion_tokens": 1565,
+     "seconds": 30.566777375002857,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "test/algebra/1031.json",
+   "repeat": 0,
+   "gold": "\\frac{11}{2}",
+   "predicted": "\\frac{11}{2}",
+   "correct": true,
+   "prompt_tokens": 1943,
+   "completion_tokens": 3120,
+   "total_tokens": 5063,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 35.471982415998355,
+   "cut_off_calls": 0,
+   "details": {
+    "rounds": 1
+   },
+   "text": "The domain of \\( g(x) = \\sqrt{(x-3)^2 - (x-8)^2} \\) requires the radicand to be non-negative:\n\\[\n(x-3)^2 - (x-8)^2 \\ge 0.\n\\]\nUsing the difference of squares factorization:\n\\[\n[(x-3) - (x-8)][(x-3) + (x-8)] = 5(2x - 11) \\ge 0.\n\\]\nSince \\(5 > 0\\), this simplifies to \\(2x - 11 \\ge 0\\), or \\(x \\ge \\frac{11}{2}\\). The domain is \\([11/2, \\infty)\\), so the smallest real number in the domain is \\(\\frac{11}{2}\\).\n\nBoth candidate solutions correctly perform this reasoning and arrive at the same answer. There are no errors.\n\nAnswer: \\frac{11}{2}",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "The function is \\( g(x) = \\sqrt{(x-3)^2 - (x-8)^2} \\). The domain requires the expression inside the square root to be non-negative:\n\\[\n(x-3)^2 - (x-8)^2 \\ge 0.\n\\]\nUsing the difference of squares factorization:\n\\[\n(x-3 - (x-8))(x-3 + x-8) \\ge 0 \\implies (5)(2x - 11) \\ge 0 \\implies 10x - 55 \\ge 0 \\implies x \\ge \\frac{11}{2}.\n\\]\nThus the domain is \\( x \\ge \\frac{11}{2} \\), and the smallest real number in the domain is \\( \\frac{11}{2} \\).\n\nAnswer: \\frac{11}{2}",
+     "prompt_tokens": 151,
+     "completion_tokens": 795,
+     "seconds": 8.996726791985566,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "solver_2",
+     "text": "The domain of \\( g(x) = \\sqrt{(x-3)^2 - (x-8)^2} \\) requires the expression inside the square root to be non-negative:\n\\[\n(x-3)^2 - (x-8)^2 \\ge 0.\n\\]\nFactor the difference of squares:\n\\[\n[(x-3) - (x-8)][(x-3) + (x-8)] \\ge 0 \\quad\\Rightarrow\\quad 5(2x - 11) \\ge 0.\n\\]\nSince \\(5 > 0\\), this simplifies to \\(2x - 11 \\ge 0\\), or \\(x \\ge \\frac{11}{2}\\). The domain is \\([11/2, \\infty)\\), so the smallest real number in the domain is \\(\\frac{11}{2}\\).\n\nAnswer: \\frac{11}{2}",
+     "prompt_tokens": 144,
+     "completion_tokens": 570,
+     "seconds": 6.031311833008658,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "The domain of \\( g(x) = \\sqrt{(x-3)^2 - (x-8)^2} \\) requires the expression inside the square root to be non-negative:\n\\[\n(x-3)^2 - (x-8)^2 \\ge 0.\n\\]\nUsing the difference of squares factorization:\n\\[\n[(x-3) - (x-8)][(x-3) + (x-8)] \\ge 0 \\quad\\Rightarrow\\quad 5(2x - 11) \\ge 0.\n\\]\nSince \\(5 > 0\\), this simplifies to \\(2x - 11 \\ge 0\\), or \\(x \\ge \\frac{11}{2}\\). The domain is \\([11/2, \\infty)\\), so the smallest real number in the domain is \\(\\frac{11}{2}\\).\n\nAnswer: \\frac{11}{2}",
+     "prompt_tokens": 551,
+     "completion_tokens": 628,
+     "seconds": 6.859335499990266,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "Both solutions correctly simplify the expression inside the square root using the difference of squares:\n\n\\[\n(x-3)^2 - (x-8)^2 = [(x-3) - (x-8)][(x-3) + (x-8)] = 5(2x - 11).\n\\]\n\nSince \\(5 > 0\\), the inequality \\((x-3)^2 - (x-8)^2 \\ge 0\\) reduces to \\(2x - 11 \\ge 0\\), giving \\(x \\ge \\frac{11}{2}\\). The domain is \\([11/2, \\infty)\\), so the smallest real number in the domain is \\(\\frac{11}{2}\\). There are no genuine errors in either solution; both reasoning and final answers are identical and correct.\n\nAnswer: \\frac{11}{2}",
+     "prompt_tokens": 551,
+     "completion_tokens": 669,
+     "seconds": 7.366973334021168,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "judge",
+     "text": "The domain of \\( g(x) = \\sqrt{(x-3)^2 - (x-8)^2} \\) requires the radicand to be non-negative:\n\\[\n(x-3)^2 - (x-8)^2 \\ge 0.\n\\]\nUsing the difference of squares factorization:\n\\[\n[(x-3) - (x-8)][(x-3) + (x-8)] = 5(2x - 11) \\ge 0.\n\\]\nSince \\(5 > 0\\), this simplifies to \\(2x - 11 \\ge 0\\), or \\(x \\ge \\frac{11}{2}\\). The domain is \\([11/2, \\infty)\\), so the smallest real number in the domain is \\(\\frac{11}{2}\\).\n\nBoth candidate solutions correctly perform this reasoning and arrive at the same answer. There are no errors.\n\nAnswer: \\frac{11}{2}",
+     "prompt_tokens": 546,
+     "completion_tokens": 458,
+     "seconds": 6.194274375011446,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "test/prealgebra/1128.json",
+   "repeat": 0,
+   "gold": "64",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 1972,
+   "completion_tokens": 6558,
+   "total_tokens": 8530,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 70.19330275000539,
+   "cut_off_calls": 3,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "The problem asks for the number of complete Mr. Potato Head personalities, given that each feature is chosen as a complete set (no mixing and matching), and hair is optional (including the option of being bald).\n\nFeatures and their choices:\n- **Hair**: 3 hairstyles + bald = 4 choices.\n- **Eyebrows**: 2 sets.\n- **Eyes**: 1 pair of googly eyes = 1 choice.\n- **Ears**: 2 sets.\n- **Lips**: 2 sets.\n- **Shoes**: regular + clown = 2 choices.\n\nTotal number of personalities = \\(4 \\times 2 \\times 1 \\times 2 \\times 2 \\times 2 = 64\\).\n\nAnswer: 64\n\nAnswer: 64",
+     "prompt_tokens": 254,
+     "completion_tokens": 889,
+     "seconds": 14.317032666993327,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "solver_2",
+     "text": "The number of choices for each category:\n- Eyebrows: 2 sets (must choose one complete set)\n- Eyes: 1 pair (only 1 option)\n- Ears: 2 sets (must choose one complete set)\n- Lips: 2 sets (must choose one complete set)\n- Shoes: 2 options (regular or clown shoes)\n- Hair: 4 options (bald or one of the 3 hairstyles)\n\nSince choices are independent and cannot mix-and-match within a pair, the total number of different personalities is:\n\\[\n2 \\times 1 \\times 2 \\times 2 \\times 2 \\times 4 = 32\n\\]\n\nAnswer: 32",
+     "prompt_tokens": 247,
+     "completion_tokens": 869,
+     "seconds": 7.960101707983995,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 596,
+     "completion_tokens": 1600,
+     "seconds": 16.768580208008643,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 596,
+     "completion_tokens": 1600,
+     "seconds": 17.30680633400334,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 279,
+     "completion_tokens": 1600,
+     "seconds": 13.815578874986386,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    }
+   ]
+  }
+ ]
+}

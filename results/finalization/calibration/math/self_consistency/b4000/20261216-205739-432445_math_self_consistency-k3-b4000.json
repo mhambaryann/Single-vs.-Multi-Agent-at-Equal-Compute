@@ -1,0 +1,357 @@
+{
+ "summary": {
+  "run_date": "2026-12-16T20:57:39+04:00",
+  "task": "math",
+  "task_options": {
+   "min_level": 3
+  },
+  "method": "self_consistency",
+  "config": {
+   "k": 3
+  },
+  "completion_budget": 4000,
+  "temperature": 0.7,
+  "model_override": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "seed": 0,
+  "offset": 0,
+  "n_items": 5,
+  "repeats": 1,
+  "git_commit": "ec5ee40",
+  "items_sha256": "596a12f062d2ed8f9a7f31d768a4e60f2fb3e73df04d50f06750f6c45260088f",
+  "resolved_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "provider_fingerprint": "7ca1fa200f1e82535aa1c0528805a664662797e31b0bb80ac7ad72634c68fa27",
+  "sample_namespace": "calibration-v1/math/self_consistency/b4000",
+  "finished": true,
+  "runs": 5,
+  "accuracy": 0.8,
+  "no_answer": 1,
+  "cut_off_calls": 7,
+  "runs_with_cut_off_calls": 3,
+  "prompt_tokens": 2532,
+  "completion_tokens": 16437,
+  "total_tokens": 18969,
+  "mean_total_tokens_per_run": 3793.8,
+  "runs_missing_token_counts": 0,
+  "calls": 15,
+  "cached_calls": 0,
+  "wall_clock_seconds": 207.14,
+  "models": [
+   "nvidia/nemotron-3.5-lightning-30b-a3b"
+  ]
+ },
+ "runs": [
+  {
+   "id": "test/algebra/1578.json",
+   "repeat": 0,
+   "gold": "10",
+   "predicted": "10",
+   "correct": true,
+   "prompt_tokens": 453,
+   "completion_tokens": 3193,
+   "total_tokens": 3646,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 33.13182295800652,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "10",
+     "10",
+     "10"
+    ],
+    "votes": {
+     "10": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "Let \\(A\\) be Amy's current age, \\(B\\) be Ben's current age, and \\(C\\) be Chris's current age.\n\nWe are given:\n1. The average of their ages is 6: \\(\\frac{A + B + C}{3} = 6 \\Rightarrow A + B + C = 18\\).\n2. Four years ago, Chris was the same age as Amy is now: \\(C - 4 = A\\).\n3. In four years, Ben's age will be \\(\\frac{3}{5}\\) of Amy's age at that time: \\(B + 4 = \\frac{3}{5}(A + 4)\\).\n\nFrom equation (2), \\(A = C - 4\\). Substitute into equation (1):\n\\[\n(C - 4) + B + C = 18 \\Rightarrow 2C + B = 22 \\Rightarrow B = 22 - 2C.\n\\]\n\nSubstitute \\(A = C - 4\\) into equation (3):\n\\[\nB + 4 = \\frac{3}{5}((C - 4) + 4) = \\frac{3}{5}C \\Rightarrow B = \\frac{3}{5}C - 4.\n\\]\n\nSet the two expressions for \\(B\\) equal:\n\\[\n22 - 2C = \\frac{3}{5}C - 4.\n\\]\nAdd 4 to both sides:\n\\[\n26 - 2C = \\frac{3}{5}C.\n\\]\nMultiply by 5:\n\\[\n130 - 10C = 3C \\Rightarrow 130 = 13C \\Rightarrow C = 10.\n\\]\n\nChris is currently 10 years old.\n\nAnswer: \\boxed{10}",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Let \\(A\\) be Amy's current age, \\(B\\) be Ben's current age, and \\(C\\) be Chris's current age.\n\nWe are given:\n1. The average of their ages is 6: \\(\\frac{A + B + C}{3} = 6 \\Rightarrow A + B + C = 18\\).\n2. Four years ago, Chris was the same age as Amy is now: \\(C - 4 = A\\).\n3. In four years, Ben's age will be \\(\\frac{3}{5}\\) of Amy's age at that time: \\(B + 4 = \\frac{3}{5}(A + 4)\\).\n\nFrom equation (2), \\(A = C - 4\\). Substitute into equation (1):\n\\[\n(C - 4) + B + C = 18 \\Rightarrow 2C + B = 22 \\Rightarrow B = 22 - 2C.\n\\]\n\nSubstitute \\(A = C - 4\\) into equation (3):\n\\[\nB + 4 = \\frac{3}{5}((C - 4) + 4) = \\frac{3}{5}C \\Rightarrow B = \\frac{3}{5}C - 4.\n\\]\n\nSet the two expressions for \\(B\\) equal:\n\\[\n22 - 2C = \\frac{3}{5}C - 4.\n\\]\nAdd 4 to both sides:\n\\[\n26 - 2C = \\frac{3}{5}C.\n\\]\nMultiply by 5:\n\\[\n130 - 10C = 3C \\Rightarrow 130 = 13C \\Rightarrow C = 10.\n\\]\n\nChris is currently 10 years old.\n\nAnswer: \\boxed{10}",
+     "prompt_tokens": 151,
+     "completion_tokens": 1097,
+     "seconds": 11.313753916008864,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1333,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Let \\( A \\), \\( B \\), and \\( C \\) be the current ages of Amy, Ben, and Chris respectively.\n\nGiven:\n1. \\(\\frac{A + B + C}{3} = 6 \\implies A + B + C = 18\\)\n2. Four years ago, Chris was the same age as Amy is now: \\(C - 4 = A \\implies A = C - 4\\)\n3. In four years, Ben's age will be \\(\\frac{3}{5}\\) of Amy's age at that time: \\(B + 4 = \\frac{3}{5}(A + 4)\\)\n\nSubstitute \\(A = C - 4\\) into the sum equation:\n\\[\n(C - 4) + B + C = 18 \\implies 2C + B - 4 = 18 \\implies 2C + B = 22 \\implies B = 22 - 2C\n\\]\n\nSubstitute \\(A = C - 4\\) and \\(B = 22 - 2C\\) into the third equation:\n\\[\n(22 - 2C) + 4 = \\frac{3}{5}((C - 4) + 4)\n\\]\n\\[\n26 - 2C = \\frac{3}{5}C\n\\]\nMultiply by 5:\n\\[\n130 - 10C = 3C \\implies 130 = 13C \\implies C = 10\n\\]\n\nChris is currently 10 years old.\n\nAnswer: \\boxed{10}",
+     "prompt_tokens": 151,
+     "completion_tokens": 896,
+     "seconds": 10.985573957994347,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1333,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The average of Amy's, Ben's, and Chris's ages is 6, so their total age is \\(A + B + C = 18\\).\n\nFour years ago, Chris was the same age as Amy is now:  \n\\(C - 4 = A\\)  →  \\(A = C - 4\\).\n\nIn four years, Ben's age will be \\(\\frac{3}{5}\\) of Amy's age at that time:  \n\\(B + 4 = \\frac{3}{5}(A + 4)\\).\n\nSubstitute \\(A = C - 4\\) into the third equation:  \n\\(B + 4 = \\frac{3}{5}((C - 4) + 4) = \\frac{3}{5}C\\)  \n→ \\(B = \\frac{3}{5}C - 4\\).\n\nNow plug \\(A = C - 4\\) and \\(B = \\frac{3}{5}C - 4\\) into the sum equation:  \n\\((C - 4) + \\left(\\frac{3}{5}C - 4\\right) + C = 18\\)  \n\\(\\frac{13}{5}C - 8 = 18\\)  \n\\(\\frac{13}{5}C = 26\\)  \n\\(C = 26 \\cdot \\frac{5}{13} = 10\\).\n\nCheck: Chris is 10, Amy is 6, Ben is 2. The sum is 18 (average 6). Four years ago Chris was 6 = Amy's current age. In four years Ben will be 6 and Amy will be 10, and \\(\\frac{3}{5} \\times 10 = 6\\).\n\nAnswer: \\boxed{10}",
+     "prompt_tokens": 151,
+     "completion_tokens": 1200,
+     "seconds": 10.820704124984331,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1333,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "test/precalculus/1133.json",
+   "repeat": 0,
+   "gold": "3R^2",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 495,
+   "completion_tokens": 3999,
+   "total_tokens": 4494,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 43.92543266699067,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     null,
+     null,
+     null
+    ],
+    "votes": {},
+    "agreement": 0.0
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 165,
+     "completion_tokens": 1333,
+     "seconds": 13.543261874991003,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1333,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 165,
+     "completion_tokens": 1333,
+     "seconds": 17.765482874994632,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1333,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 165,
+     "completion_tokens": 1333,
+     "seconds": 12.60722133301897,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1333,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/counting_and_probability/230.json",
+   "repeat": 0,
+   "gold": "\\frac{2}{21}",
+   "predicted": "\\frac{2}{21}",
+   "correct": true,
+   "prompt_tokens": 525,
+   "completion_tokens": 3421,
+   "total_tokens": 3946,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 52.96064354199916,
+   "cut_off_calls": 2,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     null,
+     null,
+     "2/21"
+    ],
+    "votes": {
+     "2/21": 1
+    },
+    "agreement": 0.3333333333333333
+   },
+   "text": "The grid consists of 9 points arranged in a 3×3 square. The total number of ways to choose any 3 points from these 9 is \\(\\binom{9}{3} = 84\\).\n\nWe need to count how many sets of 3 points are collinear. In a 3×3 grid, the only lines that contain exactly 3 points are:\n- 3 horizontal rows\n- 3 vertical columns\n- 2 main diagonals (from top-left to bottom-right and top-right to bottom-left)\n\nThis gives a total of \\(3 + 3 + 2 = 8\\) collinear triples.\n\nTherefore, the probability that three randomly chosen points lie on the same straight line is \\(\\frac{8}{84} = \\frac{2}{21}\\).\n\nAnswer: \\frac{2}{21}",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The grid consists of 9 points arranged in a 3×3 square. The total number of ways to choose 3 points from these 9 is \\(\\binom{9}{3} = 84\\).\n\nWe need to count how many 3-point subsets are collinear. In a 3×3 grid, the only lines that contain exactly 3 points are the 3 horizontal rows, 3 vertical columns, and the 2 main diagonals. That gives \\(3 + 3 + 2 = 8\\) distinct lines, each providing exactly one collinear 3-point set.\n\nThus,",
+     "prompt_tokens": 175,
+     "completion_tokens": 1333,
+     "seconds": 14.739483083976666,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1333,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 175,
+     "completion_tokens": 1333,
+     "seconds": 30.51616779100732,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1333,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "The grid consists of 9 points arranged in a 3×3 square. The total number of ways to choose any 3 points from these 9 is \\(\\binom{9}{3} = 84\\).\n\nWe need to count how many sets of 3 points are collinear. In a 3×3 grid, the only lines that contain exactly 3 points are:\n- 3 horizontal rows\n- 3 vertical columns\n- 2 main diagonals (from top-left to bottom-right and top-right to bottom-left)\n\nThis gives a total of \\(3 + 3 + 2 = 8\\) collinear triples.\n\nTherefore, the probability that three randomly chosen points lie on the same straight line is \\(\\frac{8}{84} = \\frac{2}{21}\\).\n\nAnswer: \\frac{2}{21}",
+     "prompt_tokens": 175,
+     "completion_tokens": 755,
+     "seconds": 7.694436374993529,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1333,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "test/algebra/1031.json",
+   "repeat": 0,
+   "gold": "\\frac{11}{2}",
+   "predicted": "\\frac{11}{2}",
+   "correct": true,
+   "prompt_tokens": 375,
+   "completion_tokens": 2017,
+   "total_tokens": 2392,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 20.97235604200978,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "11/2",
+     "11/2",
+     "11/2"
+    ],
+    "votes": {
+     "11/2": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "The function is \\( g(x) = \\sqrt{(x-3)^2 - (x-8)^2} \\). The expression inside the square root must be non-negative:\n\n\\[\n(x-3)^2 - (x-8)^2 \\ge 0.\n\\]\n\nSimplify the expression inside the square root. It is a difference of squares:\n\n\\[\n(x-3)^2 - (x-8)^2 = \\big[(x-3) - (x-8)\\big]\\big[(x-3) + (x-8)\\big] = (5)(2x - 11) = 10x - 55.\n\\]\n\nThus the inequality becomes:\n\n\\[\n10x - 55 \\ge 0 \\implies 10x \\ge 55 \\implies x \\ge \\frac{55}{10} = \\frac{11}{2}.\n\\]\n\nThe domain of \\( g \\) is \\( \\left[\\frac{11}{2}, \\infty\\right) \\). The smallest real number in this domain is \\( \\frac{11}{2} \\).\n\nAnswer: \\frac{11}{2}",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The function is \\( g(x) = \\sqrt{(x-3)^2 - (x-8)^2} \\). The expression inside the square root must be non-negative:\n\n\\[\n(x-3)^2 - (x-8)^2 \\ge 0.\n\\]\n\nSimplify the expression inside the square root. It is a difference of squares:\n\n\\[\n(x-3)^2 - (x-8)^2 = \\big[(x-3) - (x-8)\\big]\\big[(x-3) + (x-8)\\big] = (5)(2x - 11) = 10x - 55.\n\\]\n\nThus the inequality becomes:\n\n\\[\n10x - 55 \\ge 0 \\implies 10x \\ge 55 \\implies x \\ge \\frac{55}{10} = \\frac{11}{2}.\n\\]\n\nThe domain of \\( g \\) is \\( \\left[\\frac{11}{2}, \\infty\\right) \\). The smallest real number in this domain is \\( \\frac{11}{2} \\).\n\nAnswer: \\frac{11}{2}",
+     "prompt_tokens": 125,
+     "completion_tokens": 733,
+     "seconds": 8.990310583001701,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1333,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The expression inside the square root must be nonnegative:\n\n\\[\n(x-3)^2 - (x-8)^2 \\ge 0.\n\\]\n\nFactor the difference of squares:\n\n\\[\n[(x-3) - (x-8)] \\cdot [(x-3) + (x-8)] \\ge 0.\n\\]\n\nSimplify each factor:\n\n\\[\n(x-3 - x + 8) = 5, \\quad (x-3 + x - 8) = 2x - 11.\n\\]\n\nThe inequality becomes:\n\n\\[\n5(2x - 11) \\ge 0.\n\\]\n\nSince \\(5 > 0\\), divide both sides by 5:\n\n\\[\n2x - 11 \\ge 0 \\quad \\Longrightarrow \\quad 2x \\ge 11 \\quad \\Longrightarrow \\quad x \\ge \\frac{11}{2}.\n\\]\n\nThe domain of \\(g(x)\\) is all real numbers \\(x \\ge \\frac{11}{2}\\). The smallest real number in this domain is \\(\\frac{11}{2}\\).\n\nAnswer: \\frac{11}{2}",
+     "prompt_tokens": 125,
+     "completion_tokens": 637,
+     "seconds": 5.836021291004727,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1333,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The domain of \\( g(x) = \\sqrt{(x-3)^2 - (x-8)^2} \\) requires the radicand to be non-negative:\n\\[\n(x-3)^2 - (x-8)^2 \\ge 0.\n\\]\nUsing the difference of squares factorization:\n\\[\n(x-3)^2 - (x-8)^2 = \\big[(x-3) - (x-8)\\big]\\big[(x-3) + (x-8)\\big] = (5)(2x - 11).\n\\]\nThus the inequality becomes:\n\\[\n5(2x - 11) \\ge 0 \\quad \\Longrightarrow \\quad 2x - 11 \\ge 0 \\quad \\Longrightarrow \\quad x \\ge \\frac{11}{2}.\n\\]\nThe smallest real number in the domain is \\( x = \\frac{11}{2} \\).\n\nAnswer: \\frac{11}{2}",
+     "prompt_tokens": 125,
+     "completion_tokens": 647,
+     "seconds": 6.128985124989413,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1333,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "test/prealgebra/1128.json",
+   "repeat": 0,
+   "gold": "64",
+   "predicted": "64",
+   "correct": true,
+   "prompt_tokens": 684,
+   "completion_tokens": 3807,
+   "total_tokens": 4491,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 56.13146974999108,
+   "cut_off_calls": 2,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     null,
+     null,
+     "64"
+    ],
+    "votes": {
+     "64": 1
+    },
+    "agreement": 0.3333333333333333
+   },
+   "text": "The problem asks for the number of different Mr. Potato Head personalities Tom can create. The parts and their choices are:\n\n- **Hair**: 3 hairstyles + bald (optional) = 4 choices.\n- **Eyebrows**: 2 sets = 2 choices.\n- **Eyes**: 1 pair = 1 choice.\n- **Ears**: 2 sets = 2 choices.\n- **Lips**: 2 sets = 2 choices.\n- **Shoes**: 1 pair of regular shoes + 1 pair of clown shoes = 2 choices.\n\nSince each part is chosen as a whole set (no mixing and matching), the total number of personalities is the product of the choices for each component:\n\n\\[\n4 \\times 2 \\times 1 \\times 2 \\times 2 \\times 2 = 64\n\\]\n\nAnswer: 64",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 228,
+     "completion_tokens": 1333,
+     "seconds": 18.83242587497807,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1333,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 228,
+     "completion_tokens": 1333,
+     "seconds": 20.26861575001385,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1333,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "The problem asks for the number of different Mr. Potato Head personalities Tom can create. The parts and their choices are:\n\n- **Hair**: 3 hairstyles + bald (optional) = 4 choices.\n- **Eyebrows**: 2 sets = 2 choices.\n- **Eyes**: 1 pair = 1 choice.\n- **Ears**: 2 sets = 2 choices.\n- **Lips**: 2 sets = 2 choices.\n- **Shoes**: 1 pair of regular shoes + 1 pair of clown shoes = 2 choices.\n\nSince each part is chosen as a whole set (no mixing and matching), the total number of personalities is the product of the choices for each component:\n\n\\[\n4 \\times 2 \\times 1 \\times 2 \\times 2 \\times 2 = 64\n\\]\n\nAnswer: 64",
+     "prompt_tokens": 228,
+     "completion_tokens": 1141,
+     "seconds": 17.02009941698634,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1333,
+     "finish_reason": "stop"
+    }
+   ]
+  }
+ ]
+}

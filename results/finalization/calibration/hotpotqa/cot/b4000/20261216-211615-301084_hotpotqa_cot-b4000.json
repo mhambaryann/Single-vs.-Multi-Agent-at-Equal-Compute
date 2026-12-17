@@ -1,0 +1,191 @@
+{
+ "summary": {
+  "run_date": "2026-12-16T21:16:15+04:00",
+  "task": "hotpotqa",
+  "task_options": {},
+  "method": "cot",
+  "config": {},
+  "completion_budget": 4000,
+  "temperature": 0.7,
+  "model_override": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "seed": 0,
+  "offset": 0,
+  "n_items": 5,
+  "repeats": 1,
+  "git_commit": "ec5ee40",
+  "items_sha256": "e6f0a746b53827d629580738610603788f0e7f441022bf616e4b2321e9ef8181",
+  "resolved_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "provider_fingerprint": "7ca1fa200f1e82535aa1c0528805a664662797e31b0bb80ac7ad72634c68fa27",
+  "sample_namespace": "calibration-v1/hotpotqa/cot/b4000",
+  "finished": true,
+  "runs": 5,
+  "accuracy": 0.8,
+  "no_answer": 0,
+  "cut_off_calls": 0,
+  "runs_with_cut_off_calls": 0,
+  "prompt_tokens": 6400,
+  "completion_tokens": 2559,
+  "total_tokens": 8959,
+  "mean_total_tokens_per_run": 1791.8,
+  "runs_missing_token_counts": 0,
+  "calls": 5,
+  "cached_calls": 0,
+  "wall_clock_seconds": 33.11,
+  "models": [
+   "nvidia/nemotron-3.5-lightning-30b-a3b"
+  ],
+  "mean_f1": 0.925
+ },
+ "runs": [
+  {
+   "id": "hotpotqa-5a80ad19554299485f5986a8",
+   "repeat": 0,
+   "gold": "Tommy Cannon",
+   "predicted": "Tommy Cannon",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 1280,
+   "completion_tokens": 513,
+   "total_tokens": 1793,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 5.417322291992605,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "Bobby Ball's comedy partner in the \"Cannon and Ball\" double act was Tommy Cannon, as clearly stated in multiple documents. Document [6] identifies them as \"an English comedy double act,\" while Document [7] specifies Bobby Ball \"is best known as one half of the double act Cannon and Ball, with Tommy Cannon.\" Document [8] further confirms Tommy Cannon \"is best knows as the straight man of comedy double act Cannon and Ball, along with Bobby Ball.\"\n\nAnswer: Tommy Cannon",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "Bobby Ball's comedy partner in the \"Cannon and Ball\" double act was Tommy Cannon, as clearly stated in multiple documents. Document [6] identifies them as \"an English comedy double act,\" while Document [7] specifies Bobby Ball \"is best known as one half of the double act Cannon and Ball, with Tommy Cannon.\" Document [8] further confirms Tommy Cannon \"is best knows as the straight man of comedy double act Cannon and Ball, along with Bobby Ball.\"\n\nAnswer: Tommy Cannon",
+     "prompt_tokens": 1280,
+     "completion_tokens": 513,
+     "seconds": 5.413355500000762,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 4000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a7633ff5542994ccc918712",
+   "repeat": 0,
+   "gold": "1932",
+   "predicted": "1932",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 1195,
+   "completion_tokens": 632,
+   "total_tokens": 1827,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 11.26003999999375,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "The Chief Aerodynamicist for Bloodhound SSC is Ronald Ayers, who is listed as \"born 1932\" in the documents.\n\nAnswer: 1932",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "The Chief Aerodynamicist for Bloodhound SSC is Ronald Ayers, who is listed as \"born 1932\" in the documents.\n\nAnswer: 1932",
+     "prompt_tokens": 1195,
+     "completion_tokens": 632,
+     "seconds": 11.25665354199009,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 4000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5abcf70b55429959677d6b7e",
+   "repeat": 0,
+   "gold": "Diamond Rio",
+   "predicted": "Diamond Rio",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 1276,
+   "completion_tokens": 423,
+   "total_tokens": 1699,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 6.54919683400658,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "Answer: Diamond Rio",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "Answer: Diamond Rio",
+     "prompt_tokens": 1276,
+     "completion_tokens": 423,
+     "seconds": 6.5453562079928815,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 4000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae629215542995703ce8b34",
+   "repeat": 0,
+   "gold": "Adelaide",
+   "predicted": "Adelaide",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 1103,
+   "completion_tokens": 483,
+   "total_tokens": 1586,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 4.742189290991519,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "The South Australian capital referenced in the documents is Adelaide. Document [7] identifies Adelaide as the South Australian capital where the Adelaide Entertainment Centre is located, and document [10] explicitly states that UFC Fight Night 65 (Miocic vs. Hunt) was held on May 10, 2015, at the Adelaide Entertainment Centre in Adelaide, Australia.\n\nAnswer: Adelaide",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "The South Australian capital referenced in the documents is Adelaide. Document [7] identifies Adelaide as the South Australian capital where the Adelaide Entertainment Centre is located, and document [10] explicitly states that UFC Fight Night 65 (Miocic vs. Hunt) was held on May 10, 2015, at the Adelaide Entertainment Centre in Adelaide, Australia.\n\nAnswer: Adelaide",
+     "prompt_tokens": 1103,
+     "completion_tokens": 483,
+     "seconds": 4.738296208990505,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 4000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ab5ac345542992aa134a37f",
+   "repeat": 0,
+   "gold": "Frederick I, Elector of Saxony",
+   "predicted": "Frederick I, Elector of Saxony and William II, Margrave of Meissen",
+   "correct": false,
+   "f1": 0.625,
+   "prompt_tokens": 1546,
+   "completion_tokens": 508,
+   "total_tokens": 2054,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 5.132181499997387,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "The document states that Leipzig University was founded on December 2, 1409 by Frederick I, Elector of Saxony and his brother William II, Margrave of Meissen.\n\nAnswer: Frederick I, Elector of Saxony and William II, Margrave of Meissen",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "The document states that Leipzig University was founded on December 2, 1409 by Frederick I, Elector of Saxony and his brother William II, Margrave of Meissen.\n\nAnswer: Frederick I, Elector of Saxony and William II, Margrave of Meissen",
+     "prompt_tokens": 1546,
+     "completion_tokens": 508,
+     "seconds": 5.128563667007256,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 4000,
+     "finish_reason": "stop"
+    }
+   ]
+  }
+ ]
+}

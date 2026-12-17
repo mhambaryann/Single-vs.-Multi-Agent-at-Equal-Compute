@@ -1,0 +1,1643 @@
+{
+ "summary": {
+  "run_date": "2026-12-17T08:16:31+04:00",
+  "task": "hotpotqa",
+  "task_options": {},
+  "method": "self_consistency",
+  "config": {
+   "k": 3
+  },
+  "completion_budget": 8000,
+  "temperature": 0.7,
+  "model_override": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "seed": 0,
+  "offset": 15,
+  "n_items": 5,
+  "repeats": 5,
+  "git_commit": "9879173",
+  "items_sha256": "faa036a960cfa9ec244ed7813ef1865edb87df58f28ae4c5148cb300fa9d61d5",
+  "resolved_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "provider_fingerprint": "7ca1fa200f1e82535aa1c0528805a664662797e31b0bb80ac7ad72634c68fa27",
+  "sample_namespace": "heldout-v1/hotpotqa/self_consistency/b8000",
+  "finished": true,
+  "runs": 25,
+  "accuracy": 0.48,
+  "no_answer": 2,
+  "cut_off_calls": 12,
+  "runs_with_cut_off_calls": 5,
+  "prompt_tokens": 107760,
+  "completion_tokens": 69686,
+  "total_tokens": 177446,
+  "mean_total_tokens_per_run": 7097.84,
+  "runs_missing_token_counts": 0,
+  "calls": 75,
+  "cached_calls": 0,
+  "wall_clock_seconds": 620.81,
+  "models": [
+   "nvidia/nemotron-3.5-lightning-30b-a3b"
+  ],
+  "mean_f1": 0.72
+ },
+ "runs": [
+  {
+   "id": "hotpotqa-5a88644455429938390d3f3f",
+   "repeat": 0,
+   "gold": "Scanian War",
+   "predicted": "Scanian War",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 5448,
+   "completion_tokens": 978,
+   "total_tokens": 6426,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 8.953108333982527,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "scanian war",
+     "scanian war",
+     "scanian war"
+    ],
+    "votes": {
+     "scanian war": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "The Battle of Uddevalla took place in 1677 as part of the Scanian War, which was fought from 1675 to 1679.\n\nAnswer: Scanian War",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The Battle of Uddevalla took place in 1677 as part of the Scanian War, which was fought from 1675 to 1679.\n\nAnswer: Scanian War",
+     "prompt_tokens": 1816,
+     "completion_tokens": 276,
+     "seconds": 2.190287665987853,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The Battle of Uddevalla, which took place on August 28, 1677, is explicitly stated to be part of the Scanian War in Document [1]. Document [10] confirms that the Scanian War was fought from 1675 to 1679, matching the timeframe specified in the question.\n\nAnswer: Scanian War",
+     "prompt_tokens": 1816,
+     "completion_tokens": 410,
+     "seconds": 3.693039583042264,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The Battle of Uddevalla (1677) is explicitly stated to have taken place \"as part of the Scanian War\" (Document [1]), which is described as having been fought from 1675 to 1679 (Document [10]).\n\nAnswer: Scanian War",
+     "prompt_tokens": 1816,
+     "completion_tokens": 292,
+     "seconds": 2.2470796250272542,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a88644455429938390d3f3f",
+   "repeat": 1,
+   "gold": "Scanian War",
+   "predicted": "Scanian War",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 5448,
+   "completion_tokens": 1203,
+   "total_tokens": 6651,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 18.398089332971722,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "scanian war",
+     "scanian war",
+     "scanian war"
+    ],
+    "votes": {
+     "scanian war": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "The Battle of Uddevalla occurred during the Scanian War, which was fought from 1675 to 1679. Document [1] explicitly states the battle \"took place... as part of the Scanian War,\" and Document [10] confirms this war spanned the exact dates mentioned.\n\nAnswer: Scanian War",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The Battle of Uddevalla occurred during the Scanian War, which was fought from 1675 to 1679. Document [1] explicitly states the battle \"took place... as part of the Scanian War,\" and Document [10] confirms this war spanned the exact dates mentioned.\n\nAnswer: Scanian War",
+     "prompt_tokens": 1816,
+     "completion_tokens": 381,
+     "seconds": 9.06579675001558,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The Battle of Uddevalla occurred during the Scanian War, as explicitly stated in Document 1 and described in Document 10 as a war fought from 1675 to 1679.\n\nAnswer: Scanian War",
+     "prompt_tokens": 1816,
+     "completion_tokens": 278,
+     "seconds": 4.406388666015118,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The Battle of Uddevalla is explicitly documented as occurring on August 28, 1677, as part of the Scanian War (Document [1]). Document [10] confirms the Scanian War was fought from 1675 to 1679, matching the timeframe specified in the question.\n\nAnswer: Scanian War",
+     "prompt_tokens": 1816,
+     "completion_tokens": 544,
+     "seconds": 4.158442042011302,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a88644455429938390d3f3f",
+   "repeat": 2,
+   "gold": "Scanian War",
+   "predicted": "Scanian War",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 5448,
+   "completion_tokens": 1385,
+   "total_tokens": 6833,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 10.510760999983177,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "scanian war",
+     "scanian war",
+     "scanian war"
+    ],
+    "votes": {
+     "scanian war": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "The Battle of Uddevalla took place on August 28, 1677, as part of the Scanian War. Document [1] explicitly states it was \"as part of the Scanian War,\" and Document [10] confirms this war was fought from 1675 to 1679.\n\nAnswer: Scanian War",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The Battle of Uddevalla took place on August 28, 1677, as part of the Scanian War. Document [1] explicitly states it was \"as part of the Scanian War,\" and Document [10] confirms this war was fought from 1675 to 1679.\n\nAnswer: Scanian War",
+     "prompt_tokens": 1816,
+     "completion_tokens": 299,
+     "seconds": 2.154593000013847,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The Battle of Uddevalla (1677) is explicitly documented as occurring \"as part of the Scanian War,\" and Document [10] confirms the Scanian War was fought from 1675 to 1679.\n\nAnswer: Scanian War",
+     "prompt_tokens": 1816,
+     "completion_tokens": 537,
+     "seconds": 3.6792105410131626,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The Battle of Uddevalla (Doc [1]) is explicitly described as occurring \"as part of the Scanian War,\" and Doc [10] confirms the Scanian War was fought from 1675 to 1679. \n\nAnswer: Scanian War",
+     "prompt_tokens": 1816,
+     "completion_tokens": 549,
+     "seconds": 3.8121487500029616,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a88644455429938390d3f3f",
+   "repeat": 3,
+   "gold": "Scanian War",
+   "predicted": "Scanian War",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 5448,
+   "completion_tokens": 1015,
+   "total_tokens": 6463,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 8.871750583988614,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "scanian war",
+     "scanian war",
+     "scanian war"
+    ],
+    "votes": {
+     "scanian war": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "The Battle of Uddevalla took place in 1677 as part of the Scanian War, which was fought from 1675 to 1679.\n\nAnswer: Scanian War",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The Battle of Uddevalla took place in 1677 as part of the Scanian War, which was fought from 1675 to 1679.\n\nAnswer: Scanian War",
+     "prompt_tokens": 1816,
+     "completion_tokens": 269,
+     "seconds": 2.3122087500523776,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The Battle of Uddevalla took place on August 28, 1677 as part of the Scanian War, which was fought from 1675 to 1679. Document [1] explicitly states it was part of the Scanian War, and document [10] confirms this war spanned the 1675–1679 period.\n\nAnswer: Scanian War",
+     "prompt_tokens": 1816,
+     "completion_tokens": 466,
+     "seconds": 3.6044824580312707,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The Battle of Uddevalla took place on August 28, 1677 as part of the Scanian War, which was fought from 1675 to 1679.\n\nAnswer: Scanian War",
+     "prompt_tokens": 1816,
+     "completion_tokens": 280,
+     "seconds": 2.2483603750006296,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a88644455429938390d3f3f",
+   "repeat": 4,
+   "gold": "Scanian War",
+   "predicted": "Scanian War",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 5448,
+   "completion_tokens": 971,
+   "total_tokens": 6419,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 13.412097959022503,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "scanian war",
+     "scanian war",
+     "scanian war"
+    ],
+    "votes": {
+     "scanian war": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "The Battle of Uddevalla occurred on August 28, 1677, as part of the Scanian War, which was fought from 1675 to 1679.\n\nAnswer: Scanian War",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The Battle of Uddevalla occurred on August 28, 1677, as part of the Scanian War, which was fought from 1675 to 1679.\n\nAnswer: Scanian War",
+     "prompt_tokens": 1816,
+     "completion_tokens": 327,
+     "seconds": 2.6205388329690322,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The Battle of Uddevalla occurred on August 28, 1677, as part of the Scanian War, which was fought from 1675 to 1679.\n\nAnswer: Scanian War",
+     "prompt_tokens": 1816,
+     "completion_tokens": 344,
+     "seconds": 6.370284125034232,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The Battle of Uddevalla took place on August 28, 1677, as part of the Scanian War. Document [1] explicitly states it was \"part of the Scanian War,\" and Document [10] confirms this war was fought from 1675 to 1679.\n\nAnswer: Scanian War",
+     "prompt_tokens": 1816,
+     "completion_tokens": 300,
+     "seconds": 3.273494374996517,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a7de14a5542991319bc93fc",
+   "repeat": 0,
+   "gold": "Jeffersontown, Kentucky",
+   "predicted": "Jeffersontown",
+   "correct": false,
+   "f1": 0.6666666666666666,
+   "prompt_tokens": 3063,
+   "completion_tokens": 1467,
+   "total_tokens": 4530,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 11.28012770798523,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "jeffersontown",
+     "jeffersontown",
+     "jeffersontown"
+    ],
+    "votes": {
+     "jeffersontown": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "The population of 26,595 matches Jeffersontown, Kentucky (Document [3]), and Plainview is explicitly identified as a neighborhood within Jeffersontown (Document [8]).\n\nAnswer: Jeffersontown",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The population of 26,595 matches Jeffersontown, Kentucky (Document [3]), and Plainview is explicitly identified as a neighborhood within Jeffersontown (Document [8]).\n\nAnswer: Jeffersontown",
+     "prompt_tokens": 1021,
+     "completion_tokens": 522,
+     "seconds": 4.6008161249919794,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Jeffersontown is the home rule-class city with a 2010 population of 26,595, and Plainview is explicitly described as a neighborhood within it.\n\nAnswer: Jeffersontown",
+     "prompt_tokens": 1021,
+     "completion_tokens": 691,
+     "seconds": 4.597286665986758,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Jeffersontown is a home rule-class city with a 2010 population of 26,595 and contains the Plainview neighborhood. \n\nAnswer: Jeffersontown",
+     "prompt_tokens": 1021,
+     "completion_tokens": 254,
+     "seconds": 2.062794875004329,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a7de14a5542991319bc93fc",
+   "repeat": 1,
+   "gold": "Jeffersontown, Kentucky",
+   "predicted": "Jeffersontown",
+   "correct": false,
+   "f1": 0.6666666666666666,
+   "prompt_tokens": 3063,
+   "completion_tokens": 1682,
+   "total_tokens": 4745,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 13.814100999967195,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "jeffersontown",
+     "jeffersontown",
+     "jeffersontown"
+    ],
+    "votes": {
+     "jeffersontown": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "Jeffersontown is a home rule-class city with a 2010 census population of 26,595, and Document [8] explicitly states that Plainview is a neighborhood within Jeffersontown. No other city in the documents matches both the population and the neighborhood description.\n\nAnswer: Jeffersontown",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Jeffersontown is a home rule-class city with a 2010 census population of 26,595, and Document [8] explicitly states that Plainview is a neighborhood within Jeffersontown. No other city in the documents matches both the population and the neighborhood description.\n\nAnswer: Jeffersontown",
+     "prompt_tokens": 1021,
+     "completion_tokens": 576,
+     "seconds": 5.343376583012287,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Jeffersontown is the home rule-class city with a 2010 population of 26,595, and Plainview is explicitly described as a neighborhood within Jeffersontown.\n\nAnswer: Jeffersontown",
+     "prompt_tokens": 1021,
+     "completion_tokens": 470,
+     "seconds": 3.220666082983371,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The number 26,595 matches Jeffersontown's population from the 2010 census (Doc [3]), and Plainview is explicitly identified as a neighborhood within Jeffersontown (Doc [8]). Jeffersontown is also described as a home rule-class city, fitting the question's description.\n\nAnswer: Jeffersontown",
+     "prompt_tokens": 1021,
+     "completion_tokens": 636,
+     "seconds": 4.311089083028492,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a7de14a5542991319bc93fc",
+   "repeat": 2,
+   "gold": "Jeffersontown, Kentucky",
+   "predicted": "Jeffersontown",
+   "correct": false,
+   "f1": 0.6666666666666666,
+   "prompt_tokens": 3063,
+   "completion_tokens": 1212,
+   "total_tokens": 4275,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 10.529928167001344,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "jeffersontown",
+     "jeffersontown",
+     "jeffersontown"
+    ],
+    "votes": {
+     "jeffersontown": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "Jeffersontown is a home rule-class city in Jefferson County, Kentucky, with a 2010 U.S. census population of 26,595. Document [8] explicitly states that Plainview is a neighborhood within Jeffersontown. No other city in the documents matches both the population and the neighborhood connection.\n\nAnswer: Jeffersontown",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Jeffersontown is a home rule-class city in Jefferson County, Kentucky, with a 2010 U.S. census population of 26,595. Document [8] explicitly states that Plainview is a neighborhood within Jeffersontown. No other city in the documents matches both the population and the neighborhood connection.\n\nAnswer: Jeffersontown",
+     "prompt_tokens": 1021,
+     "completion_tokens": 593,
+     "seconds": 4.912531208014116,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Jeffersontown is a home rule-class city with a population of 26,595, and Plainview is explicitly described as a neighborhood within Jeffersontown.\n\nAnswer: Jeffersontown",
+     "prompt_tokens": 1021,
+     "completion_tokens": 246,
+     "seconds": 2.1182746660197154,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Jeffersontown is a home rule-class city with a population of 26,595, and Plainview is a neighborhood within it.\n\nAnswer: Jeffersontown",
+     "prompt_tokens": 1021,
+     "completion_tokens": 373,
+     "seconds": 2.599907791998703,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a7de14a5542991319bc93fc",
+   "repeat": 3,
+   "gold": "Jeffersontown, Kentucky",
+   "predicted": "Jeffersontown",
+   "correct": false,
+   "f1": 0.6666666666666666,
+   "prompt_tokens": 3063,
+   "completion_tokens": 1792,
+   "total_tokens": 4855,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 12.392022749991156,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "jeffersontown",
+     "jeffersontown",
+     "jeffersontown"
+    ],
+    "votes": {
+     "jeffersontown": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "Jeffersontown is identified in Document [3] as a home rule-class city with a 2010 population of 26,595. Document [8] explicitly states that Plainview is a neighborhood within Jeffersontown, Kentucky. No other city in the documents matches both the population figure and the neighborhood description.\n\nAnswer: Jeffersontown",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Jeffersontown is identified in Document [3] as a home rule-class city with a 2010 population of 26,595. Document [8] explicitly states that Plainview is a neighborhood within Jeffersontown, Kentucky. No other city in the documents matches both the population figure and the neighborhood description.\n\nAnswer: Jeffersontown",
+     "prompt_tokens": 1021,
+     "completion_tokens": 677,
+     "seconds": 4.610032583004795,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Jeffersontown is the home rule-class city with a 2010 population of 26,595, and Plainview is explicitly identified as a neighborhood within Jeffersontown.\n\nAnswer: Jeffersontown",
+     "prompt_tokens": 1021,
+     "completion_tokens": 518,
+     "seconds": 3.583307542023249,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The population figure of 26,595 matches Jeffersontown, Kentucky, which is explicitly listed in Document [3] as a \"home rule-class city\" with that exact 2010 U.S. census population. Document [8] confirms that Plainview is a neighborhood located within Jeffersontown. Therefore, the city in question is Jeffersontown.\n\nAnswer: Jeffersontown",
+     "prompt_tokens": 1021,
+     "completion_tokens": 597,
+     "seconds": 3.7834988750400953,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a7de14a5542991319bc93fc",
+   "repeat": 4,
+   "gold": "Jeffersontown, Kentucky",
+   "predicted": "Jeffersontown",
+   "correct": false,
+   "f1": 0.6666666666666666,
+   "prompt_tokens": 3063,
+   "completion_tokens": 1219,
+   "total_tokens": 4282,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 11.15942141704727,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "jeffersontown",
+     "jeffersontown",
+     "jeffersontown"
+    ],
+    "votes": {
+     "jeffersontown": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "Jeffersontown is a home rule-class city in Jefferson County, Kentucky, with a 2010 census population of 26,595. Plainview is explicitly described as a neighborhood within Jeffersontown.\n\nAnswer: Jeffersontown",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Jeffersontown is a home rule-class city in Jefferson County, Kentucky, with a 2010 census population of 26,595. Plainview is explicitly described as a neighborhood within Jeffersontown.\n\nAnswer: Jeffersontown",
+     "prompt_tokens": 1021,
+     "completion_tokens": 214,
+     "seconds": 2.45062625000719,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The population of 26,595 matches Jeffersontown (Doc 3), and Plainview is explicitly identified as a neighborhood within Jeffersontown (Doc 8).\n\nAnswer: Jeffersontown",
+     "prompt_tokens": 1021,
+     "completion_tokens": 507,
+     "seconds": 4.15078587498283,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Jeffersontown is a home rule-class city in Jefferson County, Kentucky, with a 2010 census population of 26,595. Document [8] explicitly states that Plainview is a neighborhood within Jeffersontown.\n\nAnswer: Jeffersontown",
+     "prompt_tokens": 1021,
+     "completion_tokens": 498,
+     "seconds": 3.9893012499669567,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5aba9813554299232ef4a357",
+   "repeat": 0,
+   "gold": "Yuen Woo-ping",
+   "predicted": "Yuen Woo-ping",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 3465,
+   "completion_tokens": 2214,
+   "total_tokens": 5679,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 17.834350124991033,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "yuen wooping",
+     "yuen wooping",
+     "yuen wooping"
+    ],
+    "votes": {
+     "yuen wooping": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "Yuen Woo-ping is explicitly identified in the documents as a \"Chinese martial arts choreographer,\" while Basil Dean is described as an actor, writer, and film producer/director with no mention of choreography.\n\nAnswer: Yuen Woo-ping",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Yuen Woo-ping is explicitly identified in the documents as a \"Chinese martial arts choreographer,\" while Basil Dean is described as an actor, writer, and film producer/director with no mention of choreography.\n\nAnswer: Yuen Woo-ping",
+     "prompt_tokens": 1155,
+     "completion_tokens": 790,
+     "seconds": 8.04038770799525,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Yuen Woo-ping is explicitly described as a \"Chinese martial arts choreographer\" in Document [5], while Basil Dean is identified as an \"English actor, writer, film producer/film director and theatrical producer/director\" in Document [4] with no mention of choreography.\n\nAnswer: Yuen Woo-ping",
+     "prompt_tokens": 1155,
+     "completion_tokens": 1017,
+     "seconds": 6.796496416034643,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Answer: Yuen Woo-ping",
+     "prompt_tokens": 1155,
+     "completion_tokens": 407,
+     "seconds": 2.9861497500096448,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5aba9813554299232ef4a357",
+   "repeat": 1,
+   "gold": "Yuen Woo-ping",
+   "predicted": "Yuen Woo-ping",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 3465,
+   "completion_tokens": 1809,
+   "total_tokens": 5274,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 19.64073229196947,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "yuen wooping",
+     "yuen wooping",
+     "yuen wooping"
+    ],
+    "votes": {
+     "yuen wooping": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "Yuen Woo-ping is explicitly described as a choreographer in the documents, while Basil Dean is not.  \n\nAnswer: Yuen Woo-ping",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Yuen Woo-ping is explicitly described as a choreographer in the documents, while Basil Dean is not.  \n\nAnswer: Yuen Woo-ping",
+     "prompt_tokens": 1155,
+     "completion_tokens": 274,
+     "seconds": 1.999107334006112,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Yuen Woo-ping is explicitly described in document [5] as \"a Chinese martial arts choreographer,\" while Basil Dean in document [4] is characterized as \"an English actor, writer, film producer/film director and theatrical producer/director\" with no mention of choreography.\n\nAnswer: Yuen Woo-ping",
+     "prompt_tokens": 1155,
+     "completion_tokens": 477,
+     "seconds": 3.536852582998108,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Yuen Woo-ping is explicitly described as a \"Chinese martial arts choreographer\" in document [5], while Basil Dean is characterized as an \"English actor, writer, film producer/film director and theatrical producer/director\" in document [4] with no mention of choreography.\n\nAnswer: Yuen Woo-ping",
+     "prompt_tokens": 1155,
+     "completion_tokens": 1058,
+     "seconds": 13.079622916993685,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5aba9813554299232ef4a357",
+   "repeat": 2,
+   "gold": "Yuen Woo-ping",
+   "predicted": "Yuen Woo-ping",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 3465,
+   "completion_tokens": 2333,
+   "total_tokens": 5798,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 18.531592749990523,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "yuen wooping",
+     "yuen wooping",
+     "yuen wooping"
+    ],
+    "votes": {
+     "yuen wooping": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "Reasoning: Doc 5 explicitly identifies Yuen Woo-ping as a \"Chinese martial arts choreographer,\" while Doc 4 describes Basil Dean as an \"actor, writer, film producer/film director and theatrical producer/director\" with no mention of choreography. The documents together make it clear that Yuen Woo-ping holds the choreographer role.\n\nAnswer: Yuen Woo-ping",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Reasoning: Doc 5 explicitly identifies Yuen Woo-ping as a \"Chinese martial arts choreographer,\" while Doc 4 describes Basil Dean as an \"actor, writer, film producer/film director and theatrical producer/director\" with no mention of choreography. The documents together make it clear that Yuen Woo-ping holds the choreographer role.\n\nAnswer: Yuen Woo-ping",
+     "prompt_tokens": 1155,
+     "completion_tokens": 1367,
+     "seconds": 10.74574170797132,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Yuen Woo-ping is explicitly described as a \"Chinese martial arts choreographer\" in document [5], while Basil Dean (document [4]) is listed as an actor, writer, and film/producer/director with no mention of choreography.\n\nAnswer: Yuen Woo-ping",
+     "prompt_tokens": 1155,
+     "completion_tokens": 477,
+     "seconds": 3.458293457981199,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Yuen Woo-ping is explicitly described as a \"Chinese martial arts choreographer\" in document [5], while Basil Dean (doc [4]) is listed as an actor, writer, film producer/director, and theatrical producer/director, with no mention of choreography.\n\nAnswer: Yuen Woo-ping",
+     "prompt_tokens": 1155,
+     "completion_tokens": 489,
+     "seconds": 4.3146486670011654,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5aba9813554299232ef4a357",
+   "repeat": 3,
+   "gold": "Yuen Woo-ping",
+   "predicted": "Yuen Woo-ping",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 3465,
+   "completion_tokens": 1069,
+   "total_tokens": 4534,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 9.419143999984954,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "yuen wooping",
+     "yuen wooping",
+     "yuen wooping"
+    ],
+    "votes": {
+     "yuen wooping": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "Yuen Woo-ping is described as a \"Chinese martial arts choreographer and film director,\" while Basil Dean is an English actor, writer, film producer/director, and theatrical producer/director. \n\nAnswer: Yuen Woo-ping",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Yuen Woo-ping is described as a \"Chinese martial arts choreographer and film director,\" while Basil Dean is an English actor, writer, film producer/director, and theatrical producer/director. \n\nAnswer: Yuen Woo-ping",
+     "prompt_tokens": 1155,
+     "completion_tokens": 237,
+     "seconds": 2.041144874994643,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Yuen Woo-ping is explicitly identified in document [5] as a \"Chinese martial arts choreographer,\" while document [4] describes Basil Dean as an \"actor, writer, film producer/film director and theatrical producer/director\" with no mention of choreography.\n\nAnswer: Yuen Woo-ping",
+     "prompt_tokens": 1155,
+     "completion_tokens": 343,
+     "seconds": 3.024773249984719,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Yuen Woo-ping is explicitly described as a \"Chinese martial arts choreographer\" in document [5], while Basil Dean is listed as an \"actor, writer, film producer/film director and theatrical producer/director\" in document [4] with no mention of choreography.\n\nAnswer: Yuen Woo-ping",
+     "prompt_tokens": 1155,
+     "completion_tokens": 489,
+     "seconds": 3.37441658397438,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5aba9813554299232ef4a357",
+   "repeat": 4,
+   "gold": "Yuen Woo-ping",
+   "predicted": "Yuen Woo-ping",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 3465,
+   "completion_tokens": 1952,
+   "total_tokens": 5417,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 15.199970667017624,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "yuen wooping",
+     "yuen wooping",
+     "yuen wooping"
+    ],
+    "votes": {
+     "yuen wooping": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "Yuen Woo-ping is explicitly identified as a \"martial arts choreographer\" in the documents, while Basil Dean is described as an actor, writer, and film director/producer with no mention of choreography.\n\nAnswer: Yuen Woo-ping",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Yuen Woo-ping is explicitly identified as a \"martial arts choreographer\" in the documents, while Basil Dean is described as an actor, writer, and film director/producer with no mention of choreography.\n\nAnswer: Yuen Woo-ping",
+     "prompt_tokens": 1155,
+     "completion_tokens": 749,
+     "seconds": 6.1372416249942034,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Yuen Woo-ping is explicitly described as a \"Chinese martial arts choreographer\" in the documents, while Basil Dean is listed as an actor, writer, and film/producer/director with no mention of choreography.\n\nAnswer: Yuen Woo-ping",
+     "prompt_tokens": 1155,
+     "completion_tokens": 441,
+     "seconds": 3.3732174999895506,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Yuen Woo-ping is explicitly identified as a \"Chinese martial arts choreographer\" in document 5, while Basil Dean (doc 4) is described only as an actor, writer, producer, and director with no mention of choreography.\n\nAnswer: Yuen Woo-ping",
+     "prompt_tokens": 1155,
+     "completion_tokens": 762,
+     "seconds": 5.678896917030215,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5adebc51554299728e26c799",
+   "repeat": 0,
+   "gold": "E Street Band",
+   "predicted": "Bruce Springsteen Band",
+   "correct": false,
+   "f1": 0.3333333333333333,
+   "prompt_tokens": 5301,
+   "completion_tokens": 6898,
+   "total_tokens": 12199,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 55.14745312498417,
+   "cut_off_calls": 2,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     null,
+     "bruce springsteen band",
+     null
+    ],
+    "votes": {
+     "bruce springsteen band": 1
+    },
+    "agreement": 0.3333333333333333
+   },
+   "text": "The documents show that Delores Holmes was a backup singer for the Bruce Springsteen Band from 1969 to 1972, and this band included Garry Tallent, who was later inducted into the Rock and Roll Hall of Fame as a member of the E Street Band. Both sang in the Bruce Springsteen Band.\n\nAnswer: Bruce Springsteen Band",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 1767,
+     "completion_tokens": 2666,
+     "seconds": 20.85720166703686,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "The documents show that Delores Holmes was a backup singer for the Bruce Springsteen Band from 1969 to 1972, and this band included Garry Tallent, who was later inducted into the Rock and Roll Hall of Fame as a member of the E Street Band. Both sang in the Bruce Springsteen Band.\n\nAnswer: Bruce Springsteen Band",
+     "prompt_tokens": 1767,
+     "completion_tokens": 1566,
+     "seconds": 13.185122291964944,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 1767,
+     "completion_tokens": 2666,
+     "seconds": 21.091612666030414,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5adebc51554299728e26c799",
+   "repeat": 1,
+   "gold": "E Street Band",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 5301,
+   "completion_tokens": 7998,
+   "total_tokens": 13299,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 96.04657441697782,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     null,
+     null,
+     null
+    ],
+    "votes": {},
+    "agreement": 0.0
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 1767,
+     "completion_tokens": 2666,
+     "seconds": 23.95242958399467,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 1767,
+     "completion_tokens": 2666,
+     "seconds": 52.92678054096177,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 1767,
+     "completion_tokens": 2666,
+     "seconds": 19.15533249999862,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5adebc51554299728e26c799",
+   "repeat": 2,
+   "gold": "E Street Band",
+   "predicted": "Bruce Springsteen Band",
+   "correct": false,
+   "f1": 0.3333333333333333,
+   "prompt_tokens": 5301,
+   "completion_tokens": 6876,
+   "total_tokens": 12177,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 64.61438108299626,
+   "cut_off_calls": 2,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     null,
+     "bruce springsteen band",
+     null
+    ],
+    "votes": {
+     "bruce springsteen band": 1
+    },
+    "agreement": 0.3333333333333333
+   },
+   "text": "Both Delores Holmes and Garry Tallent were members of the Bruce Springsteen Band. Document [2] states Delores Holmes was \"best known for her years as backup singer for the Bruce Springsteen Band during 1969 to 1972,\" and that band \"included David Sancious, Vini Lopez, Garry Tallent and Steven Van Zandt, among others.\" Document [8] confirms Garry Tallent was \"bass player and founding member of the E Street Band, Bruce Springsteen's primary backing band since 1972,\" and that he \"was inducted as a member of the E Street Band into the Rock and Roll Hall of Fame.\" Since the Bruce Springsteen Band preceded and transitioned into the E Street Band, both singers performed with that group.\n\nAnswer: Bruce Springsteen Band",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 1767,
+     "completion_tokens": 2666,
+     "seconds": 21.997261542011984,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "Both Delores Holmes and Garry Tallent were members of the Bruce Springsteen Band. Document [2] states Delores Holmes was \"best known for her years as backup singer for the Bruce Springsteen Band during 1969 to 1972,\" and that band \"included David Sancious, Vini Lopez, Garry Tallent and Steven Van Zandt, among others.\" Document [8] confirms Garry Tallent was \"bass player and founding member of the E Street Band, Bruce Springsteen's primary backing band since 1972,\" and that he \"was inducted as a member of the E Street Band into the Rock and Roll Hall of Fame.\" Since the Bruce Springsteen Band preceded and transitioned into the E Street Band, both singers performed with that group.\n\nAnswer: Bruce Springsteen Band",
+     "prompt_tokens": 1767,
+     "completion_tokens": 1544,
+     "seconds": 12.707393499964382,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 1767,
+     "completion_tokens": 2666,
+     "seconds": 29.895800540980417,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5adebc51554299728e26c799",
+   "repeat": 3,
+   "gold": "E Street Band",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 5301,
+   "completion_tokens": 7998,
+   "total_tokens": 13299,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 58.57229266600916,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     null,
+     null,
+     null
+    ],
+    "votes": {},
+    "agreement": 0.0
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 1767,
+     "completion_tokens": 2666,
+     "seconds": 22.520843791018706,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 1767,
+     "completion_tokens": 2666,
+     "seconds": 17.694355500047095,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 1767,
+     "completion_tokens": 2666,
+     "seconds": 18.342002290999517,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5adebc51554299728e26c799",
+   "repeat": 4,
+   "gold": "E Street Band",
+   "predicted": "E Street Band",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 5301,
+   "completion_tokens": 6849,
+   "total_tokens": 12150,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 52.120426125009544,
+   "cut_off_calls": 2,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     null,
+     null,
+     "e street band"
+    ],
+    "votes": {
+     "e street band": 1
+    },
+    "agreement": 0.3333333333333333
+   },
+   "text": "The documents connect Delores Holmes and Garry Tallent through the Bruce Springsteen Band/E Street Band. Document [2] states Holmes was a backup singer for the Bruce Springsteen Band (1969–1972), \"the last grouping before the E Street Band.\" Document [8] identifies Garry Tallent as an inductee into the Rock and Roll Hall of Fame \"as a member of the E Street Band.\" Both sang in the same band, which became the E Street Band.\n\nAnswer: E Street Band",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 1767,
+     "completion_tokens": 2666,
+     "seconds": 19.800408000010066,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 1767,
+     "completion_tokens": 2666,
+     "seconds": 18.498558083956596,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "The documents connect Delores Holmes and Garry Tallent through the Bruce Springsteen Band/E Street Band. Document [2] states Holmes was a backup singer for the Bruce Springsteen Band (1969–1972), \"the last grouping before the E Street Band.\" Document [8] identifies Garry Tallent as an inductee into the Rock and Roll Hall of Fame \"as a member of the E Street Band.\" Both sang in the same band, which became the E Street Band.\n\nAnswer: E Street Band",
+     "prompt_tokens": 1767,
+     "completion_tokens": 1517,
+     "seconds": 13.806864457961638,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ab4355555429942dd415ee3",
+   "repeat": 0,
+   "gold": "\"Traumnovelle\" (\"Dream Story\")",
+   "predicted": "Traumnovelle",
+   "correct": false,
+   "f1": 0.5,
+   "prompt_tokens": 4275,
+   "completion_tokens": 1775,
+   "total_tokens": 6050,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 15.251023959019221,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "traumnovelle",
+     "traumnovelle",
+     "traumnovelle dream story"
+    ],
+    "votes": {
+     "traumnovelle": 2,
+     "traumnovelle dream story": 1
+    },
+    "agreement": 0.6666666666666666
+   },
+   "text": "The novella on which *Eyes Wide Shut* is based is Arthur Schnitzler's *Traumnovelle* (\"Dream Story\").\n\nAnswer: Traumnovelle",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The novella on which *Eyes Wide Shut* is based is Arthur Schnitzler's *Traumnovelle* (\"Dream Story\").\n\nAnswer: Traumnovelle",
+     "prompt_tokens": 1425,
+     "completion_tokens": 451,
+     "seconds": 3.674963374971412,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The film *Eyes Wide Shut* was based on Arthur Schnitzler's 1926 novella \"Traumnovelle\" (\"Dream Story\"), as stated in the source material.\n\nAnswer: Traumnovelle",
+     "prompt_tokens": 1425,
+     "completion_tokens": 654,
+     "seconds": 5.01304504199652,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Based on Document [3], \"Eyes Wide Shut\" was \"Based on Arthur Schnitzler's 1926 novella 'Traumnovelle' ('Dream Story')\". Document [9] confirms Vinessa Elizabeth Shaw starred in this 1999 Stanley Kubrick film.\n\nAnswer: Traumnovelle (Dream Story)",
+     "prompt_tokens": 1425,
+     "completion_tokens": 670,
+     "seconds": 6.549693582986947,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ab4355555429942dd415ee3",
+   "repeat": 1,
+   "gold": "\"Traumnovelle\" (\"Dream Story\")",
+   "predicted": "Traumnovelle (Dream Story)",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 4275,
+   "completion_tokens": 2137,
+   "total_tokens": 6412,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 18.93823099997826,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "traumnovelle dream story",
+     "traumnovelle",
+     "traumnovelle dream story"
+    ],
+    "votes": {
+     "traumnovelle dream story": 2,
+     "traumnovelle": 1
+    },
+    "agreement": 0.6666666666666666
+   },
+   "text": "The film *Eyes Wide Shut* (1999) was based on Arthur Schnitzler's 1926 novella *Traumnovelle* (also known as *Dream Story*). This is explicitly stated in document [3]: \"Based on Arthur Schnitzler's 1926 novella 'Traumnovelle' ('Dream Story').\"\n\nAnswer: Traumnovelle (Dream Story)",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The film *Eyes Wide Shut* (1999) was based on Arthur Schnitzler's 1926 novella *Traumnovelle* (also known as *Dream Story*). This is explicitly stated in document [3]: \"Based on Arthur Schnitzler's 1926 novella 'Traumnovelle' ('Dream Story').\"\n\nAnswer: Traumnovelle (Dream Story)",
+     "prompt_tokens": 1425,
+     "completion_tokens": 855,
+     "seconds": 7.4674121660063975,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The film \"Eyes Wide Shut\" is explicitly described in the documents as being based on Arthur Schnitzler's 1926 novella. Document [3] states: \"Based on Arthur Schnitzler's 1926 novella 'Traumnovelle' ('Dream Story').\"\n\nAnswer: Traumnovelle",
+     "prompt_tokens": 1425,
+     "completion_tokens": 756,
+     "seconds": 7.367644332989585,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The film \"Eyes Wide Shut\" was based on Arthur Schnitzler's 1926 novella \"Traumnovelle\" (also known as \"Dream Story\"). This is explicitly stated in document [3], which describes the film as \"Based on Arthur Schnitzler's 1926 novella 'Traumnovelle' ('Dream Story').\"\n\nAnswer: Traumnovelle (Dream Story)",
+     "prompt_tokens": 1425,
+     "completion_tokens": 526,
+     "seconds": 4.090873582987115,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ab4355555429942dd415ee3",
+   "repeat": 2,
+   "gold": "\"Traumnovelle\" (\"Dream Story\")",
+   "predicted": "Traumnovelle",
+   "correct": false,
+   "f1": 0.5,
+   "prompt_tokens": 4275,
+   "completion_tokens": 1651,
+   "total_tokens": 5926,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 13.20814570802031,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "traumnovelle",
+     "traumnovelle",
+     "traumnovelle dream story"
+    ],
+    "votes": {
+     "traumnovelle": 2,
+     "traumnovelle dream story": 1
+    },
+    "agreement": 0.6666666666666666
+   },
+   "text": "The film \"Eyes Wide Shut\" was based on Arthur Schnitzler's 1926 novella \"Traumnovelle\" (also known as \"Dream Story\"), as stated in document [3].\n\nAnswer: Traumnovelle",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The film \"Eyes Wide Shut\" was based on Arthur Schnitzler's 1926 novella \"Traumnovelle\" (also known as \"Dream Story\"), as stated in document [3].\n\nAnswer: Traumnovelle",
+     "prompt_tokens": 1425,
+     "completion_tokens": 469,
+     "seconds": 3.750378458003979,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The film *Eyes Wide Shut* was based on Arthur Schnitzler's 1926 novella \"Traumnovelle\" (\"Dream Story\"), as stated in the source material.\n\nAnswer: Traumnovelle",
+     "prompt_tokens": 1425,
+     "completion_tokens": 619,
+     "seconds": 4.5057214589905925,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The novella that \"Eyes Wide Shut\" was based on is Arthur Schnitzler's 1926 work \"Traumnovelle\" (German for \"Dream Story\"), as explicitly stated in Document [3].\n\nAnswer: Traumnovelle (Dream Story)",
+     "prompt_tokens": 1425,
+     "completion_tokens": 563,
+     "seconds": 4.943340625031851,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ab4355555429942dd415ee3",
+   "repeat": 3,
+   "gold": "\"Traumnovelle\" (\"Dream Story\")",
+   "predicted": "Traumnovelle",
+   "correct": false,
+   "f1": 0.5,
+   "prompt_tokens": 4275,
+   "completion_tokens": 1958,
+   "total_tokens": 6233,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 19.45393449999392,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "traumnovelle",
+     "traumnovelle",
+     "traumnovelle"
+    ],
+    "votes": {
+     "traumnovelle": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "The novella that *Eyes Wide Shut* was based on is Arthur Schnitzler's 1926 work \"Traumnovelle\" (also known as \"Dream Story\").\n\nAnswer: Traumnovelle",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The novella that *Eyes Wide Shut* was based on is Arthur Schnitzler's 1926 work \"Traumnovelle\" (also known as \"Dream Story\").\n\nAnswer: Traumnovelle",
+     "prompt_tokens": 1425,
+     "completion_tokens": 1019,
+     "seconds": 11.755638041999191,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Answer: Traumnovelle",
+     "prompt_tokens": 1425,
+     "completion_tokens": 420,
+     "seconds": 2.981129791995045,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The film *Eyes Wide Shut* (1999), which stars Vinessa Elizabeth Shaw according to document [9], is based on Arthur Schnitzler's 1926 novella *Traumnovelle* (\"Dream Story\"), as stated in document [3].\n\nAnswer: Traumnovelle",
+     "prompt_tokens": 1425,
+     "completion_tokens": 519,
+     "seconds": 4.683508292015176,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ab4355555429942dd415ee3",
+   "repeat": 4,
+   "gold": "\"Traumnovelle\" (\"Dream Story\")",
+   "predicted": "Traumnovelle",
+   "correct": false,
+   "f1": 0.5,
+   "prompt_tokens": 4275,
+   "completion_tokens": 3245,
+   "total_tokens": 7520,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 27.442502207995858,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "traumnovelle",
+     "traumnovelle",
+     "traumnovelle dream story"
+    ],
+    "votes": {
+     "traumnovelle": 2,
+     "traumnovelle dream story": 1
+    },
+    "agreement": 0.6666666666666666
+   },
+   "text": "The film *Eyes Wide Shut* is based on Arthur Schnitzler's 1926 novella \"Traumnovelle\" (\"Dream Story\"), as stated in the document.\n\nAnswer: Traumnovelle",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The film *Eyes Wide Shut* is based on Arthur Schnitzler's 1926 novella \"Traumnovelle\" (\"Dream Story\"), as stated in the document.\n\nAnswer: Traumnovelle",
+     "prompt_tokens": 1425,
+     "completion_tokens": 588,
+     "seconds": 7.264729540969711,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The film \"Eyes Wide Shut\" was based on Arthur Schnitzler's 1926 novella \"Traumnovelle\" (also known as \"Dream Story\"). This is explicitly stated in document [3]: \"Based on Arthur Schnitzler's 1926 novella 'Traumnovelle' ('Dream Story').\"\n\nAnswer: Traumnovelle",
+     "prompt_tokens": 1425,
+     "completion_tokens": 1981,
+     "seconds": 14.53794770798413,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The film *Eyes Wide Shut* is based on Arthur Schnitzler's 1926 novella \"Traumnovelle\" (\"Dream Story\").\n\nAnswer: Traumnovelle (Dream Story)",
+     "prompt_tokens": 1425,
+     "completion_tokens": 676,
+     "seconds": 5.626335291017313,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  }
+ ]
+}

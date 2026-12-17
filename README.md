@@ -12,10 +12,9 @@ The integrated implementation passed **264 automated pytest tests** before the f
 |---|---:|---:|---:|---|
 | Historical evaluation | 33 (11 MATH, 22 HotpotQA) | 1 | 198 | Initial comparison and exploratory evidence |
 | Budget calibration | 10 (5 per task) | 1 at each of 2 budgets | 120 | Select budgets using token cost only |
-| Held-out evaluation (verified snapshot) | 50 (25 per task) | 5 | 1,500 | Primary controlled comparison, batches 1–5 |
-| Held-out evaluation (planned full campaign) | 60 (30 per task) | 5 | 1,800 | All six balanced batches |
+| Held-out evaluation (completed) | 60 (30 per task) | 5 | 1,800 | Primary controlled comparison, all six balanced batches |
 
-**Results status:** the quantitative results below are the verified five-batch snapshot of December 17, 2026. The sixth batch is not included in these numbers. The historical, calibration, and held-out observations are separate campaigns and are not pooled for primary inference. The final submission must identify one frozen held-out snapshot and use it consistently in the README, report, and figures.
+**Results status:** the quantitative results below are the complete six-batch evaluation of December 17, 2026, validated by the offline analysis scripts. The historical, calibration, and held-out observations are separate campaigns and are not pooled for primary inference. All primary statistics use the same complete held-out snapshot.
 
 ## 2. Reasoning architectures
 
@@ -82,50 +81,52 @@ The primary analysis reports accuracy, HotpotQA F1, token counts, logical calls,
 
 All nine cross-family comparisons per task are reported. Calibration-selected matches that remain within tolerance on held-out data are distinguished from exploratory matches found afterward. Missing token counts are not imputed as zero. A confidence interval containing zero is not evidence of equivalence.
 
-## 5. Primary results — five-batch snapshot
+## 5. Primary results — complete six-batch evaluation
 
-The verified snapshot contains **1,500 observations, 5,219 logical calls, 0 cached calls, 9,908,915 total tokens, and 50 unique questions**. Accumulated recorded job wall time is 50,031.27 seconds (13.90 hours), not measured accelerator time.
+The validated held-out evaluation contains **1,800 observations, 6,265 logical calls, 0 cached calls, 12,001,743 total tokens, and 60 unique questions**. There are no missing total-token counts. Recorded prompt and completion totals are 5,633,281 and 6,368,462, respectively. Accumulated job wall time is 61,088.80 seconds (16.97 hours), not measured accelerator time.
 
 ### MATH-500 (levels 3–5)
 
 | Method | Accuracy / EM (95% CI) | F1 | Mean total tokens | Truncated executions |
 |---|---:|---:|---:|---:|
-| CoT | 85.6% (71.2%–97.6%) | — | 2,358 | 11/125 |
-| Self-Consistency | 84.0% (68.0%–96.0%) | — | 4,788 | 37/125 |
-| Best-of-N | 76.0% (60.0%–90.4%) | — | 6,448 | 105/125 |
-| Debate | 17.6% (8.0%–28.0%) | — | 5,083 | 115/125 |
-| Orchestrator | 29.6% (15.2%–44.8%) | — | 4,727 | 125/125 |
-| Critic–Refiner | 68.0% (53.6%–81.6%) | — | 5,903 | 70/125 |
+| CoT | 84.0% (70.7%–95.3%) | — | 2,467 | 12/150 |
+| Self-Consistency | 78.0% (63.3%–91.3%) | — | 4,970 | 47/150 |
+| Best-of-N | 70.0% (54.0%–84.7%) | — | 6,509 | 128/150 |
+| Debate | 18.0% (8.0%–28.7%) | — | 5,132 | 137/150 |
+| Orchestrator | 28.0% (14.7%–42.7%) | — | 4,809 | 150/150 |
+| Critic–Refiner | 63.3% (49.3%–76.7%) | — | 6,053 | 86/150 |
 
 ### HotpotQA (distractor)
 
 | Method | Accuracy / EM (95% CI) | F1 | Mean total tokens | Truncated executions |
 |---|---:|---:|---:|---:|
-| CoT | 61.6% (44.8%–77.6%) | 0.803 | 2,376 | 5/125 |
-| Self-Consistency | 62.4% (45.6%–78.4%) | 0.815 | 7,101 | 12/125 |
-| Best-of-N | 55.2% (38.4%–72.0%) | 0.677 | 10,193 | 124/125 |
-| Debate | 18.4% (8.0%–29.6%) | 0.222 | 11,298 | 120/125 |
-| Orchestrator | 56.0% (36.8%–74.4%) | 0.733 | 11,323 | 103/125 |
-| Critic–Refiner | 41.6% (25.6%–58.4%) | 0.512 | 7,672 | 117/125 |
+| CoT | 65.3% (50.0%–80.0%) | 0.828 | 2,352 | 5/150 |
+| Self-Consistency | 65.3% (50.0%–80.0%) | 0.833 | 7,038 | 12/150 |
+| Best-of-N | 59.3% (43.3%–74.7%) | 0.716 | 10,418 | 149/150 |
+| Debate | 18.0% (8.7%–28.0%) | 0.215 | 11,366 | 144/150 |
+| Orchestrator | 60.0% (43.3%–76.7%) | 0.770 | 11,230 | 117/150 |
+| Critic–Refiner | 46.7% (31.3%–62.0%) | 0.557 | 7,668 | 141/150 |
 
 ### Approximately token-matched comparisons
 
-Three of five calibration-selected matches persisted on the held-out snapshot; four of 18 cross-family comparisons were within the realized 10% tolerance, including one exploratory match.
+All five calibration-selected matches persisted on the complete held-out dataset. Six of 18 cross-family comparisons met the realized 10% tolerance, including one exploratory match.
 
 | Task | Single vs. multi | Realized token gap | Accuracy change (multi minus single), pp | 95% paired CI, pp | Match status |
 |---|---|---:|---:|---|---|
-| MATH | Self-Consistency vs. Debate | 6.2% | −66.4 | [−80.8, −51.2] | Confirmed calibration match |
-| MATH | Self-Consistency vs. Orchestrator | 1.3% | −54.4 | [−71.2, −36.8] | Confirmed calibration match |
-| MATH | Best-of-N vs. Critic–Refiner | 8.4% | −8.0 | [−19.2, +1.6] | Confirmed calibration match |
-| HotpotQA | Self-Consistency vs. Critic–Refiner | 8.0% | −20.8 | [−31.2, −11.2] | Exploratory match |
+| MATH | Self-Consistency vs. Debate | 3.2% | −60.0 | [−74.0, −45.3] | Confirmed calibration match |
+| MATH | Self-Consistency vs. Orchestrator | 3.2% | −50.0 | [−66.0, −34.0] | Confirmed calibration match |
+| MATH | Best-of-N vs. Critic–Refiner | 7.0% | −6.7 | [−16.7, +2.0] | Confirmed calibration match |
+| HotpotQA | Self-Consistency vs. Critic–Refiner | 9.0% | −18.7 | [−27.3, −10.7] | Exploratory match |
+| HotpotQA | Best-of-N vs. Debate | 9.1% | −41.3 | [−53.4, −29.3] | Confirmed calibration match |
+| HotpotQA | Best-of-N vs. Orchestrator | 7.8% | +0.7 | [−6.7, +8.0] | Confirmed calibration match |
 
-No realized matched comparison established an advantage for a multi-agent method in this snapshot. CoT achieved the highest observed MATH accuracy and lowest average token consumption on both tasks. Self-Consistency slightly exceeded CoT in HotpotQA EM and F1, at substantially higher token consumption. These are findings about the tested model, tasks and configurations, not universal claims about multi-agent reasoning.
+Four of the six matched comparisons have unadjusted paired 95% confidence intervals entirely favoring the single-agent method (three of five calibration-selected matches and the exploratory match). The remaining two intervals include zero. No matched comparison establishes a multi-agent accuracy advantage. CoT achieved the highest observed MATH accuracy and tied Self-Consistency in HotpotQA EM while consuming the fewest tokens on both tasks. Self-Consistency had a slightly higher HotpotQA F1. These are findings about the tested model, tasks and configurations, not universal claims.
 
 ### Budget fragmentation and failure analysis
 
-The role-level analysis examines allocated and consumed completion tokens, known finish reasons, truncation and answer extraction. Across the snapshot, accuracy was 82.4% without truncation (458/556) and 38.3% with at least one truncated call (362/944). All 481 missing-answer executions had at least one truncated call. MATH Debate was correct in 10/10 non-truncated executions but only 12/115 truncated executions. MATH Orchestrator had at least one truncated call in every execution. Best-of-N verifiers also exhibited frequent truncation.
+Across the held-out campaign, accuracy was 82.0% without truncation (551/672) and 38.4% with at least one truncated call (433/1,128). All 579 missing-answer executions experienced truncation. In total, 3,086 of 6,265 logical calls (49.3%) were truncated. MATH Debate was correct in 13/13 non-truncated executions and 14/137 truncated executions. MATH Orchestrator had at least one truncated call in all 150 executions; its planner and first worker each reached the limit in 144/150 calls (96.0%). HotpotQA Best-of-N verifiers were each truncated in 92/97 issued calls (94.8%).
 
-These descriptive associations suggest that splitting a constrained generation budget across multiple calls can be disadvantageous. They do not establish a causal effect of truncation; question difficulty, call count, prompts and allocation strategy may also contribute.
+These descriptive associations are consistent with budget fragmentation as a mechanism of failure, but do not establish causality. Question difficulty, call count, prompts and allocation strategy may also contribute.
 
 ## 6. Architectural ablations
 
@@ -194,7 +195,7 @@ The request rate is configurable; the example rate is a project setting, not a g
 
 ### A. Offline reproduction from saved checkpoints (recommended)
 
-Use the integrated submission code. The raw results and frozen plan must be available under `results/finalization/` or at an explicitly provided source path. They are still being collected in the evaluation worktree at the time of this README snapshot and must be copied into the final submission before release.
+Use the integrated submission code. The raw results and frozen plan must be available under `results/finalization/` or at an explicitly provided source path. The completed files have been copied to the submission workspace and validated there; include them in the submitted repository.
 
 ```bash
 python -m pytest
@@ -203,7 +204,7 @@ python -m scripts.ablation_analysis
 python -m scripts.analyze_heldout \
   --source results/finalization \
   --out results/reproduced_heldout \
-  --max-batches 5
+  --max-batches 6
 
 python -m scripts.analyze_failures \
   --source results/finalization \
@@ -211,7 +212,7 @@ python -m scripts.analyze_failures \
   --coverage results/reproduced_heldout/evaluation_coverage.json
 ```
 
-The example above reproduces the five-batch snapshot. Change `--max-batches` to 6 only when reproducing the confirmed six-batch release. Use a new output directory each time; the analysis scripts refuse to overwrite existing analysis directories. The failure analyzer verifies that its included checkpoint hashes agree with the primary analysis coverage manifest.
+The example above reproduces the full six-batch evaluation. Use a new output directory each time; the analysis scripts refuse to overwrite existing analysis directories. The failure analyzer verifies that its included checkpoint hashes agree with the primary analysis coverage manifest.
 
 The primary analyzer generates `method_summary.csv`, `paired_comparisons.csv`, `token_matching.csv`, `truncation_analysis.csv`, `evaluation_coverage.json`, `RESEARCH_FINDINGS.md` and five plots. The failure analyzer generates `role_summary.csv`, `failure_strata.csv`, `execution_failures.csv`, `evaluation_coverage.json` and `FAILURE_FINDINGS.md`.
 
@@ -295,7 +296,7 @@ Existing historical artifacts:
 - [Historical NeMo Gym summary](results/final/nemo_verification_summary.json)
 - [MATH grading audit](results/math_regraded/regrading_audit.json)
 
-The final submission should contain the following additional artifacts, to be copied from the original evaluation workspace and the analysis workspace after verification:
+Final held-out artifacts (include these in the submission commit):
 
 - `results/finalization/calibration/`, `calibration_summary.csv`, `calibration_pairs.csv`, `heldout_plan.json`, and the completed `heldout/` checkpoints used in the frozen snapshot.
 - `results/heldout_analysis_final/` — primary statistical tables, coverage manifest and figures.
@@ -303,7 +304,7 @@ The final submission should contain the following additional artifacts, to be co
 
 ## 12. Limitations and conclusion
 
-- The repeated-sampling design has substantially more executions than the historical campaign, but only 25 unique questions per task in the verified snapshot (30 per task planned). Repetitions are not additional independent benchmark items.
+- The repeated-sampling design has substantially more executions than the historical campaign, but only 30 unique questions per task. Repetitions are not additional independent benchmark items.
 - Only a subset of cross-family comparisons is approximately token-matched; the match criterion operates on means, not per-question compute. Total tokens are not measured FLOPs or monetary cost.
 - A single primary model, two tasks, two calibration budgets and specific architectural configurations constrain generalizability.
 - The historical and held-out campaigns have different temperatures and questions; their results are not directly pooled.

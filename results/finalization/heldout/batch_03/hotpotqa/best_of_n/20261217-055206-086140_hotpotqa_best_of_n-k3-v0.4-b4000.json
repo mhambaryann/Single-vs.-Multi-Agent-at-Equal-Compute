@@ -1,0 +1,2074 @@
+{
+ "summary": {
+  "run_date": "2026-12-17T05:52:06+04:00",
+  "task": "hotpotqa",
+  "task_options": {},
+  "method": "best_of_n",
+  "config": {
+   "k": 3,
+   "verifier_share": 0.4
+  },
+  "completion_budget": 4000,
+  "temperature": 0.7,
+  "model_override": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "seed": 0,
+  "offset": 10,
+  "n_items": 5,
+  "repeats": 5,
+  "git_commit": "9879173",
+  "items_sha256": "7cd20f3b2a7ec4d9a18b211b917958c6b04d9bcd1b83957d5412e613db560a76",
+  "resolved_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "provider_fingerprint": "7ca1fa200f1e82535aa1c0528805a664662797e31b0bb80ac7ad72634c68fa27",
+  "sample_namespace": "heldout-v1/hotpotqa/best_of_n/b4000",
+  "finished": true,
+  "runs": 25,
+  "accuracy": 0.52,
+  "no_answer": 9,
+  "cut_off_calls": 75,
+  "runs_with_cut_off_calls": 25,
+  "prompt_tokens": 153137,
+  "completion_tokens": 69290,
+  "total_tokens": 222427,
+  "mean_total_tokens_per_run": 8897.08,
+  "runs_missing_token_counts": 0,
+  "calls": 105,
+  "cached_calls": 0,
+  "wall_clock_seconds": 621.97,
+  "models": [
+   "nvidia/nemotron-3.5-lightning-30b-a3b"
+  ],
+  "mean_f1": 0.58
+ },
+ "runs": [
+  {
+   "id": "hotpotqa-5ae2133e554299495565d9e3",
+   "repeat": 0,
+   "gold": "Kristine Leahy",
+   "predicted": "Kristine Leahy",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 5918,
+   "completion_tokens": 2893,
+   "total_tokens": 8811,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 28.716161791002378,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     null,
+     "kristine leahy",
+     null
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 1,
+    "chosen_index": 1
+   },
+   "text": "Kristine Leahy replaced Jenn Brown as sideline reporter on American Ninja Warrior, as stated in document [7]: \"newcomer Kristine Leahy joined as sideline reporter, replacing Jenn Brown.\"\n\nAnswer: Kristine Leahy",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 1455,
+     "completion_tokens": 800,
+     "seconds": 7.865416415967047,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "Kristine Leahy replaced Jenn Brown as sideline reporter on American Ninja Warrior, as stated in document [7]: \"newcomer Kristine Leahy joined as sideline reporter, replacing Jenn Brown.\"\n\nAnswer: Kristine Leahy",
+     "prompt_tokens": 1455,
+     "completion_tokens": 760,
+     "seconds": 7.061414499999955,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 1455,
+     "completion_tokens": 800,
+     "seconds": 9.21260170795722,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 1553,
+     "completion_tokens": 533,
+     "seconds": 4.564011959009804,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae2133e554299495565d9e3",
+   "repeat": 1,
+   "gold": "Kristine Leahy",
+   "predicted": "Kristine Leahy",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 5877,
+   "completion_tokens": 2913,
+   "total_tokens": 8790,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 34.75354754202999,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     null,
+     null,
+     "kristine leahy"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 1,
+    "chosen_index": 2
+   },
+   "text": "Answer: Kristine Leahy",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 1455,
+     "completion_tokens": 800,
+     "seconds": 6.497584459022619,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 1455,
+     "completion_tokens": 800,
+     "seconds": 5.208581499988213,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "Answer: Kristine Leahy",
+     "prompt_tokens": 1455,
+     "completion_tokens": 780,
+     "seconds": 17.231046375003643,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 1512,
+     "completion_tokens": 533,
+     "seconds": 5.801024249987677,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae2133e554299495565d9e3",
+   "repeat": 2,
+   "gold": "Kristine Leahy",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 4365,
+   "completion_tokens": 2400,
+   "total_tokens": 6765,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 21.5507420420181,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     null,
+     null,
+     null
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 0,
+    "chosen_index": 0
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 1455,
+     "completion_tokens": 800,
+     "seconds": 6.139831874985248,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 1455,
+     "completion_tokens": 800,
+     "seconds": 5.524970790953375,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "The first female correspondent for Inside the",
+     "prompt_tokens": 1455,
+     "completion_tokens": 800,
+     "seconds": 9.87485474999994,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae2133e554299495565d9e3",
+   "repeat": 3,
+   "gold": "Kristine Leahy",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 4365,
+   "completion_tokens": 2400,
+   "total_tokens": 6765,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 16.744168249948416,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     null,
+     null,
+     null
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 0,
+    "chosen_index": 0
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 1455,
+     "completion_tokens": 800,
+     "seconds": 5.737739541975316,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 1455,
+     "completion_tokens": 800,
+     "seconds": 5.002828917000443,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 1455,
+     "completion_tokens": 800,
+     "seconds": 5.992351999972016,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae2133e554299495565d9e3",
+   "repeat": 4,
+   "gold": "Kristine Leahy",
+   "predicted": "Kristine Leahy",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 5952,
+   "completion_tokens": 2747,
+   "total_tokens": 8699,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 21.707094458048232,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "kristine leahy",
+     null,
+     null
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 1,
+    "chosen_index": 0
+   },
+   "text": "The first female correspondent for Inside the NFL was Jennifer Lynne \"Jenn\" Brown, who was a reporter and host for ESPN and appeared on American Ninja Warrior. According to document [7], she was replaced as sideline reporter by Kristine Leahy for the seventh season of American Ninja Warrior, which premiered on NBC on May 25, 2015.\n\nAnswer: Kristine Leahy",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The first female correspondent for Inside the NFL was Jennifer Lynne \"Jenn\" Brown, who was a reporter and host for ESPN and appeared on American Ninja Warrior. According to document [7], she was replaced as sideline reporter by Kristine Leahy for the seventh season of American Ninja Warrior, which premiered on NBC on May 25, 2015.\n\nAnswer: Kristine Leahy",
+     "prompt_tokens": 1455,
+     "completion_tokens": 614,
+     "seconds": 5.933912916982081,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 1455,
+     "completion_tokens": 800,
+     "seconds": 5.627728541963734,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 1455,
+     "completion_tokens": 800,
+     "seconds": 6.448964332987089,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 1587,
+     "completion_tokens": 533,
+     "seconds": 3.6816807079594582,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ac0c84a554299012d1db633",
+   "repeat": 0,
+   "gold": "1949",
+   "predicted": "1949",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 9284,
+   "completion_tokens": 3165,
+   "total_tokens": 12449,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 24.100720417045522,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "1949",
+     "1949",
+     "1949"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 3,
+    "chosen_index": 0
+   },
+   "text": "The question asks for the birth year of the musician who played the highly jazz/funk-oriented bass guitar on the Rolling Stones' song \"Fingerprint File.\" \n\nFrom Document [1], \"Fingerprint File\" features \"the highly jazz/funk-oriented bass guitar played by Mick Taylor.\" Document [6] provides Michael Kevin Taylor's biography, stating he was \"born 17 January 1949.\" This matches the musician referenced in the question.\n\nAnswer: 1949",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The question asks for the birth year of the musician who played the highly jazz/funk-oriented bass guitar on the Rolling Stones' song \"Fingerprint File.\" \n\nFrom Document [1], \"Fingerprint File\" features \"the highly jazz/funk-oriented bass guitar played by Mick Taylor.\" Document [6] provides Michael Kevin Taylor's biography, stating he was \"born 17 January 1949.\" This matches the musician referenced in the question.\n\nAnswer: 1949",
+     "prompt_tokens": 1480,
+     "completion_tokens": 607,
+     "seconds": 4.194605875003617,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The question asks for the birth year of the musician who played the highly jazz/funk-oriented bass guitar on \"Fingerprint File.\" According to document [1], this is Mick Taylor. Document [6] states: \"Michael Kevin Taylor (born 17 January 1949) is an English musician...\" Therefore, the birth year is 1949.\n\nAnswer: 1949",
+     "prompt_tokens": 1480,
+     "completion_tokens": 401,
+     "seconds": 2.8628556249896064,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The question references \"Fingerprint File\" and its highly jazz/funk-oriented bass guitar. Document [1] identifies the bassist as Mick Taylor, and Document [6] provides his full name and birth details: Michael Kevin Taylor, born 17 January 1949.\n\nAnswer: 1949",
+     "prompt_tokens": 1480,
+     "completion_tokens": 558,
+     "seconds": 3.4468765829806216,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 1633,
+     "completion_tokens": 533,
+     "seconds": 4.705167791980784,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 1615,
+     "completion_tokens": 533,
+     "seconds": 5.075498750025872,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 1596,
+     "completion_tokens": 533,
+     "seconds": 3.656137707992457,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ac0c84a554299012d1db633",
+   "repeat": 1,
+   "gold": "1949",
+   "predicted": "1949",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 9159,
+   "completion_tokens": 3021,
+   "total_tokens": 12180,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 23.615020584024023,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "1949",
+     "1949",
+     "1949"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 3,
+    "chosen_index": 0
+   },
+   "text": "The track \"Fingerprint File\" credits the highly jazz/funk-oriented bass guitar to Mick Taylor, who is identified in the documents as Michael Kevin Taylor, born on 17 January 1949.\n\nAnswer: 1949",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The track \"Fingerprint File\" credits the highly jazz/funk-oriented bass guitar to Mick Taylor, who is identified in the documents as Michael Kevin Taylor, born on 17 January 1949.\n\nAnswer: 1949",
+     "prompt_tokens": 1480,
+     "completion_tokens": 559,
+     "seconds": 3.859004875004757,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Mick Taylor played the highly jazz/funk-oriented bass guitar on \"Fingerprint File,\" and according to the documents, he was born in 1949.\n\nAnswer: 1949",
+     "prompt_tokens": 1480,
+     "completion_tokens": 492,
+     "seconds": 3.497395292040892,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The bass guitar on \"Fingerprint File\" was played by Mick Taylor, who was born in 1949.\n\nAnswer: 1949",
+     "prompt_tokens": 1480,
+     "completion_tokens": 371,
+     "seconds": 2.6920591249945574,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 1582,
+     "completion_tokens": 533,
+     "seconds": 4.943140499992296,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 1573,
+     "completion_tokens": 533,
+     "seconds": 4.915275625011418,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 1564,
+     "completion_tokens": 533,
+     "seconds": 3.374572000000626,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ac0c84a554299012d1db633",
+   "repeat": 2,
+   "gold": "1949",
+   "predicted": "1949",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 9240,
+   "completion_tokens": 3392,
+   "total_tokens": 12632,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 31.707582625036594,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "1949",
+     "1949",
+     "1949"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 3,
+    "chosen_index": 0
+   },
+   "text": "The question refers to the track \"Fingerprint File\" from the Rolling Stones' 1974 album, which features a \"highly jazz/funk-oriented bass guitar played by Mick Taylor.\" Document [6] identifies this musician as Michael Kevin Taylor, born on 17 January 1949. Therefore, the birth year in question is 1949.\n\nAnswer: 1949",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The question refers to the track \"Fingerprint File\" from the Rolling Stones' 1974 album, which features a \"highly jazz/funk-oriented bass guitar played by Mick Taylor.\" Document [6] identifies this musician as Michael Kevin Taylor, born on 17 January 1949. Therefore, the birth year in question is 1949.\n\nAnswer: 1949",
+     "prompt_tokens": 1480,
+     "completion_tokens": 621,
+     "seconds": 5.233502042014152,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Michael Kevin Taylor, who played the highly jazz/funk-oriented bass guitar on \"Fingerprint File,\" was born on 17 January 1949.\n\nAnswer: 1949",
+     "prompt_tokens": 1480,
+     "completion_tokens": 498,
+     "seconds": 4.122118542029057,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The track \"Fingerprint File\" from the Rolling Stones' 1974 album *It's Only Rock 'n Roll* lists Mick Taylor as the player of the \"highly jazz/funk-oriented bass guitar.\" Document [6] identifies Michael Kevin Taylor as the musician, stating he was \"born 17 January 1949.\"\n\nAnswer: 1949",
+     "prompt_tokens": 1480,
+     "completion_tokens": 674,
+     "seconds": 4.14958879200276,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 1617,
+     "completion_tokens": 533,
+     "seconds": 10.133381332969293,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 1572,
+     "completion_tokens": 533,
+     "seconds": 4.193728332989849,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 1611,
+     "completion_tokens": 533,
+     "seconds": 3.8546733749681152,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ac0c84a554299012d1db633",
+   "repeat": 3,
+   "gold": "1949",
+   "predicted": "1949",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 9126,
+   "completion_tokens": 2851,
+   "total_tokens": 11977,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 24.710675874957815,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "1949",
+     "1949",
+     "1949"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 3,
+    "chosen_index": 0
+   },
+   "text": "Mick Taylor played the bass guitar on \"Fingerprint File,\" and according to his biography, he was born in 1949.\n\nAnswer: 1949",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Mick Taylor played the bass guitar on \"Fingerprint File,\" and according to his biography, he was born in 1949.\n\nAnswer: 1949",
+     "prompt_tokens": 1480,
+     "completion_tokens": 352,
+     "seconds": 5.147181499982253,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Michael Kevin Taylor, who played the highly jazz/funk-oriented bass guitar on \"Fingerprint File,\" was born on 17 January 1949, as stated in his biographical entry.\n\nAnswer: 1949",
+     "prompt_tokens": 1480,
+     "completion_tokens": 516,
+     "seconds": 3.5156969590461813,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Answer: 1949",
+     "prompt_tokens": 1480,
+     "completion_tokens": 384,
+     "seconds": 4.353453874995466,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 1568,
+     "completion_tokens": 533,
+     "seconds": 3.387217834009789,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 1580,
+     "completion_tokens": 533,
+     "seconds": 4.5991960420506075,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 1538,
+     "completion_tokens": 533,
+     "seconds": 3.6861788340029307,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ac0c84a554299012d1db633",
+   "repeat": 4,
+   "gold": "1949",
+   "predicted": "1949",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 9196,
+   "completion_tokens": 2940,
+   "total_tokens": 12136,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 33.56789204198867,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "1949",
+     "1949",
+     "1949"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 3,
+    "chosen_index": 0
+   },
+   "text": "The musician referred to is Mick Taylor, who played the highly jazz/funk-oriented bass guitar on \"Fingerprint File.\" According to the documents, he was born in 1949.\n\nAnswer: 1949",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The musician referred to is Mick Taylor, who played the highly jazz/funk-oriented bass guitar on \"Fingerprint File.\" According to the documents, he was born in 1949.\n\nAnswer: 1949",
+     "prompt_tokens": 1480,
+     "completion_tokens": 451,
+     "seconds": 3.783188166038599,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The track \"Fingerprint File\" from the Rolling Stones' 1974 album features a \"highly jazz/funk-oriented bass guitar played by Mick Taylor,\" as stated in Document [1]. Document [6] identifies this musician as Michael Kevin Taylor, who was \"born 17 January 1949.\"\n\nAnswer: 1949",
+     "prompt_tokens": 1480,
+     "completion_tokens": 571,
+     "seconds": 3.9940680409781635,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Michael Kevin Taylor, who played the highly jazz/funk-oriented bass guitar on Fingerprint File, was born on 17 January 1949. \n\nAnswer: 1949",
+     "prompt_tokens": 1480,
+     "completion_tokens": 319,
+     "seconds": 2.144231125013903,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 1578,
+     "completion_tokens": 533,
+     "seconds": 9.478572333988268,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 1606,
+     "completion_tokens": 533,
+     "seconds": 8.904264166019857,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 1572,
+     "completion_tokens": 533,
+     "seconds": 4.379221083014272,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a887bc0554299206df2b2b6",
+   "repeat": 0,
+   "gold": "230",
+   "predicted": "230",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 5913,
+   "completion_tokens": 2653,
+   "total_tokens": 8566,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 18.915047415997833,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     null,
+     "230",
+     null
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 1,
+    "chosen_index": 1
+   },
+   "text": "The Argentine PGA Championship record holder is Roberto De Vicenzo, who won 16 victories in that tournament. According to document [10], he won \"more than 230 tournaments worldwide in his career.\"\n\nAnswer: 230",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 1453,
+     "completion_tokens": 800,
+     "seconds": 5.296850665996317,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "The Argentine PGA Championship record holder is Roberto De Vicenzo, who won 16 victories in that tournament. According to document [10], he won \"more than 230 tournaments worldwide in his career.\"\n\nAnswer: 230",
+     "prompt_tokens": 1453,
+     "completion_tokens": 520,
+     "seconds": 3.6665930000017397,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 1453,
+     "completion_tokens": 800,
+     "seconds": 5.687862457998563,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 1554,
+     "completion_tokens": 533,
+     "seconds": 4.247553749999497,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a887bc0554299206df2b2b6",
+   "repeat": 1,
+   "gold": "230",
+   "predicted": "230",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 7483,
+   "completion_tokens": 3035,
+   "total_tokens": 10518,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 20.58113104198128,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "230",
+     "230",
+     null
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 2,
+    "chosen_index": 0
+   },
+   "text": "The Argentine PGA Championship record holder is Roberto De Vicenzo, who won 16 victories in that tournament. According to the documents, he won more than 230 tournaments worldwide in his career.\n\nAnswer: 230",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The Argentine PGA Championship record holder is Roberto De Vicenzo, who won 16 victories in that tournament. According to the documents, he won more than 230 tournaments worldwide in his career.\n\nAnswer: 230",
+     "prompt_tokens": 1453,
+     "completion_tokens": 520,
+     "seconds": 3.6085452499683015,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The Argentine PGA Championship record holder is Roberto De Vicenzo, who won 16 victories in that tournament. According to Document [10], he won \"more than 230 tournaments worldwide in his career.\" Since the question asks for the number of worldwide tournaments, the answer is 230.\n\nAnswer: 230",
+     "prompt_tokens": 1453,
+     "completion_tokens": 649,
+     "seconds": 4.739988917019218,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 1453,
+     "completion_tokens": 800,
+     "seconds": 5.302731000003405,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 1551,
+     "completion_tokens": 533,
+     "seconds": 3.2310853749513626,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 1573,
+     "completion_tokens": 533,
+     "seconds": 3.679337374982424,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a887bc0554299206df2b2b6",
+   "repeat": 2,
+   "gold": "230",
+   "predicted": "more than 230",
+   "correct": false,
+   "f1": 0.5,
+   "prompt_tokens": 5914,
+   "completion_tokens": 2579,
+   "total_tokens": 8493,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 19.602382875047624,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     null,
+     "more than 230",
+     null
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 1,
+    "chosen_index": 1
+   },
+   "text": "The Argentine PGA Championship record holder is Roberto De Vicenzo, who won 16 victories in that tournament. According to Document [10], he won more than 230 tournaments worldwide in his career.\n\nAnswer: more than 230",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 1453,
+     "completion_tokens": 800,
+     "seconds": 5.876861291995738,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "The Argentine PGA Championship record holder is Roberto De Vicenzo, who won 16 victories in that tournament. According to Document [10], he won more than 230 tournaments worldwide in his career.\n\nAnswer: more than 230",
+     "prompt_tokens": 1453,
+     "completion_tokens": 446,
+     "seconds": 2.8623321250197478,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 1453,
+     "completion_tokens": 800,
+     "seconds": 7.128608583996538,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 1555,
+     "completion_tokens": 533,
+     "seconds": 3.5787781669641845,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a887bc0554299206df2b2b6",
+   "repeat": 3,
+   "gold": "230",
+   "predicted": "more than 230",
+   "correct": false,
+   "f1": 0.5,
+   "prompt_tokens": 7452,
+   "completion_tokens": 3048,
+   "total_tokens": 10500,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 25.963703916990198,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "more than 230",
+     "more than 230",
+     null
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 2,
+    "chosen_index": 0
+   },
+   "text": "The Argentine PGA Championship record holder is Roberto De Vicenzo, who won more than 230 tournaments worldwide during his career.\n\nAnswer: more than 230",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The Argentine PGA Championship record holder is Roberto De Vicenzo, who won more than 230 tournaments worldwide during his career.\n\nAnswer: more than 230",
+     "prompt_tokens": 1453,
+     "completion_tokens": 640,
+     "seconds": 3.884054958994966,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The Argentine PGA Championship record holder is Roberto De Vicenzo, who recorded 16 victories in that tournament. According to Document [10], he won more than 230 tournaments worldwide in his career.\n\nAnswer: more than 230",
+     "prompt_tokens": 1453,
+     "completion_tokens": 542,
+     "seconds": 3.7946137500111945,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 1453,
+     "completion_tokens": 800,
+     "seconds": 10.202313999994658,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 1538,
+     "completion_tokens": 533,
+     "seconds": 3.5659499170142226,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 1555,
+     "completion_tokens": 533,
+     "seconds": 4.493921333050821,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a887bc0554299206df2b2b6",
+   "repeat": 4,
+   "gold": "230",
+   "predicted": "more than 230",
+   "correct": false,
+   "f1": 0.5,
+   "prompt_tokens": 5922,
+   "completion_tokens": 2838,
+   "total_tokens": 8760,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 30.09801499999594,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "more than 230",
+     null,
+     null
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 1,
+    "chosen_index": 0
+   },
+   "text": "The Argentine PGA Championship record holder is Roberto De Vicenzo, who won 16 victories in that tournament (document [4]). According to document [10], Roberto De Vicenzo \"won more than 230 tournaments worldwide in his career.\"\n\nAnswer: more than 230",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The Argentine PGA Championship record holder is Roberto De Vicenzo, who won 16 victories in that tournament (document [4]). According to document [10], Roberto De Vicenzo \"won more than 230 tournaments worldwide in his career.\"\n\nAnswer: more than 230",
+     "prompt_tokens": 1453,
+     "completion_tokens": 705,
+     "seconds": 4.661295207974035,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 1453,
+     "completion_tokens": 800,
+     "seconds": 5.712890374998096,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 1453,
+     "completion_tokens": 800,
+     "seconds": 14.538390083995182,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 1563,
+     "completion_tokens": 533,
+     "seconds": 5.170248917012941,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a7c6b6655429935c91b519a",
+   "repeat": 0,
+   "gold": "town meeting legislative body",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 4152,
+   "completion_tokens": 2400,
+   "total_tokens": 6552,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 17.799809416988865,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     null,
+     null,
+     null
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 0,
+    "chosen_index": 0
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 1384,
+     "completion_tokens": 800,
+     "seconds": 5.981295332952868,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 1384,
+     "completion_tokens": 800,
+     "seconds": 5.5408853749977425,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 1384,
+     "completion_tokens": 800,
+     "seconds": 6.2671378329978324,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a7c6b6655429935c91b519a",
+   "repeat": 1,
+   "gold": "town meeting legislative body",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 4152,
+   "completion_tokens": 2400,
+   "total_tokens": 6552,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 15.70650883304188,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     null,
+     null,
+     null
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 0,
+    "chosen_index": 0
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 1384,
+     "completion_tokens": 800,
+     "seconds": 5.304814915987663,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 1384,
+     "completion_tokens": 800,
+     "seconds": 5.3668364160112105,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 1384,
+     "completion_tokens": 800,
+     "seconds": 5.024120624992065,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a7c6b6655429935c91b519a",
+   "repeat": 2,
+   "gold": "town meeting legislative body",
+   "predicted": "town meeting legislative body",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 5622,
+   "completion_tokens": 2882,
+   "total_tokens": 8504,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 25.213712958036922,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     null,
+     null,
+     "town meeting legislative body"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 1,
+    "chosen_index": 2
+   },
+   "text": "Richford, Vermont is a New England town, and according to the documents, New England towns are typically governed by a town meeting legislative body.\n\nAnswer: town meeting legislative body",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 1384,
+     "completion_tokens": 800,
+     "seconds": 6.673626167001203,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 1384,
+     "completion_tokens": 800,
+     "seconds": 5.62743508402491,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "Richford, Vermont is a New England town, and according to the documents, New England towns are typically governed by a town meeting legislative body.\n\nAnswer: town meeting legislative body",
+     "prompt_tokens": 1384,
+     "completion_tokens": 749,
+     "seconds": 9.181260415993165,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 1470,
+     "completion_tokens": 533,
+     "seconds": 3.7155985409626737,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a7c6b6655429935c91b519a",
+   "repeat": 3,
+   "gold": "town meeting legislative body",
+   "predicted": "town meeting legislative body",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 8644,
+   "completion_tokens": 3849,
+   "total_tokens": 12493,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 29.906538916984573,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "new england town",
+     "town meeting legislative body",
+     "town meeting legislative body"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 3,
+    "chosen_index": 1
+   },
+   "text": "Richford, Vermont is a New England town, and as described in the documents, New England towns are the basic unit of local government in the region and are typically governed by a town meeting legislative body.\n\nAnswer: town meeting legislative body",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Richford, Vermont is a town in Franklin County, and according to the provided documents, Vermont is one of the six New England states. Document [9] explicitly states: \"The New England town (generally referred to simply as a town in New England) is the basic unit of local government and local division of state authority in each of the six New England states.\" Since Richford is described as a town in Vermont (Doc [4]), it is governed as a New England town.\n\nAnswer: New England town",
+     "prompt_tokens": 1384,
+     "completion_tokens": 759,
+     "seconds": 6.136160291032866,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Richford, Vermont is a New England town, and as described in the documents, New England towns are the basic unit of local government in the region and are typically governed by a town meeting legislative body.\n\nAnswer: town meeting legislative body",
+     "prompt_tokens": 1384,
+     "completion_tokens": 782,
+     "seconds": 6.596338125003967,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Richford, Vermont is a New England town, and according to the provided documents, New England towns are \"often governed by a town meeting legislative body.\"\n\nAnswer: town meeting legislative body",
+     "prompt_tokens": 1384,
+     "completion_tokens": 709,
+     "seconds": 5.026716125023086,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 1538,
+     "completion_tokens": 533,
+     "seconds": 4.608143375022337,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 1482,
+     "completion_tokens": 533,
+     "seconds": 4.130544624989852,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 1472,
+     "completion_tokens": 533,
+     "seconds": 3.387984749977477,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a7c6b6655429935c91b519a",
+   "repeat": 4,
+   "gold": "town meeting legislative body",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 4152,
+   "completion_tokens": 2400,
+   "total_tokens": 6552,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 23.436041666020174,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     null,
+     null,
+     null
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 0,
+    "chosen_index": 0
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 1384,
+     "completion_tokens": 800,
+     "seconds": 5.715962833026424,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 1384,
+     "completion_tokens": 800,
+     "seconds": 9.822851124976296,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 1384,
+     "completion_tokens": 800,
+     "seconds": 7.887725542008411,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a8c493e554299653c1aa020",
+   "repeat": 0,
+   "gold": "marker pen",
+   "predicted": "marker pen",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 5385,
+   "completion_tokens": 2884,
+   "total_tokens": 8269,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 33.5217066250043,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "marker pen",
+     null,
+     null
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 1,
+    "chosen_index": 0
+   },
+   "text": "The album \"I Gotta Rash\" was named because Jello Biafra drew on Nardwuar's face with a marker pen, and the subsequent removal of the marker pen resulted in a rash.\n\nAnswer: marker pen",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The album \"I Gotta Rash\" was named because Jello Biafra drew on Nardwuar's face with a marker pen, and the subsequent removal of the marker pen resulted in a rash.\n\nAnswer: marker pen",
+     "prompt_tokens": 1322,
+     "completion_tokens": 751,
+     "seconds": 9.004769666003995,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 1322,
+     "completion_tokens": 800,
+     "seconds": 12.122960915963631,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 1322,
+     "completion_tokens": 800,
+     "seconds": 6.97903916600626,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 1419,
+     "completion_tokens": 533,
+     "seconds": 5.402587833988946,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a8c493e554299653c1aa020",
+   "repeat": 1,
+   "gold": "marker pen",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 3966,
+   "completion_tokens": 2400,
+   "total_tokens": 6366,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 21.05130462499801,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     null,
+     null,
+     null
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 0,
+    "chosen_index": 0
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 1322,
+     "completion_tokens": 800,
+     "seconds": 5.660113083024044,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 1322,
+     "completion_tokens": 800,
+     "seconds": 8.422957041999325,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 1322,
+     "completion_tokens": 800,
+     "seconds": 6.956369124993216,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a8c493e554299653c1aa020",
+   "repeat": 2,
+   "gold": "marker pen",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 3966,
+   "completion_tokens": 2400,
+   "total_tokens": 6366,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 25.483112999994773,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     null,
+     null,
+     null
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 0,
+    "chosen_index": 0
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 1322,
+     "completion_tokens": 800,
+     "seconds": 10.745660415966995,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 1322,
+     "completion_tokens": 800,
+     "seconds": 6.038739415991586,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "The album \"I Gotta Rash\" by Nardwuar the Human Serviette (John Ruskin) was named after a rash that resulted from the removal of a marker pen drawing on his face. According to the document, Jello Biafra drew on Nardwuar's face with a marker pen, and the subsequent removal",
+     "prompt_tokens": 1322,
+     "completion_tokens": 800,
+     "seconds": 8.688776916998904,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a8c493e554299653c1aa020",
+   "repeat": 3,
+   "gold": "marker pen",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 3966,
+   "completion_tokens": 2400,
+   "total_tokens": 6366,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 26.72514862503158,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     null,
+     null,
+     null
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 0,
+    "chosen_index": 0
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 1322,
+     "completion_tokens": 800,
+     "seconds": 7.756248000019696,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 1322,
+     "completion_tokens": 800,
+     "seconds": 6.377327541005798,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 1322,
+     "completion_tokens": 800,
+     "seconds": 12.581275000004098,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a8c493e554299653c1aa020",
+   "repeat": 4,
+   "gold": "marker pen",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 3966,
+   "completion_tokens": 2400,
+   "total_tokens": 6366,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 26.732277125003748,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     null,
+     null,
+     null
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 0,
+    "chosen_index": 0
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 1322,
+     "completion_tokens": 800,
+     "seconds": 7.481022916967049,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 1322,
+     "completion_tokens": 800,
+     "seconds": 10.235516167012975,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 1322,
+     "completion_tokens": 800,
+     "seconds": 9.005045583005995,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  }
+ ]
+}

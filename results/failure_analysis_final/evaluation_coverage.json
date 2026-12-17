@@ -1,0 +1,637 @@
+{
+  "complete_batches": 6,
+  "included_questions": 60,
+  "included_observations": 1800,
+  "saved_observations_in_scan": 1800,
+  "git_commits": [
+    "9879173"
+  ],
+  "batches": [
+    {
+      "batch": 1,
+      "observations": 300,
+      "finished_jobs": 12,
+      "jobs": [
+        {
+          "task": "math",
+          "method": "cot",
+          "rows": 25,
+          "finished": true,
+          "path": "heldout/batch_01/math/cot/20261216-224747-029759_math_cot-b8000.json",
+          "sha256": "6b77b2de01463d3e0da611c2a21b068b6b6df67a40111680875538b5fa5e0950"
+        },
+        {
+          "task": "math",
+          "method": "self_consistency",
+          "rows": 25,
+          "finished": true,
+          "path": "heldout/batch_01/math/self_consistency/20261216-225532-194774_math_self_consistency-k3-b8000.json",
+          "sha256": "d8ca74a41545dba11fa5a28dc273c24583be7eda9439797dff6239226cacffeb"
+        },
+        {
+          "task": "math",
+          "method": "best_of_n",
+          "rows": 25,
+          "finished": true,
+          "path": "heldout/batch_01/math/best_of_n/20261216-231624-761358_math_best_of_n-k3-v0.4-b8000.json",
+          "sha256": "8559327d436527e532406e898743ddc98546c19bbe0b5b41754204b52a0cca50"
+        },
+        {
+          "task": "math",
+          "method": "debate",
+          "rows": 25,
+          "finished": true,
+          "path": "heldout/batch_01/math/debate/20261216-234022-845405_math_debate-r1-b4000.json",
+          "sha256": "37e09ee25122d975b87ca28d913af476e9ae07ad479d73a12276b8e5367ce65d"
+        },
+        {
+          "task": "math",
+          "method": "orchestrator",
+          "rows": 25,
+          "finished": true,
+          "path": "heldout/batch_01/math/orchestrator/20261216-235549-403429_math_orchestrator-w2-c1-b4000.json",
+          "sha256": "5603be6f60e802c84c213a273f3d7f4210dfdf826bffa6b1ce48a96ea9a6b755"
+        },
+        {
+          "task": "math",
+          "method": "critic_refiner",
+          "rows": 25,
+          "finished": true,
+          "path": "heldout/batch_01/math/critic_refiner/20261217-001333-809468_math_critic_refiner-standard-b8000.json",
+          "sha256": "33ba1546d99a5b90952c7a05f1155ee13d7a1cff7386ee7e11d8cea76bcc91bf"
+        },
+        {
+          "task": "hotpotqa",
+          "method": "cot",
+          "rows": 25,
+          "finished": true,
+          "path": "heldout/batch_01/hotpotqa/cot/20261217-003351-546411_hotpotqa_cot-b4000.json",
+          "sha256": "cbe89d04ae631655d9eaef6fa3ff08613cd7dfee610ebce5a922ac90d4ca74d8"
+        },
+        {
+          "task": "hotpotqa",
+          "method": "self_consistency",
+          "rows": 25,
+          "finished": true,
+          "path": "heldout/batch_01/hotpotqa/self_consistency/20261217-003626-879607_hotpotqa_self_consistency-k3-b8000.json",
+          "sha256": "947ed993027339225057911fa715595442f2265df710639009a8747aa7bae5d7"
+        },
+        {
+          "task": "hotpotqa",
+          "method": "best_of_n",
+          "rows": 25,
+          "finished": true,
+          "path": "heldout/batch_01/hotpotqa/best_of_n/20261217-004401-966441_hotpotqa_best_of_n-k3-v0.4-b4000.json",
+          "sha256": "55d02eb39e398779984b4f7d2b05c1dcb972cf4e2faaa110299f5012ce29c262"
+        },
+        {
+          "task": "hotpotqa",
+          "method": "debate",
+          "rows": 25,
+          "finished": true,
+          "path": "heldout/batch_01/hotpotqa/debate/20261217-005357-801324_hotpotqa_debate-r1-b4000.json",
+          "sha256": "3dfadfca312538464935ec9dfdef355deb465372a6909567dd6d84c23691a45f"
+        },
+        {
+          "task": "hotpotqa",
+          "method": "orchestrator",
+          "rows": 25,
+          "finished": true,
+          "path": "heldout/batch_01/hotpotqa/orchestrator/20261217-010802-628435_hotpotqa_orchestrator-w2-c1-b8000.json",
+          "sha256": "e71631c32131d7b4eba07a681b68cd46d187e73af93ea63d6204609895a0ffdf"
+        },
+        {
+          "task": "hotpotqa",
+          "method": "critic_refiner",
+          "rows": 25,
+          "finished": true,
+          "path": "heldout/batch_01/hotpotqa/critic_refiner/20261217-012632-285294_hotpotqa_critic_refiner-standard-b4000.json",
+          "sha256": "447c4799cfdfd71f3b53c156fd4ba6b153dfbc2f3d638460368f723e5e44d5b0"
+        }
+      ],
+      "included": true
+    },
+    {
+      "batch": 2,
+      "observations": 300,
+      "finished_jobs": 12,
+      "jobs": [
+        {
+          "task": "math",
+          "method": "cot",
+          "rows": 25,
+          "finished": true,
+          "path": "heldout/batch_02/math/cot/20261217-013646-836292_math_cot-b8000.json",
+          "sha256": "599b847a6cdd5cb7337cbc8e518dc01439f426765bb03628a4dd8047fdc25911"
+        },
+        {
+          "task": "math",
+          "method": "self_consistency",
+          "rows": 25,
+          "finished": true,
+          "path": "heldout/batch_02/math/self_consistency/20261217-014448-823811_math_self_consistency-k3-b8000.json",
+          "sha256": "2367f57fffd10def45bbe981295d99a8ea70fc463430b754786aaa90199b55a2"
+        },
+        {
+          "task": "math",
+          "method": "best_of_n",
+          "rows": 25,
+          "finished": true,
+          "path": "heldout/batch_02/math/best_of_n/20261217-015817-043133_math_best_of_n-k3-v0.4-b8000.json",
+          "sha256": "1eff5d6d801a19c895771896647ce10feeedfb5e8cdd09452d81bae1134f5732"
+        },
+        {
+          "task": "math",
+          "method": "debate",
+          "rows": 25,
+          "finished": true,
+          "path": "heldout/batch_02/math/debate/20261217-021859-744411_math_debate-r1-b4000.json",
+          "sha256": "90eef1510914278cb7332f2e9ff471f8c644ea646a71af11eb423607a0b8943d"
+        },
+        {
+          "task": "math",
+          "method": "orchestrator",
+          "rows": 25,
+          "finished": true,
+          "path": "heldout/batch_02/math/orchestrator/20261217-023303-455699_math_orchestrator-w2-c1-b4000.json",
+          "sha256": "ffcd65a22a3c2e2b6b07058dc1ed275f49d3f47bd0d33772b4b04f5ed637ddf3"
+        },
+        {
+          "task": "math",
+          "method": "critic_refiner",
+          "rows": 25,
+          "finished": true,
+          "path": "heldout/batch_02/math/critic_refiner/20261217-024655-329729_math_critic_refiner-standard-b8000.json",
+          "sha256": "3990be78ecde5413181d6133e847767d20418696a1751e44e63e2464239d969c"
+        },
+        {
+          "task": "hotpotqa",
+          "method": "cot",
+          "rows": 25,
+          "finished": true,
+          "path": "heldout/batch_02/hotpotqa/cot/20261217-030253-827897_hotpotqa_cot-b4000.json",
+          "sha256": "fade585d25b2f2dbd87971c44f40991aab18b0b43ca5eac3780b10aa62a21ce9"
+        },
+        {
+          "task": "hotpotqa",
+          "method": "self_consistency",
+          "rows": 25,
+          "finished": true,
+          "path": "heldout/batch_02/hotpotqa/self_consistency/20261217-030653-036836_hotpotqa_self_consistency-k3-b8000.json",
+          "sha256": "915785920bb18e40ef90f56157d50b79f098c96975fc2c630dffeb7f8d72d202"
+        },
+        {
+          "task": "hotpotqa",
+          "method": "best_of_n",
+          "rows": 25,
+          "finished": true,
+          "path": "heldout/batch_02/hotpotqa/best_of_n/20261217-031856-544823_hotpotqa_best_of_n-k3-v0.4-b4000.json",
+          "sha256": "6ace7ac977f0c1671269f2034f1802edc409e8c18d7f33964aea9246ec6b49b4"
+        },
+        {
+          "task": "hotpotqa",
+          "method": "debate",
+          "rows": 25,
+          "finished": true,
+          "path": "heldout/batch_02/hotpotqa/debate/20261217-033114-910557_hotpotqa_debate-r1-b4000.json",
+          "sha256": "bb6270bb11211650ee866b27a0fa5d9a77c8f911c1e9462ac8602c9619bc000e"
+        },
+        {
+          "task": "hotpotqa",
+          "method": "orchestrator",
+          "rows": 25,
+          "finished": true,
+          "path": "heldout/batch_02/hotpotqa/orchestrator/20261217-034459-140274_hotpotqa_orchestrator-w2-c1-b8000.json",
+          "sha256": "d65946e8ccfb1a2796fbd159229f9183073fca88a84d0d49f679cfc03bd35e12"
+        },
+        {
+          "task": "hotpotqa",
+          "method": "critic_refiner",
+          "rows": 25,
+          "finished": true,
+          "path": "heldout/batch_02/hotpotqa/critic_refiner/20261217-040345-376419_hotpotqa_critic_refiner-standard-b4000.json",
+          "sha256": "afb1ae8fd152b3a1091cef31aac7bfae9c9c2db2542432a98bda41a632dbf7e5"
+        }
+      ],
+      "included": true
+    },
+    {
+      "batch": 3,
+      "observations": 300,
+      "finished_jobs": 12,
+      "jobs": [
+        {
+          "task": "math",
+          "method": "cot",
+          "rows": 25,
+          "finished": true,
+          "path": "heldout/batch_03/math/cot/20261217-041654-902756_math_cot-b8000.json",
+          "sha256": "520f36d084e25bc86df18d3c620a0cd52d16bc54ba6a73498a016d477a84a88c"
+        },
+        {
+          "task": "math",
+          "method": "self_consistency",
+          "rows": 25,
+          "finished": true,
+          "path": "heldout/batch_03/math/self_consistency/20261217-042508-459598_math_self_consistency-k3-b8000.json",
+          "sha256": "f3f7103075d33fab897cced453a00a08849cbed700404a80370b4c87b6f38119"
+        },
+        {
+          "task": "math",
+          "method": "best_of_n",
+          "rows": 25,
+          "finished": true,
+          "path": "heldout/batch_03/math/best_of_n/20261217-043930-272369_math_best_of_n-k3-v0.4-b8000.json",
+          "sha256": "5db9fdda03fb1fcd7000822ada15d560990f7d130c9c79b810375832b92bb839"
+        },
+        {
+          "task": "math",
+          "method": "debate",
+          "rows": 25,
+          "finished": true,
+          "path": "heldout/batch_03/math/debate/20261217-045533-603760_math_debate-r1-b4000.json",
+          "sha256": "4300e31f3b3b0546bbec86aff19587a760c14df79c925ca08a22bef9eb6592f1"
+        },
+        {
+          "task": "math",
+          "method": "orchestrator",
+          "rows": 25,
+          "finished": true,
+          "path": "heldout/batch_03/math/orchestrator/20261217-050842-068289_math_orchestrator-w2-c1-b4000.json",
+          "sha256": "f5416765e5dd0d5afed47ec2ce4d5e335c73e52cedef6a868b048b56cc022474"
+        },
+        {
+          "task": "math",
+          "method": "critic_refiner",
+          "rows": 25,
+          "finished": true,
+          "path": "heldout/batch_03/math/critic_refiner/20261217-052202-058723_math_critic_refiner-standard-b8000.json",
+          "sha256": "2d5d22809e9cea95231c8fa9f0ef255c471cf6bf74a915920b213842d3d2574d"
+        },
+        {
+          "task": "hotpotqa",
+          "method": "cot",
+          "rows": 25,
+          "finished": true,
+          "path": "heldout/batch_03/hotpotqa/cot/20261217-053722-163912_hotpotqa_cot-b4000.json",
+          "sha256": "9e22b805e3cadd5814529970b4fcb60096d32927a0c9c87bbd1f874a0e5687b2"
+        },
+        {
+          "task": "hotpotqa",
+          "method": "self_consistency",
+          "rows": 25,
+          "finished": true,
+          "path": "heldout/batch_03/hotpotqa/self_consistency/20261217-054045-840185_hotpotqa_self_consistency-k3-b8000.json",
+          "sha256": "d0d6d615b9b84ac675bdf09aefea2cac278d575430e5cec0ce63b48c9217da51"
+        },
+        {
+          "task": "hotpotqa",
+          "method": "best_of_n",
+          "rows": 25,
+          "finished": true,
+          "path": "heldout/batch_03/hotpotqa/best_of_n/20261217-055206-086140_hotpotqa_best_of_n-k3-v0.4-b4000.json",
+          "sha256": "49be134fe0635e4098dc7b5a7f09e3f6886f5649d085c9023576e8c5958b9464"
+        },
+        {
+          "task": "hotpotqa",
+          "method": "debate",
+          "rows": 25,
+          "finished": true,
+          "path": "heldout/batch_03/hotpotqa/debate/20261217-060228-186522_hotpotqa_debate-r1-b4000.json",
+          "sha256": "f2961529ad91e84a6ccf9bcc6228dee790922706eac5d82b6fef5e14016288ec"
+        },
+        {
+          "task": "hotpotqa",
+          "method": "orchestrator",
+          "rows": 25,
+          "finished": true,
+          "path": "heldout/batch_03/hotpotqa/orchestrator/20261217-061734-917129_hotpotqa_orchestrator-w2-c1-b8000.json",
+          "sha256": "c015872af3c192d0c6dbec6999760da8dcdb30bc847e4c01d90a02ab25d2e8aa"
+        },
+        {
+          "task": "hotpotqa",
+          "method": "critic_refiner",
+          "rows": 25,
+          "finished": true,
+          "path": "heldout/batch_03/hotpotqa/critic_refiner/20261217-063816-985498_hotpotqa_critic_refiner-standard-b4000.json",
+          "sha256": "9eeb9b1931d565f703472f328c720967c8396b2b44cf746af53d06abf74e8084"
+        }
+      ],
+      "included": true
+    },
+    {
+      "batch": 4,
+      "observations": 300,
+      "finished_jobs": 12,
+      "jobs": [
+        {
+          "task": "math",
+          "method": "cot",
+          "rows": 25,
+          "finished": true,
+          "path": "heldout/batch_04/math/cot/20261217-065108-010847_math_cot-b8000.json",
+          "sha256": "940d1da6094e95c1e7c9478acef7794c263825a510581e80a1e45d5b9f78c517"
+        },
+        {
+          "task": "math",
+          "method": "self_consistency",
+          "rows": 25,
+          "finished": true,
+          "path": "heldout/batch_04/math/self_consistency/20261217-065912-001788_math_self_consistency-k3-b8000.json",
+          "sha256": "bf7b987da6ce0760167b5f4dc6da4dd268413f2ce2bad1e75ad59d2b37bfcba3"
+        },
+        {
+          "task": "math",
+          "method": "best_of_n",
+          "rows": 25,
+          "finished": true,
+          "path": "heldout/batch_04/math/best_of_n/20261217-071347-360850_math_best_of_n-k3-v0.4-b8000.json",
+          "sha256": "cd029d0125f25f1bcdc361edde4ab5d699b3f264fe27886436c21c6ef4696835"
+        },
+        {
+          "task": "math",
+          "method": "debate",
+          "rows": 25,
+          "finished": true,
+          "path": "heldout/batch_04/math/debate/20261217-072931-313557_math_debate-r1-b4000.json",
+          "sha256": "bbb869da56554354d9bf5e6d63f6dfc6b452379604073d9b4a84db93ae72b45e"
+        },
+        {
+          "task": "math",
+          "method": "orchestrator",
+          "rows": 25,
+          "finished": true,
+          "path": "heldout/batch_04/math/orchestrator/20261217-074231-236937_math_orchestrator-w2-c1-b4000.json",
+          "sha256": "b9a996beba012d99b8a964acbf95e9e9b2310e5a1f836c80682b31883fab4865"
+        },
+        {
+          "task": "math",
+          "method": "critic_refiner",
+          "rows": 25,
+          "finished": true,
+          "path": "heldout/batch_04/math/critic_refiner/20261217-075606-217022_math_critic_refiner-standard-b8000.json",
+          "sha256": "f163119129480524944356d509b1a0e4c49fe05af26ca2e2028d9448093f403f"
+        },
+        {
+          "task": "hotpotqa",
+          "method": "cot",
+          "rows": 25,
+          "finished": true,
+          "path": "heldout/batch_04/hotpotqa/cot/20261217-081301-397097_hotpotqa_cot-b4000.json",
+          "sha256": "fbb7733336c9a65446b3e7fb3a8013e65892fcc8954a331a766962f72f7c94a5"
+        },
+        {
+          "task": "hotpotqa",
+          "method": "self_consistency",
+          "rows": 25,
+          "finished": true,
+          "path": "heldout/batch_04/hotpotqa/self_consistency/20261217-081631-766484_hotpotqa_self_consistency-k3-b8000.json",
+          "sha256": "e0ab7b7801783ffac6a8c81758015ee5b534fdbbffe66bcdf18a230714ac65f6"
+        },
+        {
+          "task": "hotpotqa",
+          "method": "best_of_n",
+          "rows": 25,
+          "finished": true,
+          "path": "heldout/batch_04/hotpotqa/best_of_n/20261217-082652-635277_hotpotqa_best_of_n-k3-v0.4-b4000.json",
+          "sha256": "c9731baa3f574aeeb7ad98119ed2d9a780bc4fa7091e6e74485ee117d8c674aa"
+        },
+        {
+          "task": "hotpotqa",
+          "method": "debate",
+          "rows": 25,
+          "finished": true,
+          "path": "heldout/batch_04/hotpotqa/debate/20261217-083833-886250_hotpotqa_debate-r1-b4000.json",
+          "sha256": "f0e0ce87586d44af48b706ad25d61b74006f2ebd10e76549bcfbc446251cb7f7"
+        },
+        {
+          "task": "hotpotqa",
+          "method": "orchestrator",
+          "rows": 25,
+          "finished": true,
+          "path": "heldout/batch_04/hotpotqa/orchestrator/20261217-085411-492574_hotpotqa_orchestrator-w2-c1-b8000.json",
+          "sha256": "11d5c6bf073d48a0cc338aca361133eba666bd1b5493a8419c944a7421965b01"
+        },
+        {
+          "task": "hotpotqa",
+          "method": "critic_refiner",
+          "rows": 25,
+          "finished": true,
+          "path": "heldout/batch_04/hotpotqa/critic_refiner/20261217-091515-665436_hotpotqa_critic_refiner-standard-b4000.json",
+          "sha256": "f5ce6a7627563c026cf1e7818e8a8783fb3ce3de75ac1bbce4ead3dc4386ecdc"
+        }
+      ],
+      "included": true
+    },
+    {
+      "batch": 5,
+      "observations": 300,
+      "finished_jobs": 12,
+      "jobs": [
+        {
+          "task": "math",
+          "method": "cot",
+          "rows": 25,
+          "finished": true,
+          "path": "heldout/batch_05/math/cot/20261217-092641-398633_math_cot-b8000.json",
+          "sha256": "0b2e5f5b08963d60bc94f8a83d8febb9334cfd9cb949cc1ae8b40407769934ae"
+        },
+        {
+          "task": "math",
+          "method": "self_consistency",
+          "rows": 25,
+          "finished": true,
+          "path": "heldout/batch_05/math/self_consistency/20261217-093627-830157_math_self_consistency-k3-b8000.json",
+          "sha256": "c1d9d9cbb3208e4b07022b1a7cd1ae77efc6a8ce38fe99d2a5f9629fea32e9f5"
+        },
+        {
+          "task": "math",
+          "method": "best_of_n",
+          "rows": 25,
+          "finished": true,
+          "path": "heldout/batch_05/math/best_of_n/20261217-095618-949718_math_best_of_n-k3-v0.4-b8000.json",
+          "sha256": "1e11d2b1be019269a753d618fe68178a27fe4769d42a5b21d08596ca71c33061"
+        },
+        {
+          "task": "math",
+          "method": "debate",
+          "rows": 25,
+          "finished": true,
+          "path": "heldout/batch_05/math/debate/20261217-101746-900846_math_debate-r1-b4000.json",
+          "sha256": "ff1aed612e12b5c1cee9247e4cee44a781b51baa1d42daa13c4fb737bdb628cd"
+        },
+        {
+          "task": "math",
+          "method": "orchestrator",
+          "rows": 25,
+          "finished": true,
+          "path": "heldout/batch_05/math/orchestrator/20261217-103310-119360_math_orchestrator-w2-c1-b4000.json",
+          "sha256": "a88df1aab186400403419244306f8aad946341ac97f8a3769c49947607c65a14"
+        },
+        {
+          "task": "math",
+          "method": "critic_refiner",
+          "rows": 25,
+          "finished": true,
+          "path": "heldout/batch_05/math/critic_refiner/20261217-104855-157368_math_critic_refiner-standard-b8000.json",
+          "sha256": "47df88951759b08206f4e3a2d23564c1e0c37f47f252ab2b7093ca5e6df2d655"
+        },
+        {
+          "task": "hotpotqa",
+          "method": "cot",
+          "rows": 25,
+          "finished": true,
+          "path": "heldout/batch_05/hotpotqa/cot/20261217-111311-681262_hotpotqa_cot-b4000.json",
+          "sha256": "d1466967da119dd8bfb5be2c03f31a99317162d454fe05edab1b88288a57bc4f"
+        },
+        {
+          "task": "hotpotqa",
+          "method": "self_consistency",
+          "rows": 25,
+          "finished": true,
+          "path": "heldout/batch_05/hotpotqa/self_consistency/20261217-111807-836167_hotpotqa_self_consistency-k3-b8000.json",
+          "sha256": "6b778233c1495957a3190e82ca1efe2cd7584111655d44b1afcc3604af035ddd"
+        },
+        {
+          "task": "hotpotqa",
+          "method": "best_of_n",
+          "rows": 25,
+          "finished": true,
+          "path": "heldout/batch_05/hotpotqa/best_of_n/20261217-112934-126823_hotpotqa_best_of_n-k3-v0.4-b4000.json",
+          "sha256": "ff22be1690acec184945f57061de681a07e25d55676b2f0b3135ab8bd2d30dd8"
+        },
+        {
+          "task": "hotpotqa",
+          "method": "debate",
+          "rows": 25,
+          "finished": true,
+          "path": "heldout/batch_05/hotpotqa/debate/20261217-114253-267443_hotpotqa_debate-r1-b4000.json",
+          "sha256": "35dfa819af64dc75bde4af399678a15112632894ac94182ae871a79533d2affd"
+        },
+        {
+          "task": "hotpotqa",
+          "method": "orchestrator",
+          "rows": 25,
+          "finished": true,
+          "path": "heldout/batch_05/hotpotqa/orchestrator/20261217-115930-390719_hotpotqa_orchestrator-w2-c1-b8000.json",
+          "sha256": "f36c3706c2148018708b9d6182d5360d40970d95e1243cd569a88e3d2b4f6d82"
+        },
+        {
+          "task": "hotpotqa",
+          "method": "critic_refiner",
+          "rows": 25,
+          "finished": true,
+          "path": "heldout/batch_05/hotpotqa/critic_refiner/20261217-122604-921020_hotpotqa_critic_refiner-standard-b4000.json",
+          "sha256": "50ae8877151fede51db7806dfd295b607064bc822aa490be6d3c4ec09785b277"
+        }
+      ],
+      "included": true
+    },
+    {
+      "batch": 6,
+      "observations": 300,
+      "finished_jobs": 12,
+      "jobs": [
+        {
+          "task": "math",
+          "method": "cot",
+          "rows": 25,
+          "finished": true,
+          "path": "heldout/batch_06/math/cot/20261217-124143-306676_math_cot-b8000.json",
+          "sha256": "85fb70e40783760d3448d2d64c2c525d07bfe7a1d674213aca83096fc83c99d4"
+        },
+        {
+          "task": "math",
+          "method": "self_consistency",
+          "rows": 25,
+          "finished": true,
+          "path": "heldout/batch_06/math/self_consistency/20261217-125255-053258_math_self_consistency-k3-b8000.json",
+          "sha256": "652368dc8c5bb9baf10060bd8adf0da6bde580bb2ebca1ad2cbee2bb63b7bb4c"
+        },
+        {
+          "task": "math",
+          "method": "best_of_n",
+          "rows": 25,
+          "finished": true,
+          "path": "heldout/batch_06/math/best_of_n/20261217-131658-383510_math_best_of_n-k3-v0.4-b8000.json",
+          "sha256": "7f0a6d76856fe69ab8652f76bd18d295c24912ec1c0033b5fe6d02d0018bccb4"
+        },
+        {
+          "task": "math",
+          "method": "debate",
+          "rows": 25,
+          "finished": true,
+          "path": "heldout/batch_06/math/debate/20261217-133744-134350_math_debate-r1-b4000.json",
+          "sha256": "1fe9a0490af211e55dc21a5037f7c6a5e0d4bea8f121a59ca3a3c3b7633cadc4"
+        },
+        {
+          "task": "math",
+          "method": "orchestrator",
+          "rows": 25,
+          "finished": true,
+          "path": "heldout/batch_06/math/orchestrator/20261217-135425-599950_math_orchestrator-w2-c1-b4000.json",
+          "sha256": "77395f5c0ab73ceadb7217520ec57d0a1dc7039a3cc09c39a4fe9aa0930ea13e"
+        },
+        {
+          "task": "math",
+          "method": "critic_refiner",
+          "rows": 25,
+          "finished": true,
+          "path": "heldout/batch_06/math/critic_refiner/20261217-141107-553225_math_critic_refiner-standard-b8000.json",
+          "sha256": "b67e0252ad125b5931ef7c7fd466a29d4307a777e90de1650fd5ad82576a578a"
+        },
+        {
+          "task": "hotpotqa",
+          "method": "cot",
+          "rows": 25,
+          "finished": true,
+          "path": "heldout/batch_06/hotpotqa/cot/20261217-143209-755698_hotpotqa_cot-b4000.json",
+          "sha256": "15e67a358189b8614c0de7afd7f1649814eebd05273dc2c1ceec3731b729281d"
+        },
+        {
+          "task": "hotpotqa",
+          "method": "self_consistency",
+          "rows": 25,
+          "finished": true,
+          "path": "heldout/batch_06/hotpotqa/self_consistency/20261217-143615-026136_hotpotqa_self_consistency-k3-b8000.json",
+          "sha256": "d53440e6f6ccbb279d1f24ebe8c4b0c7aa359752bc21ed9b0407a07456f4c028"
+        },
+        {
+          "task": "hotpotqa",
+          "method": "best_of_n",
+          "rows": 25,
+          "finished": true,
+          "path": "heldout/batch_06/hotpotqa/best_of_n/20261217-144439-905124_hotpotqa_best_of_n-k3-v0.4-b4000.json",
+          "sha256": "c8f96fa068288250d70cf85d9df4b77d85e2c0b47efa8beb3e16c375223f1891"
+        },
+        {
+          "task": "hotpotqa",
+          "method": "debate",
+          "rows": 25,
+          "finished": true,
+          "path": "heldout/batch_06/hotpotqa/debate/20261217-145656-914519_hotpotqa_debate-r1-b4000.json",
+          "sha256": "b642eb8d68a797546d14d93492ea12a6f4a3fa4d82cbe914c21dd8e8ca33c1e2"
+        },
+        {
+          "task": "hotpotqa",
+          "method": "orchestrator",
+          "rows": 25,
+          "finished": true,
+          "path": "heldout/batch_06/hotpotqa/orchestrator/20261217-151346-906098_hotpotqa_orchestrator-w2-c1-b8000.json",
+          "sha256": "a16fbbabc4f200dba73f59f1e8d83e1e200adbd2af99a78c2b394ff034613fae"
+        },
+        {
+          "task": "hotpotqa",
+          "method": "critic_refiner",
+          "rows": 25,
+          "finished": true,
+          "path": "heldout/batch_06/hotpotqa/critic_refiner/20261217-153239-683315_hotpotqa_critic_refiner-standard-b4000.json",
+          "sha256": "26f75d067f0bbed7614862bbd81136346004c23d453a9a1a77cf1d45851694b4"
+        }
+      ],
+      "included": true
+    }
+  ],
+  "dataset_sha256": "a0289de4f18f7ecafea50ed2b7d7b15ee8bd8def9aedefe50eb99693f00efa95",
+  "plan_sha256": "430afd311a0fb2e7fceee414e9cdcf0ec200ee58cfe79b9e5ca4798a5cdfab90"
+}

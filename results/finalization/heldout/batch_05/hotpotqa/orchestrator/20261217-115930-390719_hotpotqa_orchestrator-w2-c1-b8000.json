@@ -1,0 +1,1794 @@
+{
+ "summary": {
+  "run_date": "2026-12-17T11:59:30+04:00",
+  "task": "hotpotqa",
+  "task_options": {},
+  "method": "orchestrator",
+  "config": {
+   "workers": 2,
+   "concurrency": 1
+  },
+  "completion_budget": 8000,
+  "temperature": 0.7,
+  "model_override": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "seed": 0,
+  "offset": 20,
+  "n_items": 5,
+  "repeats": 5,
+  "git_commit": "9879173",
+  "items_sha256": "6fb19b4b103dfcd161f5c93e667a4292b476fb0ae446e4e7ac96a77bb8246577",
+  "resolved_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "provider_fingerprint": "7ca1fa200f1e82535aa1c0528805a664662797e31b0bb80ac7ad72634c68fa27",
+  "sample_namespace": "heldout-v1/hotpotqa/orchestrator/b8000",
+  "finished": true,
+  "runs": 25,
+  "accuracy": 0.24,
+  "no_answer": 4,
+  "cut_off_calls": 37,
+  "runs_with_cut_off_calls": 18,
+  "prompt_tokens": 161329,
+  "completion_tokens": 141012,
+  "total_tokens": 302341,
+  "mean_total_tokens_per_run": 12093.64,
+  "runs_missing_token_counts": 0,
+  "calls": 100,
+  "cached_calls": 0,
+  "wall_clock_seconds": 1594.45,
+  "models": [
+   "nvidia/nemotron-3.5-lightning-30b-a3b"
+  ],
+  "mean_f1": 0.5617777777777778
+ },
+ "runs": [
+  {
+   "id": "hotpotqa-5ab7d33d5542992aa3b8c859",
+   "repeat": 0,
+   "gold": "Donald Wayne Johnson",
+   "predicted": "Don Johnson",
+   "correct": false,
+   "f1": 0.4,
+   "prompt_tokens": 6882,
+   "completion_tokens": 3938,
+   "total_tokens": 10820,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 139.82066891697468,
+   "cut_off_calls": 1,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "Answer: Don Johnson",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 1669,
+     "completion_tokens": 2000,
+     "seconds": 119.34050599997863,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "Subtask 1: Identifying relevant facts and relationships:\n- Document [1] states: \"Donald Wayne Johnson (born December 15, 1949) is an American actor… He played the role of James 'Sonny' Crockett in the 1980s television series 'Miami Vice'.\"\n- Document [10] states: \"Word of Honor is an American television film released in 2003. It stars Don Johnson, Jeanne Tripplehorn, Sharon Lawrence, John Heard and Arliss Howard.\"\n- Relationship: Don Johnson is the actor who appeared in both \"Miami Vice\" and \"Word of Honor.\" No other actor from the provided documents is listed in both productions.\n\nAnswer: Don Johnson",
+     "prompt_tokens": 1669,
+     "completion_tokens": 1163,
+     "seconds": 11.8599496249808,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "worker_2",
+     "text": "Answer: Don Johnson",
+     "prompt_tokens": 1670,
+     "completion_tokens": 481,
+     "seconds": 5.522803291969467,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "synthesizer",
+     "text": "Answer: Don Johnson",
+     "prompt_tokens": 1874,
+     "completion_tokens": 294,
+     "seconds": 3.0702835000120103,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ab7d33d5542992aa3b8c859",
+   "repeat": 1,
+   "gold": "Donald Wayne Johnson",
+   "predicted": "Don Johnson",
+   "correct": false,
+   "f1": 0.4,
+   "prompt_tokens": 7112,
+   "completion_tokens": 4743,
+   "total_tokens": 11855,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 50.98731637495803,
+   "cut_off_calls": 0,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Identify the principal cast members of the 2003 television film 'Word of Honor' from the provided documents.",
+     "Identify the principal cast members of the 1980s television series 'Miami Vice' from the provided documents."
+    ],
+    "planner_fallback": false
+   },
+   "text": "Answer: Don Johnson",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "[\n  \"Identify the principal cast members of the 2003 television film 'Word of Honor' from the provided documents.\",\n  \"Identify the principal cast members of the 1980s television series 'Miami Vice' from the provided documents.\"\n]\nAnswer: Don Johnson",
+     "prompt_tokens": 1669,
+     "completion_tokens": 1659,
+     "seconds": 18.520120541972574,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "worker_1",
+     "text": "**Findings:**\n- From document [10], the principal cast of the 2003 television film *Word of Honor* are: Don Johnson, Jeanne Tripplehorn, Sharon Lawrence, John Heard, and Arliss Howard.\n- From document [1], Don Johnson played the role of James \"Sonny\" Crockett in the 1980s television series *Miami Vice*.\n- No other cast members from *Word of Honor* are documented as appearing in *Miami Vice* in the provided texts.\n- The only actor who starred in both *Word of Honor* and *Miami Vice* is Don Johnson.\n\n**Uncertainty:** None identified; all information is explicitly stated in the source documents.\n\nAnswer: Don Johnson",
+     "prompt_tokens": 1681,
+     "completion_tokens": 1297,
+     "seconds": 14.73916241695406,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "worker_2",
+     "text": "**Assigned Subtask Findings:**  \nFrom the provided documents, the principal cast members of the 1980s series *Miami Vice* identified are:  \n- **Don Johnson** as James \"Sonny\" Crockett (Doc [1])  \n- **Philip Michael Thomas** as detective Ricardo Tubbs (Doc [3])  \n\n*Word of Honor* (2003) stars Don Johnson, Jeanne Tripplehorn, Sharon Lawrence, John Heard, and Arliss Howard (Doc [10]).  \n\n**Overlap:** The only actor from the given documents who appears in both *Word of Honor* and *Miami Vice* is **Don Johnson**.\n\n**Uncertainty:** Doc [9] lists guest appearances but is not fully excerpted; however, the core principal cast above is fully supported by the other documents.\n\nAnswer: Don Johnson",
+     "prompt_tokens": 1682,
+     "completion_tokens": 1095,
+     "seconds": 11.261581250000745,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "synthesizer",
+     "text": "Answer: Don Johnson",
+     "prompt_tokens": 2080,
+     "completion_tokens": 692,
+     "seconds": 6.444022417010274,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ab7d33d5542992aa3b8c859",
+   "repeat": 2,
+   "gold": "Donald Wayne Johnson",
+   "predicted": "Don Johnson",
+   "correct": false,
+   "f1": 0.4,
+   "prompt_tokens": 7024,
+   "completion_tokens": 4484,
+   "total_tokens": 11508,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 48.73750008299248,
+   "cut_off_calls": 0,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Identify all actors who starred in the 2003 television film Word of Honor using the provided documents.",
+     "Identify all actors who starred in the 1980s television series Miami Vice using the provided documents."
+    ],
+    "planner_fallback": false
+   },
+   "text": "Answer: Don Johnson",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "[\n  \"Identify all actors who starred in the 2003 television film Word of Honor using the provided documents.\",\n  \"Identify all actors who starred in the 1980s television series Miami Vice using the provided documents.\"\n]\nAnswer: Don Johnson",
+     "prompt_tokens": 1669,
+     "completion_tokens": 1561,
+     "seconds": 19.88538516702829,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "worker_1",
+     "text": "The 2003 television film *Word of Honor* stars the following actors, as listed in the source document: Don Johnson, Jeanne Tripplehorn, Sharon Lawrence, John Heard, and Arliss Howard.\n\nAnswer: Don Johnson, Jeanne Tripplehorn, Sharon Lawrence, John Heard and Arliss Howard",
+     "prompt_tokens": 1679,
+     "completion_tokens": 1041,
+     "seconds": 9.690300458983984,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "worker_2",
+     "text": "**Findings:**\n- Document [10] lists the cast of the 2003 television film *Word of Honor* as: Don Johnson, Jeanne Tripplehorn, Sharon Lawrence, John Heard, and Arliss Howard.\n- Document [1] identifies Donald Wayne Johnson (born December 15, 1949) as the actor who played James \"Sonny\" Crockett in the 1980s television series *Miami Vice*.\n- No other actors from the *Word of Honor* cast are confirmed in the provided documents as having starred in *Miami Vice*. Philip Michael Thomas (document [3]) and Arielle Dombasle (document [8]) appeared in *Miami Vice* but are not in the *Word of Honor* cast list.\n\nThe only actor explicitly documented to have appeared in both *Word of Honor* and *Miami Vice* is Don Johnson.\n\nAnswer: Don Johnson",
+     "prompt_tokens": 1679,
+     "completion_tokens": 1253,
+     "seconds": 11.56741995800985,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "synthesizer",
+     "text": "Answer: Don Johnson",
+     "prompt_tokens": 1997,
+     "completion_tokens": 629,
+     "seconds": 7.57314845797373,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ab7d33d5542992aa3b8c859",
+   "repeat": 3,
+   "gold": "Donald Wayne Johnson",
+   "predicted": "Don Johnson",
+   "correct": false,
+   "f1": 0.4,
+   "prompt_tokens": 6962,
+   "completion_tokens": 4053,
+   "total_tokens": 11015,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 37.778828375041485,
+   "cut_off_calls": 0,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Identify the principal cast members listed for the 2003 television film 'Word of Honor' from the supplied documents.",
+     "Cross-reference those cast members with actors documented to have appeared in the television series 'Miami Vice' from the supplied documents to find the common performer."
+    ],
+    "planner_fallback": false
+   },
+   "text": "Answer: Don Johnson",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "[\n  \"Identify the principal cast members listed for the 2003 television film 'Word of Honor' from the supplied documents.\",\n  \"Cross-reference those cast members with actors documented to have appeared in the television series 'Miami Vice' from the supplied documents to find the common performer.\"\n]\n\nAnswer: Don Johnson",
+     "prompt_tokens": 1669,
+     "completion_tokens": 1416,
+     "seconds": 13.499657334003132,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "worker_1",
+     "text": "From the supplied documents, the principal cast of the 2003 television film *Word of Honor* (Doc [10]) includes Don Johnson, Jeanne Tripplehorn, Sharon Lawrence, John Heard, and Arliss Howard. Doc [1] confirms that Don Johnson played the role of James \"Sonny\" Crockett in the 1980s television series *Miami Vice*. No other actor from the *Word of Honor* cast is listed as appearing in *Miami Vice* in the provided materials. Thus, Don Johnson is the actor who starred in both.\n\nAnswer: Don Johnson",
+     "prompt_tokens": 1682,
+     "completion_tokens": 1031,
+     "seconds": 9.416036124981474,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "worker_2",
+     "text": "Don Johnson played James \"Sonny\" Crockett in the 1980s series \"Miami Vice\" (Doc [1]) and starred in the 2003 television film \"Word of Honor\" (Doc [10]).\n\nAnswer: Don Johnson",
+     "prompt_tokens": 1686,
+     "completion_tokens": 1110,
+     "seconds": 10.438869915960822,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "synthesizer",
+     "text": "Answer: Don Johnson",
+     "prompt_tokens": 1925,
+     "completion_tokens": 496,
+     "seconds": 4.3998034579562955,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ab7d33d5542992aa3b8c859",
+   "repeat": 4,
+   "gold": "Donald Wayne Johnson",
+   "predicted": "Don Johnson",
+   "correct": false,
+   "f1": 0.4,
+   "prompt_tokens": 6862,
+   "completion_tokens": 4146,
+   "total_tokens": 11008,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 49.35477533302037,
+   "cut_off_calls": 1,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "Answer: Don Johnson",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 1669,
+     "completion_tokens": 2000,
+     "seconds": 21.59800549998181,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "Relevant findings from the documents:\n- Document [1] identifies Donald Wayne Johnson as the actor who played James \"Sonny\" Crockett in the 1980s television series \"Miami Vice.\"\n- Document [10] lists Don Johnson as a star of the 2003 American television film \"Word of Honor,\" alongside Jeanne Tripplehorn, Sharon Lawrence, John Heard, and Arliss Howard.\n- No other actor is explicitly documented as appearing in both productions across the provided texts.\n\nThe only actor confirmed in both \"Word of Honor\" and \"Miami Vice\" based on the source material is Don Johnson.\n\nAnswer: Don Johnson",
+     "prompt_tokens": 1669,
+     "completion_tokens": 973,
+     "seconds": 15.352240917040035,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "worker_2",
+     "text": "Answer: Don Johnson",
+     "prompt_tokens": 1670,
+     "completion_tokens": 621,
+     "seconds": 7.675232374982443,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "synthesizer",
+     "text": "Answer: Don Johnson",
+     "prompt_tokens": 1854,
+     "completion_tokens": 552,
+     "seconds": 4.704310791974422,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a74a26a55429979e28829d6",
+   "repeat": 0,
+   "gold": "Béla Viktor János Bartók",
+   "predicted": "Béla Bartók",
+   "correct": false,
+   "f1": 0.6666666666666666,
+   "prompt_tokens": 7150,
+   "completion_tokens": 3590,
+   "total_tokens": 10740,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 36.653673249995336,
+   "cut_off_calls": 0,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Determine the birth date of Paul Hindemith from the supplied documents.",
+     "Determine the birth date of Béla Bartók from the supplied documents."
+    ],
+    "planner_fallback": false
+   },
+   "text": "Answer: Béla Bartók",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "[\n  \"Determine the birth date of Paul Hindemith from the supplied documents.\",\n  \"Determine the birth date of Béla Bartók from the supplied documents.\"\n]\nAnswer: Béla Viktor János Bartók",
+     "prompt_tokens": 1750,
+     "completion_tokens": 1579,
+     "seconds": 15.653704833006486,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "worker_1",
+     "text": "From the supplied documents:\n- Document [10] gives Paul Hindemith's birth date as **16 November 1895**.\n- Document [2] gives Béla Viktor János Bartók's birth date as **25 March 1881**.\n\nComparing the two, Béla Bartók was born earlier (1881 vs. 1895), a difference of approximately 14 years.\n\nAnswer: Béla Bartók",
+     "prompt_tokens": 1752,
+     "completion_tokens": 1054,
+     "seconds": 11.055469500017352,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "worker_2",
+     "text": "Answer: 25 March 1881",
+     "prompt_tokens": 1751,
+     "completion_tokens": 443,
+     "seconds": 3.881079333019443,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "synthesizer",
+     "text": "Answer: Béla Bartók",
+     "prompt_tokens": 1897,
+     "completion_tokens": 514,
+     "seconds": 6.039188124996144,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a74a26a55429979e28829d6",
+   "repeat": 1,
+   "gold": "Béla Viktor János Bartók",
+   "predicted": "Béla Bartók (25 March 1881)",
+   "correct": false,
+   "f1": 0.4444444444444445,
+   "prompt_tokens": 7305,
+   "completion_tokens": 5331,
+   "total_tokens": 12636,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 46.074734333960805,
+   "cut_off_calls": 1,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "Answer: Béla Bartók (25 March 1881)",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 1750,
+     "completion_tokens": 2000,
+     "seconds": 16.16498187498655,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "**Subtask 1: Identify relevant facts and relationships**\nFrom the provided documents:\n- Document [2] states: \"Béla Viktor János Bartók ( ; ] ; 25 March 1881 – 26 September 1945)\" → Birth date: **25 March 1881**\n- Document [10] states: \"Paul Hindemith ( ) (16 November 1895 – 28 December 1963)\" → Birth date: **16 November 1895**\n\nComparison: Béla Bartók was born on 25 March 1881, and Paul Hindemith was born on 16 November 1895. Bartók predates Hindemith by approximately 14 years.\n\n**Uncertainty**: None; both birth dates are explicitly given in the source documents.\n\nAnswer: Béla Bartók (25 March 1881)",
+     "prompt_tokens": 1750,
+     "completion_tokens": 1521,
+     "seconds": 12.385533999942709,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "worker_2",
+     "text": "Béla Viktor János Bartók was born on 25 March 1881, while Paul Hindemith was born on 16 November 1895. Therefore, Bartók was born earlier, approximately 14 years before Hindemith.\n\nAnswer: Béla Bartók",
+     "prompt_tokens": 1751,
+     "completion_tokens": 1135,
+     "seconds": 11.839108832995407,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "synthesizer",
+     "text": "Answer: Béla Bartók (25 March 1881)",
+     "prompt_tokens": 2054,
+     "completion_tokens": 675,
+     "seconds": 5.661771834013052,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a74a26a55429979e28829d6",
+   "repeat": 2,
+   "gold": "Béla Viktor János Bartók",
+   "predicted": "Béla Viktor János Bartók",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 7205,
+   "completion_tokens": 5288,
+   "total_tokens": 12493,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 47.13977237499785,
+   "cut_off_calls": 1,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "Béla Viktor János Bartók (born 25 March 1881) was born earlier than Paul Hindemith (born 16 November 1895).\n\nAnswer: Béla Viktor János Bartók",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 1750,
+     "completion_tokens": 2000,
+     "seconds": 14.6273998329998,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "Subtask 1: Relevant facts identified.  \n- Béla Viktor János Bartók was born on 25 March 1881 (Document [2]).  \n- Paul Hindemith was born on 16 November 1895 (Document [10]).  \n- Bartók was born 14 years earlier than Hindemith.  \n- No uncertainty.\n\nAnswer: Béla Bartók",
+     "prompt_tokens": 1750,
+     "completion_tokens": 1233,
+     "seconds": 12.899290125002153,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "worker_2",
+     "text": "Béla Viktor János Bartók was born on 25 March 1881, while Paul Hindemith was born on 16 November 1895. Comparing the birth years, Bartók (1881) was born 14 years earlier than Hindemith (1895).\n\nAnswer: Béla Viktor János Bartók",
+     "prompt_tokens": 1751,
+     "completion_tokens": 1213,
+     "seconds": 10.847686540975701,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "synthesizer",
+     "text": "Béla Viktor János Bartók (born 25 March 1881) was born earlier than Paul Hindemith (born 16 November 1895).\n\nAnswer: Béla Viktor János Bartók",
+     "prompt_tokens": 1954,
+     "completion_tokens": 842,
+     "seconds": 8.740565915999468,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a74a26a55429979e28829d6",
+   "repeat": 3,
+   "gold": "Béla Viktor János Bartók",
+   "predicted": "Béla Bartók",
+   "correct": false,
+   "f1": 0.6666666666666666,
+   "prompt_tokens": 7158,
+   "completion_tokens": 6013,
+   "total_tokens": 13171,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 60.88213129201904,
+   "cut_off_calls": 1,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Determine Béla Bartók's birth date from the provided documents",
+     "Determine Paul Hindemith's birth date from the provided documents"
+    ],
+    "planner_fallback": false
+   },
+   "text": "Answer: Béla Bartók",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "[\n  \"Determine Béla Bartók's birth date from the provided documents\",\n  \"Determine Paul Hindemith's birth date from the provided documents\"\n]\nAnswer: Béla Bartók",
+     "prompt_tokens": 1750,
+     "completion_tokens": 1678,
+     "seconds": 16.432287042029202,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "worker_1",
+     "text": "",
+     "prompt_tokens": 1749,
+     "completion_tokens": 2000,
+     "seconds": 16.838114125013817,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_2",
+     "text": "From document [10], Paul Hindemith's birth date is explicitly given as 16 November 1895 (shown as \"Paul Hindemith ( ) (16 November 1895 – 28 December 1963)\").\n\nNote: Béla Bartók's birth date (25 March 1881) appears in document [2], making Bartók the earlier of the two composers, but the assigned subtask focuses solely on Hindemith's birth date.\n\nAnswer: 16 November 1895",
+     "prompt_tokens": 1750,
+     "completion_tokens": 1086,
+     "seconds": 11.614969292015303,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "synthesizer",
+     "text": "Answer: Béla Bartók",
+     "prompt_tokens": 1909,
+     "completion_tokens": 1249,
+     "seconds": 15.968439791991841,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a74a26a55429979e28829d6",
+   "repeat": 4,
+   "gold": "Béla Viktor János Bartók",
+   "predicted": "Béla Bartók",
+   "correct": false,
+   "f1": 0.6666666666666666,
+   "prompt_tokens": 7277,
+   "completion_tokens": 5451,
+   "total_tokens": 12728,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 73.86492712498875,
+   "cut_off_calls": 1,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "Answer: Béla Bartók",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 1750,
+     "completion_tokens": 2000,
+     "seconds": 26.719587333034724,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "**Subtask 1: Identify relevant facts and relationships**\n- From Document [2]: Béla Viktor János Bartók was born on **25 March 1881**.\n- From Document [10]: Paul Hindemith was born on **16 November 1895**.\n- Comparison: Bartók (1881) was born approximately 14 years earlier than Hindemith (1895).\n- No factual uncertainty; both birth dates are explicitly provided in the source documents.\n\nAnswer: Béla Bartók (25 March 1881)",
+     "prompt_tokens": 1750,
+     "completion_tokens": 1287,
+     "seconds": 11.554748709022533,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "worker_2",
+     "text": "**Findings:**\n- From Document [2]: Béla Viktor János Bartók was born on **25 March 1881**.\n- From Document [10]: Paul Hindemith was born on **16 November 1895**.\n- Comparing the birth years: 1881 vs. 1895. Béla Bartók was born **earlier** than Paul Hindemith.\n\n**Verification:** Both birth dates are explicitly provided in the source documents. No ambiguity or calculation error is present.\n\nAnswer: Béla Bartók",
+     "prompt_tokens": 1751,
+     "completion_tokens": 1459,
+     "seconds": 22.01207166700624,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "synthesizer",
+     "text": "Answer: Béla Bartók",
+     "prompt_tokens": 2026,
+     "completion_tokens": 705,
+     "seconds": 13.554370124998968,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a8db19d5542994ba4e3dd00",
+   "repeat": 0,
+   "gold": "yes",
+   "predicted": "yes",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 6225,
+   "completion_tokens": 4177,
+   "total_tokens": 10402,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 53.609279124997556,
+   "cut_off_calls": 0,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Determine whether Local H is from the United States using the provided documents.",
+     "Determine whether For Against is from the United States using the provided documents."
+    ],
+    "planner_fallback": false
+   },
+   "text": "Answer: yes",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "[\"Determine whether Local H is from the United States using the provided documents.\", \"Determine whether For Against is from the United States using the provided documents.\"]",
+     "prompt_tokens": 1509,
+     "completion_tokens": 1624,
+     "seconds": 26.774993291008286,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "worker_1",
+     "text": "Local H is identified in the documents as an American rock band formed in Zion, Illinois (Doc [5]), and For Against is explicitly described as a United States post-punk/dream pop band from Lincoln, Nebraska (Doc [7]). Both bands' origins are confirmed as within the United States.\n\nAnswer: yes",
+     "prompt_tokens": 1511,
+     "completion_tokens": 912,
+     "seconds": 8.183973542007152,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "worker_2",
+     "text": "Both bands are confirmed to be from the United States based on the provided documents. Local H is described as \"an American rock band originally formed... in Zion, Illinois\" (Doc [5]). For Against is described as \"a United States post-punk/dream pop band from Lincoln, Nebraska\" (Doc [7]). Therefore, both are U.S.-based bands.\n\nAnswer: yes",
+     "prompt_tokens": 1511,
+     "completion_tokens": 1068,
+     "seconds": 13.274483582994435,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "synthesizer",
+     "text": "Answer: yes",
+     "prompt_tokens": 1694,
+     "completion_tokens": 573,
+     "seconds": 5.350705042015761,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a8db19d5542994ba4e3dd00",
+   "repeat": 1,
+   "gold": "yes",
+   "predicted": "yes",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 6210,
+   "completion_tokens": 4059,
+   "total_tokens": 10269,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 46.58657058299286,
+   "cut_off_calls": 1,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "Answer: yes",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 1509,
+     "completion_tokens": 2000,
+     "seconds": 19.85464887501439,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "Both Local H and For Against are explicitly identified as U.S.-based bands in the provided documents. Local H is described as an \"American rock band\" formed in Zion, Illinois (Doc [5]), and For Against is described as a \"United States post-punk/dream pop band\" from Lincoln, Nebraska (Doc [7]).\n\nAnswer: yes",
+     "prompt_tokens": 1509,
+     "completion_tokens": 715,
+     "seconds": 5.930161957978271,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "worker_2",
+     "text": "Both Local H and For Against are explicitly identified as American bands in the provided documents. Local H is described as \"an American rock band... formed in Zion, Illinois,\" and For Against is described as \"a United States post-punk/dream pop band from Lincoln, Nebraska.\"\n\nAnswer: yes",
+     "prompt_tokens": 1510,
+     "completion_tokens": 779,
+     "seconds": 9.850961874995846,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "synthesizer",
+     "text": "Answer: yes",
+     "prompt_tokens": 1682,
+     "completion_tokens": 565,
+     "seconds": 10.925935958977789,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a8db19d5542994ba4e3dd00",
+   "repeat": 2,
+   "gold": "yes",
+   "predicted": "yes",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 6288,
+   "completion_tokens": 3751,
+   "total_tokens": 10039,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 32.556704792019445,
+   "cut_off_calls": 0,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Determine the country of origin for the band Local H using the provided documents.",
+     "Determine the country of origin for the band For Against using the provided documents."
+    ],
+    "planner_fallback": false
+   },
+   "text": "Answer: yes",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "[\n  \"Determine the country of origin for the band Local H using the provided documents.\",\n  \"Determine the country of origin for the band For Against using the provided documents.\"\n]\nAnswer: yes",
+     "prompt_tokens": 1509,
+     "completion_tokens": 1263,
+     "seconds": 9.919761665980332,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "worker_1",
+     "text": "Both bands are explicitly identified as American in the provided documents: Local H is described as an \"American rock band\" formed in Zion, Illinois (Doc. 5), and For Against is called a \"United States post-punk/dream pop band from Lincoln, Nebraska\" (Doc. 7). \n\nAnswer: yes",
+     "prompt_tokens": 1512,
+     "completion_tokens": 939,
+     "seconds": 6.853630999976303,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "worker_2",
+     "text": "**Assigned Subtask: Country of Origin for For Against**  \nDocument [7] explicitly states: *\"For Against is a United States post-punk/dream pop band from Lincoln, Nebraska.\"* No ambiguity or contradictory information is present. Country of origin: **United States**.\n\n**Overall Question**  \nLocal H is described in Document [5] as an *\"American rock band originally formed by guitarist and vocalist Scott Lucas, bassist Matt Garcia, drummer Joe Daniels, and lead guitarist John Sparkman in Zion, Illinois in 1987.\"* Both bands are confirmed to be from the United States.\n\n**Uncertainty**: None identified.\n\nAnswer: yes",
+     "prompt_tokens": 1512,
+     "completion_tokens": 1060,
+     "seconds": 9.415743249992374,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "synthesizer",
+     "text": "Answer: yes",
+     "prompt_tokens": 1755,
+     "completion_tokens": 489,
+     "seconds": 6.34532391699031,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a8db19d5542994ba4e3dd00",
+   "repeat": 3,
+   "gold": "yes",
+   "predicted": "yes",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 6156,
+   "completion_tokens": 4482,
+   "total_tokens": 10638,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 59.99932325002737,
+   "cut_off_calls": 1,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Identify the country of origin for the band Local H using the provided documents.",
+     "Identify the country of origin for the band For Against using the provided documents."
+    ],
+    "planner_fallback": false
+   },
+   "text": "Answer: yes",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "[\"Identify the country of origin for the band Local H using the provided documents.\", \"Identify the country of origin for the band For Against using the provided documents.\"]\nAnswer: yes",
+     "prompt_tokens": 1509,
+     "completion_tokens": 1353,
+     "seconds": 14.631144666986074,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "worker_1",
+     "text": "Both bands are explicitly identified as American in the documents. Local H is described as \"an American rock band originally formed... in Zion, Illinois\" (Doc [5]), and For Against is called \"a United States post-punk/dream pop band from Lincoln, Nebraska\" (Doc [7]). \n\nAnswer: yes",
+     "prompt_tokens": 1512,
+     "completion_tokens": 686,
+     "seconds": 6.883548209036235,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "worker_2",
+     "text": "",
+     "prompt_tokens": 1512,
+     "completion_tokens": 2000,
+     "seconds": 34.21221412502928,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "synthesizer",
+     "text": "Answer: yes",
+     "prompt_tokens": 1623,
+     "completion_tokens": 443,
+     "seconds": 4.247299500042573,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a8db19d5542994ba4e3dd00",
+   "repeat": 4,
+   "gold": "yes",
+   "predicted": "yes",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 6227,
+   "completion_tokens": 3339,
+   "total_tokens": 9566,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 32.966368666966446,
+   "cut_off_calls": 0,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Determine the origin/country of the band Local H from the provided documents.",
+     "Determine the origin/country of the band For Against from the provided documents."
+    ],
+    "planner_fallback": false
+   },
+   "text": "Answer: yes",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "[\n  \"Determine the origin/country of the band Local H from the provided documents.\",\n  \"Determine the origin/country of the band For Against from the provided documents.\"\n]\nAnswer: yes",
+     "prompt_tokens": 1509,
+     "completion_tokens": 944,
+     "seconds": 8.382380416966043,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "worker_1",
+     "text": "Both bands are explicitly identified as American in the provided documents. Local H is described as an \"American rock band\" formed in Zion, Illinois (Doc [5]), and For Against is described as a \"United States post-punk/dream pop band from Lincoln, Nebraska\" (Doc [7]). There is no indication either band originates outside the U.S.\n\nAnswer: yes",
+     "prompt_tokens": 1512,
+     "completion_tokens": 768,
+     "seconds": 7.264643166039605,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "worker_2",
+     "text": "For Against is identified in document [7] as \"a United States post-punk/dream pop band from Lincoln, Nebraska.\" Local H is identified in document [5] as \"an American rock band originally formed… in Zion, Illinois.\" Both bands are explicitly stated to be from the United States.\n\nAnswer: yes",
+     "prompt_tokens": 1512,
+     "completion_tokens": 1010,
+     "seconds": 11.19539791700663,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "synthesizer",
+     "text": "Answer: yes",
+     "prompt_tokens": 1694,
+     "completion_tokens": 617,
+     "seconds": 6.101097291975748,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a889d18554299206df2b310",
+   "repeat": 0,
+   "gold": "band",
+   "predicted": "punk rock band",
+   "correct": false,
+   "f1": 0.5,
+   "prompt_tokens": 6522,
+   "completion_tokens": 7925,
+   "total_tokens": 14447,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 73.62296720797895,
+   "cut_off_calls": 3,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "Answer: punk rock band",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 1610,
+     "completion_tokens": 2000,
+     "seconds": 18.751854875008576,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "**Relevant Facts & Relationships:**\n- Pinhead Gunpowder is explicitly described as an \"American punk rock band\" (Doc 1), with Billie Joe Armstrong listed as",
+     "prompt_tokens": 1610,
+     "completion_tokens": 2000,
+     "seconds": 14.657309624948539,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_2",
+     "text": "",
+     "prompt_tokens": 1611,
+     "completion_tokens": 2000,
+     "seconds": 18.79216174996691,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "synthesizer",
+     "text": "Answer: punk rock band",
+     "prompt_tokens": 1691,
+     "completion_tokens": 1925,
+     "seconds": 21.399158041051123,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a889d18554299206df2b310",
+   "repeat": 1,
+   "gold": "band",
+   "predicted": "punk rock band",
+   "correct": false,
+   "f1": 0.5,
+   "prompt_tokens": 6593,
+   "completion_tokens": 7197,
+   "total_tokens": 13790,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 78.32336420897627,
+   "cut_off_calls": 2,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "Answer: punk rock band",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 1610,
+     "completion_tokens": 2000,
+     "seconds": 23.683421749970876,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "",
+     "prompt_tokens": 1610,
+     "completion_tokens": 2000,
+     "seconds": 16.87800262501696,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_2",
+     "text": "The documents consistently describe both Pinhead Gunpowder and Billie Joe Armstrong as part of \"punk rock band(s).\" Doc 1 identifies Pinhead Gunpowder as \"an American punk rock band\" with Billie Joe Armstrong as a member. Doc 10 explicitly states Billie Joe Armstrong is \"the lead vocalist, primary songwriter, and guitarist of the punk rock band Green Day\" and \"also a guitarist and vocalist for the punk rock band Pinhead Gunpowder.\" The shared category is the group type.\n\nAnswer: punk rock band",
+     "prompt_tokens": 1611,
+     "completion_tokens": 1677,
+     "seconds": 20.336308000027202,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "synthesizer",
+     "text": "Answer: punk rock band",
+     "prompt_tokens": 1762,
+     "completion_tokens": 1520,
+     "seconds": 17.404231790977065,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a889d18554299206df2b310",
+   "repeat": 2,
+   "gold": "band",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 6486,
+   "completion_tokens": 8000,
+   "total_tokens": 14486,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 72.91900062497007,
+   "cut_off_calls": 4,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 1610,
+     "completion_tokens": 2000,
+     "seconds": 23.671849707956426,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "",
+     "prompt_tokens": 1610,
+     "completion_tokens": 2000,
+     "seconds": 17.273821374983527,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_2",
+     "text": "",
+     "prompt_tokens": 1611,
+     "completion_tokens": 2000,
+     "seconds": 14.431156874983571,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "synthesizer",
+     "text": "",
+     "prompt_tokens": 1655,
+     "completion_tokens": 2000,
+     "seconds": 17.52136154199252,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a889d18554299206df2b310",
+   "repeat": 3,
+   "gold": "band",
+   "predicted": "punk rock band",
+   "correct": false,
+   "f1": 0.5,
+   "prompt_tokens": 6490,
+   "completion_tokens": 6577,
+   "total_tokens": 13067,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 55.68715287500527,
+   "cut_off_calls": 2,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "Answer: punk rock band",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 1610,
+     "completion_tokens": 2000,
+     "seconds": 15.997118166007567,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "",
+     "prompt_tokens": 1610,
+     "completion_tokens": 2000,
+     "seconds": 15.956060874974355,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_2",
+     "text": "Answer: punk rock band",
+     "prompt_tokens": 1611,
+     "completion_tokens": 1407,
+     "seconds": 14.087330874986947,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "synthesizer",
+     "text": "Answer: punk rock band",
+     "prompt_tokens": 1659,
+     "completion_tokens": 1170,
+     "seconds": 9.622175999975298,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a889d18554299206df2b310",
+   "repeat": 4,
+   "gold": "band",
+   "predicted": "punk rock band",
+   "correct": false,
+   "f1": 0.5,
+   "prompt_tokens": 6681,
+   "completion_tokens": 6794,
+   "total_tokens": 13475,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 67.0060791670112,
+   "cut_off_calls": 2,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "Answer: punk rock band",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 1610,
+     "completion_tokens": 2000,
+     "seconds": 15.786569999996573,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "",
+     "prompt_tokens": 1610,
+     "completion_tokens": 2000,
+     "seconds": 27.23142025002744,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_2",
+     "text": "The question asks for the common \"kind of group\" shared by Pinhead Gunpowder and Billie Joe Armstrong. Reviewing the documents:\n\n- Doc 1: \"Pinhead Gunpowder is an **American punk rock band**...\"\n- Doc 10: \"Billie Joe Armstrong... is best known as the lead vocalist, primary songwriter, and guitarist of the **punk rock band** Green Day... also a guitarist and vocalist for the **punk rock band** Pinhead Gunpowder.\"\n- Doc 2: References \"Billie Joe Armstrong's Pinhead Gunpowder\" as a related project of Green Day, linking the two through the broader punk rock scene.\n\nBoth are explicitly identified as members of or associated with **punk rock bands**. No single group name is shared (Pinhead Gunpowder ≠ Green Day), but the category of group they both belong to is consistently labeled \"punk rock band\" across the source material.\n\nAnswer: punk rock band",
+     "prompt_tokens": 1611,
+     "completion_tokens": 1887,
+     "seconds": 16.344119833025616,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "synthesizer",
+     "text": "Answer: punk rock band",
+     "prompt_tokens": 1850,
+     "completion_tokens": 907,
+     "seconds": 7.611595958005637,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae4957155429970de88d9bc",
+   "repeat": 0,
+   "gold": "Peter James Yates",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 5258,
+   "completion_tokens": 8000,
+   "total_tokens": 13258,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 81.04651679197559,
+   "cut_off_calls": 4,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 1303,
+     "completion_tokens": 2000,
+     "seconds": 19.162425042013638,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "",
+     "prompt_tokens": 1303,
+     "completion_tokens": 2000,
+     "seconds": 19.785175000026356,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_2",
+     "text": "",
+     "prompt_tokens": 1304,
+     "completion_tokens": 2000,
+     "seconds": 19.05276316695381,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "synthesizer",
+     "text": "",
+     "prompt_tokens": 1348,
+     "completion_tokens": 2000,
+     "seconds": 23.020284582977183,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae4957155429970de88d9bc",
+   "repeat": 1,
+   "gold": "Peter James Yates",
+   "predicted": "Peter Yates",
+   "correct": false,
+   "f1": 0.8,
+   "prompt_tokens": 5364,
+   "completion_tokens": 7071,
+   "total_tokens": 12435,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 109.86659366701497,
+   "cut_off_calls": 2,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "Based on the provided documents, Peter Yates is associated with multiple distinct professions: Doc [9] lists him as an \"artist and architect,\" Doc [10] as a \"film director and producer,\" and Doc [8] confirms his role as a film director. In contrast, Jang Joon-hwan is consistently identified solely as a \"South Korean film director\" (Docs [1]–[6]), with no additional professions mentioned beyond filmmaking. Even accounting for his writing credit in [1], Peter Yates's scope across art, architecture, film direction, and producing is notably broader.\n\nAnswer: Peter Yates",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 1303,
+     "completion_tokens": 2000,
+     "seconds": 17.80528804200003,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "",
+     "prompt_tokens": 1303,
+     "completion_tokens": 2000,
+     "seconds": 30.201736750022974,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_2",
+     "text": "Based on the provided documents, Peter Yates is associated with multiple distinct professions across the texts: Doc [9] lists him as an \"artist and architect,\" Doc [10] as a \"film director and producer,\" and Doc [8] confirms his role as a film director. In contrast, Jang Joon-hwan is consistently identified solely as a \"South Korean film director\" (Docs [1]–[6]), with no additional professions mentioned. Therefore, Peter Yates has the broader scope of profession.\n\nAnswer: Peter Yates",
+     "prompt_tokens": 1304,
+     "completion_tokens": 1831,
+     "seconds": 48.636614291986916,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "synthesizer",
+     "text": "Based on the provided documents, Peter Yates is associated with multiple distinct professions: Doc [9] lists him as an \"artist and architect,\" Doc [10] as a \"film director and producer,\" and Doc [8] confirms his role as a film director. In contrast, Jang Joon-hwan is consistently identified solely as a \"South Korean film director\" (Docs [1]–[6]), with no additional professions mentioned beyond filmmaking. Even accounting for his writing credit in [1], Peter Yates's scope across art, architecture, film direction, and producing is notably broader.\n\nAnswer: Peter Yates",
+     "prompt_tokens": 1454,
+     "completion_tokens": 1240,
+     "seconds": 13.201628374983557,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae4957155429970de88d9bc",
+   "repeat": 2,
+   "gold": "Peter James Yates",
+   "predicted": "Peter Yates",
+   "correct": false,
+   "f1": 0.8,
+   "prompt_tokens": 5376,
+   "completion_tokens": 6603,
+   "total_tokens": 11979,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 66.4945483750198,
+   "cut_off_calls": 2,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "Based on the provided documents, Peter Yates is associated with multiple distinct professions (artist and architect in [9], film director and producer in [10]), while Jang Joon-hwan is documented primarily as a film director and writer ([1], [2]). Peter Yates therefore has the broader documented scope of profession.\n\nAnswer: Peter Yates",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 1303,
+     "completion_tokens": 2000,
+     "seconds": 20.168596625037026,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "",
+     "prompt_tokens": 1303,
+     "completion_tokens": 2000,
+     "seconds": 17.64912437502062,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_2",
+     "text": "Based on the provided documents:\n\n- **Peter Yates** is described as an \"artist and architect\" ([9]) and an \"English film director and producer\" ([10]), giving him at least four distinct professional roles: artist, architect, film director, and producer.\n- **Jang Joon-hwan** is described as a \"film director\" ([2]) and is credited as \"written and directed\" on the film ([1]), indicating at least two roles: writer and director.\n\nWithin the scope of the documents, Peter Yates has the broader professional range.\n\nAnswer: Peter Yates",
+     "prompt_tokens": 1304,
+     "completion_tokens": 1541,
+     "seconds": 17.559748583007604,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "synthesizer",
+     "text": "Based on the provided documents, Peter Yates is associated with multiple distinct professions (artist and architect in [9], film director and producer in [10]), while Jang Joon-hwan is documented primarily as a film director and writer ([1], [2]). Peter Yates therefore has the broader documented scope of profession.\n\nAnswer: Peter Yates",
+     "prompt_tokens": 1466,
+     "completion_tokens": 1062,
+     "seconds": 11.08583441702649,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae4957155429970de88d9bc",
+   "repeat": 3,
+   "gold": "Peter James Yates",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 5258,
+   "completion_tokens": 8000,
+   "total_tokens": 13258,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 82.89815424999688,
+   "cut_off_calls": 4,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 1303,
+     "completion_tokens": 2000,
+     "seconds": 19.10811279102927,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "",
+     "prompt_tokens": 1303,
+     "completion_tokens": 2000,
+     "seconds": 19.545994791958947,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_2",
+     "text": "",
+     "prompt_tokens": 1304,
+     "completion_tokens": 2000,
+     "seconds": 21.59808345901547,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "synthesizer",
+     "text": "",
+     "prompt_tokens": 1348,
+     "completion_tokens": 2000,
+     "seconds": 22.620852958993055,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae4957155429970de88d9bc",
+   "repeat": 4,
+   "gold": "Peter James Yates",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 5258,
+   "completion_tokens": 8000,
+   "total_tokens": 13258,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 89.39162725000642,
+   "cut_off_calls": 4,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 1303,
+     "completion_tokens": 2000,
+     "seconds": 18.47316574997967,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "",
+     "prompt_tokens": 1303,
+     "completion_tokens": 2000,
+     "seconds": 20.226092333032284,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_2",
+     "text": "",
+     "prompt_tokens": 1304,
+     "completion_tokens": 2000,
+     "seconds": 19.878101999987848,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "synthesizer",
+     "text": "",
+     "prompt_tokens": 1348,
+     "completion_tokens": 2000,
+     "seconds": 30.79015887499554,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    }
+   ]
+  }
+ ]
+}

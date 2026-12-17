@@ -1,0 +1,1770 @@
+{
+ "summary": {
+  "run_date": "2026-12-16T23:55:49+04:00",
+  "task": "math",
+  "task_options": {
+   "min_level": 3
+  },
+  "method": "orchestrator",
+  "config": {
+   "workers": 2,
+   "concurrency": 1
+  },
+  "completion_budget": 4000,
+  "temperature": 0.7,
+  "model_override": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "seed": 0,
+  "offset": 0,
+  "n_items": 5,
+  "repeats": 5,
+  "git_commit": "9879173",
+  "items_sha256": "404568596d8696090b45962b59ec9e5dd294b93d79b7e4a8bfcd081eef481a22",
+  "resolved_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "provider_fingerprint": "7ca1fa200f1e82535aa1c0528805a664662797e31b0bb80ac7ad72634c68fa27",
+  "sample_namespace": "heldout-v1/math/orchestrator/b4000",
+  "finished": true,
+  "runs": 25,
+  "accuracy": 0.04,
+  "no_answer": 24,
+  "cut_off_calls": 97,
+  "runs_with_cut_off_calls": 25,
+  "prompt_tokens": 20942,
+  "completion_tokens": 99295,
+  "total_tokens": 120237,
+  "mean_total_tokens_per_run": 4809.48,
+  "runs_missing_token_counts": 0,
+  "calls": 100,
+  "cached_calls": 0,
+  "wall_clock_seconds": 1064.34,
+  "models": [
+   "nvidia/nemotron-3.5-lightning-30b-a3b"
+  ]
+ },
+ "runs": [
+  {
+   "id": "test/number_theory/911.json",
+   "repeat": 0,
+   "gold": "3",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 1045,
+   "completion_tokens": 4000,
+   "total_tokens": 5045,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 41.59945474995766,
+   "cut_off_calls": 4,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 206,
+     "completion_tokens": 1000,
+     "seconds": 9.513961374992505,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "",
+     "prompt_tokens": 206,
+     "completion_tokens": 1000,
+     "seconds": 8.457004749972839,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_2",
+     "text": "The sum modulo 9 can be found by reducing each term modulo 9 via the sum of its digits:\n\n- 1 → 1  \n- 12 → 1+2 = 3  \n- 123 → 1+2+3 = 6  \n- 1234 → 1+2+3+4 = 10 ≡ 1  \n- 12345 → 1+2+3+4+5 = 15 ≡ 6  \n- 123456 → 1+2+3+4+5+6 = 21 ≡ 3  \n- 1234567 → 1+2+3+4+5+6+7 = 28 ≡ ",
+     "prompt_tokens": 207,
+     "completion_tokens": 1000,
+     "seconds": 10.878574625006877,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "synthesizer",
+     "text": "",
+     "prompt_tokens": 426,
+     "completion_tokens": 1000,
+     "seconds": 12.711253166024107,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/number_theory/911.json",
+   "repeat": 1,
+   "gold": "3",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 870,
+   "completion_tokens": 4000,
+   "total_tokens": 4870,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 35.66218262503389,
+   "cut_off_calls": 4,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 206,
+     "completion_tokens": 1000,
+     "seconds": 9.142977375013288,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "",
+     "prompt_tokens": 206,
+     "completion_tokens": 1000,
+     "seconds": 11.940325916046277,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_2",
+     "text": "",
+     "prompt_tokens": 207,
+     "completion_tokens": 1000,
+     "seconds": 7.060993999999482,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "synthesizer",
+     "text": "",
+     "prompt_tokens": 251,
+     "completion_tokens": 1000,
+     "seconds": 7.481402417004574,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/number_theory/911.json",
+   "repeat": 2,
+   "gold": "3",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 998,
+   "completion_tokens": 4000,
+   "total_tokens": 4998,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 33.44792329199845,
+   "cut_off_calls": 4,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 206,
+     "completion_tokens": 1000,
+     "seconds": 7.164364541997202,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "The sum modulo 9 can be computed by summing the digits of each term and reducing modulo 9, since \\(10 \\equiv 1 \\pmod{9}\\). The relevant facts are:\n\n- \\(1 \\equiv 1 \\pmod{9}\\)\n- \\(12 \\equiv 1+2 = 3 \\pmod{9}\\)\n",
+     "prompt_tokens": 206,
+     "completion_tokens": 1000,
+     "seconds": 11.013608624984045,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_2",
+     "text": "To find \\(n\\) such that the sum is congruent to \\(n\\) modulo 9, we can use the property that a number modulo 9 is congruent to the sum of its digits modulo 9.\n\nCompute each term modulo 9:\n\n- \\(1 \\equiv 1 \\pmod",
+     "prompt_tokens": 207,
+     "completion_tokens": 1000,
+     "seconds": 8.559367000008933,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "synthesizer",
+     "text": "",
+     "prompt_tokens": 379,
+     "completion_tokens": 1000,
+     "seconds": 6.682823125040159,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/number_theory/911.json",
+   "repeat": 3,
+   "gold": "3",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 870,
+   "completion_tokens": 4000,
+   "total_tokens": 4870,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 32.73546516703209,
+   "cut_off_calls": 4,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 206,
+     "completion_tokens": 1000,
+     "seconds": 9.248844874964561,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "",
+     "prompt_tokens": 206,
+     "completion_tokens": 1000,
+     "seconds": 8.318298541998956,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_2",
+     "text": "",
+     "prompt_tokens": 207,
+     "completion_tokens": 1000,
+     "seconds": 8.04151270800503,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "synthesizer",
+     "text": "",
+     "prompt_tokens": 251,
+     "completion_tokens": 1000,
+     "seconds": 7.101155375014059,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/number_theory/911.json",
+   "repeat": 4,
+   "gold": "3",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 870,
+   "completion_tokens": 4000,
+   "total_tokens": 4870,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 37.53331733302912,
+   "cut_off_calls": 4,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 206,
+     "completion_tokens": 1000,
+     "seconds": 11.301717124995776,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "",
+     "prompt_tokens": 206,
+     "completion_tokens": 1000,
+     "seconds": 10.519471291976515,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_2",
+     "text": "",
+     "prompt_tokens": 207,
+     "completion_tokens": 1000,
+     "seconds": 7.275150500005111,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "synthesizer",
+     "text": "",
+     "prompt_tokens": 251,
+     "completion_tokens": 1000,
+     "seconds": 8.399764125002548,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/number_theory/820.json",
+   "repeat": 0,
+   "gold": "8",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 798,
+   "completion_tokens": 4000,
+   "total_tokens": 4798,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 51.28759383398574,
+   "cut_off_calls": 4,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 188,
+     "completion_tokens": 1000,
+     "seconds": 16.38791862502694,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "",
+     "prompt_tokens": 188,
+     "completion_tokens": 1000,
+     "seconds": 9.768358875007834,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_2",
+     "text": "",
+     "prompt_tokens": 189,
+     "completion_tokens": 1000,
+     "seconds": 7.805212916049641,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "synthesizer",
+     "text": "",
+     "prompt_tokens": 233,
+     "completion_tokens": 1000,
+     "seconds": 17.296087167051155,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/number_theory/820.json",
+   "repeat": 1,
+   "gold": "8",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 798,
+   "completion_tokens": 3913,
+   "total_tokens": 4711,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 48.0079900410492,
+   "cut_off_calls": 3,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "The number of possible values for \\(a\\) is 8.\n\nAnswer: 8",
+     "prompt_tokens": 188,
+     "completion_tokens": 913,
+     "seconds": 15.34001641703071,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "worker_1",
+     "text": "",
+     "prompt_tokens": 188,
+     "completion_tokens": 1000,
+     "seconds": 8.977777375024743,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_2",
+     "text": "",
+     "prompt_tokens": 189,
+     "completion_tokens": 1000,
+     "seconds": 14.732183084008284,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "synthesizer",
+     "text": "",
+     "prompt_tokens": 233,
+     "completion_tokens": 1000,
+     "seconds": 8.933528624998871,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/number_theory/820.json",
+   "repeat": 2,
+   "gold": "8",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 798,
+   "completion_tokens": 4000,
+   "total_tokens": 4798,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 55.26145595801063,
+   "cut_off_calls": 4,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 188,
+     "completion_tokens": 1000,
+     "seconds": 19.451905916968826,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "",
+     "prompt_tokens": 188,
+     "completion_tokens": 1000,
+     "seconds": 8.3847528329934,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_2",
+     "text": "",
+     "prompt_tokens": 189,
+     "completion_tokens": 1000,
+     "seconds": 10.096554540970828,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "synthesizer",
+     "text": "",
+     "prompt_tokens": 233,
+     "completion_tokens": 1000,
+     "seconds": 17.294710332993418,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/number_theory/820.json",
+   "repeat": 3,
+   "gold": "8",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 798,
+   "completion_tokens": 4000,
+   "total_tokens": 4798,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 46.13986095797736,
+   "cut_off_calls": 4,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 188,
+     "completion_tokens": 1000,
+     "seconds": 12.728889667021576,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "",
+     "prompt_tokens": 188,
+     "completion_tokens": 1000,
+     "seconds": 9.105347917007748,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_2",
+     "text": "",
+     "prompt_tokens": 189,
+     "completion_tokens": 1000,
+     "seconds": 13.322397791955154,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "synthesizer",
+     "text": "",
+     "prompt_tokens": 233,
+     "completion_tokens": 1000,
+     "seconds": 10.936015749990474,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/number_theory/820.json",
+   "repeat": 4,
+   "gold": "8",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 798,
+   "completion_tokens": 4000,
+   "total_tokens": 4798,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 46.603605333017185,
+   "cut_off_calls": 4,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 188,
+     "completion_tokens": 1000,
+     "seconds": 16.48700270795962,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "",
+     "prompt_tokens": 188,
+     "completion_tokens": 1000,
+     "seconds": 10.916640166949946,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_2",
+     "text": "",
+     "prompt_tokens": 189,
+     "completion_tokens": 1000,
+     "seconds": 10.266424084024038,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "synthesizer",
+     "text": "",
+     "prompt_tokens": 233,
+     "completion_tokens": 1000,
+     "seconds": 8.904900749970693,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/number_theory/838.json",
+   "repeat": 0,
+   "gold": "6",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 834,
+   "completion_tokens": 4000,
+   "total_tokens": 4834,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 55.6800343329669,
+   "cut_off_calls": 4,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 197,
+     "completion_tokens": 1000,
+     "seconds": 8.388184332987294,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "",
+     "prompt_tokens": 197,
+     "completion_tokens": 1000,
+     "seconds": 9.43440691701835,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_2",
+     "text": "",
+     "prompt_tokens": 198,
+     "completion_tokens": 1000,
+     "seconds": 28.985554083017632,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "synthesizer",
+     "text": "",
+     "prompt_tokens": 242,
+     "completion_tokens": 1000,
+     "seconds": 8.8445209999918,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/number_theory/838.json",
+   "repeat": 1,
+   "gold": "6",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 834,
+   "completion_tokens": 4000,
+   "total_tokens": 4834,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 42.6469291250105,
+   "cut_off_calls": 4,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 197,
+     "completion_tokens": 1000,
+     "seconds": 9.038424916972872,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "",
+     "prompt_tokens": 197,
+     "completion_tokens": 1000,
+     "seconds": 8.686358374950942,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_2",
+     "text": "",
+     "prompt_tokens": 198,
+     "completion_tokens": 1000,
+     "seconds": 13.60599850001745,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "synthesizer",
+     "text": "",
+     "prompt_tokens": 242,
+     "completion_tokens": 1000,
+     "seconds": 11.28940137499012,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/number_theory/838.json",
+   "repeat": 2,
+   "gold": "6",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 834,
+   "completion_tokens": 4000,
+   "total_tokens": 4834,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 36.48049866699148,
+   "cut_off_calls": 4,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 197,
+     "completion_tokens": 1000,
+     "seconds": 8.61985833401559,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "",
+     "prompt_tokens": 197,
+     "completion_tokens": 1000,
+     "seconds": 8.927211083006114,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_2",
+     "text": "",
+     "prompt_tokens": 198,
+     "completion_tokens": 1000,
+     "seconds": 11.481780583038926,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "synthesizer",
+     "text": "",
+     "prompt_tokens": 242,
+     "completion_tokens": 1000,
+     "seconds": 7.424529333016835,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/number_theory/838.json",
+   "repeat": 3,
+   "gold": "6",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 834,
+   "completion_tokens": 4000,
+   "total_tokens": 4834,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 36.833461291971616,
+   "cut_off_calls": 4,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 197,
+     "completion_tokens": 1000,
+     "seconds": 8.417815166991204,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "",
+     "prompt_tokens": 197,
+     "completion_tokens": 1000,
+     "seconds": 8.251434999983758,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_2",
+     "text": "",
+     "prompt_tokens": 198,
+     "completion_tokens": 1000,
+     "seconds": 8.312728042015806,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "synthesizer",
+     "text": "",
+     "prompt_tokens": 242,
+     "completion_tokens": 1000,
+     "seconds": 11.76348066603532,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/number_theory/838.json",
+   "repeat": 4,
+   "gold": "6",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 834,
+   "completion_tokens": 4000,
+   "total_tokens": 4834,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 37.13903783302521,
+   "cut_off_calls": 4,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 197,
+     "completion_tokens": 1000,
+     "seconds": 10.40313441696344,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "",
+     "prompt_tokens": 197,
+     "completion_tokens": 1000,
+     "seconds": 8.744602707971353,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_2",
+     "text": "",
+     "prompt_tokens": 198,
+     "completion_tokens": 1000,
+     "seconds": 7.74299116700422,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "synthesizer",
+     "text": "",
+     "prompt_tokens": 242,
+     "completion_tokens": 1000,
+     "seconds": 10.226303957984783,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/prealgebra/2066.json",
+   "repeat": 0,
+   "gold": "22",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 895,
+   "completion_tokens": 4000,
+   "total_tokens": 4895,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 38.61837525002193,
+   "cut_off_calls": 4,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 212,
+     "completion_tokens": 1000,
+     "seconds": 7.221684291027486,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "",
+     "prompt_tokens": 212,
+     "completion_tokens": 1000,
+     "seconds": 14.842380125017371,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_2",
+     "text": "Kathy withdraw",
+     "prompt_tokens": 213,
+     "completion_tokens": 1000,
+     "seconds": 8.475856625009328,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "synthesizer",
+     "text": "",
+     "prompt_tokens": 258,
+     "completion_tokens": 1000,
+     "seconds": 8.058270957961213,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/prealgebra/2066.json",
+   "repeat": 1,
+   "gold": "22",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 894,
+   "completion_tokens": 4000,
+   "total_tokens": 4894,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 57.133330125012435,
+   "cut_off_calls": 4,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 212,
+     "completion_tokens": 1000,
+     "seconds": 21.572087041044142,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "",
+     "prompt_tokens": 212,
+     "completion_tokens": 1000,
+     "seconds": 13.006820957991295,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_2",
+     "text": "",
+     "prompt_tokens": 213,
+     "completion_tokens": 1000,
+     "seconds": 11.706834208976943,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "synthesizer",
+     "text": "",
+     "prompt_tokens": 257,
+     "completion_tokens": 1000,
+     "seconds": 10.817953250021674,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/prealgebra/2066.json",
+   "repeat": 2,
+   "gold": "22",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 894,
+   "completion_tokens": 4000,
+   "total_tokens": 4894,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 38.358684042003006,
+   "cut_off_calls": 4,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 212,
+     "completion_tokens": 1000,
+     "seconds": 10.703190542000812,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "",
+     "prompt_tokens": 212,
+     "completion_tokens": 1000,
+     "seconds": 8.193146832985803,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_2",
+     "text": "",
+     "prompt_tokens": 213,
+     "completion_tokens": 1000,
+     "seconds": 10.95048754196614,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "synthesizer",
+     "text": "",
+     "prompt_tokens": 257,
+     "completion_tokens": 1000,
+     "seconds": 8.486909915984143,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/prealgebra/2066.json",
+   "repeat": 3,
+   "gold": "22",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 894,
+   "completion_tokens": 4000,
+   "total_tokens": 4894,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 29.791589500033297,
+   "cut_off_calls": 4,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 212,
+     "completion_tokens": 1000,
+     "seconds": 7.062426374992356,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "",
+     "prompt_tokens": 212,
+     "completion_tokens": 1000,
+     "seconds": 8.064063915982842,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_2",
+     "text": "",
+     "prompt_tokens": 213,
+     "completion_tokens": 1000,
+     "seconds": 7.295001458958723,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "synthesizer",
+     "text": "",
+     "prompt_tokens": 257,
+     "completion_tokens": 1000,
+     "seconds": 7.335674125002697,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/prealgebra/2066.json",
+   "repeat": 4,
+   "gold": "22",
+   "predicted": "22",
+   "correct": true,
+   "prompt_tokens": 1029,
+   "completion_tokens": 3382,
+   "total_tokens": 4411,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 38.491090124996845,
+   "cut_off_calls": 2,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "The worker's calculations are correct. Kathy withdraws half of 300 USD, which is 150 USD in pounds and 150 USD in euros.\n\n- Pounds received: \\( 150 \\div 1.64 \\approx 91.4634 \\)\n- Euros received: \\( 150 \\div 1.32 \\approx 113.6364 \\)\n- Difference: \\( 113.6364 - 91.4634 = 22.1730 \\)\n\nRounding 22.1730 to the nearest whole number gives 22.\n\nAnswer: 22",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 212,
+     "completion_tokens": 1000,
+     "seconds": 9.160081083944533,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "",
+     "prompt_tokens": 212,
+     "completion_tokens": 1000,
+     "seconds": 9.678443250013515,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_2",
+     "text": "Kathy withdraws half of 300 USD = 150 USD in pounds and 150 USD in euros.\n\n- Pounds received: \\( 150 \\div 1.64 \\approx 91.4634 \\)\n- Euros received: \\( 150 \\div 1.32 \\approx 113.6364 \\)\n- Difference: \\( 113.6364 - 91.4634 = 22.1730 \\)\n\nRounding to the nearest whole number gives 22.\n\nAnswer: 22",
+     "prompt_tokens": 213,
+     "completion_tokens": 877,
+     "seconds": 13.812752500001807,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "synthesizer",
+     "text": "The worker's calculations are correct. Kathy withdraws half of 300 USD, which is 150 USD in pounds and 150 USD in euros.\n\n- Pounds received: \\( 150 \\div 1.64 \\approx 91.4634 \\)\n- Euros received: \\( 150 \\div 1.32 \\approx 113.6364 \\)\n- Difference: \\( 113.6364 - 91.4634 = 22.1730 \\)\n\nRounding 22.1730 to the nearest whole number gives 22.\n\nAnswer: 22",
+     "prompt_tokens": 392,
+     "completion_tokens": 505,
+     "seconds": 5.812714457977563,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "test/number_theory/1032.json",
+   "repeat": 0,
+   "gold": "2220",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 695,
+   "completion_tokens": 4000,
+   "total_tokens": 4695,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 43.81484287499916,
+   "cut_off_calls": 4,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 157,
+     "completion_tokens": 1000,
+     "seconds": 7.664521166996565,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "",
+     "prompt_tokens": 157,
+     "completion_tokens": 1000,
+     "seconds": 10.72965304198442,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_2",
+     "text": "The least positive integer multiple of 30 that uses only the digits 0 and 2 must end in",
+     "prompt_tokens": 158,
+     "completion_tokens": 1000,
+     "seconds": 9.179535458039027,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "synthesizer",
+     "text": "",
+     "prompt_tokens": 223,
+     "completion_tokens": 1000,
+     "seconds": 16.21281616599299,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/number_theory/1032.json",
+   "repeat": 1,
+   "gold": "2220",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 783,
+   "completion_tokens": 4000,
+   "total_tokens": 4783,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 61.85284991696244,
+   "cut_off_calls": 4,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 157,
+     "completion_tokens": 1000,
+     "seconds": 8.504415833042003,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "",
+     "prompt_tokens": 157,
+     "completion_tokens": 1000,
+     "seconds": 12.18421145802131,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_2",
+     "text": "The least positive integer multiple of 30 composed only of the digits 0 and 2 must be divisible by 2, 3, and 5.  \n- Divisibility by 5 requires the last digit to be 0 (since 5 is not among the allowed digits).  \n- Divisibility by 3 requires the sum of the digits to be a multiple of 3. With only digits 0 and 2, the sum is \\(2 \\times (\\text{number of 2's})\\). This sum is",
+     "prompt_tokens": 158,
+     "completion_tokens": 1000,
+     "seconds": 32.27751470799558,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "synthesizer",
+     "text": "",
+     "prompt_tokens": 311,
+     "completion_tokens": 1000,
+     "seconds": 8.857447666989174,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/number_theory/1032.json",
+   "repeat": 2,
+   "gold": "2220",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 674,
+   "completion_tokens": 4000,
+   "total_tokens": 4674,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 41.40185541700339,
+   "cut_off_calls": 4,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 157,
+     "completion_tokens": 1000,
+     "seconds": 9.77520358300535,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "",
+     "prompt_tokens": 157,
+     "completion_tokens": 1000,
+     "seconds": 14.372925959003624,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_2",
+     "text": "",
+     "prompt_tokens": 158,
+     "completion_tokens": 1000,
+     "seconds": 8.920859207981266,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "synthesizer",
+     "text": "",
+     "prompt_tokens": 202,
+     "completion_tokens": 1000,
+     "seconds": 8.303738124959636,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/number_theory/1032.json",
+   "repeat": 3,
+   "gold": "2220",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 697,
+   "completion_tokens": 4000,
+   "total_tokens": 4697,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 39.56880449998425,
+   "cut_off_calls": 4,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 157,
+     "completion_tokens": 1000,
+     "seconds": 7.716672707989346,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "",
+     "prompt_tokens": 157,
+     "completion_tokens": 1000,
+     "seconds": 9.218908707960509,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_2",
+     "text": "The number must be a multiple of 30, so it must be divisible by 2, 3, and",
+     "prompt_tokens": 158,
+     "completion_tokens": 1000,
+     "seconds": 14.017831915989518,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "synthesizer",
+     "text": "",
+     "prompt_tokens": 225,
+     "completion_tokens": 1000,
+     "seconds": 8.588800834026188,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/number_theory/1032.json",
+   "repeat": 4,
+   "gold": "2220",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 674,
+   "completion_tokens": 4000,
+   "total_tokens": 4674,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 37.98940916697029,
+   "cut_off_calls": 4,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 157,
+     "completion_tokens": 1000,
+     "seconds": 12.295496541948523,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "",
+     "prompt_tokens": 157,
+     "completion_tokens": 1000,
+     "seconds": 7.136466083989944,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_2",
+     "text": "",
+     "prompt_tokens": 158,
+     "completion_tokens": 1000,
+     "seconds": 8.476946667011362,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "synthesizer",
+     "text": "",
+     "prompt_tokens": 202,
+     "completion_tokens": 1000,
+     "seconds": 10.039904833014589,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    }
+   ]
+  }
+ ]
+}

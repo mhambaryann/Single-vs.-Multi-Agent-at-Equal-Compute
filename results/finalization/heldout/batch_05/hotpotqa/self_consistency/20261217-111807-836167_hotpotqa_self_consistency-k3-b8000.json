@@ -1,0 +1,1650 @@
+{
+ "summary": {
+  "run_date": "2026-12-17T11:18:07+04:00",
+  "task": "hotpotqa",
+  "task_options": {},
+  "method": "self_consistency",
+  "config": {
+   "k": 3
+  },
+  "completion_budget": 8000,
+  "temperature": 0.7,
+  "model_override": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "seed": 0,
+  "offset": 20,
+  "n_items": 5,
+  "repeats": 5,
+  "git_commit": "9879173",
+  "items_sha256": "6fb19b4b103dfcd161f5c93e667a4292b476fb0ae446e4e7ac96a77bb8246577",
+  "resolved_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "provider_fingerprint": "7ca1fa200f1e82535aa1c0528805a664662797e31b0bb80ac7ad72634c68fa27",
+  "sample_namespace": "heldout-v1/hotpotqa/self_consistency/b8000",
+  "finished": true,
+  "runs": 25,
+  "accuracy": 0.44,
+  "no_answer": 1,
+  "cut_off_calls": 6,
+  "runs_with_cut_off_calls": 4,
+  "prompt_tokens": 115410,
+  "completion_tokens": 68040,
+  "total_tokens": 183450,
+  "mean_total_tokens_per_run": 7338.0,
+  "runs_missing_token_counts": 0,
+  "calls": 75,
+  "cached_calls": 0,
+  "wall_clock_seconds": 686.23,
+  "models": [
+   "nvidia/nemotron-3.5-lightning-30b-a3b"
+  ],
+  "mean_f1": 0.7053333333333334
+ },
+ "runs": [
+  {
+   "id": "hotpotqa-5ab7d33d5542992aa3b8c859",
+   "repeat": 0,
+   "gold": "Donald Wayne Johnson",
+   "predicted": "Don Johnson",
+   "correct": false,
+   "f1": 0.4,
+   "prompt_tokens": 4917,
+   "completion_tokens": 1757,
+   "total_tokens": 6674,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 16.10326433298178,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "don johnson",
+     "don johnson",
+     "don johnson"
+    ],
+    "votes": {
+     "don johnson": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "Don Johnson is the actor who starred in both \"Word of Honor\" and \"Miami Vice.\" Document [10] lists Don Johnson as part of the cast of \"Word of Honor,\" while Document [1] confirms he played James \"Sonny\" Crockett in the 1980s television series \"Miami Vice.\"\n\nAnswer: Don Johnson",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Don Johnson is the actor who starred in both \"Word of Honor\" and \"Miami Vice.\" Document [10] lists Don Johnson as part of the cast of \"Word of Honor,\" while Document [1] confirms he played James \"Sonny\" Crockett in the 1980s television series \"Miami Vice.\"\n\nAnswer: Don Johnson",
+     "prompt_tokens": 1639,
+     "completion_tokens": 687,
+     "seconds": 5.141897124995012,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Don Johnson\n\nAnswer: Don Johnson",
+     "prompt_tokens": 1639,
+     "completion_tokens": 441,
+     "seconds": 3.885950000025332,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Don Johnson\n\nAnswer: Don Johnson",
+     "prompt_tokens": 1639,
+     "completion_tokens": 629,
+     "seconds": 7.059743124991655,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ab7d33d5542992aa3b8c859",
+   "repeat": 1,
+   "gold": "Donald Wayne Johnson",
+   "predicted": "Don Johnson",
+   "correct": false,
+   "f1": 0.4,
+   "prompt_tokens": 4917,
+   "completion_tokens": 1977,
+   "total_tokens": 6894,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 18.633017333049793,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "don johnson",
+     "don johnson",
+     "don johnson"
+    ],
+    "votes": {
+     "don johnson": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "Don Johnson played James \"Sonny\" Crockett in the 1980s television series \"Miami Vice\" (Document [1]) and starred in the 2003 television film \"Word of Honor\" (Document [10]).\n\nAnswer: Don Johnson",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Don Johnson played James \"Sonny\" Crockett in the 1980s television series \"Miami Vice\" (Document [1]) and starred in the 2003 television film \"Word of Honor\" (Document [10]).\n\nAnswer: Don Johnson",
+     "prompt_tokens": 1639,
+     "completion_tokens": 728,
+     "seconds": 5.521451040985994,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Don Johnson\n\nAnswer: Don Johnson",
+     "prompt_tokens": 1639,
+     "completion_tokens": 493,
+     "seconds": 4.194220208970364,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Don Johnson played James \"Sonny\" Crockett in the 1980s television series \"Miami Vice\" (Document [1]) and starred in the 2003 television film \"Word of Honor\" (Document [10]).\n\nAnswer: Don Johnson",
+     "prompt_tokens": 1639,
+     "completion_tokens": 756,
+     "seconds": 8.904009207966737,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ab7d33d5542992aa3b8c859",
+   "repeat": 2,
+   "gold": "Donald Wayne Johnson",
+   "predicted": "Don Johnson",
+   "correct": false,
+   "f1": 0.4,
+   "prompt_tokens": 4917,
+   "completion_tokens": 1708,
+   "total_tokens": 6625,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 20.069886124983896,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "don johnson",
+     "don johnson",
+     "don johnson"
+    ],
+    "votes": {
+     "don johnson": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "Don Johnson\n\nAnswer: Don Johnson",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Don Johnson\n\nAnswer: Don Johnson",
+     "prompt_tokens": 1639,
+     "completion_tokens": 562,
+     "seconds": 4.297177499975078,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Don Johnson\n\nAnswer: Don Johnson",
+     "prompt_tokens": 1639,
+     "completion_tokens": 483,
+     "seconds": 3.885050582990516,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Don Johnson (Donald Wayne Johnson) played James \"Sonny\" Crockett in the 1980s TV series \"Miami Vice\" and also starred in the 2003 television film \"Word of Honor.\"\n\nAnswer: Don Johnson",
+     "prompt_tokens": 1639,
+     "completion_tokens": 663,
+     "seconds": 11.872866542020347,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ab7d33d5542992aa3b8c859",
+   "repeat": 3,
+   "gold": "Donald Wayne Johnson",
+   "predicted": "Don Johnson",
+   "correct": false,
+   "f1": 0.4,
+   "prompt_tokens": 4917,
+   "completion_tokens": 2224,
+   "total_tokens": 7141,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 21.09247483400395,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "don johnson",
+     "don johnson",
+     "don johnson"
+    ],
+    "votes": {
+     "don johnson": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "Don Johnson played James \"Sonny\" Crockett in the 1980s television series \"Miami Vice\" (Document [1]) and starred in the 2003 television film \"Word of Honor\" (Document [10]).\n\nAnswer: Don Johnson",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Don Johnson played James \"Sonny\" Crockett in the 1980s television series \"Miami Vice\" (Document [1]) and starred in the 2003 television film \"Word of Honor\" (Document [10]).\n\nAnswer: Don Johnson",
+     "prompt_tokens": 1639,
+     "completion_tokens": 750,
+     "seconds": 6.546619249973446,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Don Johnson played James \"Sonny\" Crockett in the 1980s television series \"Miami Vice\" and stars in the 2003 television film \"Word of Honor.\"\n\nAnswer: Don Johnson",
+     "prompt_tokens": 1639,
+     "completion_tokens": 596,
+     "seconds": 5.587386875005905,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Don Johnson\n\nAnswer: Don Johnson",
+     "prompt_tokens": 1639,
+     "completion_tokens": 878,
+     "seconds": 8.947826249990612,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ab7d33d5542992aa3b8c859",
+   "repeat": 4,
+   "gold": "Donald Wayne Johnson",
+   "predicted": "Don Johnson",
+   "correct": false,
+   "f1": 0.4,
+   "prompt_tokens": 4917,
+   "completion_tokens": 1994,
+   "total_tokens": 6911,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 21.70813724998152,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "don johnson",
+     "don johnson",
+     "donald wayne johnson"
+    ],
+    "votes": {
+     "don johnson": 2,
+     "donald wayne johnson": 1
+    },
+    "agreement": 0.6666666666666666
+   },
+   "text": "Don Johnson\n\nAnswer: Don Johnson",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Don Johnson\n\nAnswer: Don Johnson",
+     "prompt_tokens": 1639,
+     "completion_tokens": 515,
+     "seconds": 6.752941792015918,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Don Johnson is the actor who appeared in both \"Word of Honor\" and \"Miami Vice.\" Document [10] lists him as part of the cast of the 2003 television film \"Word of Honor,\" while Document [1] confirms he played James \"Sonny\" Crockett in the 1980s series \"Miami Vice.\"\n\nAnswer: Don Johnson",
+     "prompt_tokens": 1639,
+     "completion_tokens": 788,
+     "seconds": 8.392453625041526,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Don Johnson (Donald Wayne Johnson), who played James \"Sonny\" Crockett in \"Miami Vice\" and starred in the 2003 television film \"Word of Honor.\"\n\nAnswer: Donald Wayne Johnson",
+     "prompt_tokens": 1639,
+     "completion_tokens": 691,
+     "seconds": 6.5498202499584295,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a74a26a55429979e28829d6",
+   "repeat": 0,
+   "gold": "Béla Viktor János Bartók",
+   "predicted": "Béla Viktor János Bartók",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 5163,
+   "completion_tokens": 1014,
+   "total_tokens": 6177,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 9.010101708990987,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "béla viktor jános bartók",
+     "béla viktor jános bartók",
+     "béla viktor jános bartók"
+    ],
+    "votes": {
+     "béla viktor jános bartók": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "Béla Viktor János Bartók was born on 25 March 1881, while Paul Hindemith was born on 16 November 1895. Bartók was born 14 years earlier.\n\nAnswer: Béla Viktor János Bartók",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Béla Viktor János Bartók was born on 25 March 1881, while Paul Hindemith was born on 16 November 1895. Bartók was born 14 years earlier.\n\nAnswer: Béla Viktor János Bartók",
+     "prompt_tokens": 1721,
+     "completion_tokens": 288,
+     "seconds": 2.3480769579764456,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Béla Viktor János Bartók was born earlier (25 March 1881) than Paul Hindemith (16 November 1895).\n\nAnswer: Béla Viktor János Bartók",
+     "prompt_tokens": 1721,
+     "completion_tokens": 382,
+     "seconds": 3.143518208002206,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Béla Viktor János Bartók was born on 25 March 1881, while Paul Hindemith was born on 16 November 1895. Bartók was therefore born earlier.\n\nAnswer: Béla Viktor János Bartók",
+     "prompt_tokens": 1721,
+     "completion_tokens": 344,
+     "seconds": 2.8577424159739166,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a74a26a55429979e28829d6",
+   "repeat": 1,
+   "gold": "Béla Viktor János Bartók",
+   "predicted": "Béla Viktor János Bartók",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 5163,
+   "completion_tokens": 1276,
+   "total_tokens": 6439,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 12.431398665998131,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "béla bartók born 25 march 1881",
+     "béla viktor jános bartók",
+     "béla viktor jános bartók"
+    ],
+    "votes": {
+     "béla viktor jános bartók": 2,
+     "béla bartók born 25 march 1881": 1
+    },
+    "agreement": 0.6666666666666666
+   },
+   "text": "Béla Viktor János Bartók was born on 25 March 1881, while Paul Hindemith was born on 16 November 1895, making Bartók the earlier-born composer.\n\nAnswer: Béla Viktor János Bartók",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Béla Viktor János Bartók was born on 25 March 1881, while Paul Hindemith was born on 16 November 1895, making Bartók the earlier-born composer.\n\nAnswer: Béla Bartók (born 25 March 1881)",
+     "prompt_tokens": 1721,
+     "completion_tokens": 289,
+     "seconds": 2.407778207969386,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Béla Viktor János Bartók was born on 25 March 1881, while Paul Hindemith was born on 16 November 1895, making Bartók the earlier-born composer.\n\nAnswer: Béla Viktor János Bartók",
+     "prompt_tokens": 1721,
+     "completion_tokens": 677,
+     "seconds": 6.3634717089589685,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Béla Viktor János Bartók was born on 25 March 1881, while Paul Hindemith was born on 16 November 1895. Therefore, Bartók was born earlier.\n\nAnswer: Béla Viktor János Bartók",
+     "prompt_tokens": 1721,
+     "completion_tokens": 310,
+     "seconds": 2.9036782499752007,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a74a26a55429979e28829d6",
+   "repeat": 2,
+   "gold": "Béla Viktor János Bartók",
+   "predicted": "Béla Bartók",
+   "correct": false,
+   "f1": 0.6666666666666666,
+   "prompt_tokens": 5163,
+   "completion_tokens": 922,
+   "total_tokens": 6085,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 9.170946208003443,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "béla viktor jános bartók",
+     "béla bartók",
+     "béla bartók"
+    ],
+    "votes": {
+     "béla bartók": 2,
+     "béla viktor jános bartók": 1
+    },
+    "agreement": 0.6666666666666666
+   },
+   "text": "Béla Viktor János Bartók was born on 25 March 1881, while Paul Hindemith was born on 16 November 1895, making Bartók the earlier-born composer.\n\nAnswer: Béla Bartók",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Béla Viktor János Bartók was born on 25 March 1881, while Paul Hindemith was born on 16 November 1895, making Bartók the earlier-born composer.\n\nAnswer: Béla Viktor János Bartók",
+     "prompt_tokens": 1721,
+     "completion_tokens": 240,
+     "seconds": 2.016761625010986,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Béla Viktor János Bartók was born on 25 March 1881, while Paul Hindemith was born on 16 November 1895, making Bartók the earlier-born composer.\n\nAnswer: Béla Bartók",
+     "prompt_tokens": 1721,
+     "completion_tokens": 377,
+     "seconds": 3.605585500015877,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Béla Viktor János Bartók was born on 25 March 1881, while Paul Hindemith was born on 16 November 1895. Therefore, Bartók was born earlier.\n\nAnswer: Béla Bartók",
+     "prompt_tokens": 1721,
+     "completion_tokens": 305,
+     "seconds": 2.4506993329850957,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a74a26a55429979e28829d6",
+   "repeat": 3,
+   "gold": "Béla Viktor János Bartók",
+   "predicted": "Béla Bartók",
+   "correct": false,
+   "f1": 0.6666666666666666,
+   "prompt_tokens": 5163,
+   "completion_tokens": 1394,
+   "total_tokens": 6557,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 20.849641916982364,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "béla viktor jános bartók",
+     "béla bartók",
+     "béla bartók"
+    ],
+    "votes": {
+     "béla bartók": 2,
+     "béla viktor jános bartók": 1
+    },
+    "agreement": 0.6666666666666666
+   },
+   "text": "Béla Viktor János Bartók was born on 25 March 1881, while Paul Hindemith was born on 16 November 1895. Therefore, Bartók was born earlier.\n\nAnswer: Béla Bartók",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Béla Viktor János Bartók was born on 25 March 1881, while Paul Hindemith was born on 16 November 1895, making Bartók the earlier-born composer.\n\nAnswer: Béla Viktor János Bartók",
+     "prompt_tokens": 1721,
+     "completion_tokens": 755,
+     "seconds": 14.189253791992087,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Béla Viktor János Bartók was born on 25 March 1881, while Paul Hindemith was born on 16 November 1895. Therefore, Bartók was born earlier.\n\nAnswer: Béla Bartók",
+     "prompt_tokens": 1721,
+     "completion_tokens": 313,
+     "seconds": 2.449844040966127,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Béla Viktor János Bartók (born 25 March 1881) was born earlier than Paul Hindemith (born 16 November 1895).\n\nAnswer: Béla Bartók",
+     "prompt_tokens": 1721,
+     "completion_tokens": 326,
+     "seconds": 3.089950833003968,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a74a26a55429979e28829d6",
+   "repeat": 4,
+   "gold": "Béla Viktor János Bartók",
+   "predicted": "Béla Viktor János Bartók",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 5163,
+   "completion_tokens": 951,
+   "total_tokens": 6114,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 17.80039362498792,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "béla viktor jános bartók",
+     "béla viktor jános bartók",
+     "béla viktor jános bartók"
+    ],
+    "votes": {
+     "béla viktor jános bartók": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "Béla Viktor János Bartók (25 March 1881) was born earlier than Paul Hindemith (16 November 1895).\n\nAnswer: Béla Viktor János Bartók",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Béla Viktor János Bartók (25 March 1881) was born earlier than Paul Hindemith (16 November 1895).\n\nAnswer: Béla Viktor János Bartók",
+     "prompt_tokens": 1721,
+     "completion_tokens": 214,
+     "seconds": 1.824737292015925,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Béla Viktor János Bartók was born earlier than Paul Hindemith. According to the documents, Bartók was born on 25 March 1881 (document [2]), while Hindemith was born on 16 November 1895 (document [10]).\n\nAnswer: Béla Viktor János Bartók",
+     "prompt_tokens": 1721,
+     "completion_tokens": 317,
+     "seconds": 11.094381916977,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Answer: Béla Viktor János Bartók",
+     "prompt_tokens": 1721,
+     "completion_tokens": 420,
+     "seconds": 3.694487583008595,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a8db19d5542994ba4e3dd00",
+   "repeat": 0,
+   "gold": "yes",
+   "predicted": "yes",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 4440,
+   "completion_tokens": 1563,
+   "total_tokens": 6003,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 16.332224084006157,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "yes",
+     "yes",
+     "yes"
+    ],
+    "votes": {
+     "yes": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "Local H is explicitly called an \"American rock band\" from Zion, Illinois, and For Against is described as a \"United States post-punk/dream pop band\" from Lincoln, Nebraska. Both are confirmed to be from the United States.\n\nAnswer: yes",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Local H is explicitly called an \"American rock band\" from Zion, Illinois, and For Against is described as a \"United States post-punk/dream pop band\" from Lincoln, Nebraska. Both are confirmed to be from the United States.\n\nAnswer: yes",
+     "prompt_tokens": 1480,
+     "completion_tokens": 477,
+     "seconds": 4.246557291015051,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Both Local H and For Against are explicitly identified as U.S.-based bands in the documents. Local H is described as an American rock band formed in Zion, Illinois, and For Against is identified as a United States post-punk/dream pop band from Lincoln, Nebraska.\n\nAnswer: yes",
+     "prompt_tokens": 1480,
+     "completion_tokens": 575,
+     "seconds": 5.217094458988868,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Yes, both Local H and For Against are described in the documents as American bands from U.S. cities (Local H from Zion, Illinois; For Against from Lincoln, Nebraska).\n\nAnswer: yes",
+     "prompt_tokens": 1480,
+     "completion_tokens": 511,
+     "seconds": 6.855947208998259,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a8db19d5542994ba4e3dd00",
+   "repeat": 1,
+   "gold": "yes",
+   "predicted": "yes",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 4440,
+   "completion_tokens": 1834,
+   "total_tokens": 6274,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 18.42895479197614,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "yes",
+     "yes",
+     "yes"
+    ],
+    "votes": {
+     "yes": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "Both bands are explicitly identified as being from the United States. Document [5] states Local H is \"an American rock band originally formed... in Zion, Illinois,\" and Document [7] describes For Against as \"a United States post-punk/dream pop band from Lincoln, Nebraska.\"\n\nAnswer: yes",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Both bands are explicitly identified as being from the United States. Document [5] states Local H is \"an American rock band originally formed... in Zion, Illinois,\" and Document [7] describes For Against as \"a United States post-punk/dream pop band from Lincoln, Nebraska.\"\n\nAnswer: yes",
+     "prompt_tokens": 1480,
+     "completion_tokens": 669,
+     "seconds": 6.410578833019827,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Both bands are explicitly identified as American/United States groups in the documents: Local H is described as an \"American rock band\" formed in Zion, Illinois (Doc [5]), and For Against is called a \"United States post-punk/dream pop band from Lincoln, Nebraska\" (Doc [7]).\n\nAnswer: yes",
+     "prompt_tokens": 1480,
+     "completion_tokens": 527,
+     "seconds": 6.268126584007405,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "From document [5], Local H is described as \"an American rock band originally formed... in Zion, Illinois.\" From document [7], For Against is described as \"a United States post-punk/dream pop band from Lincoln, Nebraska.\" Both bands are explicitly identified as being from the United States.\n\nAnswer: yes",
+     "prompt_tokens": 1480,
+     "completion_tokens": 638,
+     "seconds": 5.729459791968111,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a8db19d5542994ba4e3dd00",
+   "repeat": 2,
+   "gold": "yes",
+   "predicted": "yes",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 4440,
+   "completion_tokens": 1675,
+   "total_tokens": 6115,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 15.255304874968715,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "yes",
+     "yes",
+     "yes"
+    ],
+    "votes": {
+     "yes": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "Both Local H and For Against are explicitly identified as American bands in the provided documents. From [5], Local H is described as \"an American rock band originally formed... in Zion, Illinois.\" From [7], For Against is described as \"a United States post-punk/dream pop band from Lincoln, Nebraska.\" Both are confirmed to be from the United States.\n\nAnswer: yes",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Both Local H and For Against are explicitly identified as American bands in the provided documents. From [5], Local H is described as \"an American rock band originally formed... in Zion, Illinois.\" From [7], For Against is described as \"a United States post-punk/dream pop band from Lincoln, Nebraska.\" Both are confirmed to be from the United States.\n\nAnswer: yes",
+     "prompt_tokens": 1480,
+     "completion_tokens": 737,
+     "seconds": 5.73082004202297,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Both bands are explicitly identified as being from the United States. Document [5] describes Local H as \"an American rock band originally formed... in Zion, Illinois,\" and Document [7] describes For Against as \"a United States post-punk/dream pop band from Lincoln, Nebraska.\"\n\nAnswer: yes",
+     "prompt_tokens": 1480,
+     "completion_tokens": 446,
+     "seconds": 4.806347166013438,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Local H is explicitly described as an American rock band formed in Zion, Illinois (Doc [5]), and For Against is identified as a United States post-punk/dream pop band from Lincoln, Nebraska (Doc [7]). Both are confirmed to be from the United States.\n\nAnswer: yes",
+     "prompt_tokens": 1480,
+     "completion_tokens": 492,
+     "seconds": 4.706685292010661,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a8db19d5542994ba4e3dd00",
+   "repeat": 3,
+   "gold": "yes",
+   "predicted": "Yes",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 4440,
+   "completion_tokens": 1380,
+   "total_tokens": 5820,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 13.310448667034507,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "yes",
+     "yes",
+     "yes"
+    ],
+    "votes": {
+     "yes": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "Yes\n\nAnswer: Yes",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Yes\n\nAnswer: Yes",
+     "prompt_tokens": 1480,
+     "completion_tokens": 580,
+     "seconds": 6.030253792006988,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Answer: yes",
+     "prompt_tokens": 1480,
+     "completion_tokens": 405,
+     "seconds": 3.485359249985777,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Yes, both Local H and For Against are described as American rock bands formed in the United States (Local H in Zion, Illinois; For Against in Lincoln, Nebraska). \n\nAnswer: Yes",
+     "prompt_tokens": 1480,
+     "completion_tokens": 395,
+     "seconds": 3.7836752920411527,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a8db19d5542994ba4e3dd00",
+   "repeat": 4,
+   "gold": "yes",
+   "predicted": "Yes",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 4440,
+   "completion_tokens": 1329,
+   "total_tokens": 5769,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 19.559082916995976,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "yes",
+     "yes",
+     "yes"
+    ],
+    "votes": {
+     "yes": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "Both Local H and For Against are explicitly described in the documents as United States-based rock bands. Local H formed in Zion, Illinois, and For Against is from Lincoln, Nebraska.\n\nAnswer: Yes",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Both Local H and For Against are explicitly described in the documents as United States-based rock bands. Local H formed in Zion, Illinois, and For Against is from Lincoln, Nebraska.\n\nAnswer: Yes",
+     "prompt_tokens": 1480,
+     "completion_tokens": 436,
+     "seconds": 10.374516292009503,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Answer: yes",
+     "prompt_tokens": 1480,
+     "completion_tokens": 326,
+     "seconds": 2.51653725001961,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Both bands are explicitly identified as U.S. acts in the documents: Local H is described as an \"American rock band\" formed in Zion, Illinois (Doc [5]), and For Against is called a \"United States post-punk/dream pop band from Lincoln, Nebraska\" (Doc [7]). Since both are confirmed to be from the United States, the answer to the question is yes.\n\nAnswer: yes",
+     "prompt_tokens": 1480,
+     "completion_tokens": 567,
+     "seconds": 6.165078499994706,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a889d18554299206df2b310",
+   "repeat": 0,
+   "gold": "band",
+   "predicted": "punk rock band",
+   "correct": false,
+   "f1": 0.5,
+   "prompt_tokens": 4743,
+   "completion_tokens": 3780,
+   "total_tokens": 8523,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 39.62799291696865,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "punk rock band",
+     "punk rock band",
+     "punk rock band"
+    ],
+    "votes": {
+     "punk rock band": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "Both Pinhead Gunpowder and Billie Joe Armstrong's primary band Green Day are explicitly described as \"punk rock band\" in the documents. Doc 1 identifies Pinhead Gunpowder as \"an American punk rock band,\" and Doc 10 identifies Billie Joe Armstrong as the lead vocalist/guitarist of \"the punk rock band Green Day\" and also a member of \"the punk rock band Pinhead Gunpowder.\" The shared category of group is the punk rock band.\n\nAnswer: punk rock band",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Both Pinhead Gunpowder and Billie Joe Armstrong's primary band Green Day are explicitly described as \"punk rock band\" in the documents. Doc 1 identifies Pinhead Gunpowder as \"an American punk rock band,\" and Doc 10 identifies Billie Joe Armstrong as the lead vocalist/guitarist of \"the punk rock band Green Day\" and also a member of \"the punk rock band Pinhead Gunpowder.\" The shared category of group is the punk rock band.\n\nAnswer: punk rock band",
+     "prompt_tokens": 1581,
+     "completion_tokens": 1884,
+     "seconds": 16.27328020904679,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Pinhead Gunpowder is described as an \"American punk rock band\" in Document [1], and Billie Joe Armstrong is the lead vocalist of Green Day, which is referred to as \"the punk rock band Green Day\" in Document [10]. Both are associated with the punk rock genre.\n\nAnswer: punk rock band",
+     "prompt_tokens": 1581,
+     "completion_tokens": 702,
+     "seconds": 10.645574624999426,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Pinhead Gunpowder is described throughout the documents as an \"American punk rock band,\" and Billie Joe Armstrong is identified as the lead vocalist and guitarist of the punk rock band Green Day, while also being a guitarist and vocalist for the punk rock band Pinhead Gunpowder. The common group type is a punk rock band.\n\nAnswer: punk rock band",
+     "prompt_tokens": 1581,
+     "completion_tokens": 1194,
+     "seconds": 12.69499591703061,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a889d18554299206df2b310",
+   "repeat": 1,
+   "gold": "band",
+   "predicted": "punk rock band",
+   "correct": false,
+   "f1": 0.5,
+   "prompt_tokens": 4743,
+   "completion_tokens": 2303,
+   "total_tokens": 7046,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 24.671757166972384,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "punk rock band",
+     "punk rock band",
+     "punk rock band"
+    ],
+    "votes": {
+     "punk rock band": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "Pinhead Gunpowder is described as an \"American punk rock band\" (Document [1]), and Billie Joe Armstrong is the lead vocalist of the \"punk rock band Green Day\" (Document [10]). Both are fundamentally punk rock bands.\n\nAnswer: punk rock band",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Pinhead Gunpowder is described as an \"American punk rock band\" (Document [1]), and Billie Joe Armstrong is the lead vocalist of the \"punk rock band Green Day\" (Document [10]). Both are fundamentally punk rock bands.\n\nAnswer: punk rock band",
+     "prompt_tokens": 1581,
+     "completion_tokens": 765,
+     "seconds": 6.7489489170257,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Both Pinhead Gunpowder and Billie Joe Armstrong are consistently described across the documents as part of a \"punk rock band.\" Doc [1] labels Pinhead Gunpowder an \"American punk rock band,\" and Doc [10] identifies Billie Joe Armstrong as the lead vocalist/guitarist of the \"punk rock band Green Day\" and also as a \"guitarist and vocalist for the punk rock band Pinhead Gunpowder.\"\n\nAnswer: punk rock band",
+     "prompt_tokens": 1581,
+     "completion_tokens": 888,
+     "seconds": 10.559094041003846,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Pinhead Gunpowder is explicitly described as an \"American punk rock band\" in Document [1], and Billie Joe Armstrong is identified as the lead vocalist of \"the punk rock band Green Day\" in Document [10]. Both are associated with the same type of musical group.\n\nAnswer: punk rock band",
+     "prompt_tokens": 1581,
+     "completion_tokens": 650,
+     "seconds": 7.352665874990635,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a889d18554299206df2b310",
+   "repeat": 2,
+   "gold": "band",
+   "predicted": "punk rock band",
+   "correct": false,
+   "f1": 0.5,
+   "prompt_tokens": 4743,
+   "completion_tokens": 2847,
+   "total_tokens": 7590,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 29.388579833030235,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "punk rock band",
+     "punk rock band",
+     "band"
+    ],
+    "votes": {
+     "punk rock band": 2,
+     "band": 1
+    },
+    "agreement": 0.6666666666666666
+   },
+   "text": "Both Pinhead Gunpowder and Billie Joe Armstrong are primarily associated with punk rock bands. Doc [1] describes Pinhead Gunpowder as an \"American punk rock band,\" and doc [10] identifies Billie Joe Armstrong as the lead vocalist of \"the punk rock band Green Day\" and also as a guitarist/vocalist for the punk rock band Pinhead Gunpowder.\n\nAnswer: punk rock band",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Both Pinhead Gunpowder and Billie Joe Armstrong are primarily associated with punk rock bands. Doc [1] describes Pinhead Gunpowder as an \"American punk rock band,\" and doc [10] identifies Billie Joe Armstrong as the lead vocalist of \"the punk rock band Green Day\" and also as a guitarist/vocalist for the punk rock band Pinhead Gunpowder.\n\nAnswer: punk rock band",
+     "prompt_tokens": 1581,
+     "completion_tokens": 1068,
+     "seconds": 13.818362332996912,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Pinhead Gunpowder and Billie Joe Armstrong are both associated with the punk rock band Green Day, and Pinhead Gunpowder itself is explicitly described as a punk rock band across multiple documents. The shared category is \"punk rock band.\"\n\nAnswer: punk rock band",
+     "prompt_tokens": 1581,
+     "completion_tokens": 968,
+     "seconds": 8.08201170800021,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Pinhead Gunpowder is described as a band, and Billie Joe Armstrong is the lead vocalist of Green Day, another band. Both are members of a band.\n\nAnswer: band",
+     "prompt_tokens": 1581,
+     "completion_tokens": 811,
+     "seconds": 7.473397750000004,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a889d18554299206df2b310",
+   "repeat": 3,
+   "gold": "band",
+   "predicted": "punk rock band",
+   "correct": false,
+   "f1": 0.5,
+   "prompt_tokens": 4743,
+   "completion_tokens": 3823,
+   "total_tokens": 8566,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 37.16726374998689,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "punk rock band",
+     "punk rock band",
+     "punk rock band"
+    ],
+    "votes": {
+     "punk rock band": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "Pinhead Gunpowder is an American punk rock band, and Billie Joe Armstrong is the lead vocalist and guitarist of Green Day, another punk rock band. Both are associated with the same genre of music.\n\nAnswer: punk rock band",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Pinhead Gunpowder is an American punk rock band, and Billie Joe Armstrong is the lead vocalist and guitarist of Green Day, another punk rock band. Both are associated with the same genre of music.\n\nAnswer: punk rock band",
+     "prompt_tokens": 1581,
+     "completion_tokens": 819,
+     "seconds": 8.183894541987684,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Pinhead Gunpowder is explicitly described as an \"American punk rock band\" in document [1], and Billie Joe Armstrong is identified as the lead vocalist/guitarist of Green Day, which is called a \"punk rock band\" in document [10]. Both Pinhead Gunpowder and Green Day are punk rock bands, and Billie Joe Armstrong is a member of both. Therefore, the kind of group they have in common is a punk rock band.\n\nAnswer: punk rock band",
+     "prompt_tokens": 1581,
+     "completion_tokens": 2106,
+     "seconds": 14.638261499989312,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Pinhead Gunpowder is consistently described as a \"punk rock band\" across multiple documents, and Billie Joe Armstrong is identified as the lead vocalist/guitarist of Green Day (a punk rock band) and also as a guitarist/vocalist for Pinhead Gunpowder. The shared category is explicitly \"punk rock band.\"\n\nAnswer: punk rock band",
+     "prompt_tokens": 1581,
+     "completion_tokens": 898,
+     "seconds": 14.332574916945305,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a889d18554299206df2b310",
+   "repeat": 4,
+   "gold": "band",
+   "predicted": "punk rock band",
+   "correct": false,
+   "f1": 0.5,
+   "prompt_tokens": 4743,
+   "completion_tokens": 2052,
+   "total_tokens": 6795,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 19.453843707975466,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "punk rock band",
+     "punk rock band",
+     "punk rock band"
+    ],
+    "votes": {
+     "punk rock band": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "Both Pinhead Gunpowder and Billie Joe Armstrong are consistently described in the documents as part of a \"punk rock band.\" Pinhead Gunpowder is explicitly called an \"American punk rock band\" (Doc [1]), and Billie Joe Armstrong is identified as the lead vocalist/guitarist of the \"punk rock band Green Day\" and also as a \"guitarist and vocalist for the punk rock band Pinhead Gunpowder\" (Doc [10]).\n\nAnswer: punk rock band",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Both Pinhead Gunpowder and Billie Joe Armstrong are consistently described in the documents as part of a \"punk rock band.\" Pinhead Gunpowder is explicitly called an \"American punk rock band\" (Doc [1]), and Billie Joe Armstrong is identified as the lead vocalist/guitarist of the \"punk rock band Green Day\" and also as a \"guitarist and vocalist for the punk rock band Pinhead Gunpowder\" (Doc [10]).\n\nAnswer: punk rock band",
+     "prompt_tokens": 1581,
+     "completion_tokens": 841,
+     "seconds": 8.47419879102381,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Pinhead Gunpowder is described as an \"American punk rock band\" (Document 1), and Billie Joe Armstrong is the lead vocalist of Green Day, which is also identified as a \"punk rock band\" (Document 10). The common group type is \"punk rock band.\"\n\nAnswer: punk rock band",
+     "prompt_tokens": 1581,
+     "completion_tokens": 557,
+     "seconds": 5.1324667079607025,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Pinhead Gunpowder is explicitly described as an \"American punk rock band\" across multiple documents, and Billie Joe Armstrong is the lead vocalist/guitarist of Green Day, which is also a punk rock band. The shared category between them is punk rock band.\n\nAnswer: punk rock band",
+     "prompt_tokens": 1581,
+     "completion_tokens": 654,
+     "seconds": 5.833862875006162,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae4957155429970de88d9bc",
+   "repeat": 0,
+   "gold": "Peter James Yates",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 3819,
+   "completion_tokens": 7998,
+   "total_tokens": 11817,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 71.90289095800836,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     null,
+     null,
+     null
+    ],
+    "votes": {},
+    "agreement": 0.0
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 1273,
+     "completion_tokens": 2666,
+     "seconds": 22.01048645901028,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "Peter James Yates is explicitly described in the documents as \"an English film director and producer\" (Doc [10]), giving him two distinct professional roles. Jang",
+     "prompt_tokens": 1273,
+     "completion_tokens": 2666,
+     "seconds": 23.958590166992508,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 1273,
+     "completion_tokens": 2666,
+     "seconds": 25.920840417034924,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae4957155429970de88d9bc",
+   "repeat": 1,
+   "gold": "Peter James Yates",
+   "predicted": "Peter James Yates",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 3819,
+   "completion_tokens": 3900,
+   "total_tokens": 7719,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 37.18738154199673,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "peter yates",
+     "peter james yates",
+     "peter james yates"
+    ],
+    "votes": {
+     "peter james yates": 2,
+     "peter yates": 1
+    },
+    "agreement": 0.6666666666666666
+   },
+   "text": "Based on the documents, Peter James Yates is documented as a \"film director and producer\" (Doc [10]), while Jang Joon-hwan is documented only as a \"film director\" (Doc [2]). Therefore, Peter Yates has the broader documented scope of profession.\n\nAnswer: Peter James Yates",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Based on the documents, Peter James Yates is described as \"an English film director and producer,\" giving him two professional roles. Jang Joon-hwan is described as \"a South Korean film director,\" with only one role explicitly listed. Therefore, Peter Yates has the broader scope of profession.\n\nAnswer: Peter Yates",
+     "prompt_tokens": 1273,
+     "completion_tokens": 1699,
+     "seconds": 16.25535079202382,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Based on the documents, Peter James Yates is documented as a \"film director and producer\" (Doc [10]), while Jang Joon-hwan is documented only as a \"film director\" (Doc [2]). Therefore, Peter Yates has the broader documented scope of profession.\n\nAnswer: Peter James Yates",
+     "prompt_tokens": 1273,
+     "completion_tokens": 1354,
+     "seconds": 11.158751249953639,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Peter James Yates is described as both a \"film director and producer\" (Doc [10]), while Jang Joon-hwan is described only as a \"film director\" (Doc [2]). Based on the given documents, Yates has the broader professional scope.\n\nAnswer: Peter James Yates",
+     "prompt_tokens": 1273,
+     "completion_tokens": 847,
+     "seconds": 9.760323791997507,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae4957155429970de88d9bc",
+   "repeat": 2,
+   "gold": "Peter James Yates",
+   "predicted": "Peter James Yates",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 3819,
+   "completion_tokens": 6070,
+   "total_tokens": 9889,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 51.80847766698571,
+   "cut_off_calls": 1,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "peter james yates",
+     "peter yates",
+     null
+    ],
+    "votes": {
+     "peter james yates": 1,
+     "peter yates": 1
+    },
+    "agreement": 0.3333333333333333
+   },
+   "text": "Based on the provided documents, Peter James Yates (doc. [10]) is explicitly described as a \"film director and producer,\" giving him two listed professions. Jang Joon-hwan (doc. [2]) is described only as a \"film director,\" with his writing credit noted in doc. [1] but not part of his formal profession listing in the documents. Comparing the explicitly stated scopes, Peter James Yates has the broader listed profession scope.\n\nAnswer: Peter James Yates",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Based on the provided documents, Peter James Yates (doc. [10]) is explicitly described as a \"film director and producer,\" giving him two listed professions. Jang Joon-hwan (doc. [2]) is described only as a \"film director,\" with his writing credit noted in doc. [1] but not part of his formal profession listing in the documents. Comparing the explicitly stated scopes, Peter James Yates has the broader listed profession scope.\n\nAnswer: Peter James Yates",
+     "prompt_tokens": 1273,
+     "completion_tokens": 1262,
+     "seconds": 11.10505520796869,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Peter Yates is described in the documents as \"an English film director and producer\" (doc [10]), listing two distinct professions. Jang Joon-hwan is described as \"a South Korean film director\" (doc [2]), with only one profession listed in the concise definition, though other docs mention he also wrote the films he directed. Based on the explicit scope given in the provided document definitions, Peter Yates has the broader stated profession range.\n\nAnswer: Peter Yates",
+     "prompt_tokens": 1273,
+     "completion_tokens": 2142,
+     "seconds": 17.62178445799509,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 1273,
+     "completion_tokens": 2666,
+     "seconds": 23.06868233298883,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae4957155429970de88d9bc",
+   "repeat": 3,
+   "gold": "Peter James Yates",
+   "predicted": "Peter Yates",
+   "correct": false,
+   "f1": 0.8,
+   "prompt_tokens": 3819,
+   "completion_tokens": 5622,
+   "total_tokens": 9441,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 53.92835791700054,
+   "cut_off_calls": 1,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "peter yates",
+     null,
+     "peter james yates"
+    ],
+    "votes": {
+     "peter yates": 1,
+     "peter james yates": 1
+    },
+    "agreement": 0.3333333333333333
+   },
+   "text": "Based on the documents: Peter James Yates is explicitly described as \"an English film director and producer\" ([10]), while Jang Joon-hwan is documented as \"a South Korean film director\" ([2]), with [1] noting he \"wrote and directed\" but the formal designation remaining \"film director.\" Peter Yates thus holds two distinct professional roles (director and producer) compared to Jang Joon-hwan's single documented role as film director.\n\nAnswer: Peter Yates",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Based on the documents: Peter James Yates is explicitly described as \"an English film director and producer\" ([10]), while Jang Joon-hwan is documented as \"a South Korean film director\" ([2]), with [1] noting he \"wrote and directed\" but the formal designation remaining \"film director.\" Peter Yates thus holds two distinct professional roles (director and producer) compared to Jang Joon-hwan's single documented role as film director.\n\nAnswer: Peter Yates",
+     "prompt_tokens": 1273,
+     "completion_tokens": 1060,
+     "seconds": 8.713764708954841,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 1273,
+     "completion_tokens": 2666,
+     "seconds": 22.473422917013522,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "Based on the documents, Peter James Yates (doc [10]) is explicitly described as an \"English film director and producer,\" indicating two professional roles. Jang Joon-hwan (doc [2]) is described as a \"South Korean film director,\" with only one role explicitly listed (though doc [1] notes he also wrote *Save the Green Planet!*). Since the question compares the stated scope from the given documents, Peter James Yates has the broader stated profession.\n\nAnswer: Peter James Yates",
+     "prompt_tokens": 1273,
+     "completion_tokens": 1896,
+     "seconds": 22.72853479202604,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae4957155429970de88d9bc",
+   "repeat": 4,
+   "gold": "Peter James Yates",
+   "predicted": "Peter James Yates",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 3819,
+   "completion_tokens": 6647,
+   "total_tokens": 10466,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 71.26903445797507,
+   "cut_off_calls": 1,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "peter james yates",
+     "peter yates",
+     null
+    ],
+    "votes": {
+     "peter james yates": 1,
+     "peter yates": 1
+    },
+    "agreement": 0.3333333333333333
+   },
+   "text": "Jang Joon-hwan is documented in [2] solely as a \"South Korean film director.\" In contrast, [8] identifies Peter James Yates as an \"English film director and producer,\" giving him two distinct professional roles. While [10] lists a different Peter Yates (artist and architect), the question's context comparing film professionals clearly refers to the film director Peter James Yates. Thus, Peter Yates has a broader scope of profession (film director and producer) compared to Jang Joon-hwan's single role.\n\nAnswer: Peter James Yates",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Jang Joon-hwan is documented in [2] solely as a \"South Korean film director.\" In contrast, [8] identifies Peter James Yates as an \"English film director and producer,\" giving him two distinct professional roles. While [10] lists a different Peter Yates (artist and architect), the question's context comparing film professionals clearly refers to the film director Peter James Yates. Thus, Peter Yates has a broader scope of profession (film director and producer) compared to Jang Joon-hwan's single role.\n\nAnswer: Peter James Yates",
+     "prompt_tokens": 1273,
+     "completion_tokens": 2006,
+     "seconds": 16.322325166955125,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Peter Yates is explicitly described as \"film director and producer\" (two professional roles), while Jang Joon-hwan is listed solely as a \"film director\" across the documents. Based on the given scope of stated professions, Peter Yates has the broader scope.\n\nAnswer: Peter Yates",
+     "prompt_tokens": 1273,
+     "completion_tokens": 1975,
+     "seconds": 15.158425667032134,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 1273,
+     "completion_tokens": 2666,
+     "seconds": 39.77466912497766,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "length"
+    }
+   ]
+  }
+ ]
+}

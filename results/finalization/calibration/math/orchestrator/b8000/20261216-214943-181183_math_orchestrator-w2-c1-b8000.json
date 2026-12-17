@@ -1,0 +1,390 @@
+{
+ "summary": {
+  "run_date": "2026-12-16T21:49:43+04:00",
+  "task": "math",
+  "task_options": {
+   "min_level": 3
+  },
+  "method": "orchestrator",
+  "config": {
+   "workers": 2,
+   "concurrency": 1
+  },
+  "completion_budget": 8000,
+  "temperature": 0.7,
+  "model_override": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "seed": 0,
+  "offset": 0,
+  "n_items": 5,
+  "repeats": 1,
+  "git_commit": "ec5ee40",
+  "items_sha256": "596a12f062d2ed8f9a7f31d768a4e60f2fb3e73df04d50f06750f6c45260088f",
+  "resolved_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "provider_fingerprint": "7ca1fa200f1e82535aa1c0528805a664662797e31b0bb80ac7ad72634c68fa27",
+  "sample_namespace": "calibration-v1/math/orchestrator/b8000",
+  "finished": true,
+  "runs": 5,
+  "accuracy": 0.8,
+  "no_answer": 1,
+  "cut_off_calls": 10,
+  "runs_with_cut_off_calls": 5,
+  "prompt_tokens": 5783,
+  "completion_tokens": 29832,
+  "total_tokens": 35615,
+  "mean_total_tokens_per_run": 7123.0,
+  "runs_missing_token_counts": 0,
+  "calls": 20,
+  "cached_calls": 0,
+  "wall_clock_seconds": 310.49,
+  "models": [
+   "nvidia/nemotron-3.5-lightning-30b-a3b"
+  ]
+ },
+ "runs": [
+  {
+   "id": "test/algebra/1578.json",
+   "repeat": 0,
+   "gold": "10",
+   "predicted": "10",
+   "correct": true,
+   "prompt_tokens": 1100,
+   "completion_tokens": 5947,
+   "total_tokens": 7047,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 66.37056908299564,
+   "cut_off_calls": 2,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "The system of equations from the problem is solved as follows:\n\n- \\(A + B + C = 18\\) (average age 6)\n- \\(C - 4 = A\\) (four years ago Chris was Amy's current age)\n- \\(B + 4 = \\frac{3}{5}(A + 4)\\) (in four years Ben's age is \\(\\frac{3}{5}\\) of Amy's age then)\n\nSubstituting \\(A = C - 4\\) into the third equation gives \\(B = \\frac{3C - 20}{5}\\). Plugging into the first equation:\n\n\\((C - 4) + \\frac{3C - 20}{5} + C = 18\\)\n\nMultiply by 5: \\(5C - 20 + 3C - 20 + 5C = 90\\) → \\(13C = 130\\) → \\(C = 10\\).\n\nVerification: \\(A = 6\\), \\(B = 2\\). Sum = 18. Four years ago Chris was 6 = Amy's current age. In four years Ben is 6, Amy is 10, and \\(\\frac{3}{5} \\times 10 = 6\\).\n\nAnswer: 10",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 196,
+     "completion_tokens": 2000,
+     "seconds": 23.53169158298988,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "",
+     "prompt_tokens": 196,
+     "completion_tokens": 2000,
+     "seconds": 20.750690332992235,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_2",
+     "text": "The system of equations from the problem is:\n\n- \\(A + B + C = 18\\) (average age 6)\n- \\(C - 4 = A\\) (four years ago Chris was Amy's current age)\n- \\(B + 4 = \\frac{3}{5}(A + 4)\\) (in four years Ben's age is \\(\\frac{3}{5}\\) of Amy's age then)\n\nSubstituting \\(A = C - 4\\) into the third equation gives \\(B = \\frac{3C - 20}{5}\\). Plugging into the first equation:\n\n\\((C - 4) + \\frac{3C - 20}{5} + C = 18\\)\n\nMultiply by 5: \\(5C - 20 + 3C - 20 + 5C = 90\\) → \\(13C = 130\\) → \\(C = 10\\).\n\nVerification: \\(A = 6\\), \\(B = 2\\). Sum = 18. Four years ago Chris was 6 = Amy's current age. In four years Ben is 6, Amy is 10, and \\(\\frac{3}{5} \\times 10 = 6\\).\n\nAnswer: 10",
+     "prompt_tokens": 197,
+     "completion_tokens": 1129,
+     "seconds": 14.93835283300723,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "synthesizer",
+     "text": "The system of equations from the problem is solved as follows:\n\n- \\(A + B + C = 18\\) (average age 6)\n- \\(C - 4 = A\\) (four years ago Chris was Amy's current age)\n- \\(B + 4 = \\frac{3}{5}(A + 4)\\) (in four years Ben's age is \\(\\frac{3}{5}\\) of Amy's age then)\n\nSubstituting \\(A = C - 4\\) into the third equation gives \\(B = \\frac{3C - 20}{5}\\). Plugging into the first equation:\n\n\\((C - 4) + \\frac{3C - 20}{5} + C = 18\\)\n\nMultiply by 5: \\(5C - 20 + 3C - 20 + 5C = 90\\) → \\(13C = 130\\) → \\(C = 10\\).\n\nVerification: \\(A = 6\\), \\(B = 2\\). Sum = 18. Four years ago Chris was 6 = Amy's current age. In four years Ben is 6, Amy is 10, and \\(\\frac{3}{5} \\times 10 = 6\\).\n\nAnswer: 10",
+     "prompt_tokens": 511,
+     "completion_tokens": 818,
+     "seconds": 7.128409666009247,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "test/precalculus/1133.json",
+   "repeat": 0,
+   "gold": "3R^2",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 886,
+   "completion_tokens": 8000,
+   "total_tokens": 8886,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 86.02986854201299,
+   "cut_off_calls": 4,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 210,
+     "completion_tokens": 2000,
+     "seconds": 20.858637124998495,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "",
+     "prompt_tokens": 210,
+     "completion_tokens": 2000,
+     "seconds": 22.659310290997382,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_2",
+     "text": "",
+     "prompt_tokens": 211,
+     "completion_tokens": 2000,
+     "seconds": 19.55443833299796,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "synthesizer",
+     "text": "",
+     "prompt_tokens": 255,
+     "completion_tokens": 2000,
+     "seconds": 22.93522887499421,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/counting_and_probability/230.json",
+   "repeat": 0,
+   "gold": "\\frac{2}{21}",
+   "predicted": "\\frac{2}{21}",
+   "correct": true,
+   "prompt_tokens": 1344,
+   "completion_tokens": 5046,
+   "total_tokens": 6390,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 47.332272500003455,
+   "cut_off_calls": 1,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "The grid consists of 9 points arranged in a 3×3 array. The total number of ways to choose any 3 distinct points is \\(\\binom{9}{3} = 84\\).\n\nCollinear triples in this grid occur only along the rows, columns, and the two main diagonals:\n- 3 horizontal rows, each with exactly 3 points → 3 collinear sets.\n- 3 vertical columns, each with exactly 3 points → 3 collinear sets.\n- 2 diagonals (main diagonal and anti-diagonal) → 2 collinear sets.\n\nNo other lines (e.g., slopes 1/2, 2, etc.) contain exactly 3 grid points. Thus, the total number of collinear 3-point sets is \\(3 + 3 + 2 = 8\\).\n\nThe probability that three randomly chosen points are collinear is \\(\\frac{8}{84} = \\frac{2}{21}\\).\n\nAnswer: \\frac{2}{21}",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 220,
+     "completion_tokens": 2000,
+     "seconds": 19.145785958011402,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "**Subtask 1: Identify the relevant facts and relationships**\n\n- The grid consists of 9 points with coordinates (i, j) for i, j ∈ {0, 1, 2}.\n- The total number of ways to choose 3 distinct points from 9 is \\(\\binom{9}{3} = 84\\).\n- Collinear triples in a 3×3 grid occur only along horizontal lines (rows), vertical lines (columns), and the two main diagonals.  \n  - 3 horizontal rows: each contains exactly 3 points → 3 collinear sets.  \n  - 3 vertical columns: each contains exactly 3 points → 3 collinear sets.  \n  - 2 diagonals: from (0,0) to (2,2) and from (0,2) to (2,0) → 2 collinear sets.  \n- No other lines (e.g., slopes 1/2, 2, etc.) contain exactly 3 grid points, so the total number of collinear 3-point sets is 3 + 3 + 2 = 8.\n- The probability that three randomly chosen points are collinear is therefore \\(\\frac{8}{84} = \\frac{2}{21}\\).\n\nAnswer: \\frac{2}{21}",
+     "prompt_tokens": 220,
+     "completion_tokens": 1200,
+     "seconds": 10.335232415993232,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "worker_2",
+     "text": "The 3×3 grid has 9 points. The total number of ways to choose 3 points is \\(\\binom{9}{3} = 84\\).\n\nCollinear triples occur only in the rows, columns, and the two main diagonals:\n- 3 horizontal rows\n- 3 vertical columns\n- 1 main diagonal (top-left to bottom-right)\n- 1 anti-diagonal (top-right to bottom-left)\n\nTotal collinear sets = \\(3 + 3 + 1 + 1 = 8\\).\n\nProbability = \\(\\frac{8}{84} = \\frac{2}{21}\\).\n\nAnswer: \\frac{2}{21}",
+     "prompt_tokens": 221,
+     "completion_tokens": 1035,
+     "seconds": 9.415860957989935,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "synthesizer",
+     "text": "The grid consists of 9 points arranged in a 3×3 array. The total number of ways to choose any 3 distinct points is \\(\\binom{9}{3} = 84\\).\n\nCollinear triples in this grid occur only along the rows, columns, and the two main diagonals:\n- 3 horizontal rows, each with exactly 3 points → 3 collinear sets.\n- 3 vertical columns, each with exactly 3 points → 3 collinear sets.\n- 2 diagonals (main diagonal and anti-diagonal) → 2 collinear sets.\n\nNo other lines (e.g., slopes 1/2, 2, etc.) contain exactly 3 grid points. Thus, the total number of collinear 3-point sets is \\(3 + 3 + 2 = 8\\).\n\nThe probability that three randomly chosen points are collinear is \\(\\frac{8}{84} = \\frac{2}{21}\\).\n\nAnswer: \\frac{2}{21}",
+     "prompt_tokens": 683,
+     "completion_tokens": 811,
+     "seconds": 8.411502500006463,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "test/algebra/1031.json",
+   "repeat": 0,
+   "gold": "\\frac{11}{2}",
+   "predicted": "\\frac{11}{2}",
+   "correct": true,
+   "prompt_tokens": 1099,
+   "completion_tokens": 4337,
+   "total_tokens": 5436,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 47.65574449999258,
+   "cut_off_calls": 1,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "The domain of \\(g(x) = \\sqrt{(x-3)^2 - (x-8)^2}\\) requires the radicand to be non-negative. Expanding and simplifying:\n\n\\[\n(x-3)^2 - (x-8)^2 = (x^2 - 6x + 9) - (x^2 - 16x + 64) = 10x - 55.\n\\]\n\nThe condition \\(10x - 55 \\ge 0\\) gives \\(x \\ge \\frac{11}{2}\\). Therefore, the smallest real number in the domain is \\(\\frac{11}{2}\\).\n\nAnswer: \\frac{11}{2}",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 170,
+     "completion_tokens": 2000,
+     "seconds": 22.843580957996892,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "Subtask 1: Relevant facts and relationships  \n- The function \\(g(x) = \\sqrt{(x-3)^2 - (x-8)^2}\\) requires the radicand to be non-negative for real outputs.  \n- The radicand is a difference of squares: \\((x-3)^2 - (x-8)^2 = \\big((x-3)-(x-8)\\big)\\big((x-3)+(x-8)\\big) = (5)(2x-11) = 10x - 55\\).  \n- The domain condition is \\(10x - 55 \\ge 0 \\implies x \\ge \\frac{11}{2}\\).  \n- Thus the domain is \\(\\left[\\frac{11}{2}, \\infty\\right)\\), and the smallest real number in the domain is \\(\\frac{11}{2}\\).\n\nAnswer: \\frac{11}{2}",
+     "prompt_tokens": 170,
+     "completion_tokens": 1506,
+     "seconds": 17.79272908400162,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "worker_2",
+     "text": "The domain of \\( g(x) = \\sqrt{(x-3)^2 - (x-8)^2} \\) requires the expression inside the square root to be non-negative:\n\n\\[\n(x-3)^2 - (x-8)^2 \\ge 0\n\\]\n\nExpanding the squares:\n\n\\[\n(x^2 - 6x + 9) - (x^2 - 16x + 64) \\ge 0\n\\]\n\\[\n10x - 55 \\ge 0\n\\]\n\\[\nx \\ge \\frac{11}{2}\n\\]\n\nThus, the domain is \\( x \\ge \\frac{11}{2} \\), and the smallest real number in the domain is \\( \\frac{11}{2} \\).\n\nAnswer: \\frac{11}{2}",
+     "prompt_tokens": 171,
+     "completion_tokens": 540,
+     "seconds": 4.4743758749973495,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "synthesizer",
+     "text": "The domain of \\(g(x) = \\sqrt{(x-3)^2 - (x-8)^2}\\) requires the radicand to be non-negative. Expanding and simplifying:\n\n\\[\n(x-3)^2 - (x-8)^2 = (x^2 - 6x + 9) - (x^2 - 16x + 64) = 10x - 55.\n\\]\n\nThe condition \\(10x - 55 \\ge 0\\) gives \\(x \\ge \\frac{11}{2}\\). Therefore, the smallest real number in the domain is \\(\\frac{11}{2}\\).\n\nAnswer: \\frac{11}{2}",
+     "prompt_tokens": 588,
+     "completion_tokens": 291,
+     "seconds": 2.526871584006585,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "test/prealgebra/1128.json",
+   "repeat": 0,
+   "gold": "64",
+   "predicted": "64",
+   "correct": true,
+   "prompt_tokens": 1354,
+   "completion_tokens": 6502,
+   "total_tokens": 7856,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 63.057254500017734,
+   "cut_off_calls": 2,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "The problem asks for the number of distinct complete Mr. Potato Head personalities Tom can create, given that parts cannot be mixed and matched (each set must be used as a whole). The available parts and choices are:\n\n- **Hair:** 3 hairstyles + the option of being bald = 4 choices.\n- **Eyebrows:** 2 sets (each set is a pair, cannot mix left/right) = 2 choices.\n- **Eyes:** 1 pair of googly eyes = 1 choice.\n- **Ears:** 2 sets (each set is a pair) = 2 choices.\n- **Lips:** 2 sets (each set is a pair) = 2 choices.\n- **Shoes:** 1 pair of regular shoes + 1 pair of clown shoes = 2 choices.\n\nSince these choices are independent, the total number of personalities is the product:\n\n\\[\n4 \\times 2 \\times 1 \\times 2 \\times 2 \\times 2 = 64.\n\\]\n\nAnswer: 64",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 273,
+     "completion_tokens": 2000,
+     "seconds": 19.198595583991846,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "",
+     "prompt_tokens": 273,
+     "completion_tokens": 2000,
+     "seconds": 22.48238929201034,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_2",
+     "text": "The problem asks for the number of different complete Mr. Potato Head personalities Tom can create, given the available parts and the rule that parts cannot be mixed and matched (i.e., each part must be chosen as a complete set).\n\n**Part choices:**\n- **Hair:** 3 hairstyles + bald (optional) = 4 choices.\n- **Eyebrows:** 2 sets = 2 choices.\n- **Eyes:** 1 pair of googly eyes = 1 choice.\n- **Ears:** 2 sets = 2 choices.\n- **Lips:** 2 sets = 2 choices.\n- **Shoes:** 1 pair of regular shoes + 1 pair of clown shoes = 2 choices.\n\nSince choices are independent, the total number of personalities is the product of the number of choices for each part:\n\\[\n4 \\times 2 \\times 1 \\times 2 \\times 2 \\times 2 = 4 \\times 16 = 64.\n\\]\n\nAnswer: 64",
+     "prompt_tokens": 274,
+     "completion_tokens": 1066,
+     "seconds": 10.14328875002684,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "synthesizer",
+     "text": "The problem asks for the number of distinct complete Mr. Potato Head personalities Tom can create, given that parts cannot be mixed and matched (each set must be used as a whole). The available parts and choices are:\n\n- **Hair:** 3 hairstyles + the option of being bald = 4 choices.\n- **Eyebrows:** 2 sets (each set is a pair, cannot mix left/right) = 2 choices.\n- **Eyes:** 1 pair of googly eyes = 1 choice.\n- **Ears:** 2 sets (each set is a pair) = 2 choices.\n- **Lips:** 2 sets (each set is a pair) = 2 choices.\n- **Shoes:** 1 pair of regular shoes + 1 pair of clown shoes = 2 choices.\n\nSince these choices are independent, the total number of personalities is the product:\n\n\\[\n4 \\times 2 \\times 1 \\times 2 \\times 2 \\times 2 = 64.\n\\]\n\nAnswer: 64",
+     "prompt_tokens": 534,
+     "completion_tokens": 1436,
+     "seconds": 10.745149374997709,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    }
+   ]
+  }
+ ]
+}

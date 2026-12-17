@@ -1,0 +1,390 @@
+{
+ "summary": {
+  "run_date": "2026-12-16T21:08:20+04:00",
+  "task": "math",
+  "task_options": {
+   "min_level": 3
+  },
+  "method": "orchestrator",
+  "config": {
+   "workers": 2,
+   "concurrency": 1
+  },
+  "completion_budget": 4000,
+  "temperature": 0.7,
+  "model_override": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "seed": 0,
+  "offset": 0,
+  "n_items": 5,
+  "repeats": 1,
+  "git_commit": "ec5ee40",
+  "items_sha256": "596a12f062d2ed8f9a7f31d768a4e60f2fb3e73df04d50f06750f6c45260088f",
+  "resolved_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "provider_fingerprint": "7ca1fa200f1e82535aa1c0528805a664662797e31b0bb80ac7ad72634c68fa27",
+  "sample_namespace": "calibration-v1/math/orchestrator/b4000",
+  "finished": true,
+  "runs": 5,
+  "accuracy": 0.2,
+  "no_answer": 4,
+  "cut_off_calls": 18,
+  "runs_with_cut_off_calls": 5,
+  "prompt_tokens": 4791,
+  "completion_tokens": 19035,
+  "total_tokens": 23826,
+  "mean_total_tokens_per_run": 4765.2,
+  "runs_missing_token_counts": 0,
+  "calls": 20,
+  "cached_calls": 0,
+  "wall_clock_seconds": 223.54,
+  "models": [
+   "nvidia/nemotron-3.5-lightning-30b-a3b"
+  ]
+ },
+ "runs": [
+  {
+   "id": "test/algebra/1578.json",
+   "repeat": 0,
+   "gold": "10",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 921,
+   "completion_tokens": 4000,
+   "total_tokens": 4921,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 46.770478999998886,
+   "cut_off_calls": 4,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 196,
+     "completion_tokens": 1000,
+     "seconds": 12.67806741700042,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "",
+     "prompt_tokens": 196,
+     "completion_tokens": 1000,
+     "seconds": 11.358883167005843,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_2",
+     "text": "**Subtask 2: Solve and verify**\n\nLet \\(A\\), \\(B\\), and \\(C\\) be the current ages of Amy, Ben, and Chris.\n\nGiven:\n- \\(\\frac{A + B + C}{3} = 6 \\;\\Rightarrow\\; A + B + C = 18\\)\n- \\(C - 4 = A \\;\\Rightarrow\\; C = A + 4\\)\n- \\(B + 4 =",
+     "prompt_tokens": 197,
+     "completion_tokens": 1000,
+     "seconds": 11.359685999981593,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "synthesizer",
+     "text": "",
+     "prompt_tokens": 332,
+     "completion_tokens": 1000,
+     "seconds": 11.351739250007086,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/precalculus/1133.json",
+   "repeat": 0,
+   "gold": "3R^2",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 886,
+   "completion_tokens": 4000,
+   "total_tokens": 4886,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 52.242763124988414,
+   "cut_off_calls": 4,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 210,
+     "completion_tokens": 1000,
+     "seconds": 18.93290600000182,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "",
+     "prompt_tokens": 210,
+     "completion_tokens": 1000,
+     "seconds": 10.759453125006985,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_2",
+     "text": "",
+     "prompt_tokens": 211,
+     "completion_tokens": 1000,
+     "seconds": 12.488553500006674,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "synthesizer",
+     "text": "",
+     "prompt_tokens": 255,
+     "completion_tokens": 1000,
+     "seconds": 10.040169458981836,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/counting_and_probability/230.json",
+   "repeat": 0,
+   "gold": "\\frac{2}{21}",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 926,
+   "completion_tokens": 4000,
+   "total_tokens": 4926,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 42.33026979200076,
+   "cut_off_calls": 4,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 220,
+     "completion_tokens": 1000,
+     "seconds": 9.898695957992459,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "",
+     "prompt_tokens": 220,
+     "completion_tokens": 1000,
+     "seconds": 9.881196875008754,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_2",
+     "text": "",
+     "prompt_tokens": 221,
+     "completion_tokens": 1000,
+     "seconds": 9.523741665994748,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "synthesizer",
+     "text": "",
+     "prompt_tokens": 265,
+     "completion_tokens": 1000,
+     "seconds": 13.001391124998918,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/algebra/1031.json",
+   "repeat": 0,
+   "gold": "\\frac{11}{2}",
+   "predicted": "\\frac{11}{2}",
+   "correct": true,
+   "prompt_tokens": 920,
+   "completion_tokens": 3035,
+   "total_tokens": 3955,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 31.021017750026658,
+   "cut_off_calls": 2,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "The domain of \\(g(x)\\) requires the expression inside the square root to be non-negative:\n\n\\[\n(x-3)^2 - (x-8)^2 \\ge 0.\n\\]\n\nSimplifying the difference of squares:\n\n\\[\n(x-3)^2 - (x-8)^2 = [(x-3)-(x-8)][(x-3)+(x-8)] = 5(2x-11).\n\\]\n\nThus the inequality becomes:\n\n\\[\n5(2x-11) \\ge 0 \\quad\\Longrightarrow\\quad 2x-11 \\ge 0 \\quad\\Longrightarrow\\quad x \\ge \\frac{11}{2}.\n\\]\n\nThe domain is \\(\\left[\\frac{11}{2}, \\infty\\right)\\), so the smallest real number in the domain is \\(\\frac{11}{2}\\).\n\nAnswer: \\frac{11}{2}",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 170,
+     "completion_tokens": 1000,
+     "seconds": 10.060436959000072,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "",
+     "prompt_tokens": 170,
+     "completion_tokens": 1000,
+     "seconds": 10.43885533401044,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_2",
+     "text": "The expression inside the square root must be non-negative:\n\n\\[\n(x-3)^2 - (x-8)^2 \\ge 0.\n\\]\n\nSimplify the difference of squares:\n\n\\[\n(x-3)^2 - (x-8)^2 = [(x-3)-(x-8)][(x-3)+(x-8)] = (5)(2x-11) = 5(2x-11).\n\\]\n\nSet the inequality:\n\n\\[\n5(2x-11) \\ge 0 \\quad\\Longrightarrow\\quad 2x-11 \\ge 0 \\quad\\Longrightarrow\\quad x \\ge \\frac{11}{2}.\n\\]\n\nThe domain of \\(g(x)\\) is \\(\\left[\\frac{11}{2}, \\infty\\right)\\), so the smallest real number in the domain is \\(\\frac{11}{2}\\).\n\nAnswer: \\frac{11}{2}",
+     "prompt_tokens": 171,
+     "completion_tokens": 586,
+     "seconds": 5.41754037499777,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "synthesizer",
+     "text": "The domain of \\(g(x)\\) requires the expression inside the square root to be non-negative:\n\n\\[\n(x-3)^2 - (x-8)^2 \\ge 0.\n\\]\n\nSimplifying the difference of squares:\n\n\\[\n(x-3)^2 - (x-8)^2 = [(x-3)-(x-8)][(x-3)+(x-8)] = 5(2x-11).\n\\]\n\nThus the inequality becomes:\n\n\\[\n5(2x-11) \\ge 0 \\quad\\Longrightarrow\\quad 2x-11 \\ge 0 \\quad\\Longrightarrow\\quad x \\ge \\frac{11}{2}.\n\\]\n\nThe domain is \\(\\left[\\frac{11}{2}, \\infty\\right)\\), so the smallest real number in the domain is \\(\\frac{11}{2}\\).\n\nAnswer: \\frac{11}{2}",
+     "prompt_tokens": 409,
+     "completion_tokens": 449,
+     "seconds": 5.083820917003322,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "test/prealgebra/1128.json",
+   "repeat": 0,
+   "gold": "64",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 1138,
+   "completion_tokens": 4000,
+   "total_tokens": 5138,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 51.12716199998977,
+   "cut_off_calls": 4,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 273,
+     "completion_tokens": 1000,
+     "seconds": 14.686762625002302,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "",
+     "prompt_tokens": 273,
+     "completion_tokens": 1000,
+     "seconds": 8.574429041997064,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_2",
+     "text": "",
+     "prompt_tokens": 274,
+     "completion_tokens": 1000,
+     "seconds": 16.084499249991495,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "synthesizer",
+     "text": "",
+     "prompt_tokens": 318,
+     "completion_tokens": 1000,
+     "seconds": 11.7604545840004,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    }
+   ]
+  }
+ ]
+}

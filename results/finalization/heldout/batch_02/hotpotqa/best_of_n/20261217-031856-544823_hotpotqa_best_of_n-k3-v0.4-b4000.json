@@ -1,0 +1,2239 @@
+{
+ "summary": {
+  "run_date": "2026-12-17T03:18:56+04:00",
+  "task": "hotpotqa",
+  "task_options": {},
+  "method": "best_of_n",
+  "config": {
+   "k": 3,
+   "verifier_share": 0.4
+  },
+  "completion_budget": 4000,
+  "temperature": 0.7,
+  "model_override": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "seed": 0,
+  "offset": 5,
+  "n_items": 5,
+  "repeats": 5,
+  "git_commit": "9879173",
+  "items_sha256": "ea9ab2140b72541deb4c859bb9e8000d6cd33ee269e3b3551a43c625c83e6911",
+  "resolved_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "provider_fingerprint": "7ca1fa200f1e82535aa1c0528805a664662797e31b0bb80ac7ad72634c68fa27",
+  "sample_namespace": "heldout-v1/hotpotqa/best_of_n/b4000",
+  "finished": true,
+  "runs": 25,
+  "accuracy": 0.8,
+  "no_answer": 5,
+  "cut_off_calls": 75,
+  "runs_with_cut_off_calls": 25,
+  "prompt_tokens": 179590,
+  "completion_tokens": 76490,
+  "total_tokens": 256080,
+  "mean_total_tokens_per_run": 10243.2,
+  "runs_missing_token_counts": 0,
+  "calls": 120,
+  "cached_calls": 0,
+  "wall_clock_seconds": 738.26,
+  "models": [
+   "nvidia/nemotron-3.5-lightning-30b-a3b"
+  ],
+  "mean_f1": 0.8
+ },
+ "runs": [
+  {
+   "id": "hotpotqa-5ac55e835542993e66e82375",
+   "repeat": 0,
+   "gold": "October 25, 1881",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 5241,
+   "completion_tokens": 2400,
+   "total_tokens": 7641,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 23.29341458302224,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     null,
+     null,
+     null
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 0,
+    "chosen_index": 0
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 1747,
+     "completion_tokens": 800,
+     "seconds": 11.364977042016108,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 1747,
+     "completion_tokens": 800,
+     "seconds": 6.711774791998323,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 1747,
+     "completion_tokens": 800,
+     "seconds": 5.206129709025845,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ac55e835542993e66e82375",
+   "repeat": 1,
+   "gold": "October 25, 1881",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 5241,
+   "completion_tokens": 2400,
+   "total_tokens": 7641,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 20.779357165971305,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     null,
+     null,
+     null
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 0,
+    "chosen_index": 0
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 1747,
+     "completion_tokens": 800,
+     "seconds": 6.462094874994364,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 1747,
+     "completion_tokens": 800,
+     "seconds": 7.3424382919911295,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 1747,
+     "completion_tokens": 800,
+     "seconds": 6.96178500005044,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ac55e835542993e66e82375",
+   "repeat": 2,
+   "gold": "October 25, 1881",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 5241,
+   "completion_tokens": 2400,
+   "total_tokens": 7641,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 20.23642904200824,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     null,
+     null,
+     null
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 0,
+    "chosen_index": 0
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 1747,
+     "completion_tokens": 800,
+     "seconds": 6.241962999978568,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 1747,
+     "completion_tokens": 800,
+     "seconds": 6.751602792006452,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 1747,
+     "completion_tokens": 800,
+     "seconds": 7.230374208011199,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ac55e835542993e66e82375",
+   "repeat": 3,
+   "gold": "October 25, 1881",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 5241,
+   "completion_tokens": 2400,
+   "total_tokens": 7641,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 20.612535291002132,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     null,
+     null,
+     null
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 0,
+    "chosen_index": 0
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 1747,
+     "completion_tokens": 800,
+     "seconds": 7.059576041996479,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 1747,
+     "completion_tokens": 800,
+     "seconds": 6.996231750003062,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 1747,
+     "completion_tokens": 800,
+     "seconds": 6.5452618330018595,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ac55e835542993e66e82375",
+   "repeat": 4,
+   "gold": "October 25, 1881",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 5241,
+   "completion_tokens": 2400,
+   "total_tokens": 7641,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 22.018966958043166,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     null,
+     null,
+     null
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 0,
+    "chosen_index": 0
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 1747,
+     "completion_tokens": 800,
+     "seconds": 6.450960625021253,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 1747,
+     "completion_tokens": 800,
+     "seconds": 6.9605957079911605,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 1747,
+     "completion_tokens": 800,
+     "seconds": 8.596608583000489,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ab48a7c5542991751b4d7ab",
+   "repeat": 0,
+   "gold": "Aircraft",
+   "predicted": "aircraft",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 10182,
+   "completion_tokens": 3528,
+   "total_tokens": 13710,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 32.51742020895472,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "aircraft",
+     "aircraft",
+     "aircraft"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 3,
+    "chosen_index": 0
+   },
+   "text": "The question combines two document facts: a machine that flies by gaining support from the air (Doc [3] = \"aircraft\"), and maneuvering referenced to a standard rate turn (Doc [7] = \"Aircraft maneuvering\"). The term matching both is \"aircraft\".\n\nAnswer: aircraft",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The question combines two document facts: a machine that flies by gaining support from the air (Doc [3] = \"aircraft\"), and maneuvering referenced to a standard rate turn (Doc [7] = \"Aircraft maneuvering\"). The term matching both is \"aircraft\".\n\nAnswer: aircraft",
+     "prompt_tokens": 1628,
+     "completion_tokens": 514,
+     "seconds": 5.626547042047605,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The question describes a \"machine that is able to fly by gaining support from the air\" and connects it to \"standard rate turn\" / \"rate one turn.\" Definition [3] explicitly defines an aircraft as exactly that: \"An aircraft is a machine that is able to fly by gaining support from the air.\" Definition [7] then states: \"Aircraft maneuvering is referenced to a standard rate turn, also known as a rate one turn (ROT).\" The two definitions directly match the question.\n\nAnswer: aircraft",
+     "prompt_tokens": 1628,
+     "completion_tokens": 772,
+     "seconds": 6.345911499985959,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The question combines the definition of a flying machine from Document [3] with the reference to a \"standard rate turn\" from Document [7]. Document [3] defines an aircraft as \"a machine that is able to fly by gaining support from the air,\" and Document [7] states \"Aircraft maneuvering is referenced to a standard rate turn, also known as a rate one turn (ROT).\" The answer is directly given in the documents.\n\nAnswer: aircraft",
+     "prompt_tokens": 1628,
+     "completion_tokens": 643,
+     "seconds": 7.071105665992945,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 1739,
+     "completion_tokens": 533,
+     "seconds": 4.625912084011361,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 1785,
+     "completion_tokens": 533,
+     "seconds": 3.5731226669740863,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 1774,
+     "completion_tokens": 533,
+     "seconds": 5.254410209017806,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ab48a7c5542991751b4d7ab",
+   "repeat": 1,
+   "gold": "Aircraft",
+   "predicted": "aircraft",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 10056,
+   "completion_tokens": 3380,
+   "total_tokens": 13436,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 64.24902554199798,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "aircraft",
+     "aircraft",
+     "aircraft"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 3,
+    "chosen_index": 0
+   },
+   "text": "The question describes a machine that can fly by gaining support from the air, and specifies that its maneuvering is referenced to a standard rate turn (rate one turn). Document [3] defines exactly this: \"An aircraft is a machine that is able to fly by gaining support from the air.\" Document [7] confirms: \"Aircraft maneuvering is referenced to a standard rate turn, also known as a rate one turn (ROT).\"\n\nAnswer: aircraft",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The question describes a machine that can fly by gaining support from the air, and specifies that its maneuvering is referenced to a standard rate turn (rate one turn). Document [3] defines exactly this: \"An aircraft is a machine that is able to fly by gaining support from the air.\" Document [7] confirms: \"Aircraft maneuvering is referenced to a standard rate turn, also known as a rate one turn (ROT).\"\n\nAnswer: aircraft",
+     "prompt_tokens": 1628,
+     "completion_tokens": 732,
+     "seconds": 5.955899082997348,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The question describes a flying machine referenced in Document [3] and links its maneuvering to a standard rate turn in Document [7]. Both documents consistently identify this as an aircraft.\n\nAnswer: aircraft",
+     "prompt_tokens": 1628,
+     "completion_tokens": 522,
+     "seconds": 5.6506778340553865,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Answer: aircraft",
+     "prompt_tokens": 1628,
+     "completion_tokens": 527,
+     "seconds": 5.014129249961115,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 1772,
+     "completion_tokens": 533,
+     "seconds": 38.39659691601992,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 1718,
+     "completion_tokens": 533,
+     "seconds": 4.985999875003472,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 1682,
+     "completion_tokens": 533,
+     "seconds": 4.221602624980733,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ab48a7c5542991751b4d7ab",
+   "repeat": 2,
+   "gold": "Aircraft",
+   "predicted": "aircraft",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 10126,
+   "completion_tokens": 3448,
+   "total_tokens": 13574,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 40.03658787498716,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "aircraft",
+     "aircraft",
+     "aircraft"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 3,
+    "chosen_index": 0
+   },
+   "text": "The question combines two document facts: a machine that flies by gaining support from the air, and whose maneuvering is referenced to a standard rate turn (rate one turn). Document [3] defines an aircraft as exactly that, and Document [7] links aircraft maneuvering to a standard rate turn. \n\nAnswer: aircraft",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The question combines two document facts: a machine that flies by gaining support from the air, and whose maneuvering is referenced to a standard rate turn (rate one turn). Document [3] defines an aircraft as exactly that, and Document [7] links aircraft maneuvering to a standard rate turn. \n\nAnswer: aircraft",
+     "prompt_tokens": 1628,
+     "completion_tokens": 481,
+     "seconds": 6.44327325001359,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The question combines definitions from documents [3] and [7]: an aircraft is defined as \"a machine that is able to fly by gaining support from the air,\" and aircraft maneuvering is referenced to a \"standard rate turn, also known as a rate one turn (ROT).\" These two facts uniquely identify the answer as aircraft.\n\nAnswer: aircraft",
+     "prompt_tokens": 1628,
+     "completion_tokens": 625,
+     "seconds": 8.08825504197739,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The question combines two document facts: Doc 3 defines an aircraft as \"a machine that is able to fly by gaining support from the air,\" and Doc 7 states \"Aircraft maneuvering is referenced to a standard rate turn, also known as a rate one turn (ROT).\" The machine described is an aircraft.\n\nAnswer: aircraft",
+     "prompt_tokens": 1628,
+     "completion_tokens": 743,
+     "seconds": 5.318058291042689,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 1744,
+     "completion_tokens": 533,
+     "seconds": 11.669232666958123,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 1750,
+     "completion_tokens": 533,
+     "seconds": 3.9905106659862213,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 1748,
+     "completion_tokens": 533,
+     "seconds": 4.502399332995992,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ab48a7c5542991751b4d7ab",
+   "repeat": 3,
+   "gold": "Aircraft",
+   "predicted": "aircraft",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 10165,
+   "completion_tokens": 3534,
+   "total_tokens": 13699,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 25.904358041996602,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "aircraft",
+     "aircraft",
+     "aircraft"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 3,
+    "chosen_index": 0
+   },
+   "text": "The question directly references two documents: [3] defines an \"aircraft\" as a machine able to fly by gaining support from the air, and [7] states \"Aircraft maneuvering is referenced to a standard rate turn, also known as a rate one turn (ROT).\" The answer is the term defined across both.\n\nAnswer: aircraft",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The question directly references two documents: [3] defines an \"aircraft\" as a machine able to fly by gaining support from the air, and [7] states \"Aircraft maneuvering is referenced to a standard rate turn, also known as a rate one turn (ROT).\" The answer is the term defined across both.\n\nAnswer: aircraft",
+     "prompt_tokens": 1628,
+     "completion_tokens": 687,
+     "seconds": 4.90892137499759,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The question describes a \"machine that is able to fly by gaining support from the air\" and links its maneuvering to a \"standard rate turn, also known as a rate one turn.\" Document [3] defines exactly this: \"An aircraft is a machine that is able to fly by gaining support from the air.\" Document [7] then states: \"Aircraft maneuvering is referenced to a standard rate turn, also known as a rate one turn (ROT).\" Both facts align perfectly.\n\nAnswer: aircraft",
+     "prompt_tokens": 1628,
+     "completion_tokens": 641,
+     "seconds": 4.501738374994602,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The question combines two document facts: [3] defines an aircraft as \"a machine that is able to fly by gaining support from the air,\" and [7] states \"Aircraft maneuvering is referenced to a standard rate turn, also known as a rate one turn (ROT).\" The machine described is an aircraft.\n\nAnswer: aircraft",
+     "prompt_tokens": 1628,
+     "completion_tokens": 607,
+     "seconds": 4.605715540994424,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 1750,
+     "completion_tokens": 533,
+     "seconds": 3.990460750006605,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 1783,
+     "completion_tokens": 533,
+     "seconds": 3.988556416006759,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 1748,
+     "completion_tokens": 533,
+     "seconds": 3.8889786250074394,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ab48a7c5542991751b4d7ab",
+   "repeat": 4,
+   "gold": "Aircraft",
+   "predicted": "aircraft",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 10156,
+   "completion_tokens": 3531,
+   "total_tokens": 13687,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 61.02882520802086,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "aircraft",
+     "aircraft",
+     "aircraft"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 3,
+    "chosen_index": 0
+   },
+   "text": "The question describes a flying machine referenced to a standard rate turn. Document [3] defines an aircraft as \"a machine that is able to fly by gaining support from the air,\" and document [7] states \"Aircraft maneuvering is referenced to a standard rate turn, also known as a rate one turn (ROT).\"\n\nAnswer: aircraft",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The question describes a flying machine referenced to a standard rate turn. Document [3] defines an aircraft as \"a machine that is able to fly by gaining support from the air,\" and document [7] states \"Aircraft maneuvering is referenced to a standard rate turn, also known as a rate one turn (ROT).\"\n\nAnswer: aircraft",
+     "prompt_tokens": 1628,
+     "completion_tokens": 609,
+     "seconds": 4.807289791991934,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The question asks about a machine that flies by gaining support from the air, whose maneuvering is referenced to a standard rate turn (rate one turn). Document [3] defines such a machine as an \"aircraft,\" and Document [7] explicitly states: \"Aircraft maneuvering is referenced to a standard rate turn, also known as a rate one turn (ROT).\"\n\nAnswer: aircraft",
+     "prompt_tokens": 1628,
+     "completion_tokens": 722,
+     "seconds": 6.007897459028754,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The question combines definitions from Document [3] and Document [7], both pointing to the same term. Document [3] defines an aircraft as \"a machine that is able to fly by gaining support from the air,\" and Document [7] states \"Aircraft maneuvering is referenced to a standard rate turn, also known as a rate one turn (ROT).\" The machine described is an aircraft.\n\nAnswer: aircraft",
+     "prompt_tokens": 1628,
+     "completion_tokens": 601,
+     "seconds": 4.974147041968536,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 1749,
+     "completion_tokens": 533,
+     "seconds": 35.2932983750361,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 1759,
+     "completion_tokens": 533,
+     "seconds": 5.422833582968451,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 1764,
+     "completion_tokens": 533,
+     "seconds": 4.500686332990881,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a87bc3f5542996432c57275",
+   "repeat": 0,
+   "gold": "Cascade Locks and Canal",
+   "predicted": "Cascade Locks and Canal",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 7786,
+   "completion_tokens": 3295,
+   "total_tokens": 11081,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 25.826355540950317,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "cascade locks and canal",
+     "cascade locks and canal",
+     "cascade locks and canal"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 3,
+    "chosen_index": 0
+   },
+   "text": "Cascade Locks and Canal (Columbia River, Oregon/Washington) is far west of Lake Worth Lagoon (Palm Beach County, Florida).\n\nAnswer: Cascade Locks and Canal",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Cascade Locks and Canal (Columbia River, Oregon/Washington) is far west of Lake Worth Lagoon (Palm Beach County, Florida).\n\nAnswer: Cascade Locks and Canal",
+     "prompt_tokens": 1246,
+     "completion_tokens": 637,
+     "seconds": 4.837301624997053,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The Cascade Locks and Canal was a navigation project on the Columbia River between Oregon and Washington, placing it in the Pacific Northwest of the United States. The Lake Worth Lagoon is located in Palm Beach County, Florida, on the southeastern coast. Comparing the two, the Cascade Locks and Canal is significantly farther west.\n\nAnswer: Cascade Locks and Canal",
+     "prompt_tokens": 1246,
+     "completion_tokens": 654,
+     "seconds": 4.899731374986004,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Cascade Locks and Canal is located in Oregon and Washington along the Columbia River, while Lake Worth Lagoon is in Palm Beach County, Florida. The Cascade Locks and Canal is therefore much farther west.\n\nAnswer: Cascade Locks and Canal",
+     "prompt_tokens": 1246,
+     "completion_tokens": 405,
+     "seconds": 2.8427470000460744,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 1334,
+     "completion_tokens": 533,
+     "seconds": 5.259940791002009,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 1368,
+     "completion_tokens": 533,
+     "seconds": 3.991038916981779,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 1346,
+     "completion_tokens": 533,
+     "seconds": 3.8084942079731263,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a87bc3f5542996432c57275",
+   "repeat": 1,
+   "gold": "Cascade Locks and Canal",
+   "predicted": "Cascade Locks and Canal",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 5096,
+   "completion_tokens": 2670,
+   "total_tokens": 7766,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 21.577466875023674,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     null,
+     null,
+     "cascade locks and canal"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 1,
+    "chosen_index": 2
+   },
+   "text": "The Cascade Locks and Canal was located on the Columbia River between Oregon and Washington in the Pacific Northwest, while the Lake Worth Lagoon is in Palm Beach County, Florida, on the southeastern coast of the United States. The Pacific Northwest is significantly farther west than Florida.\n\nAnswer: Cascade Locks and Canal",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The Cascade Locks and Canal is located on the Columbia River between Oregon and Washington in the Pacific Northwest, while the Lake Worth Lagoon is in Palm Beach County, Florida, on the southeastern coast of the United States. The Columbia River region is far to the west compared to Florida.\n\n",
+     "prompt_tokens": 1246,
+     "completion_tokens": 800,
+     "seconds": 6.931325417011976,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "The Cascade Locks and Canal is located on the Columbia River between Oregon and Washington in the Pacific Northwest, while the Lake Worth Lagoon is in Palm Beach County, Florida on the southeastern U.S. coast. Therefore, the Cascade Locks and Canal is far to the west.\n\n",
+     "prompt_tokens": 1246,
+     "completion_tokens": 800,
+     "seconds": 6.140650000015739,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "The Cascade Locks and Canal was located on the Columbia River between Oregon and Washington in the Pacific Northwest, while the Lake Worth Lagoon is in Palm Beach County, Florida, on the southeastern coast of the United States. The Pacific Northwest is significantly farther west than Florida.\n\nAnswer: Cascade Locks and Canal",
+     "prompt_tokens": 1246,
+     "completion_tokens": 537,
+     "seconds": 4.298272709012963,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 1358,
+     "completion_tokens": 533,
+     "seconds": 4.188092666969169,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a87bc3f5542996432c57275",
+   "repeat": 2,
+   "gold": "Cascade Locks and Canal",
+   "predicted": "Cascade Locks and Canal",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 6468,
+   "completion_tokens": 3173,
+   "total_tokens": 9641,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 28.15878762496868,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "cascade locks and canal",
+     null,
+     "cascade locks and canal"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 2,
+    "chosen_index": 0
+   },
+   "text": "The Cascade Locks and Canal is located on the Columbia River between Oregon and Washington in the western United States (document [9]), while the Lake Worth Lagoon is in Palm Beach County, Florida, in the southeastern United States (document [6]). Therefore, the Cascade Locks and Canal is farther west.\n\nAnswer: Cascade Locks and Canal",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The Cascade Locks and Canal is located on the Columbia River between Oregon and Washington in the western United States (document [9]), while the Lake Worth Lagoon is in Palm Beach County, Florida, in the southeastern United States (document [6]). Therefore, the Cascade Locks and Canal is farther west.\n\nAnswer: Cascade Locks and Canal",
+     "prompt_tokens": 1246,
+     "completion_tokens": 617,
+     "seconds": 4.318365959043149,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 1246,
+     "completion_tokens": 800,
+     "seconds": 6.628271791036241,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "The Cascade Locks and Canal is located on the Columbia River between Oregon and Washington states, which are in the western United States. Lake Worth Lagoon is located in Palm Beach County, Florida, which is in the southeastern United States. Therefore, the Cascade Locks and Canal is much farther west.\n\nAnswer: Cascade Locks and Canal",
+     "prompt_tokens": 1246,
+     "completion_tokens": 690,
+     "seconds": 4.60433349997038,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 1366,
+     "completion_tokens": 533,
+     "seconds": 3.9917884999886155,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 1364,
+     "completion_tokens": 533,
+     "seconds": 8.595723917009309,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a87bc3f5542996432c57275",
+   "repeat": 3,
+   "gold": "Cascade Locks and Canal",
+   "predicted": "Cascade Locks and Canal",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 6448,
+   "completion_tokens": 2980,
+   "total_tokens": 9428,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 25.599820959032513,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     null,
+     "cascade locks and canal",
+     "cascade locks and canal"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 2,
+    "chosen_index": 1
+   },
+   "text": "The Cascade Locks and Canal is on the Columbia River in Oregon and Washington (Pacific Northwest), while Lake Worth Lagoon is in Palm Beach County, Florida (southeast U.S.). Therefore, the Cascade Locks and Canal is far west.\n\nAnswer: Cascade Locks and Canal",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 1246,
+     "completion_tokens": 800,
+     "seconds": 5.729589290975127,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "The Cascade Locks and Canal is on the Columbia River in Oregon and Washington (Pacific Northwest), while Lake Worth Lagoon is in Palm Beach County, Florida (southeast U.S.). Therefore, the Cascade Locks and Canal is far west.\n\nAnswer: Cascade Locks and Canal",
+     "prompt_tokens": 1246,
+     "completion_tokens": 448,
+     "seconds": 3.1703638329636306,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The Cascade Locks and Canal was on the Columbia River in Oregon and Washington (Pacific Northwest), while the Lake Worth Lagoon is in Palm Beach County, Florida (southeastern Atlantic coast). The Cascade Locks and Canal is far farther west.\n\nAnswer: Cascade Locks and Canal",
+     "prompt_tokens": 1246,
+     "completion_tokens": 666,
+     "seconds": 7.984031166997738,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 1355,
+     "completion_tokens": 533,
+     "seconds": 4.401778707979247,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 1355,
+     "completion_tokens": 533,
+     "seconds": 4.297158625035081,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a87bc3f5542996432c57275",
+   "repeat": 4,
+   "gold": "Cascade Locks and Canal",
+   "predicted": "Cascade Locks and Canal",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 7810,
+   "completion_tokens": 2946,
+   "total_tokens": 10756,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 24.98336204100633,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "cascade locks and canal",
+     "cascade locks and canal",
+     "cascade locks and canal"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 3,
+    "chosen_index": 0
+   },
+   "text": "The Cascade Locks and Canal is in Oregon and Washington (Pacific Northwest), while the Lake Worth Lagoon is in Palm Beach County, Florida (Southeast). The Cascade Locks and Canal is far to the west.\n\nAnswer: Cascade Locks and Canal",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The Cascade Locks and Canal is in Oregon and Washington (Pacific Northwest), while the Lake Worth Lagoon is in Palm Beach County, Florida (Southeast). The Cascade Locks and Canal is far to the west.\n\nAnswer: Cascade Locks and Canal",
+     "prompt_tokens": 1246,
+     "completion_tokens": 388,
+     "seconds": 3.0641681250417605,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The Cascade Locks and Canal is in the Columbia River region of Oregon and Washington, while Lake Worth Lagoon is in Palm Beach County, Florida. The Columbia River is in the far western United States, making the Cascade Locks and Canal significantly farther west.\n\nAnswer: Cascade Locks and Canal",
+     "prompt_tokens": 1246,
+     "completion_tokens": 337,
+     "seconds": 5.218497874971945,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The Cascade Locks and Canal was a navigation project on the Columbia River between Oregon and Washington (Pacific Northwest), while the Lake Worth Lagoon is located in Palm Beach County, Florida (southeastern U.S.). The Cascade Locks and Canal is far to the west compared to the Florida lagoon.\n\nAnswer: Cascade Locks and Canal",
+     "prompt_tokens": 1246,
+     "completion_tokens": 622,
+     "seconds": 3.757539167010691,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 1350,
+     "completion_tokens": 533,
+     "seconds": 4.223954542016145,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 1356,
+     "completion_tokens": 533,
+     "seconds": 4.362210457969923,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 1366,
+     "completion_tokens": 533,
+     "seconds": 4.33468220900977,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ac2eaab5542990b17b154a4",
+   "repeat": 0,
+   "gold": "Ant-Man",
+   "predicted": "Ant-Man",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 5166,
+   "completion_tokens": 2908,
+   "total_tokens": 8074,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 21.39994520804612,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     null,
+     null,
+     "antman"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 1,
+    "chosen_index": 2
+   },
+   "text": "The 2011 British science fiction horror comedy film described is *Attack the Block*, directed by Joe Cornish. According to the documents, Joe Cornish co-wrote *Ant-Man* (2015) with Paul Rudd and others. \n\nAnswer: Ant-Man",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 1264,
+     "completion_tokens": 800,
+     "seconds": 5.522453624987975,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "The 2011 British science fiction horror comedy film described is *Attack the Block*, directed by Joe Cornish. According to the documents, Joe Cornish cowrote *Ant-Man* with Paul Rudd (alongside Edgar Wright, Adam McKay, etc.). Therefore, the movie cowritten by Paul Rudd and the director of *Attack the Block*",
+     "prompt_tokens": 1264,
+     "completion_tokens": 800,
+     "seconds": 6.549808709009085,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "The 2011 British science fiction horror comedy film described is *Attack the Block*, directed by Joe Cornish. According to the documents, Joe Cornish co-wrote *Ant-Man* (2015) with Paul Rudd and others. \n\nAnswer: Ant-Man",
+     "prompt_tokens": 1264,
+     "completion_tokens": 775,
+     "seconds": 5.526229208975565,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 1374,
+     "completion_tokens": 533,
+     "seconds": 3.7873767919954844,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ac2eaab5542990b17b154a4",
+   "repeat": 1,
+   "gold": "Ant-Man",
+   "predicted": "Ant-Man",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 5168,
+   "completion_tokens": 2794,
+   "total_tokens": 7962,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 18.839171750005335,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     null,
+     null,
+     "antman"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 1,
+    "chosen_index": 2
+   },
+   "text": "The 2011 British sci-fi horror comedy is *Attack the Block*, directed by Joe Cornish. According to the documents, Joe Cornish co-wrote *Ant-Man* with Paul Rudd (alongside Edgar Wright, Adam McKay, and others). \n\nAnswer: Ant-Man",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 1264,
+     "completion_tokens": 800,
+     "seconds": 5.113637707952876,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "The 2011 British sci-fi horror comedy film is *Attack the Block*, written and directed by Joe Cornish. Joe Cornish co-wrote *Ant-Man* (2015) with Paul Rud",
+     "prompt_tokens": 1264,
+     "completion_tokens": 800,
+     "seconds": 5.423805625003297,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "The 2011 British sci-fi horror comedy is *Attack the Block*, directed by Joe Cornish. According to the documents, Joe Cornish co-wrote *Ant-Man* with Paul Rudd (alongside Edgar Wright, Adam McKay, and others). \n\nAnswer: Ant-Man",
+     "prompt_tokens": 1264,
+     "completion_tokens": 661,
+     "seconds": 4.297369165986311,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 1376,
+     "completion_tokens": 533,
+     "seconds": 3.9895892920321785,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ac2eaab5542990b17b154a4",
+   "repeat": 2,
+   "gold": "Ant-Man",
+   "predicted": "Ant-Man",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 6523,
+   "completion_tokens": 3273,
+   "total_tokens": 9796,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 33.22036462498363,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     null,
+     "antman",
+     "antman"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 2,
+    "chosen_index": 1
+   },
+   "text": "The 2011 British sci-fi horror comedy is *Attack the Block*, directed by Joe Cornish. Paul Rudd co-wrote *Ant-Man* with Joe Cornish (alongside Edgar Wright, Adam McKay, and others). \n\nAnswer: Ant-Man",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The 2011 British sci-fi horror comedy described is *Attack the Block*, written and directed by Joe Cornish. The question asks for the movie cowritten by Paul Rudd and that director (Joe Cornish). According to the documents, *Ant-Man* (2015) has a screenplay credited to \"the writing",
+     "prompt_tokens": 1264,
+     "completion_tokens": 800,
+     "seconds": 6.173445874999743,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "The 2011 British sci-fi horror comedy is *Attack the Block*, directed by Joe Cornish. Paul Rudd co-wrote *Ant-Man* with Joe Cornish (alongside Edgar Wright, Adam McKay, and others). \n\nAnswer: Ant-Man",
+     "prompt_tokens": 1264,
+     "completion_tokens": 687,
+     "seconds": 7.68286200001603,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The 2011 British sci-fi horror comedy described is *Attack the Block*, directed by Joe Cornish. The movie cowritten by Paul Rudd and Joe Cornish is *Ant-Man*.\n\nAnswer: Ant-Man",
+     "prompt_tokens": 1264,
+     "completion_tokens": 720,
+     "seconds": 5.444420124986209,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 1371,
+     "completion_tokens": 533,
+     "seconds": 7.392387041007169,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 1360,
+     "completion_tokens": 533,
+     "seconds": 6.505202708009165,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ac2eaab5542990b17b154a4",
+   "repeat": 3,
+   "gold": "Ant-Man",
+   "predicted": "Ant-Man",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 6577,
+   "completion_tokens": 3264,
+   "total_tokens": 9841,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 28.47566670802189,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "antman",
+     "antman",
+     null
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 2,
+    "chosen_index": 0
+   },
+   "text": "The 2011 British science fiction horror comedy film described is *Attack the Block*, written and directed by Joe Cornish. The question asks for the movie cowritten by Paul Rudd and that same director (Joe Cornish). According to the documents, *Ant-Man* (2015) was cowritten by Joe Cornish and Paul Rudd (along with others), making it the correct answer.\n\nAnswer: Ant-Man",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The 2011 British science fiction horror comedy film described is *Attack the Block*, written and directed by Joe Cornish. The question asks for the movie cowritten by Paul Rudd and that same director (Joe Cornish). According to the documents, *Ant-Man* (2015) was cowritten by Joe Cornish and Paul Rudd (along with others), making it the correct answer.\n\nAnswer: Ant-Man",
+     "prompt_tokens": 1264,
+     "completion_tokens": 662,
+     "seconds": 5.083269249997102,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The 2011 British sci-fi horror comedy directed by Joe Cornish is *Attack the Block*. According to the documents, Joe Cornish co-wrote *Ant-Man* (2015) with Paul Rudd, Edgar Wright, Adam McKay, and Paul Rudd. \n\nAnswer: Ant-Man",
+     "prompt_tokens": 1264,
+     "completion_tokens": 736,
+     "seconds": 9.81265745795099,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 1264,
+     "completion_tokens": 800,
+     "seconds": 6.36009070801083,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 1404,
+     "completion_tokens": 533,
+     "seconds": 3.565374125028029,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 1381,
+     "completion_tokens": 533,
+     "seconds": 3.63833629200235,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ac2eaab5542990b17b154a4",
+   "repeat": 4,
+   "gold": "Ant-Man",
+   "predicted": "Ant-Man",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 5167,
+   "completion_tokens": 2926,
+   "total_tokens": 8093,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 25.028534332988784,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "antman",
+     null,
+     null
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 1,
+    "chosen_index": 0
+   },
+   "text": "The 2011 British science fiction horror comedy film is *Attack the Block*, directed by Joe Cornish. Joe Cornish co-wrote *Ant-Man* (2015) with Paul Rudd (alongside Edgar Wright, Adam McKay). \n\nAnswer: Ant-Man",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The 2011 British science fiction horror comedy film is *Attack the Block*, directed by Joe Cornish. Joe Cornish co-wrote *Ant-Man* (2015) with Paul Rudd (alongside Edgar Wright, Adam McKay). \n\nAnswer: Ant-Man",
+     "prompt_tokens": 1264,
+     "completion_tokens": 793,
+     "seconds": 8.744010291993618,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 1264,
+     "completion_tokens": 800,
+     "seconds": 6.4368498750263825,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 1264,
+     "completion_tokens": 800,
+     "seconds": 5.997863708005752,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 1375,
+     "completion_tokens": 533,
+     "seconds": 3.8348562920000404,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae650fb55429929b0807b2e",
+   "repeat": 0,
+   "gold": "people working in film and the performing arts",
+   "predicted": "people working in film and the performing arts",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 7450,
+   "completion_tokens": 3212,
+   "total_tokens": 10662,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 24.267646791995503,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     null,
+     "people working in film and performing arts",
+     "people working in film and performing arts"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 2,
+    "chosen_index": 1
+   },
+   "text": "The entertainment-industry brand that recognized Christopher Oscar Peña is Backstage, which is aimed at people working in film and the performing arts, as stated in document [4].\n\nAnswer: people working in film and the performing arts",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 1452,
+     "completion_tokens": 800,
+     "seconds": 6.2644622920197435,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "The entertainment-industry brand that recognized Christopher Oscar Peña is Backstage, which is aimed at people working in film and the performing arts, as stated in document [4].\n\nAnswer: people working in film and the performing arts",
+     "prompt_tokens": 1452,
+     "completion_tokens": 736,
+     "seconds": 5.093971499998588,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The entertainment-industry brand that recognized Christopher Oscar Peña is *Backstage*, which is explicitly described as being \"aimed at people working in film and the performing arts.\"\n\nAnswer: people working in film and the performing arts",
+     "prompt_tokens": 1452,
+     "completion_tokens": 610,
+     "seconds": 4.809127999993507,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 1547,
+     "completion_tokens": 533,
+     "seconds": 3.1699892089818604,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 1547,
+     "completion_tokens": 533,
+     "seconds": 4.910828791034874,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae650fb55429929b0807b2e",
+   "repeat": 1,
+   "gold": "people working in film and the performing arts",
+   "predicted": "people working in film and the performing arts",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 7501,
+   "completion_tokens": 3129,
+   "total_tokens": 10630,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 23.779876916029025,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "people working in film and performing arts",
+     "people working in film and performing arts",
+     null
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 2,
+    "chosen_index": 0
+   },
+   "text": "The entertainment-industry brand Backstage (magazine) is aimed at people working in film and the performing arts, as stated in document [4]. Christopher Oscar Peña was recognized by this brand when he was included on its \"Future Broadway Power List\" in 2014, as noted in document [3].\n\nAnswer: people working in film and the performing arts",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The entertainment-industry brand Backstage (magazine) is aimed at people working in film and the performing arts, as stated in document [4]. Christopher Oscar Peña was recognized by this brand when he was included on its \"Future Broadway Power List\" in 2014, as noted in document [3].\n\nAnswer: people working in film and the performing arts",
+     "prompt_tokens": 1452,
+     "completion_tokens": 532,
+     "seconds": 4.0901266660075635,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Christopher Oscar Peña was recognized via the \"Future Broadway Power List\" by *Backstage* magazine in 2014. According to the documents, *Backstage* is described as \"an entertainment-industry brand aimed at people working in film and the performing arts.\"\n\nAnswer: people working in film and the performing arts",
+     "prompt_tokens": 1452,
+     "completion_tokens": 731,
+     "seconds": 6.549620416015387,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 1452,
+     "completion_tokens": 800,
+     "seconds": 5.433167874987703,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 1577,
+     "completion_tokens": 533,
+     "seconds": 3.7269216250278987,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 1568,
+     "completion_tokens": 533,
+     "seconds": 3.8703654590062797,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae650fb55429929b0807b2e",
+   "repeat": 2,
+   "gold": "people working in film and the performing arts",
+   "predicted": "people working in film and the performing arts",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 8965,
+   "completion_tokens": 3429,
+   "total_tokens": 12394,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 32.53511762502603,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "people working in film and performing arts",
+     "people working in film and performing arts",
+     "people working in film and performing arts"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 3,
+    "chosen_index": 0
+   },
+   "text": "Answer: people working in film and the performing arts",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Answer: people working in film and the performing arts",
+     "prompt_tokens": 1452,
+     "completion_tokens": 661,
+     "seconds": 10.259374000015669,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Backstage is aimed at people working in film and the performing arts.\n\nAnswer: people working in film and the performing arts",
+     "prompt_tokens": 1452,
+     "completion_tokens": 584,
+     "seconds": 6.395981332985684,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Backstage is described in Document 4 as \"an entertainment-industry brand aimed at people working in film and the performing arts.\" Document 3 confirms Christopher Oscar Peña was recognized by Backstage when he appeared on their \"Future Broadway Power List\" in 2014.\n\nAnswer: people working in film and the performing arts",
+     "prompt_tokens": 1452,
+     "completion_tokens": 585,
+     "seconds": 4.193035832955502,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 1513,
+     "completion_tokens": 533,
+     "seconds": 3.787594583001919,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 1527,
+     "completion_tokens": 533,
+     "seconds": 4.499106083007064,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 1569,
+     "completion_tokens": 533,
+     "seconds": 3.3760990829905495,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae650fb55429929b0807b2e",
+   "repeat": 3,
+   "gold": "people working in film and the performing arts",
+   "predicted": "people working in film and the performing arts",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 9068,
+   "completion_tokens": 3659,
+   "total_tokens": 12727,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 47.408843540993985,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "people working in film and performing arts",
+     "people working in film and performing arts",
+     "people working in film and performing arts"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 3,
+    "chosen_index": 0
+   },
+   "text": "Christopher Oscar Peña was recognized by Backstage magazine, which is an entertainment-industry brand aimed at people working in film and the performing arts. The document states he was on the \"Future Broadway Power List\" by Backstage in 2014, and the magazine's purpose is clearly defined as being for those in the performing arts industry.\n\nAnswer: people working in film and the performing arts",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Christopher Oscar Peña was recognized by Backstage magazine, which is an entertainment-industry brand aimed at people working in film and the performing arts. The document states he was on the \"Future Broadway Power List\" by Backstage in 2014, and the magazine's purpose is clearly defined as being for those in the performing arts industry.\n\nAnswer: people working in film and the performing arts",
+     "prompt_tokens": 1452,
+     "completion_tokens": 600,
+     "seconds": 5.809432916983496,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Backstage is described in document [4] as \"an entertainment-industry brand aimed at people working in film and the performing arts.\" Christopher Oscar Peña was recognized on Backstage's \"Future Broadway Power List\" in 2014 (document [3]).\n\nAnswer: people working in film and the performing arts",
+     "prompt_tokens": 1452,
+     "completion_tokens": 688,
+     "seconds": 5.433552332979161,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Christopher Oscar Peña was recognized on the \"Future Broadway Power List\" by *Backstage* in 2014. According to the documents, *Backstage* is an entertainment-industry brand aimed at people working in film and the performing arts.\n\nAnswer: people working in film and the performing arts",
+     "prompt_tokens": 1452,
+     "completion_tokens": 772,
+     "seconds": 6.24981662502978,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 1582,
+     "completion_tokens": 533,
+     "seconds": 4.193249624979217,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 1566,
+     "completion_tokens": 533,
+     "seconds": 18.67286995903123,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 1564,
+     "completion_tokens": 533,
+     "seconds": 7.023552666010801,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae650fb55429929b0807b2e",
+   "repeat": 4,
+   "gold": "people working in film and the performing arts",
+   "predicted": "people working in film and the performing arts",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 7507,
+   "completion_tokens": 3411,
+   "total_tokens": 10918,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 26.415560249995906,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     null,
+     "people working in film and performing arts",
+     "people working in film and performing arts"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 2,
+    "chosen_index": 1
+   },
+   "text": "Christopher Oscar Peña was listed on the \"Future Broadway Power List\" by *Backstage* magazine in 2014. According to Document [4], *Backstage* is described as \"an entertainment-industry brand aimed at people working in film and the performing arts, with a special focus on casting, job opportunities, and career advice.\"\n\nAnswer: people working in film and the performing arts",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Christopher Oscar Peña was recognized by Backstage magazine, which was listed as \"an entertainment-industry brand aimed at people working in film and the performing arts",
+     "prompt_tokens": 1452,
+     "completion_tokens": 800,
+     "seconds": 6.033389124961104,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "Christopher Oscar Peña was listed on the \"Future Broadway Power List\" by *Backstage* magazine in 2014. According to Document [4], *Backstage* is described as \"an entertainment-industry brand aimed at people working in film and the performing arts, with a special focus on casting, job opportunities, and career advice.\"\n\nAnswer: people working in film and the performing arts",
+     "prompt_tokens": 1452,
+     "completion_tokens": 758,
+     "seconds": 5.20771937497193,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Christopher Oscar Peña was listed on the \"Future Broadway Power List\" by *Backstage* magazine in 2014. According to the document, *Backstage* is described as \"an entertainment-industry brand aimed at people working in film and the performing arts.\"\n\nAnswer: people working in film and the performing arts",
+     "prompt_tokens": 1452,
+     "completion_tokens": 787,
+     "seconds": 6.76612466602819,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 1583,
+     "completion_tokens": 533,
+     "seconds": 4.299934583017603,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 1568,
+     "completion_tokens": 533,
+     "seconds": 4.090968667005654,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1943 @@
+{
+ "summary": {
+  "run_date": "2026-12-17T06:02:28+04:00",
+  "task": "hotpotqa",
+  "task_options": {},
+  "method": "debate",
+  "config": {
+   "rounds": 1
+  },
+  "completion_budget": 4000,
+  "temperature": 0.7,
+  "model_override": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "seed": 0,
+  "offset": 10,
+  "n_items": 5,
+  "repeats": 5,
+  "git_commit": "9879173",
+  "items_sha256": "7cd20f3b2a7ec4d9a18b211b917958c6b04d9bcd1b83957d5412e613db560a76",
+  "resolved_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "provider_fingerprint": "7ca1fa200f1e82535aa1c0528805a664662797e31b0bb80ac7ad72634c68fa27",
+  "sample_namespace": "heldout-v1/hotpotqa/debate/b4000",
+  "finished": true,
+  "runs": 25,
+  "accuracy": 0.12,
+  "no_answer": 21,
+  "cut_off_calls": 113,
+  "runs_with_cut_off_calls": 25,
+  "prompt_tokens": 180988,
+  "completion_tokens": 98425,
+  "total_tokens": 279413,
+  "mean_total_tokens_per_run": 11176.52,
+  "runs_missing_token_counts": 0,
+  "calls": 125,
+  "cached_calls": 0,
+  "wall_clock_seconds": 906.66,
+  "models": [
+   "nvidia/nemotron-3.5-lightning-30b-a3b"
+  ],
+  "mean_f1": 0.14666666666666667
+ },
+ "runs": [
+  {
+   "id": "hotpotqa-5ae2133e554299495565d9e3",
+   "repeat": 0,
+   "gold": "Kristine Leahy",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 7391,
+   "completion_tokens": 4000,
+   "total_tokens": 11391,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 33.77571212500334,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 1465,
+     "completion_tokens": 800,
+     "seconds": 6.835289583017584,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 1458,
+     "completion_tokens": 800,
+     "seconds": 7.188010167039465,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1489,
+     "completion_tokens": 800,
+     "seconds": 6.831254624994472,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1489,
+     "completion_tokens": 800,
+     "seconds": 5.704995041014627,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1490,
+     "completion_tokens": 800,
+     "seconds": 7.186673374962993,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae2133e554299495565d9e3",
+   "repeat": 1,
+   "gold": "Kristine Leahy",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 7391,
+   "completion_tokens": 4000,
+   "total_tokens": 11391,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 32.86736650002422,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 1465,
+     "completion_tokens": 800,
+     "seconds": 8.283619499998167,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 1458,
+     "completion_tokens": 800,
+     "seconds": 6.649481958011165,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1489,
+     "completion_tokens": 800,
+     "seconds": 6.568112582957838,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1489,
+     "completion_tokens": 800,
+     "seconds": 5.711316249973606,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1490,
+     "completion_tokens": 800,
+     "seconds": 5.625597457983531,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae2133e554299495565d9e3",
+   "repeat": 2,
+   "gold": "Kristine Leahy",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 7391,
+   "completion_tokens": 4000,
+   "total_tokens": 11391,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 36.24452549999114,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 1465,
+     "completion_tokens": 800,
+     "seconds": 5.678745415993035,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 1458,
+     "completion_tokens": 800,
+     "seconds": 6.84645879099844,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1489,
+     "completion_tokens": 800,
+     "seconds": 8.233152333006728,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1489,
+     "completion_tokens": 800,
+     "seconds": 5.841384958010167,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1490,
+     "completion_tokens": 800,
+     "seconds": 9.621563708991744,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae2133e554299495565d9e3",
+   "repeat": 3,
+   "gold": "Kristine Leahy",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 7391,
+   "completion_tokens": 4000,
+   "total_tokens": 11391,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 42.69175570900552,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 1465,
+     "completion_tokens": 800,
+     "seconds": 8.589377374970354,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 1458,
+     "completion_tokens": 800,
+     "seconds": 13.179149666975718,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1489,
+     "completion_tokens": 800,
+     "seconds": 6.368415708013345,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1489,
+     "completion_tokens": 800,
+     "seconds": 6.801015458011534,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1490,
+     "completion_tokens": 800,
+     "seconds": 7.726467958011199,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae2133e554299495565d9e3",
+   "repeat": 4,
+   "gold": "Kristine Leahy",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 7537,
+   "completion_tokens": 3988,
+   "total_tokens": 11525,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 30.920302291982807,
+   "cut_off_calls": 4,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 1465,
+     "completion_tokens": 800,
+     "seconds": 5.568222125002649,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "The first female correspondent for *Inside the NFL* is identified in document [10] as Jennifer Lynne \"Jenn\" Brown. Document [7] then states that on *American Ninja Warrior*, she was replaced as sideline reporter by newcomer Kristine Leahy, who joined the show's hosting team for its seventh season.\n\nAnswer: Kristine Leahy",
+     "prompt_tokens": 1458,
+     "completion_tokens": 788,
+     "seconds": 6.313259000016842,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1562,
+     "completion_tokens": 800,
+     "seconds": 7.248848124989308,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1562,
+     "completion_tokens": 800,
+     "seconds": 5.731361707963515,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1490,
+     "completion_tokens": 800,
+     "seconds": 6.03375895897625,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ac0c84a554299012d1db633",
+   "repeat": 0,
+   "gold": "1949",
+   "predicted": "1949",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 7632,
+   "completion_tokens": 3408,
+   "total_tokens": 11040,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 29.217189499991946,
+   "cut_off_calls": 2,
+   "details": {
+    "rounds": 1
+   },
+   "text": "The musician is Mick Taylor, as identified in document [1] as the player of the \"highly jazz/funk-oriented bass guitar\" on \"Fingerprint File.\" Document [6] gives his birth date as 17 January 1949.\n\nAnswer: 1949",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "The musician referred to is Mick Taylor, who played the highly jazz/funk-oriented bass guitar on \"Fingerprint File.\" According to the documents, he was born on 17 January 1949.\n\nAnswer: 1949",
+     "prompt_tokens": 1490,
+     "completion_tokens": 522,
+     "seconds": 4.049251375021413,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "solver_2",
+     "text": "Answer: 1949",
+     "prompt_tokens": 1483,
+     "completion_tokens": 508,
+     "seconds": 3.820060459023807,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1572,
+     "completion_tokens": 800,
+     "seconds": 8.086005541030318,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1572,
+     "completion_tokens": 800,
+     "seconds": 6.965772667026613,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "The musician is Mick Taylor, as identified in document [1] as the player of the \"highly jazz/funk-oriented bass guitar\" on \"Fingerprint File.\" Document [6] gives his birth date as 17 January 1949.\n\nAnswer: 1949",
+     "prompt_tokens": 1515,
+     "completion_tokens": 778,
+     "seconds": 6.273253874969669,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ac0c84a554299012d1db633",
+   "repeat": 1,
+   "gold": "1949",
+   "predicted": "1949",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 7706,
+   "completion_tokens": 3655,
+   "total_tokens": 11361,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 34.057891083008144,
+   "cut_off_calls": 2,
+   "details": {
+    "rounds": 1
+   },
+   "text": "The question asks for the birth year of the musician who played the highly jazz/funk-oriented bass guitar on \"Fingerprint File.\" According to document [1], that bass guitar was played by Mick Taylor. Document [6] explicitly states: \"Michael Kevin Taylor (born 17 January 1949).\" Therefore, the year he was born is 1949.\n\nAnswer: 1949",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "The question refers to the track \"Fingerprint File\" from the Rolling Stones' 1974 album *It's Only Rock 'n Roll*. According to the documents, the highly jazz/funk-oriented bass guitar on the track was played by Mick Taylor. Document [6] provides his full name and birth details: Michael Kevin Taylor, born 17 January 1949.\n\nAnswer: 1949",
+     "prompt_tokens": 1490,
+     "completion_tokens": 765,
+     "seconds": 5.823579667019658,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "solver_2",
+     "text": "Answer: 1949",
+     "prompt_tokens": 1483,
+     "completion_tokens": 528,
+     "seconds": 6.719758208026178,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1609,
+     "completion_tokens": 800,
+     "seconds": 7.572102708974853,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1609,
+     "completion_tokens": 800,
+     "seconds": 6.447219958994538,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "The question asks for the birth year of the musician who played the highly jazz/funk-oriented bass guitar on \"Fingerprint File.\" According to document [1], that bass guitar was played by Mick Taylor. Document [6] explicitly states: \"Michael Kevin Taylor (born 17 January 1949).\" Therefore, the year he was born is 1949.\n\nAnswer: 1949",
+     "prompt_tokens": 1515,
+     "completion_tokens": 762,
+     "seconds": 7.470716041047126,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ac0c84a554299012d1db633",
+   "repeat": 2,
+   "gold": "1949",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 7764,
+   "completion_tokens": 3467,
+   "total_tokens": 11231,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 33.62783795897849,
+   "cut_off_calls": 3,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "The track \"Fingerprint File\" from the Rolling Stones' 1974 album features a highly jazz/funk-oriented bass guitar performed by Mick Taylor, as noted in the song's description. Document [6] explicitly states that Michael Kevin Taylor was \"born 17 January 1949.\"\n\nAnswer: 1949",
+     "prompt_tokens": 1490,
+     "completion_tokens": 535,
+     "seconds": 4.394392499991227,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "solver_2",
+     "text": "The musician referred to is Mick Taylor, who played the highly jazz/funk-oriented bass guitar on \"Fingerprint File.\" According to the documents, Michael Kevin Taylor was born on 17 January 1949.\n\nAnswer: 1949",
+     "prompt_tokens": 1483,
+     "completion_tokens": 532,
+     "seconds": 5.012250625004526,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1638,
+     "completion_tokens": 800,
+     "seconds": 5.729833709017839,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1638,
+     "completion_tokens": 800,
+     "seconds": 12.99199791601859,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1515,
+     "completion_tokens": 800,
+     "seconds": 5.4764775420189835,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ac0c84a554299012d1db633",
+   "repeat": 3,
+   "gold": "1949",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 7530,
+   "completion_tokens": 3987,
+   "total_tokens": 11517,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 32.038174249988515,
+   "cut_off_calls": 4,
+   "details": {
+    "rounds": 1
+   },
+   "text": "Answer",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "Answer: 1949",
+     "prompt_tokens": 1490,
+     "completion_tokens": 787,
+     "seconds": 5.331433792016469,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 1483,
+     "completion_tokens": 800,
+     "seconds": 5.770929707970936,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1521,
+     "completion_tokens": 800,
+     "seconds": 7.163842084002681,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1521,
+     "completion_tokens": 800,
+     "seconds": 5.527392957999837,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "Answer",
+     "prompt_tokens": 1515,
+     "completion_tokens": 800,
+     "seconds": 8.21836733300006,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ac0c84a554299012d1db633",
+   "repeat": 4,
+   "gold": "1949",
+   "predicted": "1949",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 7540,
+   "completion_tokens": 3995,
+   "total_tokens": 11535,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 30.159803249989636,
+   "cut_off_calls": 4,
+   "details": {
+    "rounds": 1
+   },
+   "text": "The musician described as playing the \"highly jazz/funk-oriented bass guitar\" on the Rolling Stones' \"Fingerprint File\" is Mick Taylor, as stated in Document [1]. Document [6] explicitly gives his birth details: \"Michael Kevin Taylor (born 17 January 1949)\". Therefore, the year he was born is 1949.\n\nAnswer: 1949",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 1490,
+     "completion_tokens": 800,
+     "seconds": 6.9160540829761885,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 1483,
+     "completion_tokens": 800,
+     "seconds": 5.920678666967433,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "The question asks for the birth year of the musician who played the highly jazz/funk-oriented bass guitar on \"Finger",
+     "prompt_tokens": 1514,
+     "completion_tokens": 800,
+     "seconds": 5.598337042029016,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1514,
+     "completion_tokens": 800,
+     "seconds": 5.875521500012837,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "The musician described as playing the \"highly jazz/funk-oriented bass guitar\" on the Rolling Stones' \"Fingerprint File\" is Mick Taylor, as stated in Document [1]. Document [6] explicitly gives his birth details: \"Michael Kevin Taylor (born 17 January 1949)\". Therefore, the year he was born is 1949.\n\nAnswer: 1949",
+     "prompt_tokens": 1539,
+     "completion_tokens": 795,
+     "seconds": 5.828364624991082,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a887bc0554299206df2b2b6",
+   "repeat": 0,
+   "gold": "230",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 7381,
+   "completion_tokens": 4000,
+   "total_tokens": 11381,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 33.89561787497951,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 1463,
+     "completion_tokens": 800,
+     "seconds": 7.992365291051101,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 1456,
+     "completion_tokens": 800,
+     "seconds": 6.5189792909659445,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1487,
+     "completion_tokens": 800,
+     "seconds": 5.852298791985959,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1487,
+     "completion_tokens": 800,
+     "seconds": 7.167311917000916,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1488,
+     "completion_tokens": 800,
+     "seconds": 6.341720875003375,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a887bc0554299206df2b2b6",
+   "repeat": 1,
+   "gold": "230",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 7381,
+   "completion_tokens": 4000,
+   "total_tokens": 11381,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 37.78472837503068,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 1463,
+     "completion_tokens": 800,
+     "seconds": 7.259592416987289,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 1456,
+     "completion_tokens": 800,
+     "seconds": 9.487440166005399,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1487,
+     "completion_tokens": 800,
+     "seconds": 6.470029124990106,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1487,
+     "completion_tokens": 800,
+     "seconds": 9.39592162502231,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1488,
+     "completion_tokens": 800,
+     "seconds": 5.147971042024437,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a887bc0554299206df2b2b6",
+   "repeat": 2,
+   "gold": "230",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 7381,
+   "completion_tokens": 4000,
+   "total_tokens": 11381,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 36.68723145802505,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 1463,
+     "completion_tokens": 800,
+     "seconds": 11.148792417021468,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 1456,
+     "completion_tokens": 800,
+     "seconds": 5.935063541983254,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1487,
+     "completion_tokens": 800,
+     "seconds": 8.14868679200299,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1487,
+     "completion_tokens": 800,
+     "seconds": 5.869522207998671,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1488,
+     "completion_tokens": 800,
+     "seconds": 5.559697541000787,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a887bc0554299206df2b2b6",
+   "repeat": 3,
+   "gold": "230",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 7381,
+   "completion_tokens": 4000,
+   "total_tokens": 11381,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 53.41331654199166,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 1463,
+     "completion_tokens": 800,
+     "seconds": 5.186771666049026,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 1456,
+     "completion_tokens": 800,
+     "seconds": 7.020889708015602,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1487,
+     "completion_tokens": 800,
+     "seconds": 6.578542582981754,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1487,
+     "completion_tokens": 800,
+     "seconds": 12.793526333000045,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1488,
+     "completion_tokens": 800,
+     "seconds": 21.805697124975268,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a887bc0554299206df2b2b6",
+   "repeat": 4,
+   "gold": "230",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 7381,
+   "completion_tokens": 4000,
+   "total_tokens": 11381,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 32.45739329198841,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 1463,
+     "completion_tokens": 800,
+     "seconds": 6.501316500012763,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 1456,
+     "completion_tokens": 800,
+     "seconds": 7.009357540984638,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1487,
+     "completion_tokens": 800,
+     "seconds": 5.817728666996118,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1487,
+     "completion_tokens": 800,
+     "seconds": 7.139018499990925,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1488,
+     "completion_tokens": 800,
+     "seconds": 5.963925416988786,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a7c6b6655429935c91b519a",
+   "repeat": 0,
+   "gold": "town meeting legislative body",
+   "predicted": "town meeting",
+   "correct": false,
+   "f1": 0.6666666666666666,
+   "prompt_tokens": 7036,
+   "completion_tokens": 3925,
+   "total_tokens": 10961,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 40.746968124993145,
+   "cut_off_calls": 4,
+   "details": {
+    "rounds": 1
+   },
+   "text": "Richford is a New England town in Vermont, and as described in the provided documents, New England towns are typically governed by a town meeting legislative body. The most direct reference from the documents is that such towns \"are often governed by a town meeting legislative body.\"\n\nAnswer: town meeting",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 1394,
+     "completion_tokens": 800,
+     "seconds": 12.885379792016465,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 1387,
+     "completion_tokens": 800,
+     "seconds": 6.6572154580499046,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1418,
+     "completion_tokens": 800,
+     "seconds": 5.313326624978799,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1418,
+     "completion_tokens": 800,
+     "seconds": 9.688487124978565,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "Richford is a New England town in Vermont, and as described in the provided documents, New England towns are typically governed by a town meeting legislative body. The most direct reference from the documents is that such towns \"are often governed by a town meeting legislative body.\"\n\nAnswer: town meeting",
+     "prompt_tokens": 1419,
+     "completion_tokens": 725,
+     "seconds": 6.174483832961414,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a7c6b6655429935c91b519a",
+   "repeat": 1,
+   "gold": "town meeting legislative body",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 7036,
+   "completion_tokens": 4000,
+   "total_tokens": 11036,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 59.4554118749802,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 1394,
+     "completion_tokens": 800,
+     "seconds": 8.306921207986306,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 1387,
+     "completion_tokens": 800,
+     "seconds": 6.93264391599223,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1418,
+     "completion_tokens": 800,
+     "seconds": 32.56239712500246,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1418,
+     "completion_tokens": 800,
+     "seconds": 5.4772790420101956,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1419,
+     "completion_tokens": 800,
+     "seconds": 6.15280999999959,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a7c6b6655429935c91b519a",
+   "repeat": 2,
+   "gold": "town meeting legislative body",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 7036,
+   "completion_tokens": 4000,
+   "total_tokens": 11036,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 32.177647790987976,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 1394,
+     "completion_tokens": 800,
+     "seconds": 5.462696500006132,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 1387,
+     "completion_tokens": 800,
+     "seconds": 5.853698916966096,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1418,
+     "completion_tokens": 800,
+     "seconds": 7.236149500007741,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1418,
+     "completion_tokens": 800,
+     "seconds": 7.701259959023446,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1419,
+     "completion_tokens": 800,
+     "seconds": 5.896240832982585,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a7c6b6655429935c91b519a",
+   "repeat": 3,
+   "gold": "town meeting legislative body",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 7036,
+   "completion_tokens": 4000,
+   "total_tokens": 11036,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 31.529676917009056,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 1394,
+     "completion_tokens": 800,
+     "seconds": 6.510325208015274,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 1387,
+     "completion_tokens": 800,
+     "seconds": 5.662331958010327,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1418,
+     "completion_tokens": 800,
+     "seconds": 5.568296083947644,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1418,
+     "completion_tokens": 800,
+     "seconds": 6.9240482919849455,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1419,
+     "completion_tokens": 800,
+     "seconds": 6.833204875001684,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a7c6b6655429935c91b519a",
+   "repeat": 4,
+   "gold": "town meeting legislative body",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 7036,
+   "completion_tokens": 4000,
+   "total_tokens": 11036,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 40.75911333295517,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 1394,
+     "completion_tokens": 800,
+     "seconds": 6.95665041700704,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 1387,
+     "completion_tokens": 800,
+     "seconds": 5.7071912080282345,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1418,
+     "completion_tokens": 800,
+     "seconds": 7.665104707994033,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1418,
+     "completion_tokens": 800,
+     "seconds": 6.7885226249927655,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1419,
+     "completion_tokens": 800,
+     "seconds": 13.61517541698413,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a8c493e554299653c1aa020",
+   "repeat": 0,
+   "gold": "marker pen",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 6726,
+   "completion_tokens": 4000,
+   "total_tokens": 10726,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 29.27821712498553,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 1332,
+     "completion_tokens": 800,
+     "seconds": 6.332313416991383,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 1325,
+     "completion_tokens": 800,
+     "seconds": 5.495145874971058,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1356,
+     "completion_tokens": 800,
+     "seconds": 5.290203415963333,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1356,
+     "completion_tokens": 800,
+     "seconds": 6.121980333002284,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1357,
+     "completion_tokens": 800,
+     "seconds": 6.016471125010867,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a8c493e554299653c1aa020",
+   "repeat": 1,
+   "gold": "marker pen",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 6726,
+   "completion_tokens": 4000,
+   "total_tokens": 10726,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 33.06837016600184,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 1332,
+     "completion_tokens": 800,
+     "seconds": 7.361308708030265,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 1325,
+     "completion_tokens": 800,
+     "seconds": 7.058505499968305,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1356,
+     "completion_tokens": 800,
+     "seconds": 6.140514665981755,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1356,
+     "completion_tokens": 800,
+     "seconds": 5.728726541972719,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1357,
+     "completion_tokens": 800,
+     "seconds": 6.752159291994758,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a8c493e554299653c1aa020",
+   "repeat": 2,
+   "gold": "marker pen",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 6726,
+   "completion_tokens": 4000,
+   "total_tokens": 10726,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 35.732595124980435,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 1332,
+     "completion_tokens": 800,
+     "seconds": 8.690585666976403,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 1325,
+     "completion_tokens": 800,
+     "seconds": 6.478143290965818,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1356,
+     "completion_tokens": 800,
+     "seconds": 5.547150874976069,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1356,
+     "completion_tokens": 800,
+     "seconds": 8.54031308402773,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1357,
+     "completion_tokens": 800,
+     "seconds": 6.445991666987538,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a8c493e554299653c1aa020",
+   "repeat": 3,
+   "gold": "marker pen",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 6726,
+   "completion_tokens": 4000,
+   "total_tokens": 10726,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 35.397302874946035,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 1332,
+     "completion_tokens": 800,
+     "seconds": 11.969666582997888,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 1325,
+     "completion_tokens": 800,
+     "seconds": 5.83174787502503,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1356,
+     "completion_tokens": 800,
+     "seconds": 6.037037166010123,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1356,
+     "completion_tokens": 800,
+     "seconds": 5.627516917011235,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1357,
+     "completion_tokens": 800,
+     "seconds": 5.905381667020265,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a8c493e554299653c1aa020",
+   "repeat": 4,
+   "gold": "marker pen",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 6726,
+   "completion_tokens": 4000,
+   "total_tokens": 10726,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 38.524853457987774,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 1332,
+     "completion_tokens": 800,
+     "seconds": 6.766997958009597,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 1325,
+     "completion_tokens": 800,
+     "seconds": 6.823230416979641,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1356,
+     "completion_tokens": 800,
+     "seconds": 10.611162791028619,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1356,
+     "completion_tokens": 800,
+     "seconds": 5.6990112499915995,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1357,
+     "completion_tokens": 800,
+     "seconds": 8.596849000023212,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  }
+ ]
+}

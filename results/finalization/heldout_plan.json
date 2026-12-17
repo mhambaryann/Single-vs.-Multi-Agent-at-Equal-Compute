@@ -1,0 +1,154 @@
+{
+  "dataset_sha256": "a0289de4f18f7ecafea50ed2b7d7b15ee8bd8def9aedefe50eb99693f00efa95",
+  "calibration_sha256": "2f4df720ae19fdc37856b0dc0205e98bf98b909f80109ad288f28498810735df",
+  "selection_rule": "maximize matched multi-agent methods, then matched single-agent methods, then matched pairs; minimize nearest multi-agent gaps, all gaps, then total budget; no accuracy used",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "temperature": 0.7,
+  "options": {
+    "k": 3,
+    "verifier_share": 0.4,
+    "rounds": 1,
+    "workers": 2,
+    "concurrency": 1,
+    "strictness": "standard",
+    "role_models": null
+  },
+  "tolerance": 0.1,
+  "seed": 0,
+  "batch_size": 5,
+  "repeats": 5,
+  "tasks": {
+    "math": {
+      "budgets": {
+        "cot": 8000,
+        "self_consistency": 8000,
+        "best_of_n": 8000,
+        "debate": 4000,
+        "orchestrator": 4000,
+        "critic_refiner": 8000
+      },
+      "calibration_mean_tokens": {
+        "cot": 1929.8,
+        "self_consistency": 4993.2,
+        "best_of_n": 6718.0,
+        "debate": 5030.6,
+        "orchestrator": 4765.2,
+        "critic_refiner": 6165.8
+      },
+      "calibration_pairs": [
+        {
+          "single": "cot",
+          "multi": "debate",
+          "relative_gap": 1.606798631982589
+        },
+        {
+          "single": "cot",
+          "multi": "orchestrator",
+          "relative_gap": 1.4692714270908902
+        },
+        {
+          "single": "cot",
+          "multi": "critic_refiner",
+          "relative_gap": 2.195046118768784
+        },
+        {
+          "single": "self_consistency",
+          "multi": "debate",
+          "relative_gap": 0.007490186653849345
+        },
+        {
+          "single": "self_consistency",
+          "multi": "orchestrator",
+          "relative_gap": 0.04566210045662101
+        },
+        {
+          "single": "self_consistency",
+          "multi": "critic_refiner",
+          "relative_gap": 0.2348393815589202
+        },
+        {
+          "single": "best_of_n",
+          "multi": "debate",
+          "relative_gap": 0.25117594522179215
+        },
+        {
+          "single": "best_of_n",
+          "multi": "orchestrator",
+          "relative_gap": 0.29068175052098844
+        },
+        {
+          "single": "best_of_n",
+          "multi": "critic_refiner",
+          "relative_gap": 0.08219708246501932
+        }
+      ],
+      "calibration_matches": 3
+    },
+    "hotpotqa": {
+      "budgets": {
+        "cot": 4000,
+        "self_consistency": 8000,
+        "best_of_n": 4000,
+        "debate": 4000,
+        "orchestrator": 8000,
+        "critic_refiner": 4000
+      },
+      "calibration_mean_tokens": {
+        "cot": 1791.8,
+        "self_consistency": 5679.8,
+        "best_of_n": 10572.0,
+        "debate": 10241.8,
+        "orchestrator": 9528.2,
+        "critic_refiner": 6456.0
+      },
+      "calibration_pairs": [
+        {
+          "single": "cot",
+          "multi": "debate",
+          "relative_gap": 4.7159281169773415
+        },
+        {
+          "single": "cot",
+          "multi": "orchestrator",
+          "relative_gap": 4.317669382743611
+        },
+        {
+          "single": "cot",
+          "multi": "critic_refiner",
+          "relative_gap": 2.6030807009710903
+        },
+        {
+          "single": "self_consistency",
+          "multi": "debate",
+          "relative_gap": 0.8031972956794251
+        },
+        {
+          "single": "self_consistency",
+          "multi": "orchestrator",
+          "relative_gap": 0.6775590689813022
+        },
+        {
+          "single": "self_consistency",
+          "multi": "critic_refiner",
+          "relative_gap": 0.13665974154019503
+        },
+        {
+          "single": "best_of_n",
+          "multi": "debate",
+          "relative_gap": 0.03123344684071138
+        },
+        {
+          "single": "best_of_n",
+          "multi": "orchestrator",
+          "relative_gap": 0.09873250094589475
+        },
+        {
+          "single": "best_of_n",
+          "multi": "critic_refiner",
+          "relative_gap": 0.38933030646992056
+        }
+      ],
+      "calibration_matches": 2
+    }
+  }
+}

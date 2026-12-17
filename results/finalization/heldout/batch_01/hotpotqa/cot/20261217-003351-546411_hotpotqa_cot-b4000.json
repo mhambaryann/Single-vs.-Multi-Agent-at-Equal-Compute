@@ -1,0 +1,791 @@
+{
+ "summary": {
+  "run_date": "2026-12-17T00:33:51+04:00",
+  "task": "hotpotqa",
+  "task_options": {},
+  "method": "cot",
+  "config": {},
+  "completion_budget": 4000,
+  "temperature": 0.7,
+  "model_override": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "seed": 0,
+  "offset": 0,
+  "n_items": 5,
+  "repeats": 5,
+  "git_commit": "9879173",
+  "items_sha256": "3f4ec368da1813a54b3eea6e2e40d0f6a7fb11596c1eea5300753b2510fde265",
+  "resolved_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "provider_fingerprint": "7ca1fa200f1e82535aa1c0528805a664662797e31b0bb80ac7ad72634c68fa27",
+  "sample_namespace": "heldout-v1/hotpotqa/cot/b4000",
+  "finished": true,
+  "runs": 25,
+  "accuracy": 0.6,
+  "no_answer": 0,
+  "cut_off_calls": 0,
+  "runs_with_cut_off_calls": 0,
+  "prompt_tokens": 36975,
+  "completion_tokens": 14030,
+  "total_tokens": 51005,
+  "mean_total_tokens_per_run": 2040.2,
+  "runs_missing_token_counts": 0,
+  "calls": 25,
+  "cached_calls": 0,
+  "wall_clock_seconds": 155.26,
+  "models": [
+   "nvidia/nemotron-3.5-lightning-30b-a3b"
+  ],
+  "mean_f1": 0.8
+ },
+ "runs": [
+  {
+   "id": "hotpotqa-5ae3f1bb5542995ad6573cbe",
+   "repeat": 0,
+   "gold": "Achimenes",
+   "predicted": "Achimenes",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 1202,
+   "completion_tokens": 529,
+   "total_tokens": 1731,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 5.342734749952797,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "Achimenes is explicitly described as a genus of \"perennial herbs,\" while Brassia is described as a genus of orchids. \n\nAnswer: Achimenes",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "Achimenes is explicitly described as a genus of \"perennial herbs,\" while Brassia is described as a genus of orchids. \n\nAnswer: Achimenes",
+     "prompt_tokens": 1202,
+     "completion_tokens": 529,
+     "seconds": 5.339124040969182,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 4000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae3f1bb5542995ad6573cbe",
+   "repeat": 1,
+   "gold": "Achimenes",
+   "predicted": "Achimenes",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 1202,
+   "completion_tokens": 510,
+   "total_tokens": 1712,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 9.42427262495039,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "Achimenes is explicitly described as \"a genus of about 25 species of tropical and subtropical rhizomatous perennial herbs.\" Brassia is described as \"a genus of orchids,\" which are not classified as herbs in the given context.\n\nAnswer: Achimenes",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "Achimenes is explicitly described as \"a genus of about 25 species of tropical and subtropical rhizomatous perennial herbs.\" Brassia is described as \"a genus of orchids,\" which are not classified as herbs in the given context.\n\nAnswer: Achimenes",
+     "prompt_tokens": 1202,
+     "completion_tokens": 510,
+     "seconds": 9.420580875012092,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 4000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae3f1bb5542995ad6573cbe",
+   "repeat": 2,
+   "gold": "Achimenes",
+   "predicted": "Achimenes",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 1202,
+   "completion_tokens": 442,
+   "total_tokens": 1644,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 5.217507083027158,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "Achimenes is explicitly described as \"a genus of about 25 species of tropical and subtropical rhizomatous perennial herbs,\" while Brassia is described as \"a genus of orchids.\" \n\nAnswer: Achimenes",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "Achimenes is explicitly described as \"a genus of about 25 species of tropical and subtropical rhizomatous perennial herbs,\" while Brassia is described as \"a genus of orchids.\" \n\nAnswer: Achimenes",
+     "prompt_tokens": 1202,
+     "completion_tokens": 442,
+     "seconds": 5.214745749952272,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 4000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae3f1bb5542995ad6573cbe",
+   "repeat": 3,
+   "gold": "Achimenes",
+   "predicted": "Achimenes",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 1202,
+   "completion_tokens": 593,
+   "total_tokens": 1795,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 5.432276125007775,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "Based on the documents, Achimenes is explicitly described as \"a genus of about 25 species of tropical and subtropical rhizomatous perennial herbs,\" while Brassia is described as \"a genus of orchids.\" Since the question asks which is a type of herb, Achimenes is the correct choice.\n\nAnswer: Achimenes",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "Based on the documents, Achimenes is explicitly described as \"a genus of about 25 species of tropical and subtropical rhizomatous perennial herbs,\" while Brassia is described as \"a genus of orchids.\" Since the question asks which is a type of herb, Achimenes is the correct choice.\n\nAnswer: Achimenes",
+     "prompt_tokens": 1202,
+     "completion_tokens": 593,
+     "seconds": 5.427672624995466,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 4000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae3f1bb5542995ad6573cbe",
+   "repeat": 4,
+   "gold": "Achimenes",
+   "predicted": "Achimenes",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 1202,
+   "completion_tokens": 539,
+   "total_tokens": 1741,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 4.5066796250175685,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "Achimenes is explicitly described as a genus of \"perennial herbs\" in the provided text, while Brassia is classified as a genus of orchids. Based on the documents, Achimenes fits the category of a type of herb.\n\nAnswer: Achimenes",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "Achimenes is explicitly described as a genus of \"perennial herbs\" in the provided text, while Brassia is classified as a genus of orchids. Based on the documents, Achimenes fits the category of a type of herb.\n\nAnswer: Achimenes",
+     "prompt_tokens": 1202,
+     "completion_tokens": 539,
+     "seconds": 4.498290290997829,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 4000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a8b56d655429949d91db557",
+   "repeat": 0,
+   "gold": "Nick on Sunset",
+   "predicted": "Nickelodeon on Sunset",
+   "correct": false,
+   "f1": 0.6666666666666666,
+   "prompt_tokens": 1142,
+   "completion_tokens": 539,
+   "total_tokens": 1681,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 4.1878451249795035,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "Answer: Nickelodeon on Sunset",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "Answer: Nickelodeon on Sunset",
+     "prompt_tokens": 1142,
+     "completion_tokens": 539,
+     "seconds": 4.183744875015691,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 4000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a8b56d655429949d91db557",
+   "repeat": 1,
+   "gold": "Nick on Sunset",
+   "predicted": "Nickelodeon on Sunset",
+   "correct": false,
+   "f1": 0.6666666666666666,
+   "prompt_tokens": 1142,
+   "completion_tokens": 529,
+   "total_tokens": 1671,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 5.429921499977354,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "The remaining two seasons of Kenan & Kel were filmed at Nickelodeon on Sunset, a stage facility located at 6230 Sunset Boulevard in Hollywood, California. Document [3] states the first two seasons were filmed in Orlando, Florida, and the remaining two at \"the Nick on Sunset theater in Hollywood.\" Document [4] confirms this facility is \"Nickelodeon on Sunset (also called Nick on Sunset), formerly known as Earl Carroll Theatre, was a stage facility located at 6230 Sunset Boulevard in Hollywood, California.\"\n\nAnswer: Nickelodeon on Sunset",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "The remaining two seasons of Kenan & Kel were filmed at Nickelodeon on Sunset, a stage facility located at 6230 Sunset Boulevard in Hollywood, California. Document [3] states the first two seasons were filmed in Orlando, Florida, and the remaining two at \"the Nick on Sunset theater in Hollywood.\" Document [4] confirms this facility is \"Nickelodeon on Sunset (also called Nick on Sunset), formerly known as Earl Carroll Theatre, was a stage facility located at 6230 Sunset Boulevard in Hollywood, California.\"\n\nAnswer: Nickelodeon on Sunset",
+     "prompt_tokens": 1142,
+     "completion_tokens": 529,
+     "seconds": 5.4270429169991985,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 4000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a8b56d655429949d91db557",
+   "repeat": 2,
+   "gold": "Nick on Sunset",
+   "predicted": "Nickelodeon on Sunset",
+   "correct": false,
+   "f1": 0.6666666666666666,
+   "prompt_tokens": 1142,
+   "completion_tokens": 964,
+   "total_tokens": 2106,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 7.884807125024963,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "The remaining two seasons of *Kenan & Kel* were filmed at **Nickelodeon on Sunset** (also called Nick on Sunset), the stage facility located at 6230 Sunset Boulevard in Hollywood, California, as stated in the show's production details and confirmed by its description as the former Earl Carroll Theatre.\n\nAnswer: Nickelodeon on Sunset",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "The remaining two seasons of *Kenan & Kel* were filmed at **Nickelodeon on Sunset** (also called Nick on Sunset), the stage facility located at 6230 Sunset Boulevard in Hollywood, California, as stated in the show's production details and confirmed by its description as the former Earl Carroll Theatre.\n\nAnswer: Nickelodeon on Sunset",
+     "prompt_tokens": 1142,
+     "completion_tokens": 964,
+     "seconds": 7.881707624997944,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 4000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a8b56d655429949d91db557",
+   "repeat": 3,
+   "gold": "Nick on Sunset",
+   "predicted": "Nickelodeon on Sunset",
+   "correct": false,
+   "f1": 0.6666666666666666,
+   "prompt_tokens": 1142,
+   "completion_tokens": 837,
+   "total_tokens": 1979,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 7.4747572090127505,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "The remaining two seasons of *Kenan & Kel* were filmed at *Nickelodeon on Sunset* (also known as \"Nick on Sunset\"), the stage facility located at 6230 Sunset Boulevard in Hollywood, California, as stated in the show's production details and the facility's description.\n\nAnswer: Nickelodeon on Sunset",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "The remaining two seasons of *Kenan & Kel* were filmed at *Nickelodeon on Sunset* (also known as \"Nick on Sunset\"), the stage facility located at 6230 Sunset Boulevard in Hollywood, California, as stated in the show's production details and the facility's description.\n\nAnswer: Nickelodeon on Sunset",
+     "prompt_tokens": 1142,
+     "completion_tokens": 837,
+     "seconds": 7.468228625017218,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 4000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a8b56d655429949d91db557",
+   "repeat": 4,
+   "gold": "Nick on Sunset",
+   "predicted": "Nickelodeon on Sunset",
+   "correct": false,
+   "f1": 0.6666666666666666,
+   "prompt_tokens": 1142,
+   "completion_tokens": 519,
+   "total_tokens": 1661,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 4.455313583952375,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "The remaining two seasons of Kenan & Kel were filmed at Nickelodeon on Sunset, which is located at 6230 Sunset Boulevard in Hollywood, California. This is confirmed in document [3], which states that \"the remaining two were filmed at the Nick on Sunset theater in Hollywood,\" and document [4], which identifies Nickelodeon on Sunset as being at that exact address.\n\nAnswer: Nickelodeon on Sunset",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "The remaining two seasons of Kenan & Kel were filmed at Nickelodeon on Sunset, which is located at 6230 Sunset Boulevard in Hollywood, California. This is confirmed in document [3], which states that \"the remaining two were filmed at the Nick on Sunset theater in Hollywood,\" and document [4], which identifies Nickelodeon on Sunset as being at that exact address.\n\nAnswer: Nickelodeon on Sunset",
+     "prompt_tokens": 1142,
+     "completion_tokens": 519,
+     "seconds": 4.45245016698027,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 4000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae4a2e25542996836b02cee",
+   "repeat": 0,
+   "gold": "1860",
+   "predicted": "1860",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 2093,
+   "completion_tokens": 329,
+   "total_tokens": 2422,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 5.758804249984678,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "The county that the community of Milltown, Montana is part of was founded in 1860.\n\nAnswer: 1860",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "The county that the community of Milltown, Montana is part of was founded in 1860.\n\nAnswer: 1860",
+     "prompt_tokens": 2093,
+     "completion_tokens": 329,
+     "seconds": 5.755116874992382,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 4000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae4a2e25542996836b02cee",
+   "repeat": 1,
+   "gold": "1860",
+   "predicted": "1860",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 2093,
+   "completion_tokens": 319,
+   "total_tokens": 2412,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 3.59577575000003,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "The county that Milltown, Montana is part of is Missoula County. According to Document [4], Missoula County was founded in 1860.\n\nAnswer: 1860",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "The county that Milltown, Montana is part of is Missoula County. According to Document [4], Missoula County was founded in 1860.\n\nAnswer: 1860",
+     "prompt_tokens": 2093,
+     "completion_tokens": 319,
+     "seconds": 3.593216917011887,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 4000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae4a2e25542996836b02cee",
+   "repeat": 2,
+   "gold": "1860",
+   "predicted": "1860",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 2093,
+   "completion_tokens": 238,
+   "total_tokens": 2331,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 1.9717694590217434,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "Milltown is an unincorporated community in Missoula County, Montana. Document [4] states that Missoula County was founded in 1860.\n\nAnswer: 1860",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "Milltown is an unincorporated community in Missoula County, Montana. Document [4] states that Missoula County was founded in 1860.\n\nAnswer: 1860",
+     "prompt_tokens": 2093,
+     "completion_tokens": 238,
+     "seconds": 1.9687400839757174,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 4000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae4a2e25542996836b02cee",
+   "repeat": 3,
+   "gold": "1860",
+   "predicted": "1860",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 2093,
+   "completion_tokens": 239,
+   "total_tokens": 2332,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 3.09198229201138,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "The county that Milltown, Montana is part of is Missoula County, which was founded in 1860 as stated in Document [4].\n\nAnswer: 1860",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "The county that Milltown, Montana is part of is Missoula County, which was founded in 1860 as stated in Document [4].\n\nAnswer: 1860",
+     "prompt_tokens": 2093,
+     "completion_tokens": 239,
+     "seconds": 2.058390334015712,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 4000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae4a2e25542996836b02cee",
+   "repeat": 4,
+   "gold": "1860",
+   "predicted": "1860",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 2093,
+   "completion_tokens": 300,
+   "total_tokens": 2393,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 3.437671249965206,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "The community of Milltown, Montana is located in Missoula County, as stated in Document [5]. Document [4] confirms that Missoula County was founded in 1860.\n\nAnswer: 1860",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "The community of Milltown, Montana is located in Missoula County, as stated in Document [5]. Document [4] confirms that Missoula County was founded in 1860.\n\nAnswer: 1860",
+     "prompt_tokens": 2093,
+     "completion_tokens": 300,
+     "seconds": 2.4933494579745457,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 4000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae6316d5542996de7b71b87",
+   "repeat": 0,
+   "gold": "Ricard Rubio i Vives",
+   "predicted": "Ricky Rubio",
+   "correct": false,
+   "f1": 0.3333333333333333,
+   "prompt_tokens": 1916,
+   "completion_tokens": 1071,
+   "total_tokens": 2987,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 11.978933332953602,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "Ricky Rubio was signed by FC Barcelona in 2009 and later joined the Minnesota Timberwolves in 2011, where he was a contender for the Rookie of the Year Award during his rookie season.\n\nAnswer: Ricky Rubio",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "Ricky Rubio was signed by FC Barcelona in 2009 and later joined the Minnesota Timberwolves in 2011, where he was a contender for the Rookie of the Year Award during his rookie season.\n\nAnswer: Ricky Rubio",
+     "prompt_tokens": 1916,
+     "completion_tokens": 1071,
+     "seconds": 11.47469241701765,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 4000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae6316d5542996de7b71b87",
+   "repeat": 1,
+   "gold": "Ricard Rubio i Vives",
+   "predicted": "Ricky Rubio",
+   "correct": false,
+   "f1": 0.3333333333333333,
+   "prompt_tokens": 1916,
+   "completion_tokens": 614,
+   "total_tokens": 2530,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 7.67372812499525,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "Ricky Rubio signed with FC Barcelona in 2009 after being traded from his Spanish team, and later joined the Minnesota Timberwolves in 2011, where he was a contender for Rookie of the Year Award.\n\nAnswer: Ricky Rubio",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "Ricky Rubio signed with FC Barcelona in 2009 after being traded from his Spanish team, and later joined the Minnesota Timberwolves in 2011, where he was a contender for Rookie of the Year Award.\n\nAnswer: Ricky Rubio",
+     "prompt_tokens": 1916,
+     "completion_tokens": 614,
+     "seconds": 7.6700532080139965,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 4000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae6316d5542996de7b71b87",
+   "repeat": 2,
+   "gold": "Ricard Rubio i Vives",
+   "predicted": "Ricky Rubio",
+   "correct": false,
+   "f1": 0.3333333333333333,
+   "prompt_tokens": 1916,
+   "completion_tokens": 1056,
+   "total_tokens": 2972,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 21.81344204203924,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "Ricky Rubio was signed by FC Barcelona in 2009 after being traded from DKV Joventut, and subsequently joined the Minnesota Timberwolves in 2011. In his rookie season with the Timberwolves (2011–12), he was a contender for the Rookie of the Year Award until a knee injury ended his season.\n\nAnswer: Ricky Rubio",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "Ricky Rubio was signed by FC Barcelona in 2009 after being traded from DKV Joventut, and subsequently joined the Minnesota Timberwolves in 2011. In his rookie season with the Timberwolves (2011–12), he was a contender for the Rookie of the Year Award until a knee injury ended his season.\n\nAnswer: Ricky Rubio",
+     "prompt_tokens": 1916,
+     "completion_tokens": 1056,
+     "seconds": 21.808424458024092,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 4000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae6316d5542996de7b71b87",
+   "repeat": 3,
+   "gold": "Ricard Rubio i Vives",
+   "predicted": "Ricky Rubio",
+   "correct": false,
+   "f1": 0.3333333333333333,
+   "prompt_tokens": 1916,
+   "completion_tokens": 890,
+   "total_tokens": 2806,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 7.922609459026717,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "Ricky Rubio is the answer. Document [2] states he signed a six-year contract with FC Barcelona in 2009 after being traded from DKV Joventut. Document [5] confirms he was a contender for Rookie of the Year Award during the 2011–12 Minnesota Timberwolves season before suffering a season-ending injury.\n\nAnswer: Ricky Rubio",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "Ricky Rubio is the answer. Document [2] states he signed a six-year contract with FC Barcelona in 2009 after being traded from DKV Joventut. Document [5] confirms he was a contender for Rookie of the Year Award during the 2011–12 Minnesota Timberwolves season before suffering a season-ending injury.\n\nAnswer: Ricky Rubio",
+     "prompt_tokens": 1916,
+     "completion_tokens": 890,
+     "seconds": 7.917560375004541,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 4000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae6316d5542996de7b71b87",
+   "repeat": 4,
+   "gold": "Ricard Rubio i Vives",
+   "predicted": "Ricky Rubio",
+   "correct": false,
+   "f1": 0.3333333333333333,
+   "prompt_tokens": 1916,
+   "completion_tokens": 692,
+   "total_tokens": 2608,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 5.58368016697932,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "Ricky Rubio was drafted fifth overall by the Minnesota Timberwolves in the 2009 NBA draft, then signed with FC Barcelona before joining the Timberwolves in 2011, where he was a contender for Rookie of the Year.\n\nAnswer: Ricky Rubio",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "Ricky Rubio was drafted fifth overall by the Minnesota Timberwolves in the 2009 NBA draft, then signed with FC Barcelona before joining the Timberwolves in 2011, where he was a contender for Rookie of the Year.\n\nAnswer: Ricky Rubio",
+     "prompt_tokens": 1916,
+     "completion_tokens": 692,
+     "seconds": 5.580958125006873,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 4000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a75377c55429929fddd8514",
+   "repeat": 0,
+   "gold": "Adelaide Lightning",
+   "predicted": "Adelaide Lightning",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 1042,
+   "completion_tokens": 235,
+   "total_tokens": 1277,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 2.350083250028547,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "The Adelaide Lightning is an Australian professional women's basketball team in the WNBL, and Colleen Planeta, an American player, currently plays for them.\n\nAnswer: Adelaide Lightning",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "The Adelaide Lightning is an Australian professional women's basketball team in the WNBL, and Colleen Planeta, an American player, currently plays for them.\n\nAnswer: Adelaide Lightning",
+     "prompt_tokens": 1042,
+     "completion_tokens": 235,
+     "seconds": 2.341961708967574,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 4000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a75377c55429929fddd8514",
+   "repeat": 1,
+   "gold": "Adelaide Lightning",
+   "predicted": "Adelaide Lightning",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 1042,
+   "completion_tokens": 502,
+   "total_tokens": 1544,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 6.597628540999722,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "The Adelaide Lightning is an Australian professional women's basketball team in the WNBL, and Colleen Planeta, an American player, currently plays for them as stated in the documents.\n\nAnswer: Adelaide Lightning",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "The Adelaide Lightning is an Australian professional women's basketball team in the WNBL, and Colleen Planeta, an American player, currently plays for them as stated in the documents.\n\nAnswer: Adelaide Lightning",
+     "prompt_tokens": 1042,
+     "completion_tokens": 502,
+     "seconds": 5.9386399170034565,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 4000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a75377c55429929fddd8514",
+   "repeat": 2,
+   "gold": "Adelaide Lightning",
+   "predicted": "Adelaide Lightning",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 1042,
+   "completion_tokens": 395,
+   "total_tokens": 1437,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 4.132004166953266,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "The Adelaide Lightning, an Australian professional women's basketball team in the WNBL, has American player Colleen Planeta on its roster, as stated in Document 5.\n\nAnswer: Adelaide Lightning",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "The Adelaide Lightning, an Australian professional women's basketball team in the WNBL, has American player Colleen Planeta on its roster, as stated in Document 5.\n\nAnswer: Adelaide Lightning",
+     "prompt_tokens": 1042,
+     "completion_tokens": 395,
+     "seconds": 4.128795415977947,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 4000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a75377c55429929fddd8514",
+   "repeat": 3,
+   "gold": "Adelaide Lightning",
+   "predicted": "Adelaide Lightning",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 1042,
+   "completion_tokens": 574,
+   "total_tokens": 1616,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 4.739656124962494,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "The Adelaide Lightning is an Australian professional women's basketball team in the WNBL. According to Document [5], Colleen Planeta, an American professional basketball player, currently plays for the Adelaide Lightning. Document [6] confirms the Adelaide Lightning's status as an Australian WNBL team based in Adelaide, South Australia.\n\nAnswer: Adelaide Lightning",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "The Adelaide Lightning is an Australian professional women's basketball team in the WNBL. According to Document [5], Colleen Planeta, an American professional basketball player, currently plays for the Adelaide Lightning. Document [6] confirms the Adelaide Lightning's status as an Australian WNBL team based in Adelaide, South Australia.\n\nAnswer: Adelaide Lightning",
+     "prompt_tokens": 1042,
+     "completion_tokens": 574,
+     "seconds": 4.736285500053782,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 4000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a75377c55429929fddd8514",
+   "repeat": 4,
+   "gold": "Adelaide Lightning",
+   "predicted": "Adelaide Lightning",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 1042,
+   "completion_tokens": 575,
+   "total_tokens": 1617,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 5.210272083990276,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "The document mentions American professional basketball player Colleen Planeta, who currently plays for the Adelaide Lightning in the WNBL. This directly identifies the Australian professional women's basketball team with an American player.\n\nAnswer: Adelaide Lightning",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "The document mentions American professional basketball player Colleen Planeta, who currently plays for the Adelaide Lightning in the WNBL. This directly identifies the Australian professional women's basketball team with an American player.\n\nAnswer: Adelaide Lightning",
+     "prompt_tokens": 1042,
+     "completion_tokens": 575,
+     "seconds": 5.207222624972928,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 4000,
+     "finish_reason": "stop"
+    }
+   ]
+  }
+ ]
+}

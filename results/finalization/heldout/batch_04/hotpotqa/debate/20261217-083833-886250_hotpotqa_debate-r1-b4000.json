@@ -1,0 +1,1943 @@
+{
+ "summary": {
+  "run_date": "2026-12-17T08:38:33+04:00",
+  "task": "hotpotqa",
+  "task_options": {},
+  "method": "debate",
+  "config": {
+   "rounds": 1
+  },
+  "completion_budget": 4000,
+  "temperature": 0.7,
+  "model_override": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "seed": 0,
+  "offset": 15,
+  "n_items": 5,
+  "repeats": 5,
+  "git_commit": "9879173",
+  "items_sha256": "faa036a960cfa9ec244ed7813ef1865edb87df58f28ae4c5148cb300fa9d61d5",
+  "resolved_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "provider_fingerprint": "7ca1fa200f1e82535aa1c0528805a664662797e31b0bb80ac7ad72634c68fa27",
+  "sample_namespace": "heldout-v1/hotpotqa/debate/b4000",
+  "finished": true,
+  "runs": 25,
+  "accuracy": 0.12,
+  "no_answer": 18,
+  "cut_off_calls": 86,
+  "runs_with_cut_off_calls": 24,
+  "prompt_tokens": 185287,
+  "completion_tokens": 92696,
+  "total_tokens": 277983,
+  "mean_total_tokens_per_run": 11119.32,
+  "runs_missing_token_counts": 0,
+  "calls": 125,
+  "cached_calls": 0,
+  "wall_clock_seconds": 937.59,
+  "models": [
+   "nvidia/nemotron-3.5-lightning-30b-a3b"
+  ],
+  "mean_f1": 0.21333333333333332
+ },
+ "runs": [
+  {
+   "id": "hotpotqa-5a88644455429938390d3f3f",
+   "repeat": 0,
+   "gold": "Scanian War",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 9392,
+   "completion_tokens": 3510,
+   "total_tokens": 12902,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 26.359015750000253,
+   "cut_off_calls": 3,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "The Battle of Uddevalla is documented as having taken place in 1677 as part of the Scanian War, which is explicitly described in the source materials as being fought from 1675 to 1679.\n\nAnswer: Scanian War",
+     "prompt_tokens": 1826,
+     "completion_tokens": 531,
+     "seconds": 4.233723499986809,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "solver_2",
+     "text": "The Battle of Uddevalla took place in 1677 as part of the Scanian War, which was fought from 1675 to 1679.\n\nAnswer: Scanian War",
+     "prompt_tokens": 1819,
+     "completion_tokens": 579,
+     "seconds": 4.397386958007701,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1948,
+     "completion_tokens": 800,
+     "seconds": 7.572613833006471,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1948,
+     "completion_tokens": 800,
+     "seconds": 4.805649416986853,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1851,
+     "completion_tokens": 800,
+     "seconds": 5.317973917000927,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a88644455429938390d3f3f",
+   "repeat": 1,
+   "gold": "Scanian War",
+   "predicted": "Scanian War",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 9444,
+   "completion_tokens": 3511,
+   "total_tokens": 12955,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 32.04254908399889,
+   "cut_off_calls": 2,
+   "details": {
+    "rounds": 1
+   },
+   "text": "Answer: Scanian War",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "The Battle of Uddevalla is documented as having taken place on August 28, 1677, and is explicitly described as occurring \"as part of the Scanian War.\" The Scanian War is further confirmed in the source materials as a conflict fought from 1675 to 1679, fitting the timeframe specified in the question.\n\nAnswer: Scanian War",
+     "prompt_tokens": 1826,
+     "completion_tokens": 654,
+     "seconds": 7.0378271249937825,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "solver_2",
+     "text": "The Battle of Uddevalla took place in 1677 as part of the Scanian War, which was fought from 1675 to 1679.\n\nAnswer: Scanian War",
+     "prompt_tokens": 1819,
+     "completion_tokens": 550,
+     "seconds": 7.542801584000699,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1974,
+     "completion_tokens": 800,
+     "seconds": 6.246803959016688,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1974,
+     "completion_tokens": 800,
+     "seconds": 5.566803708963562,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "Answer: Scanian War",
+     "prompt_tokens": 1851,
+     "completion_tokens": 707,
+     "seconds": 5.61900741700083,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a88644455429938390d3f3f",
+   "repeat": 2,
+   "gold": "Scanian War",
+   "predicted": "Scanian War",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 9226,
+   "completion_tokens": 2557,
+   "total_tokens": 11783,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 23.65562679199502,
+   "cut_off_calls": 0,
+   "details": {
+    "rounds": 1
+   },
+   "text": "Answer: Scanian War",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "Answer: Scanian War",
+     "prompt_tokens": 1826,
+     "completion_tokens": 430,
+     "seconds": 3.3625997920171358,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "solver_2",
+     "text": "Answer: Scanian War",
+     "prompt_tokens": 1819,
+     "completion_tokens": 497,
+     "seconds": 5.5518367910408415,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "Answer: Scanian War",
+     "prompt_tokens": 1860,
+     "completion_tokens": 682,
+     "seconds": 5.915337582991924,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "Answer: Scanian War",
+     "prompt_tokens": 1860,
+     "completion_tokens": 699,
+     "seconds": 6.215307083039079,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "judge",
+     "text": "Answer: Scanian War",
+     "prompt_tokens": 1861,
+     "completion_tokens": 249,
+     "seconds": 2.580403583997395,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a88644455429938390d3f3f",
+   "repeat": 3,
+   "gold": "Scanian War",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 9399,
+   "completion_tokens": 3413,
+   "total_tokens": 12812,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 28.97410645801574,
+   "cut_off_calls": 2,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "The Battle of Uddevalla took place in 1677 as part of the Scanian War, which was explicitly fought from 1675 to 1679.\n\nAnswer: Scanian War",
+     "prompt_tokens": 1826,
+     "completion_tokens": 539,
+     "seconds": 4.588568875042256,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "solver_2",
+     "text": "Answer: Scanian War",
+     "prompt_tokens": 1819,
+     "completion_tokens": 590,
+     "seconds": 5.235272708989214,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "The Battle of Uddevalla took place in 1677 as part of the Scanian War, which is explicitly documented as being fought from 1675 to 1679. Both my solution and the other solver's correctly identify this conflict. No errors are present; the answer is directly supported by the provided documents.\n\nAnswer: Scanian War",
+     "prompt_tokens": 1899,
+     "completion_tokens": 684,
+     "seconds": 6.73561241698917,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "The Battle of Uddevalla is documented to have occurred on August 28, 1677, as part of the Scanian War",
+     "prompt_tokens": 1899,
+     "completion_tokens": 800,
+     "seconds": 6.504979874996934,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1956,
+     "completion_tokens": 800,
+     "seconds": 5.466453291999642,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a88644455429938390d3f3f",
+   "repeat": 4,
+   "gold": "Scanian War",
+   "predicted": "Scanian War",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 9508,
+   "completion_tokens": 2938,
+   "total_tokens": 12446,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 26.515155749977566,
+   "cut_off_calls": 1,
+   "details": {
+    "rounds": 1
+   },
+   "text": "Answer: Scanian War",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "The Battle of Uddevalla is explicitly documented as having taken place in 1677 as part of the Scanian War. Document [1] states it occurred \"as part of the Scanian War,\" and Document [10] confirms the Scanian War was fought from 1675 to 1679. These details directly answer the question.\n\nAnswer: Scanian War",
+     "prompt_tokens": 1826,
+     "completion_tokens": 762,
+     "seconds": 5.627684332954232,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "solver_2",
+     "text": "The Battle of Uddevalla took place on August 28, 1677, as part of the Scanian War, which was fought from 1675 to 1679.\n\nAnswer: Scanian War",
+     "prompt_tokens": 1819,
+     "completion_tokens": 447,
+     "seconds": 3.3642127500497736,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1980,
+     "completion_tokens": 800,
+     "seconds": 10.23537687503267,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "The Battle of Uddevalla is documented as part of the Scanian War, which is explicitly described as occurring from 1675 to 1679. Therefore, the wars in question are the Scanian War.\n\nAnswer: Scanian War",
+     "prompt_tokens": 1980,
+     "completion_tokens": 324,
+     "seconds": 2.6571536669507623,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "judge",
+     "text": "Answer: Scanian War",
+     "prompt_tokens": 1903,
+     "completion_tokens": 605,
+     "seconds": 4.254396834003273,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a7de14a5542991319bc93fc",
+   "repeat": 0,
+   "gold": "Jeffersontown, Kentucky",
+   "predicted": "Jeffersontown",
+   "correct": false,
+   "f1": 0.6666666666666666,
+   "prompt_tokens": 5427,
+   "completion_tokens": 3415,
+   "total_tokens": 8842,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 28.967868999985512,
+   "cut_off_calls": 2,
+   "details": {
+    "rounds": 1
+   },
+   "text": "Answer: Jeffersontown",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "Jeffersontown is identified as a home rule-class city with a 2010 population of 26,595, and Plainview is explicitly described as a neighborhood within Jeffersontown.\n\nAnswer: Jeffersontown",
+     "prompt_tokens": 1031,
+     "completion_tokens": 777,
+     "seconds": 8.005429417011328,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "solver_2",
+     "text": "Jeffersontown is identified in the documents as a home rule-class city with a 2010 population of 26,595, and Plainview is explicitly described as a neighborhood within Jeffersontown.\n\nAnswer: Jeffersontown",
+     "prompt_tokens": 1024,
+     "completion_tokens": 776,
+     "seconds": 6.314250457973685,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1158,
+     "completion_tokens": 800,
+     "seconds": 6.305346709035803,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1158,
+     "completion_tokens": 800,
+     "seconds": 6.0818817500257865,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "Answer: Jeffersontown",
+     "prompt_tokens": 1056,
+     "completion_tokens": 262,
+     "seconds": 2.2343570420052856,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a7de14a5542991319bc93fc",
+   "repeat": 1,
+   "gold": "Jeffersontown, Kentucky",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 5337,
+   "completion_tokens": 3968,
+   "total_tokens": 9305,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 39.52877241699025,
+   "cut_off_calls": 4,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 1031,
+     "completion_tokens": 800,
+     "seconds": 9.372327541990671,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "The documents show that Jeffersontown, Kentucky is a home rule-class city with a 2010 U.S. census population of 26,595, and Plainview is explicitly identified as a neighborhood within Jeffersontown.\n\nAnswer: Jeffersontown",
+     "prompt_tokens": 1024,
+     "completion_tokens": 768,
+     "seconds": 7.765539665997494,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1113,
+     "completion_tokens": 800,
+     "seconds": 5.843464542005677,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1113,
+     "completion_tokens": 800,
+     "seconds": 6.653529582952615,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1056,
+     "completion_tokens": 800,
+     "seconds": 9.10696512501454,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a7de14a5542991319bc93fc",
+   "repeat": 2,
+   "gold": "Jeffersontown, Kentucky",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 5447,
+   "completion_tokens": 3857,
+   "total_tokens": 9304,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 31.02349220798351,
+   "cut_off_calls": 3,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "Jeffersontown, Kentucky is identified as a home rule-class city with a 2010 U.S. census population of 26,595, and Plainview is explicitly described as a neighborhood within Jeffersontown.\n\nAnswer: Jeffersontown",
+     "prompt_tokens": 1031,
+     "completion_tokens": 745,
+     "seconds": 5.820775625004899,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "solver_2",
+     "text": "Jeffersontown is identified in the documents as a home rule-class city with a 2010 U.S. census population of 26,595, and Plainview is explicitly described as a neighborhood within Jeffersontown.\n\nAnswer: Jeffersontown",
+     "prompt_tokens": 1024,
+     "completion_tokens": 712,
+     "seconds": 4.810958333022427,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1168,
+     "completion_tokens": 800,
+     "seconds": 7.361571624991484,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1168,
+     "completion_tokens": 800,
+     "seconds": 5.695426416001283,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1056,
+     "completion_tokens": 800,
+     "seconds": 7.3133161250152625,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a7de14a5542991319bc93fc",
+   "repeat": 3,
+   "gold": "Jeffersontown, Kentucky",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 5371,
+   "completion_tokens": 3488,
+   "total_tokens": 8859,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 27.64237499999581,
+   "cut_off_calls": 4,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 1031,
+     "completion_tokens": 800,
+     "seconds": 6.646631875017192,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "Jeffersontown is a home rule-class city in Jefferson County, Kentucky, with a 2010 census population of 26,595. Plainview is a neighborhood located within Jeffersontown, as noted in the documents. The city's population matches the given number, and it contains the Plainview neighborhood.\n\nAnswer: Jeffersontown",
+     "prompt_tokens": 1024,
+     "completion_tokens": 288,
+     "seconds": 2.4482116249855608,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1130,
+     "completion_tokens": 800,
+     "seconds": 5.684995166026056,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1130,
+     "completion_tokens": 800,
+     "seconds": 5.934558375040069,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1056,
+     "completion_tokens": 800,
+     "seconds": 6.3433064999990165,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a7de14a5542991319bc93fc",
+   "repeat": 4,
+   "gold": "Jeffersontown, Kentucky",
+   "predicted": "Jeffersontown",
+   "correct": false,
+   "f1": 0.6666666666666666,
+   "prompt_tokens": 5343,
+   "completion_tokens": 3583,
+   "total_tokens": 8926,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 117.02417429198977,
+   "cut_off_calls": 2,
+   "details": {
+    "rounds": 1
+   },
+   "text": "The documents show that Jeffersontown is a home rule-class city with a 2010 population of 26,595, and Plainview is explicitly identified as a neighborhood within Jeffersontown.\n\nAnswer: Jeffersontown",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "Jeffersontown is a home rule-class city with a population of 26,595 (per the 2010 U.S. census), and Plainview is explicitly identified as a neighborhood within Jeffersontown.\n\nAnswer: Jeffersontown",
+     "prompt_tokens": 1031,
+     "completion_tokens": 755,
+     "seconds": 4.90232933301013,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "solver_2",
+     "text": "Answer: Jeffersontown",
+     "prompt_tokens": 1024,
+     "completion_tokens": 504,
+     "seconds": 93.87327074998757,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1116,
+     "completion_tokens": 800,
+     "seconds": 5.444271166983526,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1116,
+     "completion_tokens": 800,
+     "seconds": 7.67435004201252,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "The documents show that Jeffersontown is a home rule-class city with a 2010 population of 26,595, and Plainview is explicitly identified as a neighborhood within Jeffersontown.\n\nAnswer: Jeffersontown",
+     "prompt_tokens": 1056,
+     "completion_tokens": 724,
+     "seconds": 5.0985476669739,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5aba9813554299232ef4a357",
+   "repeat": 0,
+   "gold": "Yuen Woo-ping",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 6017,
+   "completion_tokens": 3823,
+   "total_tokens": 9840,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 32.67414804198779,
+   "cut_off_calls": 4,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "Yuen Woo-p",
+     "prompt_tokens": 1165,
+     "completion_tokens": 800,
+     "seconds": 5.9416440420318395,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "Yuen Woo-ping is explicitly identified in the documents as a \"Chinese martial arts choreographer,\" while Basil Dean is described only as an actor, writer, film producer/director, and theatrical producer/director, with no mention of choreography.\n\nAnswer: Yuen Woo-ping",
+     "prompt_tokens": 1158,
+     "completion_tokens": 623,
+     "seconds": 5.541498999984469,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1252,
+     "completion_tokens": 800,
+     "seconds": 7.547575000033248,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1252,
+     "completion_tokens": 800,
+     "seconds": 5.626854333037045,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1190,
+     "completion_tokens": 800,
+     "seconds": 7.981092249974608,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5aba9813554299232ef4a357",
+   "repeat": 1,
+   "gold": "Yuen Woo-ping",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 6077,
+   "completion_tokens": 3779,
+   "total_tokens": 9856,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 32.226133792020846,
+   "cut_off_calls": 3,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "Based on the provided documents, Document [5] explicitly identifies Yuen Woo-ping as \"a Chinese martial arts choreographer and film director.\" In contrast, Document [4] describes Basil Herbert Dean as \"an English actor, writer, film producer/film director and theatrical producer/director,\" with no mention of choreography. Therefore, Yuen Woo-ping is the choreographer.\n\nAnswer: Yuen Woo-ping",
+     "prompt_tokens": 1165,
+     "completion_tokens": 690,
+     "seconds": 6.952348500024527,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "solver_2",
+     "text": "Answer: Yuen Woo-ping",
+     "prompt_tokens": 1158,
+     "completion_tokens": 689,
+     "seconds": 5.181301000004169,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1282,
+     "completion_tokens": 800,
+     "seconds": 6.275449000007939,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1282,
+     "completion_tokens": 800,
+     "seconds": 8.288971374975517,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1190,
+     "completion_tokens": 800,
+     "seconds": 5.501634958956856,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5aba9813554299232ef4a357",
+   "repeat": 2,
+   "gold": "Yuen Woo-ping",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 5997,
+   "completion_tokens": 3677,
+   "total_tokens": 9674,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 31.15096637501847,
+   "cut_off_calls": 4,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 1165,
+     "completion_tokens": 800,
+     "seconds": 6.238632624968886,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "Yuen Woo-ping is explicitly identified as a \"Chinese martial arts choreographer\" in the documents, while Basil Dean is described as an actor, writer, and film/producer/director with no mention of choreography.\n\nAnswer: Yuen Woo-ping",
+     "prompt_tokens": 1158,
+     "completion_tokens": 477,
+     "seconds": 4.052971291996073,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1242,
+     "completion_tokens": 800,
+     "seconds": 5.481388916959986,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1242,
+     "completion_tokens": 800,
+     "seconds": 6.855819624965079,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1190,
+     "completion_tokens": 800,
+     "seconds": 8.4943072500173,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5aba9813554299232ef4a357",
+   "repeat": 3,
+   "gold": "Yuen Woo-ping",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 6029,
+   "completion_tokens": 3954,
+   "total_tokens": 9983,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 41.2613707910059,
+   "cut_off_calls": 4,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "Based on the provided documents, Document [5] explicitly identifies Yuen Woo-ping as \"a Chinese martial arts chore",
+     "prompt_tokens": 1165,
+     "completion_tokens": 800,
+     "seconds": 6.555634167045355,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 1158,
+     "completion_tokens": 800,
+     "seconds": 5.508315999992192,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "Based on the provided documents, Document [5] explicitly identifies Yuen Woo-ping as \"a Chinese martial arts choreographer and film director,\" while Document [4] describes Basil Dean as an \"English actor, writer, film producer/film director and theatrical producer/director\" with no mention of choreography. The other documents consistently associate Yuen Woo-ping with martial arts choreography and film direction.\n\nAnswer: Yuen Woo-ping",
+     "prompt_tokens": 1213,
+     "completion_tokens": 754,
+     "seconds": 5.932842042006087,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1213,
+     "completion_tokens": 800,
+     "seconds": 5.934141082980204,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1280,
+     "completion_tokens": 800,
+     "seconds": 17.3003473340068,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5aba9813554299232ef4a357",
+   "repeat": 4,
+   "gold": "Yuen Woo-ping",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 5965,
+   "completion_tokens": 3944,
+   "total_tokens": 9909,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 35.93716204201337,
+   "cut_off_calls": 4,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 1165,
+     "completion_tokens": 800,
+     "seconds": 6.435676165972836,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "Answer: Yuen Woo",
+     "prompt_tokens": 1158,
+     "completion_tokens": 800,
+     "seconds": 6.959453833987936,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1194,
+     "completion_tokens": 800,
+     "seconds": 6.445819167012814,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "Yuen Woo-ping is explicitly identified as a \"Chinese martial arts choreographer\" in the context documents ([5]), while Basil Dean is described as an actor, writer, film producer/director, and theatrical producer/director ([4]), with no mention of choreography.\n\nAnswer: Yuen Woo-ping",
+     "prompt_tokens": 1194,
+     "completion_tokens": 744,
+     "seconds": 7.066757082997356,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1254,
+     "completion_tokens": 800,
+     "seconds": 9.000257791951299,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5adebc51554299728e26c799",
+   "repeat": 0,
+   "gold": "E Street Band",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 8951,
+   "completion_tokens": 4000,
+   "total_tokens": 12951,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 32.04418500000611,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 1777,
+     "completion_tokens": 800,
+     "seconds": 6.743899542023428,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 1770,
+     "completion_tokens": 800,
+     "seconds": 5.624990999989677,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1801,
+     "completion_tokens": 800,
+     "seconds": 6.280616167001426,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1801,
+     "completion_tokens": 800,
+     "seconds": 7.5334465830237605,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1802,
+     "completion_tokens": 800,
+     "seconds": 5.830697584024165,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5adebc51554299728e26c799",
+   "repeat": 1,
+   "gold": "E Street Band",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 8951,
+   "completion_tokens": 4000,
+   "total_tokens": 12951,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 85.52095145796193,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 1777,
+     "completion_tokens": 800,
+     "seconds": 6.541016708011739,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 1770,
+     "completion_tokens": 800,
+     "seconds": 58.97636312502436,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1801,
+     "completion_tokens": 800,
+     "seconds": 6.751648041012231,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1801,
+     "completion_tokens": 800,
+     "seconds": 7.1204173330334015,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1802,
+     "completion_tokens": 800,
+     "seconds": 6.101876500004437,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5adebc51554299728e26c799",
+   "repeat": 2,
+   "gold": "E Street Band",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 8951,
+   "completion_tokens": 4000,
+   "total_tokens": 12951,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 32.84534854098456,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 1777,
+     "completion_tokens": 800,
+     "seconds": 5.6547155000153,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 1770,
+     "completion_tokens": 800,
+     "seconds": 6.558950583043043,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1801,
+     "completion_tokens": 800,
+     "seconds": 5.515699332987424,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1801,
+     "completion_tokens": 800,
+     "seconds": 9.25714829203207,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1802,
+     "completion_tokens": 800,
+     "seconds": 5.829860750003718,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5adebc51554299728e26c799",
+   "repeat": 3,
+   "gold": "E Street Band",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 8951,
+   "completion_tokens": 4000,
+   "total_tokens": 12951,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 32.79836770897964,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 1777,
+     "completion_tokens": 800,
+     "seconds": 7.869156375003513,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 1770,
+     "completion_tokens": 800,
+     "seconds": 6.551083500031382,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1801,
+     "completion_tokens": 800,
+     "seconds": 6.544533708016388,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1801,
+     "completion_tokens": 800,
+     "seconds": 5.387257541995496,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1802,
+     "completion_tokens": 800,
+     "seconds": 6.422041459009051,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5adebc51554299728e26c799",
+   "repeat": 4,
+   "gold": "E Street Band",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 8951,
+   "completion_tokens": 4000,
+   "total_tokens": 12951,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 29.550394500023685,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 1777,
+     "completion_tokens": 800,
+     "seconds": 6.883814374974463,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 1770,
+     "completion_tokens": 800,
+     "seconds": 5.383307416981552,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1801,
+     "completion_tokens": 800,
+     "seconds": 5.590460625011474,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1801,
+     "completion_tokens": 800,
+     "seconds": 5.937866792024579,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1802,
+     "completion_tokens": 800,
+     "seconds": 5.727950625005178,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ab4355555429942dd415ee3",
+   "repeat": 0,
+   "gold": "\"Traumnovelle\" (\"Dream Story\")",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 7253,
+   "completion_tokens": 3962,
+   "total_tokens": 11215,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 32.5183713749866,
+   "cut_off_calls": 4,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 1435,
+     "completion_tokens": 800,
+     "seconds": 6.337435916007962,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "Answer: Traumnovelle",
+     "prompt_tokens": 1428,
+     "completion_tokens": 762,
+     "seconds": 6.955396000004839,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1465,
+     "completion_tokens": 800,
+     "seconds": 6.398585915972944,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1465,
+     "completion_tokens": 800,
+     "seconds": 6.96113129198784,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1460,
+     "completion_tokens": 800,
+     "seconds": 5.836825042031705,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ab4355555429942dd415ee3",
+   "repeat": 1,
+   "gold": "\"Traumnovelle\" (\"Dream Story\")",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 7241,
+   "completion_tokens": 4000,
+   "total_tokens": 11241,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 46.52072129200678,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 1435,
+     "completion_tokens": 800,
+     "seconds": 11.188738290977199,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 1428,
+     "completion_tokens": 800,
+     "seconds": 6.444391625002027,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1459,
+     "completion_tokens": 800,
+     "seconds": 10.439211249991786,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1459,
+     "completion_tokens": 800,
+     "seconds": 6.34391804097686,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1460,
+     "completion_tokens": 800,
+     "seconds": 12.077284957980737,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ab4355555429942dd415ee3",
+   "repeat": 2,
+   "gold": "\"Traumnovelle\" (\"Dream Story\")",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 7343,
+   "completion_tokens": 3886,
+   "total_tokens": 11229,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 30.032401625008788,
+   "cut_off_calls": 4,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "The film *Eyes Wide Shut* was based on Arthur Schnitzler's 1926 novella *Traumnovelle* (also known as *Dream Story*), as stated in the source material.\n\nAnswer: Traumnovelle",
+     "prompt_tokens": 1435,
+     "completion_tokens": 686,
+     "seconds": 5.518953834020067,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 1428,
+     "completion_tokens": 800,
+     "seconds": 6.894647875044029,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1510,
+     "completion_tokens": 800,
+     "seconds": 7.097205833008047,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1510,
+     "completion_tokens": 800,
+     "seconds": 5.347484584024642,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1460,
+     "completion_tokens": 800,
+     "seconds": 5.149737833009567,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ab4355555429942dd415ee3",
+   "repeat": 3,
+   "gold": "\"Traumnovelle\" (\"Dream Story\")",
+   "predicted": "Traumnovelle",
+   "correct": false,
+   "f1": 0.5,
+   "prompt_tokens": 7253,
+   "completion_tokens": 3634,
+   "total_tokens": 10887,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 31.702540165977553,
+   "cut_off_calls": 3,
+   "details": {
+    "rounds": 1
+   },
+   "text": "Answer: Traumnovelle",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 1435,
+     "completion_tokens": 800,
+     "seconds": 5.689637167030014,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "Answer: Traumnovelle",
+     "prompt_tokens": 1428,
+     "completion_tokens": 614,
+     "seconds": 4.7042649580398574,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1465,
+     "completion_tokens": 800,
+     "seconds": 10.643733250035439,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1465,
+     "completion_tokens": 800,
+     "seconds": 6.241301459027454,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "Answer: Traumnovelle",
+     "prompt_tokens": 1460,
+     "completion_tokens": 620,
+     "seconds": 4.395169875002466,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ab4355555429942dd415ee3",
+   "repeat": 4,
+   "gold": "\"Traumnovelle\" (\"Dream Story\")",
+   "predicted": "Traumnovelle",
+   "correct": false,
+   "f1": 0.5,
+   "prompt_tokens": 7463,
+   "completion_tokens": 3797,
+   "total_tokens": 11260,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 28.926894459000323,
+   "cut_off_calls": 3,
+   "details": {
+    "rounds": 1
+   },
+   "text": "The film *Eyes Wide Shut* was based on Arthur Schnitzler's 1926 novella *Traumnovelle* (also published as *Dream Story*). This is directly stated in the provided context.\n\nAnswer: Traumnovelle",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "The question asks which novella the 1999 film *Eyes Wide Shut*, starring Vinessa Elizabeth Shaw, was based on. Reviewing the provided documents, Document [3] explicitly states: \"Eyes Wide Shut is a 1999 erotic drama film directed, produced, and co-written by Stanley Kubrick. Based on Arthur Schnitzler's 1926 novella 'Traumnovelle' ('Dream Story')...\" This directly identifies the source material.\n\nAnswer: Traumnovelle",
+     "prompt_tokens": 1435,
+     "completion_tokens": 755,
+     "seconds": 5.099067874951288,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 1428,
+     "completion_tokens": 800,
+     "seconds": 7.726311166014057,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1570,
+     "completion_tokens": 800,
+     "seconds": 5.581853249983396,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1570,
+     "completion_tokens": 800,
+     "seconds": 5.752489792008419,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "The film *Eyes Wide Shut* was based on Arthur Schnitzler's 1926 novella *Traumnovelle* (also published as *Dream Story*). This is directly stated in the provided context.\n\nAnswer: Traumnovelle",
+     "prompt_tokens": 1460,
+     "completion_tokens": 642,
+     "seconds": 4.740220334031619,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    }
+   ]
+  }
+ ]
+}

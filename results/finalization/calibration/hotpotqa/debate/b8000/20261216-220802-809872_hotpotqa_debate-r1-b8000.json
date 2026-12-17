@@ -1,0 +1,423 @@
+{
+ "summary": {
+  "run_date": "2026-12-16T22:08:02+04:00",
+  "task": "hotpotqa",
+  "task_options": {},
+  "method": "debate",
+  "config": {
+   "rounds": 1
+  },
+  "completion_budget": 8000,
+  "temperature": 0.7,
+  "model_override": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "seed": 0,
+  "offset": 0,
+  "n_items": 5,
+  "repeats": 1,
+  "git_commit": "ec5ee40",
+  "items_sha256": "e6f0a746b53827d629580738610603788f0e7f441022bf616e4b2321e9ef8181",
+  "resolved_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "provider_fingerprint": "7ca1fa200f1e82535aa1c0528805a664662797e31b0bb80ac7ad72634c68fa27",
+  "sample_namespace": "calibration-v1/hotpotqa/debate/b8000",
+  "finished": true,
+  "runs": 5,
+  "accuracy": 0.8,
+  "no_answer": 0,
+  "cut_off_calls": 1,
+  "runs_with_cut_off_calls": 1,
+  "prompt_tokens": 34379,
+  "completion_tokens": 22451,
+  "total_tokens": 56830,
+  "mean_total_tokens_per_run": 11366.0,
+  "runs_missing_token_counts": 0,
+  "calls": 25,
+  "cached_calls": 0,
+  "wall_clock_seconds": 239.04,
+  "models": [
+   "nvidia/nemotron-3.5-lightning-30b-a3b"
+  ],
+  "mean_f1": 0.9111111111111111
+ },
+ "runs": [
+  {
+   "id": "hotpotqa-5a80ad19554299485f5986a8",
+   "repeat": 0,
+   "gold": "Tommy Cannon",
+   "predicted": "Tommy Cannon",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 6818,
+   "completion_tokens": 4208,
+   "total_tokens": 11026,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 48.79249674998573,
+   "cut_off_calls": 0,
+   "details": {
+    "rounds": 1
+   },
+   "text": "Answer: Tommy Cannon",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "Answer: Tommy Cannon",
+     "prompt_tokens": 1290,
+     "completion_tokens": 654,
+     "seconds": 7.721321708988398,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "solver_2",
+     "text": "Answer: Tommy Cannon",
+     "prompt_tokens": 1283,
+     "completion_tokens": 609,
+     "seconds": 13.616015125007834,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "Both my solution and the other solver's solution correctly identify Tommy Cannon as Bobby Ball's double act partner. This is confirmed across multiple documents: [5] states the double act comprised \"Bobby Ball and Tommy Cannon\"; [6] explicitly lists \"Tommy Cannon and Bobby Ball\" as \"Cannon and Ball\"; [7] notes Bobby Ball is \"one half of the double act Cannon and Ball, with Tommy Cannon\"; and [8] describes Tommy Cannon as \"the straight man of comedy double act Cannon and Ball, along with Bobby Ball.\" There are no errors in either answer.\n\nAnswer: Tommy Cannon",
+     "prompt_tokens": 1322,
+     "completion_tokens": 1119,
+     "seconds": 9.698284790996695,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "The question asks for the other comedian in the double act Cannon and Ball, alongside Bobby Ball. Reviewing the context documents:\n\n- Document [5] states The Cannon and Ball Show features the double act comprising Bobby Ball and Tommy Cannon.  \n- Document [6] identifies Tommy Cannon (born Thomas Derbyshire) as the other half of the Cannon and Ball double act.  \n- Document [7] confirms Bobby Ball is \"one half of the double act Cannon and Ball, with Tommy Cannon.\"  \n- Document [8] similarly describes Tommy Cannon as the straight man of the act \"along with Bobby Ball.\"\n\nBoth the previous solution and the other solver's solution correctly identify Tommy Cannon. There are no genuine errors; the reasoning is consistent and directly supported by the provided documents.\n\nAnswer: Tommy Cannon",
+     "prompt_tokens": 1322,
+     "completion_tokens": 1149,
+     "seconds": 10.176954583002953,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "judge",
+     "text": "Answer: Tommy Cannon",
+     "prompt_tokens": 1601,
+     "completion_tokens": 677,
+     "seconds": 7.555635541008087,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a7633ff5542994ccc918712",
+   "repeat": 0,
+   "gold": "1932",
+   "predicted": "1932",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 6446,
+   "completion_tokens": 4030,
+   "total_tokens": 10476,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 41.023395917000016,
+   "cut_off_calls": 0,
+   "details": {
+    "rounds": 1
+   },
+   "text": "The Chief Aerodynamicist for Bloodhound SSC is Ronald Ayers, as explicitly stated in document [5]: \"Ronald Ayers, MBE (born 1932) is an English engineer who was responsible for the aerodynamics of the land speed record-holding vehicles, ThrustSSC and JCB Dieselmax, and is Chief Aerodynamicist for the Bloodhound SSC.\" Document [10] confirms Bloodhound SSC is the British supersonic land vehicle aiming to match or exceed 1000 mph. The documents provide only the birth year.\n\nAnswer: 1932",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "The Chief Aerodynamicist for Bloodhound SSC is Ronald Ayers, and according to the documents, he was born in 1932.\n\nAnswer: 1932",
+     "prompt_tokens": 1205,
+     "completion_tokens": 780,
+     "seconds": 6.645059667003807,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "solver_2",
+     "text": "Answer: 1932",
+     "prompt_tokens": 1198,
+     "completion_tokens": 672,
+     "seconds": 8.142140916985227,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "Both solutions correctly identify Ronald Ayers as the Chief Aerodynamicist for Bloodhound SSC (per document [5]) and cite his birth year as 1932. Document [5] explicitly states: \"Ronald Ayers, MBE (born 1932) is an English engineer who was responsible for the aerodynamics of the land speed record-holding vehicles, ThrustSSC and JCB Dieselmax, and is Chief Aerodynamicist for the Bloodhound SSC.\" There are no errors in either solution; the reasoning is consistent and directly supported by the provided text.\n\nAnswer: 1932",
+     "prompt_tokens": 1274,
+     "completion_tokens": 676,
+     "seconds": 8.024605665996205,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "The Chief Aerodynamicist for Bloodhound SSC is Ronald Ayers, and according to the documents, he was born in 1932. This is directly stated in document [5]: \"Ronald Ayers, MBE (born 1932) is an English engineer who was responsible for the aerodynamics of the land speed record-holding vehicles, ThrustSSC and JCB Dieselmax, and is Chief Aerodynamicist for the Bloodhound SSC.\" Document [10] confirms Bloodhound SSC is the British supersonic land vehicle aiming to match or exceed 1000 mph.\n\nAnswer: 1932",
+     "prompt_tokens": 1274,
+     "completion_tokens": 977,
+     "seconds": 8.744260082981782,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "judge",
+     "text": "The Chief Aerodynamicist for Bloodhound SSC is Ronald Ayers, as explicitly stated in document [5]: \"Ronald Ayers, MBE (born 1932) is an English engineer who was responsible for the aerodynamics of the land speed record-holding vehicles, ThrustSSC and JCB Dieselmax, and is Chief Aerodynamicist for the Bloodhound SSC.\" Document [10] confirms Bloodhound SSC is the British supersonic land vehicle aiming to match or exceed 1000 mph. The documents provide only the birth year.\n\nAnswer: 1932",
+     "prompt_tokens": 1495,
+     "completion_tokens": 925,
+     "seconds": 9.443636584008345,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5abcf70b55429959677d6b7e",
+   "repeat": 0,
+   "gold": "Diamond Rio",
+   "predicted": "Diamond Rio",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 6839,
+   "completion_tokens": 4057,
+   "total_tokens": 10896,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 42.622091999975964,
+   "cut_off_calls": 0,
+   "details": {
+    "rounds": 1
+   },
+   "text": "Answer: Diamond Rio",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "The documents consistently identify Diamond Rio as the American country and Christian country band founded in 1982 that recorded the song \"Wrinkles.\" Document [2] states the band was founded in 1982 and describes them as \"an American country and Christian country music band,\" while documents [3] and [9] explicitly confirm that \"Wrinkles\" was recorded by Diamond Rio.\n\nAnswer: Diamond Rio",
+     "prompt_tokens": 1286,
+     "completion_tokens": 755,
+     "seconds": 7.588013500004308,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "solver_2",
+     "text": "Answer: Diamond Rio",
+     "prompt_tokens": 1279,
+     "completion_tokens": 394,
+     "seconds": 4.9530080419790465,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "The documents consistently identify Diamond Rio as the American country and Christian country band founded in 1982 that recorded the song \"Wrinkles.\" Document [2] states the band was founded in 1982 and describes them as \"an American country and Christian country music band,\" while documents [3] and [9] explicitly confirm that \"Wrinkles\" was recorded by Diamond Rio.\n\nAnswer: Diamond Rio",
+     "prompt_tokens": 1402,
+     "completion_tokens": 776,
+     "seconds": 8.281017582979985,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "The documents confirm that Diamond Rio is an American country and Christian country band founded in 1982, and that \"Wrinkles\" was recorded by them and released in 2003. Both the provided solutions correctly identify the band, and the source documents [2] and [9] explicitly support this.\n\nAnswer: Diamond Rio",
+     "prompt_tokens": 1402,
+     "completion_tokens": 1156,
+     "seconds": 13.088140750012826,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "judge",
+     "text": "Answer: Diamond Rio",
+     "prompt_tokens": 1470,
+     "completion_tokens": 976,
+     "seconds": 8.685011666006176,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae629215542995703ce8b34",
+   "repeat": 0,
+   "gold": "Adelaide",
+   "predicted": "Adelaide",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 6142,
+   "completion_tokens": 3846,
+   "total_tokens": 9988,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 40.8856974169903,
+   "cut_off_calls": 0,
+   "details": {
+    "rounds": 1
+   },
+   "text": "Answer: Adelaide",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "The event UFC Fight Night 65 (also known as UFC Fight Night: Miocic vs. Hunt) took place on May 10, 2015, at the Adelaide Entertainment Centre. Document [7] confirms that the Adelaide Entertainment Centre is located in the South Australian capital of Adelaide. Therefore, the South Australian capital that hosted the event is Adelaide.\n\nAnswer: Adelaide",
+     "prompt_tokens": 1113,
+     "completion_tokens": 509,
+     "seconds": 6.140477500011912,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "solver_2",
+     "text": "The document explicitly identifies UFC Fight Night 65 (UFC Fight Night: Miocic vs. Hunt) as taking place on 10 May 2015 at the Adelaide Entertainment Centre in Adelaide, Australia. Adelaide is the capital city of South Australia.\n\nAnswer: Adelaide",
+     "prompt_tokens": 1106,
+     "completion_tokens": 514,
+     "seconds": 4.939914541988401,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "Both solutions correctly identify Adelaide as the South Australian capital that hosted UFC Fight Night 65 in May 2015. My solution references Document [10] for the event date and venue, and Document [7] confirming Adelaide as the South Australian capital of the Adelaide Entertainment Centre. The other solver's solution makes the same direct identification from the documents. No genuine errors are present in either reasoning; both are fully consistent with the provided text and reach the same valid conclusion.\n\nAnswer: Adelaide",
+     "prompt_tokens": 1274,
+     "completion_tokens": 1023,
+     "seconds": 10.411443750024773,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "Both solutions correctly identify Adelaide as the South Australian capital that hosted UFC Fight Night 65 in May 2015. My solution references Document [10], which explicitly states the event was held on 10 May 2015 at the Adelaide Entertainment Centre in Adelaide, Australia, and notes Adelaide is the capital of South Australia. The other solver's solution similarly uses Documents [10] and [7] to confirm the venue and location, reaching the same conclusion. There are no genuine errors or discrepancies between the two; both reasoning chains are sound and directly supported by the provided text. The answer, drawn from the documents, is Adelaide.\n\nAnswer: Adelaide",
+     "prompt_tokens": 1274,
+     "completion_tokens": 1163,
+     "seconds": 11.2589723750134,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "judge",
+     "text": "Answer: Adelaide",
+     "prompt_tokens": 1375,
+     "completion_tokens": 637,
+     "seconds": 8.10847708399524,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ab5ac345542992aa134a37f",
+   "repeat": 0,
+   "gold": "Frederick I, Elector of Saxony",
+   "predicted": "Frederick I, Elector of Saxony and his brother William II, Margrave of Meissen",
+   "correct": false,
+   "f1": 0.5555555555555556,
+   "prompt_tokens": 8134,
+   "completion_tokens": 6310,
+   "total_tokens": 14444,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 65.68638662499143,
+   "cut_off_calls": 1,
+   "details": {
+    "rounds": 1
+   },
+   "text": "Answer: Frederick I, Elector of Saxony and his brother William II, Margrave of Meissen",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "Answer: Frederick I, Elector of Saxony and his brother William II, Margrave of Meissen",
+     "prompt_tokens": 1556,
+     "completion_tokens": 822,
+     "seconds": 7.048491542023839,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "solver_2",
+     "text": "Answer: Frederick I, Elector of Saxony and William II, Margrave of Meissen",
+     "prompt_tokens": 1549,
+     "completion_tokens": 970,
+     "seconds": 11.828314165992197,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "The question asks who founded Leipzig University, based on the provided context. Document [9] explicitly states: \"The university was founded on December 2, 1409 by Frederick I, Elector of Saxony and his brother William II, Margrave of Meissen.\" Both the previous solution and the other solver's solution correctly identify these two figures, with only a minor phrasing difference (\"his brother\" omitted in the other version). No genuine factual error exists in",
+     "prompt_tokens": 1620,
+     "completion_tokens": 1600,
+     "seconds": 14.655099333002,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "The document [9] explicitly states: \"The university was founded on December 2, 1409 by Frederick I, Elector of Saxony and his brother William II, Margrave of Meissen.\" Both provided answers correctly identify the founders, but the phrasing including \"his brother\" more precisely mirrors the source text. No factual error exists in either, but for direct alignment with the documents, the answer should reflect the exact wording.\n\nAnswer: Frederick I, Elector of Saxony and his brother William II, Margrave of Meissen",
+     "prompt_tokens": 1620,
+     "completion_tokens": 1586,
+     "seconds": 19.187515375000658,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "judge",
+     "text": "Answer: Frederick I, Elector of Saxony and his brother William II, Margrave of Meissen",
+     "prompt_tokens": 1789,
+     "completion_tokens": 1332,
+     "seconds": 12.93693749999511,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    }
+   ]
+  }
+ ]
+}

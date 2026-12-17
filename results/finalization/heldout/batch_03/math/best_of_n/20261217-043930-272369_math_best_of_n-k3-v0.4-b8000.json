@@ -1,0 +1,2270 @@
+{
+ "summary": {
+  "run_date": "2026-12-17T04:39:30+04:00",
+  "task": "math",
+  "task_options": {
+   "min_level": 3
+  },
+  "method": "best_of_n",
+  "config": {
+   "k": 3,
+   "verifier_share": 0.4
+  },
+  "completion_budget": 8000,
+  "temperature": 0.7,
+  "model_override": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "seed": 0,
+  "offset": 10,
+  "n_items": 5,
+  "repeats": 5,
+  "git_commit": "9879173",
+  "items_sha256": "b027b427341f43397605dde3f5685dbeca88d93ac5ff1e25c8744ae53b4ebae5",
+  "resolved_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "provider_fingerprint": "7ca1fa200f1e82535aa1c0528805a664662797e31b0bb80ac7ad72634c68fa27",
+  "sample_namespace": "heldout-v1/math/best_of_n/b8000",
+  "finished": true,
+  "runs": 25,
+  "accuracy": 0.76,
+  "no_answer": 6,
+  "cut_off_calls": 38,
+  "runs_with_cut_off_calls": 17,
+  "prompt_tokens": 29580,
+  "completion_tokens": 110824,
+  "total_tokens": 140404,
+  "mean_total_tokens_per_run": 5616.16,
+  "runs_missing_token_counts": 0,
+  "calls": 125,
+  "cached_calls": 0,
+  "wall_clock_seconds": 963.24,
+  "models": [
+   "nvidia/nemotron-3.5-lightning-30b-a3b"
+  ]
+ },
+ "runs": [
+  {
+   "id": "test/algebra/1338.json",
+   "repeat": 0,
+   "gold": "66",
+   "predicted": "66",
+   "correct": true,
+   "prompt_tokens": 1570,
+   "completion_tokens": 4721,
+   "total_tokens": 6291,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 50.32095487503102,
+   "cut_off_calls": 1,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "66",
+     "66",
+     "66"
+    ],
+    "verifier_scores": [
+     10.0,
+     null,
+     10.0
+    ],
+    "verifier_parse_failures": 1,
+    "chosen_index": 0
+   },
+   "text": "The given equation is \\(\\sqrt[3]{x^2 - 4x + 4} = 16\\). First, simplify the expression inside the cube root: \\(x^2 - 4x + 4 = (x - 2)^2\\). The equation becomes \\(\\sqrt[3]{(x - 2)^2} = 16\\). Cube both sides to eliminate the cube root: \\((x - 2)^2 = 16^3 = 4096\\). Take the square root of both sides: \\(x - 2 = \\pm \\sqrt{4096} = \\pm 64\\). This gives two solutions: \\(x = 66\\) and \\(x = -62\\). The positive value is 66.\n\nAnswer: 66",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The given equation is \\(\\sqrt[3]{x^2 - 4x + 4} = 16\\). First, simplify the expression inside the cube root: \\(x^2 - 4x + 4 = (x - 2)^2\\). The equation becomes \\(\\sqrt[3]{(x - 2)^2} = 16\\). Cube both sides to eliminate the cube root: \\((x - 2)^2 = 16^3 = 4096\\). Take the square root of both sides: \\(x - 2 = \\pm \\sqrt{4096} = \\pm 64\\). This gives two solutions: \\(x = 66\\) and \\(x = -62\\). The positive value is 66.\n\nAnswer: 66",
+     "prompt_tokens": 120,
+     "completion_tokens": 616,
+     "seconds": 10.914311334025115,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The given equation is \\(\\sqrt[3]{x^2 - 4x + 4} = 16\\).\n\nFirst, cube both sides to eliminate the cube root:\n\\[\nx^2 - 4x + 4 = 16^3 = 4096.\n\\]\n\nNotice that the left side is a perfect square:\n\\[\n(x - 2)^2 = 4096.\n\\]\n\nTake the square root of both sides:\n\\[\nx - 2 = \\pm \\sqrt{4096}.\n\\]\n\nSince \\(4096 = 2^{12}\\), \\(\\sqrt{4096} = 2^6 = 64\\). Thus:\n\\[\nx - 2 = \\pm 64.\n\\]\n\nThis gives two solutions:\n\\[\nx = 2 + 64 = 66 \\quad \\text{or} \\quad x = 2 - 64 = -62.\n\\]\n\nThe problem asks for the positive value of \\(x\\), which is 66.\n\nAnswer: 66",
+     "prompt_tokens": 120,
+     "completion_tokens": 665,
+     "seconds": 4.890765249961987,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The given equation is:\n\n\\[\n\\sqrt[3]{x^2 - 4x + 4} = 16\n\\]\n\nFirst, simplify the expression inside the cube root:\n\n\\[\nx^2 - 4x + 4 = (x - 2)^2\n\\]\n\nSo the equation becomes:\n\n\\[\n\\sqrt[3]{(x - 2)^2} = 16\n\\]\n\nCube both sides to eliminate the cube root:\n\n\\[\n(x - 2)^2 = 16^3 = 4096\n\\]\n\nTake the square root of both sides:\n\n\\[\nx - 2 = \\pm \\sqrt{4096}\n\\]\n\nSince \\(4096 = 2^{12}\\), we have \\(\\sqrt{4096} = 2^6 = 66\\). Thus:\n\n\\[\nx - 2 = \\pm 64\n\\]\n\nThis gives two solutions:\n\n\\[\nx = 2 + 64 = 66 \\quad \\text{or} \\quad x = 2 - 64 = -62\n\\]\n\nThe problem asks for the positive value of \\(x\\), which is \\(66\\).\n\nAnswer: 66",
+     "prompt_tokens": 120,
+     "completion_tokens": 641,
+     "seconds": 5.428641207981855,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "The solution correctly simplifies the expression inside the cube root, cubes both sides, takes the square root, and finds the positive value \\(x = 66\\). The reasoning and calculations are accurate, and the final answer is correct.\n\nScore: 10  \nAnswer: 66",
+     "prompt_tokens": 356,
+     "completion_tokens": 897,
+     "seconds": 13.39074941695435,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 412,
+     "completion_tokens": 1066,
+     "seconds": 8.876491959032137,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "The candidate solution correctly simplifies the expression inside the cube root, cubes both sides, takes the square root, and finds the positive value \\(x = 66\\). The steps are mathematically sound, and the final answer is verified.\n\nAnswer: 66  \nScore: 10",
+     "prompt_tokens": 442,
+     "completion_tokens": 836,
+     "seconds": 6.434488750004675,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "test/algebra/1338.json",
+   "repeat": 1,
+   "gold": "66",
+   "predicted": "66",
+   "correct": true,
+   "prompt_tokens": 1730,
+   "completion_tokens": 4056,
+   "total_tokens": 5786,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 62.62444420903921,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "66",
+     "66",
+     "66"
+    ],
+    "verifier_scores": [
+     10.0,
+     10.0,
+     10.0
+    ],
+    "verifier_parse_failures": 0,
+    "chosen_index": 0
+   },
+   "text": "The given equation is \\(\\sqrt[3]{x^2 - 4x + 4} = 16\\).\n\nFirst, simplify the expression inside the cube root:\n\\[\nx^2 - 4x + 4 = (x-2)^2.\n\\]\nThe equation becomes\n\\[\n\\sqrt[3]{(x-2)^2} = 16.\n\\]\n\nCube both sides to eliminate the cube root:\n\\[\n(x-2)^2 = 16^3 = 4096.\n\\]\n\nTake the square root of both sides:\n\\[\nx-2 = \\pm \\sqrt{4096}.\n\\]\nSince \\(4096 = 2^{12}\\), we have \\(\\sqrt{4096} = 2^6 = 64\\). Thus,\n\\[\nx-2 = \\pm 64.\n\\]\n\nThis gives two solutions:\n\\[\nx = 2 + 64 = 66 \\quad \\text{or} \\quad x = 2 - 64 = -62.\n\\]\n\nThe problem asks for the positive value of \\(x\\). The positive solution is \\(66\\).\n\nAnswer: 66",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The given equation is \\(\\sqrt[3]{x^2 - 4x + 4} = 16\\).\n\nFirst, simplify the expression inside the cube root:\n\\[\nx^2 - 4x + 4 = (x-2)^2.\n\\]\nThe equation becomes\n\\[\n\\sqrt[3]{(x-2)^2} = 16.\n\\]\n\nCube both sides to eliminate the cube root:\n\\[\n(x-2)^2 = 16^3 = 4096.\n\\]\n\nTake the square root of both sides:\n\\[\nx-2 = \\pm \\sqrt{4096}.\n\\]\nSince \\(4096 = 2^{12}\\), we have \\(\\sqrt{4096} = 2^6 = 64\\). Thus,\n\\[\nx-2 = \\pm 64.\n\\]\n\nThis gives two solutions:\n\\[\nx = 2 + 64 = 66 \\quad \\text{or} \\quad x = 2 - 64 = -62.\n\\]\n\nThe problem asks for the positive value of \\(x\\). The positive solution is \\(66\\).\n\nAnswer: 66",
+     "prompt_tokens": 120,
+     "completion_tokens": 690,
+     "seconds": 15.499506291002035,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The given equation is \\(\\sqrt[3]{x^2 - 4x + 4} = 16\\).\n\nFirst, cube both sides to eliminate the cube root:\n\\[\nx^2 - 4x + 4 = 16^3\n\\]\nSince \\(16^3 = 4096\\), we have:\n\\[\nx^2 - 4x + 4 = 4096\n\\]\nRearrange into standard quadratic form:\n\\[\nx^2 - 4x - 4092 = 0\n\\]\nSolve using the quadratic formula:\n\\[\nx = \\frac{4 \\pm \\sqrt{(-4)^2 - 4(1)(-4092)}}{2(1)} = \\frac{4 \\pm \\sqrt{16 + 16368}}{2} = \\frac{4 \\pm \\sqrt{16384}}{2}\n\\]\nSince \\(\\sqrt{16384} = 128\\):\n\\[\nx = \\frac{4 \\pm 128}{2}\n\\]\nThis gives two solutions:\n\\[\nx = \\frac{4 + 128}{2} = 66 \\quad \\text{and} \\quad x = \\frac{4 - 128}{2} = -62\n\\]\nThe problem asks for the positive value of \\(x\\), which is 66.\n\nAnswer: 66",
+     "prompt_tokens": 120,
+     "completion_tokens": 757,
+     "seconds": 4.8306277499650605,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The given equation is \\(\\sqrt[3]{x^2 - 4x + 4} = 16\\).\n\nFirst, recognize that \\(x^2 - 4x + 4 = (x - 2)^2\\). The equation becomes:\n\\[\n\\sqrt[3]{(x - 2)^2} = 16\n\\]\n\nCube both sides to eliminate the cube root:\n\\[\n(x - 2)^2 = 16^3 = 4096\n\\]\n\nTake the square root of both sides:\n\\[\nx - 2 = \\pm \\sqrt{4096}\n\\]\n\nSince \\(4096 = 2^{12}\\), \\(\\sqrt{4096} = 2^6 = 64\\). Thus:\n\\[\nx - 2 = \\pm 64\n\\]\n\nThis gives two solutions:\n\\[\nx = 2 + 64 = 66 \\quad \\text{or} \\quad x = 2 - 64 = -62\n\\]\n\nThe problem asks for the positive value of \\(x\\), which is \\(66\\).\n\nAnswer: 66",
+     "prompt_tokens": 120,
+     "completion_tokens": 711,
+     "seconds": 28.363961833005305,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "The solution correctly simplifies the expression inside the cube root, cubes both sides, takes the square root, and finds the positive solution \\(x = 66\\). The reasoning and calculations are accurate.\n\nAnswer: 66\nScore: 10",
+     "prompt_tokens": 437,
+     "completion_tokens": 812,
+     "seconds": 5.431589915999211,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_2",
+     "text": "The solution correctly cubes both sides, simplifies to a quadratic, solves it, and selects the positive root. All steps are valid and the arithmetic checks out. The positive value of \\(x\\) is indeed 66.\n\nAnswer: 66  \nScore: 10",
+     "prompt_tokens": 505,
+     "completion_tokens": 319,
+     "seconds": 2.7209469160297886,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_3",
+     "text": "The equation \\(\\sqrt[3]{x^2 - 4x + 4} = 16\\) simplifies to \\(\\sqrt[3]{(x-2)^2} = 16\\). Cubing both sides gives \\((x-2)^2 = 4096\\). Taking square roots yields \\(x-2 = \\pm 64\\), so \\(x = 66\\) or \\(x = -62\\). The positive value is \\(66\\).\n\nAnswer: 66  \nScore: 10",
+     "prompt_tokens": 428,
+     "completion_tokens": 767,
+     "seconds": 5.4795476669678465,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "test/algebra/1338.json",
+   "repeat": 2,
+   "gold": "66",
+   "predicted": "66",
+   "correct": true,
+   "prompt_tokens": 1636,
+   "completion_tokens": 4631,
+   "total_tokens": 6267,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 33.09303445805563,
+   "cut_off_calls": 1,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "66",
+     "66",
+     "66"
+    ],
+    "verifier_scores": [
+     null,
+     10.0,
+     10.0
+    ],
+    "verifier_parse_failures": 1,
+    "chosen_index": 1
+   },
+   "text": "The given equation is \\(\\sqrt[3]{x^2 - 4x + 4} = 16\\).\n\nFirst, cube both sides to eliminate the cube root:\n\\[\nx^2 - 4x + 4 = 16^3 = 4096.\n\\]\n\nNotice that the left side is a perfect square:\n\\[\nx^2 - 4x + 4 = (x - 2)^2.\n\\]\nSo the equation becomes:\n\\[\n(x - 2)^2 = 4096.\n\\]\n\nTake the square root of both sides:\n\\[\nx - 2 = \\pm \\sqrt{4096}.\n\\]\n\nSince \\(4096 = 2^{12}\\), we have \\(\\sqrt{4096} = 2^6 = 64\\). Thus:\n\\[\nx - 2 = \\pm 64.\n\\]\n\nThis gives two solutions:\n\\[\nx = 2 + 64 = 66 \\quad \\text{and} \\quad x = 2 - 64 = -62.\n\\]\n\nThe problem asks for the positive value of \\(x\\), which is \\(66\\).\n\nAnswer: 66",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The given equation is \\(\\sqrt[3]{x^2 - 4x + 4} = 16\\). Cubing both sides gives:\n\n\\[\nx^2 - 4x + 4 = 16^3 = 4096.\n\\]\n\nNotice that \\(x^2 - 4x + 4 = (x - 2)^2\\), so:\n\n\\[\n(x - 2)^2 = 4096.\n\\]\n\nTaking the square root of both sides yields:\n\n\\[\nx - 2 = \\pm \\sqrt{4096} = \\pm 64,\n\\]\n\nsince \\(\\sqrt{4096} = \\sqrt{2^{12}} = 2^6 = 64\\). This gives two possible values for \\(x\\):\n\n\\[\nx = 2 + 64 = 66 \\quad \\text{or} \\quad x = 2 - 64 = -62.\n\\]\n\nThe positive value is \\(x = 66\\).\n\nAnswer: 66",
+     "prompt_tokens": 120,
+     "completion_tokens": 645,
+     "seconds": 4.104191833001096,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The given equation is \\(\\sqrt[3]{x^2 - 4x + 4} = 16\\).\n\nFirst, cube both sides to eliminate the cube root:\n\\[\nx^2 - 4x + 4 = 16^3 = 4096.\n\\]\n\nNotice that the left side is a perfect square:\n\\[\nx^2 - 4x + 4 = (x - 2)^2.\n\\]\nSo the equation becomes:\n\\[\n(x - 2)^2 = 4096.\n\\]\n\nTake the square root of both sides:\n\\[\nx - 2 = \\pm \\sqrt{4096}.\n\\]\n\nSince \\(4096 = 2^{12}\\), we have \\(\\sqrt{4096} = 2^6 = 64\\). Thus:\n\\[\nx - 2 = \\pm 64.\n\\]\n\nThis gives two solutions:\n\\[\nx = 2 + 64 = 66 \\quad \\text{and} \\quad x = 2 - 64 = -62.\n\\]\n\nThe problem asks for the positive value of \\(x\\), which is \\(66\\).\n\nAnswer: 66",
+     "prompt_tokens": 120,
+     "completion_tokens": 697,
+     "seconds": 5.2134005420375615,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The given equation is \\(\\sqrt[3]{x^2 - 4x + 4} = 16\\). First, simplify the expression inside the cube root: \\(x^2 - 4x + 4 = (x - 2)^2\\). The equation becomes \\(\\sqrt[3]{(x - 2)^2} = 16\\). Cube both sides to eliminate the cube root: \\((x - 2)^2 = 16^3\\). Calculate \\(16^3 = 4096\\). Then \\((x - 2)^2 = 4096\\). Taking the square root of both sides gives \\(x - 2 = \\pm \\sqrt{4096} = \\pm 64\\) (since \\(4096 = 2^{12}\\) and \\(\\sqrt{2^{12}} = 2^6 = 64\\)). Thus, \\(x = 2 + 64 = 66\\) or \\(x = 2 - 64 = -62\\). The positive value of \\(x\\) is 66.\n\nAnswer: 66",
+     "prompt_tokens": 120,
+     "completion_tokens": 640,
+     "seconds": 4.863962750008795,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 409,
+     "completion_tokens": 1066,
+     "seconds": 7.018866750004236,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_2",
+     "text": "The solution correctly cubes both sides, recognizes the perfect square, solves for \\(x\\), and selects the positive value. The steps and final answer are accurate.\n\nAnswer: 66  \nScore: 10",
+     "prompt_tokens": 441,
+     "completion_tokens": 828,
+     "seconds": 6.241771666973364,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_3",
+     "text": "The solution correctly simplifies the expression inside the cube root, cubes both sides, solves the resulting quadratic, and identifies the positive value. All steps are mathematically sound, and the final answer 66 is verified.\n\nScore: 10  \nAnswer: 66",
+     "prompt_tokens": 426,
+     "completion_tokens": 755,
+     "seconds": 5.629739791038446,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "test/algebra/1338.json",
+   "repeat": 3,
+   "gold": "66",
+   "predicted": "66",
+   "correct": true,
+   "prompt_tokens": 1684,
+   "completion_tokens": 4339,
+   "total_tokens": 6023,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 31.958969375002198,
+   "cut_off_calls": 1,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "66",
+     "66",
+     "66"
+    ],
+    "verifier_scores": [
+     null,
+     10.0,
+     10.0
+    ],
+    "verifier_parse_failures": 1,
+    "chosen_index": 1
+   },
+   "text": "The given equation is \\(\\sqrt[3]{x^2 - 4x + 4} = 16\\).\n\nFirst, simplify the expression inside the cube root:\n\\[\nx^2 - 4x + 4 = (x - 2)^2\n\\]\nSo the equation becomes:\n\\[\n\\sqrt[3]{(x - 2)^2} = 16\n\\]\n\nCube both sides to eliminate the cube root:\n\\[\n(x - 2)^2 = 16^3 = 4096\n\\]\n\nTake the square root of both sides:\n\\[\nx - 2 = \\pm \\sqrt{4096} = \\pm 64\n\\]\n\nSolve for \\(x\\):\n\\[\nx = 2 \\pm 64\n\\]\nThis gives two solutions: \\(x = 66\\) and \\(x = -62\\).\n\nThe problem asks for the positive value of \\(x\\), which is \\(66\\).\n\nAnswer: \\boxed{66}",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The given equation is \\(\\sqrt[3]{x^2 - 4x + 4} = 16\\).\n\nFirst, cube both sides to eliminate the cube root:\n\\[\nx^2 - 4x + 4 = 16^3 = 4096\n\\]\n\nNotice that the left side is a perfect square:\n\\[\nx^2 - 4x + 4 = (x - 2)^2\n\\]\n\nThus, we have:\n\\[\n(x - 2)^2 = 4096\n\\]\n\nTaking the square root of both sides gives:\n\\[\nx - 2 = \\pm \\sqrt{4096}\n\\]\n\nSince \\(4096 = 2^{12}\\), \\(\\sqrt{4096} = 2^6 = 64\\). So:\n\\[\nx - 2 = \\pm 64\n\\]\n\nSolving for \\(x\\):\n\\[\nx = 2 \\pm 64\n\\]\n\\[\nx = 66 \\quad \\text{or} \\quad x = -62\n\\]\n\nThe positive value of \\(x\\) is \\(66\\).\n\nAnswer: 66",
+     "prompt_tokens": 120,
+     "completion_tokens": 662,
+     "seconds": 5.181762124993838,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The given equation is \\(\\sqrt[3]{x^2 - 4x + 4} = 16\\).\n\nFirst, simplify the expression inside the cube root:\n\\[\nx^2 - 4x + 4 = (x - 2)^2\n\\]\nSo the equation becomes:\n\\[\n\\sqrt[3]{(x - 2)^2} = 16\n\\]\n\nCube both sides to eliminate the cube root:\n\\[\n(x - 2)^2 = 16^3 = 4096\n\\]\n\nTake the square root of both sides:\n\\[\nx - 2 = \\pm \\sqrt{4096} = \\pm 64\n\\]\n\nSolve for \\(x\\):\n\\[\nx = 2 \\pm 64\n\\]\nThis gives two solutions: \\(x = 66\\) and \\(x = -62\\).\n\nThe problem asks for the positive value of \\(x\\), which is \\(66\\).\n\nAnswer: \\boxed{66}",
+     "prompt_tokens": 120,
+     "completion_tokens": 727,
+     "seconds": 5.3556965829920955,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "We start with the equation:\n\n\\[\n\\sqrt[3]{x^2 - 4x + 4} = 16\n\\]\n\nCube both sides to eliminate the cube root:\n\n\\[\nx^2 - 4x + 4 = 16^3 = 4096\n\\]\n\nRearrange into standard quadratic form:\n\n\\[\nx^2 - 4x + 4 - 4096 = 0 \\implies x^2 - 4x - 4092 = 0\n\\]\n\nSolve using the quadratic formula:\n\n\\[\nx = \\frac{4 \\pm \\sqrt{(-4)^2 - 4(1)(-4092)}}{2} = \\frac{4 \\pm \\sqrt{16 + 16368}}{2} = \\frac{4 \\pm \\sqrt{16384}}{2}\n\\]\n\nSince \\(16384 = 128^2\\), we have:\n\n\\[\nx = \\frac{4 \\pm 128}{2}\n\\]\n\nThis gives two solutions:\n\n\\[\nx = \\frac{4 + 128}{2} = 66, \\quad x = \\frac{4 - 128}{2} = -62\n\\]\n\nThe problem asks for the positive value of \\(x\\), which is \\(66\\).\n\nAnswer: 66",
+     "prompt_tokens": 120,
+     "completion_tokens": 814,
+     "seconds": 6.13987937499769,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 437,
+     "completion_tokens": 1066,
+     "seconds": 6.898510541010182,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_2",
+     "text": "Score: 10  \nAnswer: 66",
+     "prompt_tokens": 401,
+     "completion_tokens": 761,
+     "seconds": 6.014527334016748,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_3",
+     "text": "The solution correctly cubes both sides, rearranges into a quadratic, applies the quadratic formula, and simplifies the discriminant. The calculations are accurate, and the positive solution \\(x = 66\\) satisfies the original equation.\n\nScore: 10\n\nAnswer: 66",
+     "prompt_tokens": 486,
+     "completion_tokens": 309,
+     "seconds": 2.3477096669957973,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "test/algebra/1338.json",
+   "repeat": 4,
+   "gold": "66",
+   "predicted": "66",
+   "correct": true,
+   "prompt_tokens": 1811,
+   "completion_tokens": 4081,
+   "total_tokens": 5892,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 38.30600141704781,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "66",
+     "66",
+     "66"
+    ],
+    "verifier_scores": [
+     10.0,
+     10.0,
+     10.0
+    ],
+    "verifier_parse_failures": 0,
+    "chosen_index": 0
+   },
+   "text": "The given equation is \\(\\sqrt[3]{x^2 - 4x + 4} = 16\\).\n\nFirst, simplify the expression inside the cube root:\n\\[\nx^2 - 4x + 4 = (x - 2)^2.\n\\]\nSo the equation becomes:\n\\[\n\\sqrt[3]{(x - 2)^2} = 16.\n\\]\n\nCube both sides to eliminate the cube root:\n\\[\n(x - 2)^2 = 16^3 = 4096.\n\\]\n\nTake the square root of both sides:\n\\[\nx - 2 = \\pm \\sqrt{4096}.\n\\]\nSince \\(4096 = 2^{12}\\), \\(\\sqrt{4096} = 2^6 = 64\\). Thus:\n\\[\nx - 2 = \\pm 64.\n\\]\n\nSolve for \\(x\\):\n\\[\nx = 2 + 64 = 66 \\quad \\text{or} \\quad x = 2 - 64 = -62.\n\\]\n\nThe problem asks for the positive value of \\(x\\). Between 66 and -62, 66 is positive.\n\nAnswer: \\boxed{66}",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The given equation is \\(\\sqrt[3]{x^2 - 4x + 4} = 16\\).\n\nFirst, simplify the expression inside the cube root:\n\\[\nx^2 - 4x + 4 = (x - 2)^2.\n\\]\nSo the equation becomes:\n\\[\n\\sqrt[3]{(x - 2)^2} = 16.\n\\]\n\nCube both sides to eliminate the cube root:\n\\[\n(x - 2)^2 = 16^3 = 4096.\n\\]\n\nTake the square root of both sides:\n\\[\nx - 2 = \\pm \\sqrt{4096}.\n\\]\nSince \\(4096 = 2^{12}\\), \\(\\sqrt{4096} = 2^6 = 64\\). Thus:\n\\[\nx - 2 = \\pm 64.\n\\]\n\nSolve for \\(x\\):\n\\[\nx = 2 + 64 = 66 \\quad \\text{or} \\quad x = 2 - 64 = -62.\n\\]\n\nThe problem asks for the positive value of \\(x\\). Between 66 and -62, 66 is positive.\n\nAnswer: \\boxed{66}",
+     "prompt_tokens": 120,
+     "completion_tokens": 671,
+     "seconds": 4.237848833960015,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The given equation is \\(\\sqrt[3]{x^2 - 4x + 4} = 16\\).\n\nFirst, cube both sides to eliminate the cube root:\n\\[\nx^2 - 4x + 4 = 16^3\n\\]\nSince \\(16^3 = 4096\\), we have:\n\\[\nx^2 - 4x + 4 = 4096\n\\]\nSubtract 4096 from both sides to set the quadratic to zero:\n\\[\nx^2 - 4x - 4092 = 0\n\\]\nSolve using the quadratic formula \\(x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}\\) with \\(a = 1\\), \\(b = -4\\), \\(c = -4092\\):\n\\[\nx = \\frac{4 \\pm \\sqrt{(-4)^2 - 4(1)(-4092)}}{2} = \\frac{4 \\pm \\sqrt{16 + 16368}}{2} = \\frac{4 \\pm \\sqrt{16384}}{2}\n\\]\nSince \\(\\sqrt{16384} = 128\\):\n\\[\nx = \\frac{4 \\pm 128}{2}\n\\]\nThis gives two solutions:\n\\[\nx = \\frac{4 + 128}{2} = 66 \\quad \\text{and} \\quad x = \\frac{4 - 128}{2} = -62\n\\]\nThe problem asks for the positive value of \\(x\\), which is 66.\n\nAnswer: 66",
+     "prompt_tokens": 120,
+     "completion_tokens": 791,
+     "seconds": 6.227874334028456,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The given equation is \\(\\sqrt[3]{x^2 - 4x + 4} = 16\\).\n\nFirst, simplify the expression inside the cube root:\n\\[\nx^2 - 4x + 4 = (x - 2)^2.\n\\]\nSo the equation becomes:\n\\[\n\\sqrt[3]{(x - 2)^2} = 16.\n\\]\n\nCube both sides to eliminate the cube root:\n\\[\n(x - 2)^2 = 16^3 = 4096.\n\\]\n\nTake the square root of both sides:\n\\[\nx - 2 = \\pm \\sqrt{4096}.\n\\]\nSince \\(4096 = 2^{12}\\), \\(\\sqrt{4096} = 2^6 = 64\\). Thus:\n\\[\nx - 2 = \\pm 64.\n\\]\n\nSolving for \\(x\\):\n\\[\nx = 2 + 64 = 66 \\quad \\text{or} \\quad x = 2 - 64 = -62.\n\\]\n\nThe problem asks for the positive value of \\(x\\), which is 66.\n\nAnswer: 66",
+     "prompt_tokens": 120,
+     "completion_tokens": 648,
+     "seconds": 4.003983708971646,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "The solution correctly simplifies the expression inside the cube root, cubes both sides, solves the resulting quadratic, and selects the positive value. All steps are mathematically sound, and the final answer 66 is correct.\n\nScore: 10\n\nAnswer: \\boxed{66}",
+     "prompt_tokens": 454,
+     "completion_tokens": 586,
+     "seconds": 5.641505124978721,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_2",
+     "text": "The solution correctly cubes both sides, simplifies to a quadratic, solves it, and selects the positive root. All steps are valid, and the final answer 66 is correct.\n\nScore: 10\n\nAnswer: 66",
+     "prompt_tokens": 556,
+     "completion_tokens": 321,
+     "seconds": 10.299302458995953,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_3",
+     "text": "The solution correctly simplifies the expression inside the cube root, cubes both sides, solves the resulting quadratic, and selects the positive value. All steps are logically sound and the calculations are accurate. The positive value of \\(x\\) is indeed 66.\n\nScore: 10  \nAnswer: 66",
+     "prompt_tokens": 441,
+     "completion_tokens": 1064,
+     "seconds": 7.219943874981254,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "test/algebra/2626.json",
+   "repeat": 0,
+   "gold": "\\$32,\\!348",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 480,
+   "completion_tokens": 4800,
+   "total_tokens": 5280,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 42.608130042033736,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     null,
+     null,
+     null
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 0,
+    "chosen_index": 0
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 160,
+     "completion_tokens": 1600,
+     "seconds": 21.058435957995243,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 160,
+     "completion_tokens": 1600,
+     "seconds": 11.095267291995697,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 160,
+     "completion_tokens": 1600,
+     "seconds": 10.445236624975223,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/algebra/2626.json",
+   "repeat": 1,
+   "gold": "\\$32,\\!348",
+   "predicted": "32348",
+   "correct": true,
+   "prompt_tokens": 869,
+   "completion_tokens": 5620,
+   "total_tokens": 6489,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 42.732478124962654,
+   "cut_off_calls": 2,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "32348",
+     null,
+     null
+    ],
+    "verifier_scores": [
+     10.0,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 0,
+    "chosen_index": 0
+   },
+   "text": "The investment grows by 1% every two months. Over 5 years, there are \\(5 \\times 12 = 60\\) months, which gives \\(60 / 2 = 30\\) compounding periods. The final amount is:\n\n\\[\n24000 \\times (1.01)^{30}\n\\]\n\nUsing \\((1.01)^{30} \\approx 1.347848915\\), the amount is:\n\n\\[\n24000 \\times 1.347848915 \\approx 32348.37396\n\\]\n\nRounding to the nearest whole number gives 32348.\n\nAnswer: 32348",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The investment grows by 1% every two months. Over 5 years, there are \\(5 \\times 12 = 60\\) months, which gives \\(60 / 2 = 30\\) compounding periods. The final amount is:\n\n\\[\n24000 \\times (1.01)^{30}\n\\]\n\nUsing \\((1.01)^{30} \\approx 1.347848915\\), the amount is:\n\n\\[\n24000 \\times 1.347848915 \\approx 32348.37396\n\\]\n\nRounding to the nearest whole number gives 32348.\n\nAnswer: 32348",
+     "prompt_tokens": 160,
+     "completion_tokens": 1420,
+     "seconds": 13.068522832996678,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The investment compounds 1% every two months. In 5 years (60 months), there are",
+     "prompt_tokens": 160,
+     "completion_tokens": 1600,
+     "seconds": 10.883787625003606,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 160,
+     "completion_tokens": 1600,
+     "seconds": 11.78508220805088,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_1",
+     "text": "The investment grows by 1% every two months. Over 5 years (60 months), there are 30 compounding periods. The final amount is \\(24000 \\times (1.01)^{30} \\approx 32348.37396\\), which rounds to 32348.\n\nAnswer: 32348  \nScore: 10",
+     "prompt_tokens": 389,
+     "completion_tokens": 1000,
+     "seconds": 6.981960291042924,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "test/algebra/2626.json",
+   "repeat": 2,
+   "gold": "\\$32,\\!348",
+   "predicted": "32348",
+   "correct": true,
+   "prompt_tokens": 850,
+   "completion_tokens": 5295,
+   "total_tokens": 6145,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 38.29913849994773,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     null,
+     null,
+     "32348"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 1,
+    "chosen_index": 2
+   },
+   "text": "The investment grows at 1% every two months. Over 5 years (60 months), there are \\(60 / 2 = 30\\) compounding periods. The final amount is \\(24000 \\times (1.01)^{30}\\).\n\nCalculating \\((1.01)^{30} \\approx 1.3478489\\), the total is \\(24000 \\times 1.3478489 \\approx 32348.37\\). Rounding to the nearest whole number gives 32348.\n\nAnswer: \\boxed{32348}",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 160,
+     "completion_tokens": 1600,
+     "seconds": 12.012260082992725,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "The investment compounds 1% every two months. Over 5 years, there are \\(5 \\times 12 = 60\\) months, which gives \\(60",
+     "prompt_tokens": 160,
+     "completion_tokens": 1600,
+     "seconds": 11.12238316598814,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "The investment grows at 1% every two months. Over 5 years (60 months), there are \\(60 / 2 = 30\\) compounding periods. The final amount is \\(24000 \\times (1.01)^{30}\\).\n\nCalculating \\((1.01)^{30} \\approx 1.3478489\\), the total is \\(24000 \\times 1.3478489 \\approx 32348.37\\). Rounding to the nearest whole number gives 32348.\n\nAnswer: \\boxed{32348}",
+     "prompt_tokens": 160,
+     "completion_tokens": 1029,
+     "seconds": 7.1632230000104755,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 370,
+     "completion_tokens": 1066,
+     "seconds": 7.985622750013135,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/algebra/2626.json",
+   "repeat": 3,
+   "gold": "\\$32,\\!348",
+   "predicted": "32348",
+   "correct": true,
+   "prompt_tokens": 1243,
+   "completion_tokens": 6245,
+   "total_tokens": 7488,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 55.08696783299092,
+   "cut_off_calls": 2,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     null,
+     "32348",
+     "32348"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     10.0
+    ],
+    "verifier_parse_failures": 1,
+    "chosen_index": 2
+   },
+   "text": "The investment grows by 1% every two months. Over five years (60 months), there are \\(60 \\div 2 = 30\\) such periods. The amount after \\(n\\) periods with a growth factor of \\(1.01\\) is \\(A = P(1.01)^n\\).\n\nWith principal \\(P = 24{,}000\\) and \\(n = 30\\):\n\\[\nA = 24{,}000 \\times (1.01)^{30} \\approx 24{,}000 \\times 1.3478489 = 32{,}348.37\n\\]\n\nRounded to the nearest whole number, the total amount is \\(32{,}348\\).\n\nAnswer: \\boxed{32348}",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 160,
+     "completion_tokens": 1600,
+     "seconds": 13.318378292024136,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "The investment grows by 1% every two months. In 5 years, there are \\(5 \\times 12 = 60\\) months, which gives \\(60 / 2 = 30\\) compounding periods. The final amount is:\n\n\\[\n24000 \\times (1.01)^{30} \\approx 24000 \\times 1.347848915 = 32348.37397\n\\]\n\nRounding to the nearest whole number gives 32348.\n\nAnswer: 32348",
+     "prompt_tokens": 160,
+     "completion_tokens": 1371,
+     "seconds": 10.624040749971755,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The investment grows by 1% every two months. Over five years (60 months), there are \\(60 \\div 2 = 30\\) such periods. The amount after \\(n\\) periods with a growth factor of \\(1.01\\) is \\(A = P(1.01)^n\\).\n\nWith principal \\(P = 24{,}000\\) and \\(n = 30\\):\n\\[\nA = 24{,}000 \\times (1.01)^{30} \\approx 24{,}000 \\times 1.3478489 = 32{,}348.37\n\\]\n\nRounded to the nearest whole number, the total amount is \\(32{,}348\\).\n\nAnswer: \\boxed{32348}",
+     "prompt_tokens": 160,
+     "completion_tokens": 1401,
+     "seconds": 12.928758124995511,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 359,
+     "completion_tokens": 1066,
+     "seconds": 11.475089499959722,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "The solution correctly identifies the number of two-month periods in five years (30), applies the compound growth formula \\(A = P(1.01)^n\\), and computes the final amount accurately. The rounding to the nearest whole number is correct.\n\nScore: 10\n\nAnswer: \\boxed{32348}",
+     "prompt_tokens": 404,
+     "completion_tokens": 807,
+     "seconds": 6.72346208296949,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "test/algebra/2626.json",
+   "repeat": 4,
+   "gold": "\\$32,\\!348",
+   "predicted": "32348",
+   "correct": true,
+   "prompt_tokens": 869,
+   "completion_tokens": 5673,
+   "total_tokens": 6542,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 46.59103791700909,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     null,
+     null,
+     "32348"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 1,
+    "chosen_index": 2
+   },
+   "text": "The investment compounds bi-monthly at a rate of 1% per two months. Over 5 years, there are \\(5 \\times 6 = 30\\) compounding periods. The future value is given by:\n\n\\[\nA = P(1 + r)^n = 24000 \\times (1.01)^{30}\n\\]\n\nCalculating \\((1.01)^{30} \\approx 1.3478489\\), we get:\n\n\\[\nA \\approx 24000 \\times 1.3478489 = 32348.37\n\\]\n\nRounding to the nearest whole number gives 32348.\n\nAnswer: 32348",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The investment grows by 1% every two months. In 5 years (60 months), there are 30 two-month periods. The amount after 30 periods is given by compound interest:\n\n\\[\nA = 24000 \\times (1.01)^{30}\n\\]\n\nCalculating \\((1.01)^{30} \\approx 1.3478489\\):\n\n",
+     "prompt_tokens": 160,
+     "completion_tokens": 1600,
+     "seconds": 11.829997959022876,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 160,
+     "completion_tokens": 1600,
+     "seconds": 11.995722458988894,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "The investment compounds bi-monthly at a rate of 1% per two months. Over 5 years, there are \\(5 \\times 6 = 30\\) compounding periods. The future value is given by:\n\n\\[\nA = P(1 + r)^n = 24000 \\times (1.01)^{30}\n\\]\n\nCalculating \\((1.01)^{30} \\approx 1.3478489\\), we get:\n\n\\[\nA \\approx 24000 \\times 1.3478489 = 32348.37\n\\]\n\nRounding to the nearest whole number gives 32348.\n\nAnswer: 32348",
+     "prompt_tokens": 160,
+     "completion_tokens": 1407,
+     "seconds": 10.97838004102232,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 389,
+     "completion_tokens": 1066,
+     "seconds": 11.773645250010304,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/intermediate_algebra/183.json",
+   "repeat": 0,
+   "gold": "(2,\\infty)",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 405,
+   "completion_tokens": 4800,
+   "total_tokens": 5205,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 45.142077541037,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     null,
+     null,
+     null
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 0,
+    "chosen_index": 0
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 135,
+     "completion_tokens": 1600,
+     "seconds": 10.259497416031081,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 135,
+     "completion_tokens": 1600,
+     "seconds": 17.967726791044697,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 135,
+     "completion_tokens": 1600,
+     "seconds": 16.90517320804065,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/intermediate_algebra/183.json",
+   "repeat": 1,
+   "gold": "(2,\\infty)",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 405,
+   "completion_tokens": 4800,
+   "total_tokens": 5205,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 42.618743500032,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     null,
+     null,
+     null
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 0,
+    "chosen_index": 0
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 135,
+     "completion_tokens": 1600,
+     "seconds": 11.579133124963846,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 135,
+     "completion_tokens": 1600,
+     "seconds": 16.918426208023448,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 135,
+     "completion_tokens": 1600,
+     "seconds": 14.110989457985852,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/intermediate_algebra/183.json",
+   "repeat": 2,
+   "gold": "(2,\\infty)",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 405,
+   "completion_tokens": 4800,
+   "total_tokens": 5205,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 40.36857466696529,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     null,
+     null,
+     null
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 0,
+    "chosen_index": 0
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 135,
+     "completion_tokens": 1600,
+     "seconds": 17.8164529579808,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 135,
+     "completion_tokens": 1600,
+     "seconds": 11.44968337501632,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 135,
+     "completion_tokens": 1600,
+     "seconds": 11.090559709002264,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/intermediate_algebra/183.json",
+   "repeat": 3,
+   "gold": "(2,\\infty)",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 405,
+   "completion_tokens": 4800,
+   "total_tokens": 5205,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 32.65388195798732,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     null,
+     null,
+     null
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 0,
+    "chosen_index": 0
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 135,
+     "completion_tokens": 1600,
+     "seconds": 11.42869700002484,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 135,
+     "completion_tokens": 1600,
+     "seconds": 10.949612208001781,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 135,
+     "completion_tokens": 1600,
+     "seconds": 10.265539417043328,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/intermediate_algebra/183.json",
+   "repeat": 4,
+   "gold": "(2,\\infty)",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 405,
+   "completion_tokens": 4800,
+   "total_tokens": 5205,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 50.86715829104651,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     null,
+     null,
+     null
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 0,
+    "chosen_index": 0
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 135,
+     "completion_tokens": 1600,
+     "seconds": 11.748154416971374,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 135,
+     "completion_tokens": 1600,
+     "seconds": 26.72179637500085,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 135,
+     "completion_tokens": 1600,
+     "seconds": 12.387131249997765,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/algebra/975.json",
+   "repeat": 0,
+   "gold": "-4",
+   "predicted": "-4",
+   "correct": true,
+   "prompt_tokens": 1674,
+   "completion_tokens": 5337,
+   "total_tokens": 7011,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 45.669880707981065,
+   "cut_off_calls": 2,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "-4",
+     "-4",
+     "-4"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     10.0
+    ],
+    "verifier_parse_failures": 2,
+    "chosen_index": 2
+   },
+   "text": "The denominator of \\(f(x)\\) is \\(|x^2+3x-4| + |x^2+9x+20|\\). Since absolute values are always non-negative, their sum is zero if and only if each absolute value is zero simultaneously. This requires solving:\n\n\\[\nx^2 + 3x - 4 = 0 \\quad \\text{and} \\quad x^2 + 9x + 20 = 0.\n\\]\n\nFactoring the first quadratic gives \\((x+4)(x-1)=0\\), so \\(x = -4\\) or \\(x = 1\\).  \nFactoring the second gives \\((x+4)(x+5)=0\\), so \\(x = -4\\) or \\(x = -5\\).\n\nThe only value satisfying both equations is \\(x = -4\\). For any other \\(x\\), the denominator is positive, so \\(f(x)\\) is defined. Thus, the only real value not in the domain is \\(-4\\).\n\nAnswer: -4",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The function is undefined when the denominator is zero. The denominator is the sum of two absolute values: \\(|x^2+3x-4| + |x^2+9x+20|\\). Since absolute values are always nonnegative, their sum is zero if and only if each absolute value is zero simultaneously. This requires solving:\n\n\\[\nx^2 + 3x - 4 = 0 \\quad \\text{and} \\quad x^2 + 9x + 20 = 0\n\\]\n\nFactoring the first equation: \\((x+4)(x-1)=0\\) gives \\(x = -4\\) or \\(x = 1\\).  \nFactoring the second equation: \\((x+4)(x+5)=0\\) gives \\(x = -4\\) or \\(x = -5\\).\n\nThe only value that satisfies both equations is \\(x = -4\\). Therefore, the denominator is zero only at \\(x = -4\\), and the function is undefined there.\n\nAnswer: \\(-4\\)",
+     "prompt_tokens": 132,
+     "completion_tokens": 648,
+     "seconds": 7.674607958004344,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The function \\( f(x) = \\frac{1}{|x^2+3x-4| + |x^2+9x+20|} \\) is undefined when its denominator is zero. The denominator is a sum of two absolute values, which equals zero only if each absolute value is zero simultaneously:\n\n\\[\n|x^2 + 3x - 4| = 0 \\quad \\text{and} \\quad |x^2 + 9x + 20| = 0.\n\\]\n\nSolve each quadratic:\n- \\(x^2 + 3x - 4 = 0 \\Rightarrow (x+4)(x-1) = 0 \\Rightarrow x = -4 \\text{ or } x = 1\\).\n- \\(x^2 + 9x + 20 = 0 \\Rightarrow (x+4)(x+5) = 0 \\Rightarrow x = -4 \\text{ or } x = -5\\).\n\nThe only value that satisfies both equations is \\(x = -4\\). Thus, the denominator is zero only at \\(x = -4\\), making \\(f(x)\\) undefined there. All other real numbers are in the domain.\n\nAnswer: \\boxed{-4}",
+     "prompt_tokens": 132,
+     "completion_tokens": 625,
+     "seconds": 5.542048041999806,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The denominator of \\(f(x)\\) is \\(|x^2+3x-4| + |x^2+9x+20|\\). Since absolute values are always non-negative, their sum is zero if and only if each absolute value is zero simultaneously. This requires solving:\n\n\\[\nx^2 + 3x - 4 = 0 \\quad \\text{and} \\quad x^2 + 9x + 20 = 0.\n\\]\n\nFactoring the first quadratic gives \\((x+4)(x-1)=0\\), so \\(x = -4\\) or \\(x = 1\\).  \nFactoring the second gives \\((x+4)(x+5)=0\\), so \\(x = -4\\) or \\(x = -5\\).\n\nThe only value satisfying both equations is \\(x = -4\\). For any other \\(x\\), the denominator is positive, so \\(f(x)\\) is defined. Thus, the only real value not in the domain is \\(-4\\).\n\nAnswer: -4",
+     "prompt_tokens": 132,
+     "completion_tokens": 891,
+     "seconds": 6.910699457977898,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 412,
+     "completion_tokens": 1066,
+     "seconds": 7.079292459005956,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_2",
+     "text": "The denominator is a sum of two absolute values, which is zero only if both absolute values are zero simultaneously. Solving \\(x^2+3x-4=0\\) gives",
+     "prompt_tokens": 457,
+     "completion_tokens": 1066,
+     "seconds": 10.453826541022863,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "The denominator is the sum of two absolute values. Since absolute values are always non-negative, their sum is zero if and only if each absolute value is zero simultaneously. Solving \\(x^2+3x-4=0\\) and \\(x^2+9x+20=0\\) gives \\(x=-4\\) as the only common real solution. For all other real \\(x\\), the denominator is positive, so \\(f(x)\\) is defined. Thus the only real value not in the domain is \\(-4\\).\n\nAnswer: -4  \nScore: 10",
+     "prompt_tokens": 409,
+     "completion_tokens": 1041,
+     "seconds": 7.982830625027418,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "test/algebra/975.json",
+   "repeat": 1,
+   "gold": "-4",
+   "predicted": "-4",
+   "correct": true,
+   "prompt_tokens": 1538,
+   "completion_tokens": 5245,
+   "total_tokens": 6783,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 36.93377241701819,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "-4",
+     "-4",
+     "-4"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 3,
+    "chosen_index": 0
+   },
+   "text": "The denominator of \\(f(x)\\) is \\(D(x) = |x^2+3x-4| + |x^2+9x+20|\\). Since absolute values are nonnegative, \\(D(x) = 0\\) if and only if both absolute values are zero simultaneously.  \n\nSolve each quadratic:  \n\\(x^2+3x-4 = 0 \\implies (x+4)(x-1) = 0 \\implies x = -4\\) or \\(x = 1\\).  \n\\(x^2+9x+20 = 0 \\implies (x+4)(x+5) = 0 \\implies x = -4\\) or \\(x = -5\\).  \n\nThe only common root is \\(x = -4\\). At all other \\(x\\), at least one absolute value is positive, so \\(D(x) > 0\\) and \\(f(x)\\) is defined.  \n\nThus, the only real value not in the domain is \\(x = -4\\).\n\nAnswer: -4",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The denominator of \\(f(x)\\) is \\(D(x) = |x^2+3x-4| + |x^2+9x+20|\\). Since absolute values are nonnegative, \\(D(x) = 0\\) if and only if both absolute values are zero simultaneously.  \n\nSolve each quadratic:  \n\\(x^2+3x-4 = 0 \\implies (x+4)(x-1) = 0 \\implies x = -4\\) or \\(x = 1\\).  \n\\(x^2+9x+20 = 0 \\implies (x+4)(x+5) = 0 \\implies x = -4\\) or \\(x = -5\\).  \n\nThe only common root is \\(x = -4\\). At all other \\(x\\), at least one absolute value is positive, so \\(D(x) > 0\\) and \\(f(x)\\) is defined.  \n\nThus, the only real value not in the domain is \\(x = -4\\).\n\nAnswer: -4",
+     "prompt_tokens": 132,
+     "completion_tokens": 754,
+     "seconds": 4.804837499978021,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The denominator \\(f(x)\\) is \\(0\\) only when both absolute value expressions are \\(0\\) simultaneously. Solving \\(x^2+3x-4=0\\) gives \\(x = -4\\) or \\(x = 1\\). Solving \\(x^2+9x+20=0\\) gives \\(x = -4\\) or \\(x = -5\\). The only common solution is \\(x = -4\\). Thus, the denominator is zero only at \\(x = -4\\), making that value excluded from the domain.\n\nAnswer: -4",
+     "prompt_tokens": 132,
+     "completion_tokens": 657,
+     "seconds": 4.297129333019257,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The function \\( f(x) = \\frac{1}{|x^2+3x-4| + |x^2+9x+20|} \\) is undefined when its denominator is zero. Since the denominator is a sum of absolute values, it is zero if and only if each absolute value is zero simultaneously.\n\nSolve \\( x^2 + 3x - 4 = 0 \\):\n\\[\n(x+4)(x-1) = 0 \\implies x = -4 \\text{ or } x = 1.\n\\]\n\nSolve \\( x^2 + 9x + 20 = 0 \\):\n\\[\n(x+4)(x+5) = 0 \\implies x = -4 \\text{ or } x = -5.\n\\]\n\nThe only common solution is \\( x = -4 \\). Therefore, the denominator is zero only at \\( x = -4 \\), and this value is not in the domain.\n\nAnswer: \\boxed{-4}",
+     "prompt_tokens": 132,
+     "completion_tokens": 636,
+     "seconds": 4.24655908398563,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "The denominator \\(D(x) = |x^2+3x-4| + |x^2+9x+20|\\) is a sum of absolute values, which is nonnegative and equals zero only when both absolute values are zero",
+     "prompt_tokens": 420,
+     "completion_tokens": 1066,
+     "seconds": 9.061678708996624,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 315,
+     "completion_tokens": 1066,
+     "seconds": 7.231017333979253,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 407,
+     "completion_tokens": 1066,
+     "seconds": 7.270799666992389,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/algebra/975.json",
+   "repeat": 2,
+   "gold": "-4",
+   "predicted": "-4",
+   "correct": true,
+   "prompt_tokens": 1772,
+   "completion_tokens": 4940,
+   "total_tokens": 6712,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 42.87086004199227,
+   "cut_off_calls": 1,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "-4",
+     "-4",
+     "-4"
+    ],
+    "verifier_scores": [
+     10.0,
+     10.0,
+     null
+    ],
+    "verifier_parse_failures": 1,
+    "chosen_index": 0
+   },
+   "text": "The function \\( f(x) = \\frac{1}{|x^2+3x-4|+|x^2+9x+20|} \\) has a denominator that is the sum of two absolute values. Since absolute values are always nonnegative, the denominator equals zero only when both absolute values are zero simultaneously. This requires:\n\n1. \\( x^2 + 3x - 4 = 0 \\) → \\((x+4)(x-1) = 0\\) → \\( x = -4 \\) or \\( x = 1 \\).\n2. \\( x^2 + 9x + 20 = 0 \\) → \\((x+4)(x+5) = 0\\) → \\( x = -4 \\) or \\( x = -5 \\).\n\nThe only value that satisfies both equations is \\( x = -4 \\). Checking \\( x = 1 \\) or \\( x = -5 \\) leaves one quadratic nonzero, so the denominator is positive there. Hence, the only real number not in the domain is \\( x = -4 \\).\n\nAnswer: \\boxed{-4}",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The function \\( f(x) = \\frac{1}{|x^2+3x-4|+|x^2+9x+20|} \\) has a denominator that is the sum of two absolute values. Since absolute values are always nonnegative, the denominator equals zero only when both absolute values are zero simultaneously. This requires:\n\n1. \\( x^2 + 3x - 4 = 0 \\) → \\((x+4)(x-1) = 0\\) → \\( x = -4 \\) or \\( x = 1 \\).\n2. \\( x^2 + 9x + 20 = 0 \\) → \\((x+4)(x+5) = 0\\) → \\( x = -4 \\) or \\( x = -5 \\).\n\nThe only value that satisfies both equations is \\( x = -4 \\). Checking \\( x = 1 \\) or \\( x = -5 \\) leaves one quadratic nonzero, so the denominator is positive there. Hence, the only real number not in the domain is \\( x = -4 \\).\n\nAnswer: \\boxed{-4}",
+     "prompt_tokens": 132,
+     "completion_tokens": 784,
+     "seconds": 6.7812530000228435,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The function \\( f(x) = \\frac{1}{|x^2+3x-4|+|x^2+9x+20|} \\) is undefined when its denominator is zero. Since absolute values are always non-negative, the sum of two absolute values is zero if and only if each absolute value is zero. Thus, we need to solve the system:\n\\[\nx^2+3x-4 = 0 \\quad \\text{and} \\quad x^2+9x+20 = 0.\n\\]\n\nFactoring the first quadratic: \\( x^2+3x-4 = (x+4)(x-1) = 0 \\) gives roots \\( x = -4 \\) and \\( x = 1 \\).\n\nFactoring the second quadratic: \\( x^2+9x+20 = (x+4)(x+5) = 0 \\) gives roots \\( x = -4 \\) and \\( x = -5 \\).\n\nThe only common root is \\( x = -4 \\). At \\( x = -4 \\), both quadratics are zero, so the denominator is \\( |0| + |0| = 0 \\), and \\( f(x) \\) is undefined. At all other real \\( x \\), the denominator is positive.\n\nTherefore, the only real value not in the domain is \\( x = -4 \\).\n\nAnswer: -4",
+     "prompt_tokens": 132,
+     "completion_tokens": 919,
+     "seconds": 9.621217750012875,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The function \\( f(x) = \\frac{1}{|x^2+3x-4|+|x^2+9x+20|} \\) is undefined when the denominator is zero. Since the denominator is a sum of two absolute values, it equals zero if and only if both absolute values are zero simultaneously.\n\nSet each quadratic expression to zero:\n1. \\( x^2 + 3x - 4 = 0 \\) factors as \\( (x+4)(x-1) = 0 \\), giving \\( x = -4 \\) or \\( x = 1 \\).\n2. \\( x^2 + 9x + 20 = 0 \\) factors as \\( (x+4)(x+5) = 0 \\), giving \\( x = -4 \\) or \\( x = -5 \\).\n\nThe only value that satisfies both equations is \\( x = -4 \\). At this point, the denominator is \\( |0| + |0| = 0 \\), making \\( f(x) \\) undefined. For all other real \\( x \\), the denominator is positive, so the function is defined.\n\nAnswer: \\(-4\\)",
+     "prompt_tokens": 132,
+     "completion_tokens": 650,
+     "seconds": 6.753917541995179,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "The denominator is the sum of two absolute values, which is zero only when both absolute values are zero simultaneously. Solving \\(x^2+3x-4=0\\) gives \\(x=-4\\) or \\(x=1\\). Solving \\(x^2+9x+20=0\\) gives \\(x=-4\\) or \\(x=-5\\). The only common solution is \\(x=-4\\). At \\(x=1\\) or \\(x=-5\\), one quadratic is nonzero, so the denominator is positive. Thus, the only real number not in the domain is \\(x=-4\\).\n\nAnswer: \\boxed{-4}  \nScore: 10",
+     "prompt_tokens": 436,
+     "completion_tokens": 720,
+     "seconds": 5.630645041004755,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_2",
+     "text": "The function \\( f(x) = \\frac{1}{|x^2+3x-4|+|x^2+9x+20|} \\) is undefined when its denominator is zero. Since absolute values are non-negative, the sum is zero if and only if each absolute value is zero. Solving \\( x^2+3x-4 = 0 \\) gives \\( x = -4, 1 \\). Solving \\( x^2+9x+20 = 0 \\) gives \\( x = -4, -5 \\). The only common root is \\( x = -4 \\), where the denominator is \\( |0| + |0| = 0 \\). Thus, the only real value not in the domain is \\( x = -4 \\).\n\nAnswer: -4  \nScore: 10",
+     "prompt_tokens": 495,
+     "completion_tokens": 801,
+     "seconds": 5.733675417024642,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_3",
+     "text": "The function \\( f(x) = \\frac{1}{|x^2+3x-4|+|x^2+9x+20|} \\) is undefined when the denominator is zero. Since the denominator is a sum of two absolute values, it equals zero if and only if both absolute values are zero simultaneously. Solving \\( x^2+3x-4=0 \\) gives \\( x = -4 \\) or \\( x = 1 \\). Solving \\( x^2+9x+20=0 \\) gives \\( x = -4 \\) or \\( x = -5 \\). The only common root is \\( x = -4 \\). At this point the denominator is \\( |0| + |0| = 0 \\), making \\( f(x) \\) undefined. For all other real \\( x \\), the denominator is positive, so the function is defined. Thus the only real value not in the domain is \\( x = -",
+     "prompt_tokens": 445,
+     "completion_tokens": 1066,
+     "seconds": 8.329805458022747,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/algebra/975.json",
+   "repeat": 3,
+   "gold": "-4",
+   "predicted": "-4",
+   "correct": true,
+   "prompt_tokens": 1679,
+   "completion_tokens": 4865,
+   "total_tokens": 6544,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 37.10099429200636,
+   "cut_off_calls": 1,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "-4",
+     "-4",
+     "-4"
+    ],
+    "verifier_scores": [
+     null,
+     10.0,
+     10.0
+    ],
+    "verifier_parse_failures": 1,
+    "chosen_index": 1
+   },
+   "text": "The function is \\( f(x) = \\frac{1}{|x^2+3x-4| + |x^2+9x+20|} \\). The denominator is the sum of two absolute values, which is zero only if both expressions inside the absolute values are zero simultaneously.\n\nSolve \\( x^2 + 3x - 4 = 0 \\):\n\\[\n(x+4)(x-1) = 0 \\implies x = -4 \\text{ or } x = 1.\n\\]\n\nSolve \\( x^2 + 9x + 20 = 0 \\):\n\\[\n(x+4)(x+5) = 0 \\implies x = -4 \\text{ or } x = -5.\n\\]\n\nThe only common solution is \\( x = -4 \\). At this point, both absolute values are zero, making the denominator zero and the function undefined. For all other real \\( x \\), the denominator is positive.\n\nTherefore, the only real value not in the domain is \\( x = -4 \\).\n\nAnswer: -4",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The function \\( f(x) = \\frac{1}{|x^2+3x-4| + |x^2+9x+20|} \\) is undefined when its denominator is zero. Since absolute values are always nonnegative, the sum \\( |x^2+3x-4| + |x^2+9x+20| = 0 \\) if and only if both absolute values are zero simultaneously.\n\nSolve each quadratic:\n- \\( x^2 + 3x - 4 = 0 \\) factors as \\( (x+4)(x-1) = 0 \\), giving \\( x = -4 \\) or \\( x = 1 \\).\n- \\( x^2 + 9x + 20 = 0 \\) factors as \\( (x+4)(x+5) = 0 \\), giving \\( x = -4 \\) or \\( x = -5 \\).\n\nThe only value that satisfies both equations is \\( x = -4 \\). Therefore, the denominator is zero only at \\( x = -4 \\), and this value is not in the domain.\n\nAnswer: \\boxed{-4}",
+     "prompt_tokens": 132,
+     "completion_tokens": 753,
+     "seconds": 7.6432327079819515,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The function is \\( f(x) = \\frac{1}{|x^2+3x-4| + |x^2+9x+20|} \\). The denominator is the sum of two absolute values, which is zero only if both expressions inside the absolute values are zero simultaneously.\n\nSolve \\( x^2 + 3x - 4 = 0 \\):\n\\[\n(x+4)(x-1) = 0 \\implies x = -4 \\text{ or } x = 1.\n\\]\n\nSolve \\( x^2 + 9x + 20 = 0 \\):\n\\[\n(x+4)(x+5) = 0 \\implies x = -4 \\text{ or } x = -5.\n\\]\n\nThe only common solution is \\( x = -4 \\). At this point, both absolute values are zero, making the denominator zero and the function undefined. For all other real \\( x \\), the denominator is positive.\n\nTherefore, the only real value not in the domain is \\( x = -4 \\).\n\nAnswer: -4",
+     "prompt_tokens": 132,
+     "completion_tokens": 835,
+     "seconds": 6.518587666039821,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The denominator of \\( f(x) \\) is \\( |x^2+3x-4| + |x^2+9x+20| \\). Since absolute values are non-negative, their sum is zero only when each absolute value is zero simultaneously. Thus, we solve the system:\n\n\\[\n\\begin{cases}\nx^2 + 3x - 4 = 0 \\\\\nx^2 + 9x + 20 = 0\n\\end{cases}\n\\]\n\nFactoring the first equation: \\( (x+4)(x-1) = 0 \\) gives \\( x = -4 \\) or \\( x = 1 \\).  \nFactoring the second equation: \\( (x+4)(x+5) = 0 \\) gives \\( x = -4 \\) or \\( x = -5 \\).\n\nThe only value satisfying both equations is \\( x = -4 \\). For all other real \\( x \\), the denominator is positive and \\( f(x) \\) is defined.\n\nAnswer: \\(-4\\)",
+     "prompt_tokens": 132,
+     "completion_tokens": 814,
+     "seconds": 5.686721042031422,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "The function \\( f(x) = \\frac{1}{|x^2+3x-4| + |x^2+9x+20|} \\) is undefined when its denominator is zero. Since absolute values are nonnegative, the denominator is zero only if both absolute values are zero simultaneously. Solving \\(x^2+3x-4=0\\) gives \\(x=-4,1\\); solving \\(x^2+9x+20=0\\) gives \\(x=-4,-5\\). The only common solution is \\(x=-",
+     "prompt_tokens": 444,
+     "completion_tokens": 1066,
+     "seconds": 7.7420606660307385,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_2",
+     "text": "The denominator is the sum of two absolute values, which is zero only if both expressions inside the absolute values are zero simultaneously. Solving \\(x^2+3x-4=0\\) gives \\(x=-4\\) or \\(x=1\\). Solving \\(x^2+9x+20=0\\) gives \\(x=-4\\) or \\(x=-5\\). The only common solution is \\(x=-4\\). At this point, both absolute values are zero, making the denominator zero and the function undefined. For all other real \\(x\\), the denominator is positive. Thus, the only real value not in the domain is \\(x=-4\\).\n\nAnswer: -4  \nScore: 10",
+     "prompt_tokens": 423,
+     "completion_tokens": 540,
+     "seconds": 3.9914498750003986,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_3",
+     "text": "The denominator is the sum of two absolute values, which is zero only when both absolute values are zero simultaneously. Solving \\(x^2+3x-4=0\\) gives \\(x=-4\\) or \\(x=1\\). Solving \\(x^2+9x+20=0\\) gives \\(x=-4\\) or \\(x=-5\\). The only common solution is \\(x=-4\\). For all other real \\(x\\), the denominator is positive, so \\(f(x)\\) is defined. The only real value not in the domain is \\(-4\\).\n\nAnswer: \\(-4\\)  \nScore: 10",
+     "prompt_tokens": 416,
+     "completion_tokens": 857,
+     "seconds": 5.496861500025261,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "test/algebra/975.json",
+   "repeat": 4,
+   "gold": "-4",
+   "predicted": "-4",
+   "correct": true,
+   "prompt_tokens": 1752,
+   "completion_tokens": 4583,
+   "total_tokens": 6335,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 31.383095833007246,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "-4",
+     "-4",
+     "-4"
+    ],
+    "verifier_scores": [
+     10.0,
+     10.0,
+     10.0
+    ],
+    "verifier_parse_failures": 0,
+    "chosen_index": 0
+   },
+   "text": "The function is \\( f(x) = \\frac{1}{|x^2+3x-4|+|x^2+9x+20|} \\). The denominator is a sum of two absolute values, which is zero only if each absolute value is zero simultaneously. \n\nSolve \\( x^2+3x-4 = 0 \\):\n\\[\n(x+4)(x-1) = 0 \\implies x = -4 \\text{ or } x = 1.\n\\]\n\nSolve \\( x^2+9x+20 = 0 \\):\n\\[\n(x+4)(x+5) = 0 \\implies x = -4 \\text{ or } x = -5.\n\\]\n\nThe only common solution is \\( x = -4 \\). At \\( x = -4 \\), both quadratics are zero, so the denominator is zero and the function is undefined. For \\( x = 1 \\) or \\( x = -5 \\), only one quadratic is zero, leaving the denominator positive.\n\nThus, the only real value not in the domain is \\(-4\\).\n\nAnswer: \\boxed{-4}",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The function is \\( f(x) = \\frac{1}{|x^2+3x-4|+|x^2+9x+20|} \\). The denominator is a sum of two absolute values, which is zero only if each absolute value is zero simultaneously. \n\nSolve \\( x^2+3x-4 = 0 \\):\n\\[\n(x+4)(x-1) = 0 \\implies x = -4 \\text{ or } x = 1.\n\\]\n\nSolve \\( x^2+9x+20 = 0 \\):\n\\[\n(x+4)(x+5) = 0 \\implies x = -4 \\text{ or } x = -5.\n\\]\n\nThe only common solution is \\( x = -4 \\). At \\( x = -4 \\), both quadratics are zero, so the denominator is zero and the function is undefined. For \\( x = 1 \\) or \\( x = -5 \\), only one quadratic is zero, leaving the denominator positive.\n\nThus, the only real value not in the domain is \\(-4\\).\n\nAnswer: \\boxed{-4}",
+     "prompt_tokens": 132,
+     "completion_tokens": 812,
+     "seconds": 5.345883000001777,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The function \\( f(x) = \\frac{1}{|x^2+3x-4|+|x^2+9x+20|} \\) is undefined when the denominator is zero. Since absolute values are non-negative, the sum is zero only if each absolute value is zero simultaneously:\n\n\\[\n|x^2+3x-4| = 0 \\quad \\text{and} \\quad |x^2+9x+20| = 0\n\\]\n\nThis gives the system:\n\\[\nx^2+3x-4 = 0 \\quad \\text{and} \\quad x^2+9x+20 = 0\n\\]\n\nFactor each quadratic:\n\\[\nx^2+3x-4 = (x+4)(x-1) = 0 \\implies x = -4 \\text{ or } x = 1\n\\]\n\\[\nx^2+9x+20 = (x+4)(x+5) = 0 \\implies x = -4 \\text{ or } x = -5\n\\]\n\nThe only value that satisfies both equations is \\( x = -4 \\). At all other real \\( x \\), the denominator is positive. Therefore, the only real value not in the domain is \\( x = -4 \\).\n\nAnswer: \\(-4\\)",
+     "prompt_tokens": 132,
+     "completion_tokens": 708,
+     "seconds": 5.012547915976029,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The function is \\( f(x) = \\frac{1}{|x^2+3x-4| + |x^2+9x+20|} \\). The denominator is a sum of two absolute values, which is zero only if each absolute value is zero simultaneously.  \n\nSet each quadratic inside the absolute values to zero:  \n1. \\( x^2 + 3x - 4 = 0 \\) factors as \\( (x+4)(x-1) = 0 \\), giving \\( x = -4 \\) or \\( x = 1 \\).  \n2. \\( x^2 + 9x + 20 = 0 \\) factors as \\( (x+4)(x+5) = 0 \\), giving \\( x = -4 \\) or \\( x = -5 \\).  \n\nThe only value that satisfies both equations is \\( x = -4 \\). For all other real \\( x \\), the denominator is positive, so \\( f(x) \\) is defined.  \n\nTherefore, the only real value not in the domain is \\( x = -4 \\).\n\nAnswer: -4",
+     "prompt_tokens": 132,
+     "completion_tokens": 968,
+     "seconds": 6.65548720798688,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "The denominator is a sum of two absolute values, which is zero only if each absolute value is zero simultaneously. Solving \\(x^2+3x-4=0\\) gives \\(x=-4\\) or \\(x=1\\). Solving \\(x^2+9x+20=0\\) gives \\(x=-4\\) or \\(x=-5\\). The only common solution is \\(x=-4\\). At \\(x=-4\\) the denominator is zero; at \\(x=1\\) or \\(x=-5\\) the denominator is positive. Thus the only real value not in the domain is \\(-4\\).\n\nAnswer: \\boxed{-4}\nScore: 10",
+     "prompt_tokens": 438,
+     "completion_tokens": 831,
+     "seconds": 5.503768041031435,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_2",
+     "text": "The function \\( f(x) = \\frac{1}{|x^2+3x-4|+|x^2+9x+20|} \\) is undefined when the denominator is zero. Since absolute values are non-negative, the sum is zero only if each absolute value is zero simultaneously. Solving \\( x^2+3x-4 = 0 \\) gives \\( x = -4 \\) or \\( x = 1 \\). Solving \\( x^2+9x+20 = 0 \\) gives \\( x = -4 \\) or \\( x = -5 \\). The only common root is \\( x = -4 \\). At all other real \\( x \\), the denominator is positive. Thus, the only real value not in the domain is \\( x = -4 \\).\n\nAnswer: \\(-4\\)  \nScore: 10",
+     "prompt_tokens": 478,
+     "completion_tokens": 582,
+     "seconds": 4.001636916946154,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_3",
+     "text": "The denominator is a sum of two absolute values, which is zero only if each absolute value is zero simultaneously. Setting each quadratic to zero gives roots \\(x = -4, 1\\) and \\(x = -4, -5\\). The only common root is \\(x = -4\\), which makes the denominator zero. For all other real \\(x\\), the denominator is positive, so \\(f(x)\\) is defined. The only real value not in the domain is \\(x = -4\\).\n\nAnswer: -4  \nScore: 10",
+     "prompt_tokens": 440,
+     "completion_tokens": 682,
+     "seconds": 4.842782499967143,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "test/prealgebra/1388.json",
+   "repeat": 0,
+   "gold": "83",
+   "predicted": "83",
+   "correct": true,
+   "prompt_tokens": 1332,
+   "completion_tokens": 2712,
+   "total_tokens": 4044,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 24.241271667007823,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "83",
+     "83",
+     "83"
+    ],
+    "verifier_scores": [
+     10.0,
+     10.0,
+     10.0
+    ],
+    "verifier_parse_failures": 0,
+    "chosen_index": 0
+   },
+   "text": "The equation is \\(\\frac{3x - 9}{2} = x + 37\\). Multiply both sides by 2:\n\n\\[3x - 9 = 2x + 74\\]\n\nSubtract \\(2x\\) from both sides:\n\n\\[x - 9 = 74\\]\n\nAdd 9 to both sides:\n\n\\[x = 83\\]\n\nCheck: \\(\\frac{3(83) - 9}{2} = \\frac{240}{2} = 120\\) and \\(83 + 37 = 120\\).\n\nAnswer: 83",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The equation is \\(\\frac{3x - 9}{2} = x + 37\\). Multiply both sides by 2:\n\n\\[3x - 9 = 2x + 74\\]\n\nSubtract \\(2x\\) from both sides:\n\n\\[x - 9 = 74\\]\n\nAdd 9 to both sides:\n\n\\[x = 83\\]\n\nCheck: \\(\\frac{3(83) - 9}{2} = \\frac{240}{2} = 120\\) and \\(83 + 37 = 120\\).\n\nAnswer: 83",
+     "prompt_tokens": 113,
+     "completion_tokens": 345,
+     "seconds": 2.4827033329638653,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The equation is: \\(\\frac{3x - 9}{2} = x + 37\\).\n\nMultiply both sides by 2:\n\\(3x - 9 = 2(x + 37)\\)\n\\(3x - 9 = 2x + 74\\)\n\nSubtract \\(2x\\) from both sides:\n\\(x - 9 = 74\\)\n\nAdd 9 to both sides:\n\\(x = 83\\)\n\nCheck: \\(3(83) - 9 = 240\\), half is 120, and \\(83 + 37 = 120\\). Correct.\n\nAnswer: 83",
+     "prompt_tokens": 113,
+     "completion_tokens": 366,
+     "seconds": 2.6912985839881003,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The problem states that half the value of \\(3x - 9\\) is \\(x + 37\\). We can set up the equation:\n\n\\[\n\\frac{3x - 9}{2} = x + 37\n\\]\n\nMultiply both sides by 2:\n\n\\[\n3x - 9 = 2(x + 37)\n\\]\n\nExpand the right side:\n\n\\[\n3x - 9 = 2x + 74\n\\]\n\nSubtract \\(2x\\) from both sides:\n\n\\[\nx - 9 = 74\n\\]\n\nAdd 9 to both sides:\n\n\\[\nx = 83\n\\]\n\nVerification: Half of \\(3(83) - 9 = 249 - 9 = 240\\) is \\(120\\), and \\(83 + 37 = 120\\).\n\nAnswer: 83",
+     "prompt_tokens": 113,
+     "completion_tokens": 426,
+     "seconds": 2.9595076250261627,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "The equation \"Half the value of \\(3x-9\\) is \\(x+37\\)\" translates to \\(\\frac{3x-9}{2} = x+37\\). Multiplying both sides by 2 gives \\(3x-9 = 2x+74\\). Subtracting \\(2x\\) yields \\(x-9 = 74\\), and adding 9 gives \\(x = 83\\). The check confirms \\(\\frac{3(83)-9}{2} = 120\\) and \\(83+37 = 120\\). The solution is correct.\n\nAnswer: 83  \nScore: 10",
+     "prompt_tokens": 308,
+     "completion_tokens": 648,
+     "seconds": 6.839369459019508,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_2",
+     "text": "The equation correctly models the statement: half of \\(3x-9\\) equals \\(x+37\\). Solving yields \\(x = 83\\), and the check confirms the solution.\n\nAnswer: 83  \nScore: 10",
+     "prompt_tokens": 319,
+     "completion_tokens": 160,
+     "seconds": 1.5720894169644453,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_3",
+     "text": "Answer: 83  \nScore: 10",
+     "prompt_tokens": 366,
+     "completion_tokens": 767,
+     "seconds": 5.361353792017326,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "test/prealgebra/1388.json",
+   "repeat": 1,
+   "gold": "83",
+   "predicted": "83",
+   "correct": true,
+   "prompt_tokens": 1200,
+   "completion_tokens": 2952,
+   "total_tokens": 4152,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 24.061085292021744,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "83",
+     "83",
+     "83"
+    ],
+    "verifier_scores": [
+     10.0,
+     10.0,
+     10.0
+    ],
+    "verifier_parse_failures": 0,
+    "chosen_index": 0
+   },
+   "text": "The equation is \\(\\frac{1}{2}(3x - 9) = x + 37\\). Multiply both sides by 2 to clear the fraction:\n\n\\[3x - 9 = 2x + 74\\]\n\nSubtract \\(2x\\) from both sides:\n\n\\[x - 9 = 74\\]\n\nAdd 9 to both sides:\n\n\\[x = 83\\]\n\nCheck: Half of \\(3(83) - 9 = \\frac{1}{2}(249 - 9) = 120\\), and \\(83 + 37 = 120\\). The solution is correct.\n\nAnswer: 83",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The equation is \\(\\frac{1}{2}(3x - 9) = x + 37\\). Multiply both sides by 2 to clear the fraction:\n\n\\[3x - 9 = 2x + 74\\]\n\nSubtract \\(2x\\) from both sides:\n\n\\[x - 9 = 74\\]\n\nAdd 9 to both sides:\n\n\\[x = 83\\]\n\nCheck: Half of \\(3(83) - 9 = \\frac{1}{2}(249 - 9) = 120\\), and \\(83 + 37 = 120\\). The solution is correct.\n\nAnswer: 83",
+     "prompt_tokens": 113,
+     "completion_tokens": 363,
+     "seconds": 2.553163000033237,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The equation is \\(\\frac{1}{2}(3x - 9) = x + 37\\). Multiply both sides by 2: \\(3x - 9 = 2x + 74\\). Subtract \\(2x\\) from both sides: \\(x - 9 = 74\\). Add 9 to both sides: \\(x = 83\\).\n\nAnswer: 83",
+     "prompt_tokens": 113,
+     "completion_tokens": 302,
+     "seconds": 2.007629250001628,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The equation is \\(\\frac{3x - 9}{2} = x + 37\\). Multiply both sides by 2 to clear the fraction:  \n\\(3x - 9 = 2x + 74\\).  \nSubtract \\(2x\\) from both sides:  \n\\(x - 9 = 74\\).  \nAdd 9 to both sides:  \n\\(x = 83\\).\n\nAnswer: 83",
+     "prompt_tokens": 113,
+     "completion_tokens": 293,
+     "seconds": 1.8650537499925122,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "The solution correctly sets up the equation \\(\\frac{1}{2}(3x - 9) = x + 37\\), multiplies by 2, solves for \\(x\\), and verifies the answer. All steps are accurate and the final answer \\(x = 83\\) is correct.\n\nScore: 10\n\nAnswer: 83",
+     "prompt_tokens": 321,
+     "completion_tokens": 206,
+     "seconds": 1.6208917079493403,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_2",
+     "text": "The equation is \\(\\frac{1}{2}(3x - 9) = x + 37\\). Multiplying both sides by 2 gives \\(3x - 9 = 2x + 74\\). Subtracting \\(2x\\) from both sides yields \\(x - 9 = 74\\), and adding 9 gives \\(x = 83\\). Checking: half of \\(3(83) - 9 = 120\\), and \\(83 + 37 = 120\\), so the solution is correct.\n\nAnswer: 83  \nScore: 10",
+     "prompt_tokens": 264,
+     "completion_tokens": 919,
+     "seconds": 5.883520666975528,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_3",
+     "text": "Score: 10  \nAnswer: 83",
+     "prompt_tokens": 276,
+     "completion_tokens": 869,
+     "seconds": 6.140444916964043,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "test/prealgebra/1388.json",
+   "repeat": 2,
+   "gold": "83",
+   "predicted": "83",
+   "correct": true,
+   "prompt_tokens": 1290,
+   "completion_tokens": 2309,
+   "total_tokens": 3599,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 18.825977207976393,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "83",
+     "83",
+     "83"
+    ],
+    "verifier_scores": [
+     10.0,
+     10.0,
+     10.0
+    ],
+    "verifier_parse_failures": 0,
+    "chosen_index": 0
+   },
+   "text": "The equation is \\(\\frac{3x - 9}{2} = x + 37\\). Multiply both sides by 2 to clear the fraction:\n\n\\[3x - 9 = 2x + 74\\]\n\nSubtract \\(2x\\) from both sides:\n\n\\[x - 9 = 74\\]\n\nAdd 9 to both sides:\n\n\\[x = 83\\]\n\nCheck: Half of \\(3(83) - 9 = 249 - 9 = 240\\) is \\(120\\), and \\(83 + 37 = 120\\). The solution is correct.\n\nAnswer: 83",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The equation is \\(\\frac{3x - 9}{2} = x + 37\\). Multiply both sides by 2 to clear the fraction:\n\n\\[3x - 9 = 2x + 74\\]\n\nSubtract \\(2x\\) from both sides:\n\n\\[x - 9 = 74\\]\n\nAdd 9 to both sides:\n\n\\[x = 83\\]\n\nCheck: Half of \\(3(83) - 9 = 249 - 9 = 240\\) is \\(120\\), and \\(83 + 37 = 120\\). The solution is correct.\n\nAnswer: 83",
+     "prompt_tokens": 113,
+     "completion_tokens": 365,
+     "seconds": 3.3719518749858253,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The equation is \\(\\frac{3x - 9}{2} = x + 37\\). Multiply both sides by 2 to clear the fraction:\n\n\\[3x - 9 = 2x + 74\\]\n\nSubtract \\(2x\\) from both sides:\n\n\\[x - 9 = 74\\]\n\nAdd 9 to both sides:\n\n\\[x = 83\\]\n\nCheck: Half of \\(3(83) - 9 = \\frac{240}{2} = 120\\), and \\(83 + 37 = 120\\). The solution is correct.\n\nAnswer: 83",
+     "prompt_tokens": 113,
+     "completion_tokens": 331,
+     "seconds": 2.6898323749774136,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The equation given is:  \n\\[\n\\frac{3x - 9}{2} = x + 37\n\\]\n\nMultiply both sides by 2:  \n\\[\n3x - 9 = 2x + 74\n\\]\n\nSubtract \\(2x\\) from both sides:  \n\\[\nx - 9 = 74\n\\]\n\nAdd 9 to both sides:  \n\\[\nx = 83\n\\]\n\nVerification: Half of \\(3(83) - 9 = 240\\) is \\(120\\), and \\(83 + 37 = 120\\).\n\nAnswer: 83",
+     "prompt_tokens": 113,
+     "completion_tokens": 331,
+     "seconds": 2.4809311669669114,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "The candidate solution correctly sets up the equation \\(\\frac{3x - 9}{2} = x + 37\\), solves it step-by-step, and verifies the result. The algebra and arithmetic are accurate, and the check confirms the solution.\n\nScore: 10  \nAnswer: 83",
+     "prompt_tokens": 318,
+     "completion_tokens": 468,
+     "seconds": 3.4617499590385705,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_2",
+     "text": "Score: 10  \nAnswer: 83",
+     "prompt_tokens": 314,
+     "completion_tokens": 625,
+     "seconds": 4.322248042037245,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_3",
+     "text": "The equation \"half the value of \\(3x-9\\) is \\(x+37\\)\" translates to \\(\\frac{3x-9}{2} = x+37\\). The candidate solution correctly multiplies by 2, rearranges, and solves to \\(x = 83\\). The verification confirms the solution is correct.\n\nAnswer: 83  \nScore: 10",
+     "prompt_tokens": 319,
+     "completion_tokens": 189,
+     "seconds": 1.6455442910082638,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "test/prealgebra/1388.json",
+   "repeat": 3,
+   "gold": "83",
+   "predicted": "83",
+   "correct": true,
+   "prompt_tokens": 1279,
+   "completion_tokens": 1913,
+   "total_tokens": 3192,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 24.37972687499132,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "83",
+     "83",
+     "83"
+    ],
+    "verifier_scores": [
+     10.0,
+     10.0,
+     10.0
+    ],
+    "verifier_parse_failures": 0,
+    "chosen_index": 0
+   },
+   "text": "The equation is: \\(\\frac{1}{2}(3x - 9) = x + 37\\).\n\nMultiply both sides by 2:\n\\[3x - 9 = 2(x + 37)\\]\n\\[3x - 9 = 2x + 74\\]\n\nSubtract \\(2x\\) from both sides:\n\\[x - 9 = 74\\]\n\nAdd 9 to both sides:\n\\[x = 83\\]\n\nAnswer: 83",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The equation is: \\(\\frac{1}{2}(3x - 9) = x + 37\\).\n\nMultiply both sides by 2:\n\\[3x - 9 = 2(x + 37)\\]\n\\[3x - 9 = 2x + 74\\]\n\nSubtract \\(2x\\) from both sides:\n\\[x - 9 = 74\\]\n\nAdd 9 to both sides:\n\\[x = 83\\]\n\nAnswer: 83",
+     "prompt_tokens": 113,
+     "completion_tokens": 319,
+     "seconds": 2.007441124995239,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The equation is \\(\\frac{1}{2}(3x - 9) = x + 37\\). Multiply both sides by 2:\n\n\\[\n3x - 9 = 2(x + 37)\n\\]\n\nExpand the right side:\n\n\\[\n3x - 9 = 2x + 74\n\\]\n\nSubtract \\(2x\\) from both sides:\n\n\\[\nx - 9 = 74\n\\]\n\nAdd 9 to both sides:\n\n\\[\nx = 83\n\\]\n\nVerification: \\(\\frac{1}{2}(3(83) - 9) = \\frac{1}{2}(240) = 120\\) and \\(83 + 37 = 120\\).\n\nAnswer: 83",
+     "prompt_tokens": 113,
+     "completion_tokens": 407,
+     "seconds": 2.408094084006734,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The equation is \\(\\frac{3x - 9}{2} = x + 37\\). Multiply both sides by 2 to clear the fraction:\n\n\\[3x - 9 = 2x + 74\\]\n\nSubtract \\(2x\\) from both sides:\n\n\\[x - 9 = 74\\]\n\nAdd 9 to both sides:\n\n\\[x = 83\\]\n\nCheck: \\(\\frac{3(83) - 9}{2} = \\frac{240}{2} = 120\\) and \\(83 + 37 = 120\\). The solution is correct.\n\nAnswer: 83",
+     "prompt_tokens": 113,
+     "completion_tokens": 353,
+     "seconds": 8.20768237503944,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "The equation is correctly set up and solved. The steps are algebraically sound, and the solution checks out.\n\nAnswer: 83\n\nScore: 10",
+     "prompt_tokens": 281,
+     "completion_tokens": 201,
+     "seconds": 1.6194867090089247,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_2",
+     "text": "The solution correctly sets up the equation \\(\\frac{1}{2}(3x - 9) = x + 37\\), multiplies by 2, expands, and solves for \\(x = 83\\). The verification confirms the answer is correct.\n\nScore: 10\n\nAnswer: 83",
+     "prompt_tokens": 342,
+     "completion_tokens": 253,
+     "seconds": 1.5826981670106761,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_3",
+     "text": "The equation \"half the value of \\(3x-9\\) is \\(x+37\\)\" translates to \\(\\frac{3x-9}{2} = x+37\\). Multiplying both sides by 2 gives \\(3x-9 = 2x+74\\). Subtracting \\(2x\\) yields \\(x-9 = 74\\), and adding 9 gives \\(x = 83\\). The check confirms \\(\\frac{3(83)-9}{2} = 120\\) and \\(83+37 = 120\\). The solution is correct.\n\nAnswer: 83  \nScore: 10",
+     "prompt_tokens": 317,
+     "completion_tokens": 380,
+     "seconds": 2.778331208974123,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "test/prealgebra/1388.json",
+   "repeat": 4,
+   "gold": "83",
+   "predicted": "83",
+   "correct": true,
+   "prompt_tokens": 1297,
+   "completion_tokens": 2507,
+   "total_tokens": 3804,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 24.42463120794855,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "83",
+     "83",
+     "83"
+    ],
+    "verifier_scores": [
+     10.0,
+     10.0,
+     10.0
+    ],
+    "verifier_parse_failures": 0,
+    "chosen_index": 0
+   },
+   "text": "The equation is \\(\\frac{1}{2}(3x - 9) = x + 37\\).\n\nMultiply both sides by 2:\n\\[3x - 9 = 2(x + 37)\\]\n\\[3x - 9 = 2x + 74\\]\n\nSubtract \\(2x\\) from both sides:\n\\[x - 9 = 74\\]\n\nAdd 9 to both sides:\n\\[x = 83\\]\n\nCheck: Half of \\(3(83) - 9 = \\frac{1}{2}(249 - 9) = 120\\), and \\(83 + 37 = 120\\).\n\nAnswer: 83",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The equation is \\(\\frac{1}{2}(3x - 9) = x + 37\\).\n\nMultiply both sides by 2:\n\\[3x - 9 = 2(x + 37)\\]\n\\[3x - 9 = 2x + 74\\]\n\nSubtract \\(2x\\) from both sides:\n\\[x - 9 = 74\\]\n\nAdd 9 to both sides:\n\\[x = 83\\]\n\nCheck: Half of \\(3(83) - 9 = \\frac{1}{2}(249 - 9) = 120\\), and \\(83 + 37 = 120\\).\n\nAnswer: 83",
+     "prompt_tokens": 113,
+     "completion_tokens": 363,
+     "seconds": 2.7393407080089673,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The equation is \\(\\frac{3x - 9}{2} = x + 37\\). Multiply both sides by 2 to clear the fraction:\n\n\\[3x - 9 = 2x + 74\\]\n\nSubtract \\(2x\\) from both sides:\n\n\\[x - 9 = 74\\]\n\nAdd 9 to both sides:\n\n\\[x = 83\\]\n\nCheck: Half of \\(3(83) - 9 = 240\\) is \\(120\\), and \\(83 + 37 = 120\\). The solution is correct.\n\nAnswer: 83",
+     "prompt_tokens": 113,
+     "completion_tokens": 328,
+     "seconds": 5.466791875020135,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The equation is: \\(\\frac{3x - 9}{2} = x + 37\\). Multiply both sides by 2 to clear the denominator:\n\\[3x - 9 = 2x + 74\\]\nSubtract \\(2x\\) from both sides:\n\\[x - 9 = 74\\]\nAdd 9 to both sides:\n\\[x = 83\\]\n\nCheck: \\(\\frac{3(83) - 9}{2} = \\frac{240}{2} = 120\\) and \\(83 + 37 = 120\\). The solution is correct.\n\nAnswer: 83",
+     "prompt_tokens": 113,
+     "completion_tokens": 361,
+     "seconds": 2.76178095897194,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "The solution correctly sets up the equation \\(\\frac{1}{2}(3x - 9) = x + 37\\), multiplies by 2, simplifies, and solves for \\(x = 83\\). The check confirms the answer. The reasoning and calculations are accurate.\n\nScore: 10  \nAnswer: 83",
+     "prompt_tokens": 328,
+     "completion_tokens": 915,
+     "seconds": 6.714092375012115,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_2",
+     "text": "The equation is correctly set up as \\(\\frac{3x - 9}{2} = x + 37\\). Multiplying by 2 gives \\(3x - 9 = 2x + 74\\). Subtracting \\(2x\\) yields \\(x - 9 = 74\\), and adding 9 gives \\(x = 83\\). The check confirms the solution is correct.\n\nAnswer: 83\n\nScore: 10",
+     "prompt_tokens": 310,
+     "completion_tokens": 287,
+     "seconds": 1.942744166997727,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_3",
+     "text": "The solution correctly sets up the equation \\(\\frac{3x - 9}{2} = x + 37\\), multiplies by 2, solves for \\(x\\), and verifies the result. All steps are accurate, and the final answer is correct.\n\nScore: 10\n\nAnswer: 83",
+     "prompt_tokens": 320,
+     "completion_tokens": 253,
+     "seconds": 2.988851458998397,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "stop"
+    }
+   ]
+  }
+ ]
+}

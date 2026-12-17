@@ -1,0 +1,2138 @@
+{
+ "summary": {
+  "run_date": "2026-12-17T09:56:18+04:00",
+  "task": "math",
+  "task_options": {
+   "min_level": 3
+  },
+  "method": "best_of_n",
+  "config": {
+   "k": 3,
+   "verifier_share": 0.4
+  },
+  "completion_budget": 8000,
+  "temperature": 0.7,
+  "model_override": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "seed": 0,
+  "offset": 20,
+  "n_items": 5,
+  "repeats": 5,
+  "git_commit": "9879173",
+  "items_sha256": "c6f6f91cfde1d321b64b9accbd082218fd679442a815d377b4d8abc328d0b701",
+  "resolved_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "provider_fingerprint": "7ca1fa200f1e82535aa1c0528805a664662797e31b0bb80ac7ad72634c68fa27",
+  "sample_namespace": "heldout-v1/math/best_of_n/b8000",
+  "finished": true,
+  "runs": 25,
+  "accuracy": 0.68,
+  "no_answer": 8,
+  "cut_off_calls": 73,
+  "runs_with_cut_off_calls": 25,
+  "prompt_tokens": 30331,
+  "completion_tokens": 139178,
+  "total_tokens": 169509,
+  "mean_total_tokens_per_run": 6780.36,
+  "runs_missing_token_counts": 0,
+  "calls": 113,
+  "cached_calls": 0,
+  "wall_clock_seconds": 1287.88,
+  "models": [
+   "nvidia/nemotron-3.5-lightning-30b-a3b"
+  ]
+ },
+ "runs": [
+  {
+   "id": "test/intermediate_algebra/1111.json",
+   "repeat": 0,
+   "gold": "\\frac{20000}{\\pi}",
+   "predicted": "\\frac{20000}{\\pi}",
+   "correct": true,
+   "prompt_tokens": 1553,
+   "completion_tokens": 5792,
+   "total_tokens": 7345,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 44.47916095901746,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     null,
+     "\\frac{20000}{\\pi}",
+     null
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 1,
+    "chosen_index": 1
+   },
+   "text": "The track consists of two straight sides (length \\(L\\) each) and two semicircles with diameter \\(W\\) (which together form a full circle). The total length of the track is given by:\n\n\\[\n2L + \\pi W = 400\n\\]\n\nThe area of the rectangular field is \\(A = L \\cdot W\\). We want to maximize \\(A\\) subject to the constraint \\(2L + \\pi W = 400\\).\n\nSolve for \\(L\\) in terms of \\(W\\):\n\n\\[\nL = \\frac{400 - \\pi W}{2}\n\\]\n\nSubstitute into the area formula:\n\n\\[\nA = W \\cdot \\frac{400 - \\pi W}{2} = \\frac{400W - \\pi W^2}{2} = -\\frac{\\pi}{2}W^2 + 200W\n\\]\n\nThis is a quadratic in \\(W\\) that opens downward. The maximum occurs at the vertex:\n\n\\[\nW = -\\frac{b}{2a} = -\\frac{200}{2 \\cdot (-\\pi/2)} = \\frac{200}{\\pi}\n\\]\n\nThen:\n\n\\[\nL = \\frac{400 - \\pi \\cdot \\frac{200}{\\pi}}{2} = \\frac{400 - 200}{2} = 100\n\\]\n\nThe maximum area is:\n\n\\[\nA = L \\cdot W = 100 \\cdot \\frac{200}{\\pi} = \\frac{20000}{\\pi}\n\\]\n\n(Equivalently, by AM–GM: \\(2L + \\pi W \\ge 2\\sqrt{2\\pi L W}\\) gives \\(L W \\le \\frac{20000}{\\pi}\\), with equality when \\(2L = \\pi W\\).)\n\nAnswer: \\frac{20000}{\\pi}",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 269,
+     "completion_tokens": 1600,
+     "seconds": 13.169559165951796,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "The track consists of two straight sides (length \\(L\\) each) and two semicircles with diameter \\(W\\) (which together form a full circle). The total length of the track is given by:\n\n\\[\n2L + \\pi W = 400\n\\]\n\nThe area of the rectangular field is \\(A = L \\cdot W\\). We want to maximize \\(A\\) subject to the constraint \\(2L + \\pi W = 400\\).\n\nSolve for \\(L\\) in terms of \\(W\\):\n\n\\[\nL = \\frac{400 - \\pi W}{2}\n\\]\n\nSubstitute into the area formula:\n\n\\[\nA = W \\cdot \\frac{400 - \\pi W}{2} = \\frac{400W - \\pi W^2}{2} = -\\frac{\\pi}{2}W^2 + 200W\n\\]\n\nThis is a quadratic in \\(W\\) that opens downward. The maximum occurs at the vertex:\n\n\\[\nW = -\\frac{b}{2a} = -\\frac{200}{2 \\cdot (-\\pi/2)} = \\frac{200}{\\pi}\n\\]\n\nThen:\n\n\\[\nL = \\frac{400 - \\pi \\cdot \\frac{200}{\\pi}}{2} = \\frac{400 - 200}{2} = 100\n\\]\n\nThe maximum area is:\n\n\\[\nA = L \\cdot W = 100 \\cdot \\frac{200}{\\pi} = \\frac{20000}{\\pi}\n\\]\n\n(Equivalently, by AM–GM: \\(2L + \\pi W \\ge 2\\sqrt{2\\pi L W}\\) gives \\(L W \\le \\frac{20000}{\\pi}\\), with equality when \\(2L = \\pi W\\).)\n\nAnswer: \\frac{20000}{\\pi}",
+     "prompt_tokens": 269,
+     "completion_tokens": 1526,
+     "seconds": 10.820181999995839,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 269,
+     "completion_tokens": 1600,
+     "seconds": 11.905093000037596,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 746,
+     "completion_tokens": 1066,
+     "seconds": 8.567313792009372,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/intermediate_algebra/1111.json",
+   "repeat": 1,
+   "gold": "\\frac{20000}{\\pi}",
+   "predicted": "\\frac{20000}{\\pi}",
+   "correct": true,
+   "prompt_tokens": 1447,
+   "completion_tokens": 5674,
+   "total_tokens": 7121,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 46.820957333024126,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     null,
+     null,
+     "\\frac{20000}{\\pi}"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 1,
+    "chosen_index": 2
+   },
+   "text": "The track consists of two straight sides (length \\(L\\) each) and two semicircles with diameter \\(W\\) (the width of the rectangle). The total track length is\n\\[\n2L + \\pi W = 400.\n\\]\nThe area of the rectangular field is \\(A = L \\cdot W\\). Solving for \\(L\\) gives\n\\[\nL = \\frac{400 - \\pi W}{2}.\n\\]\nSubstituting into the area formula:\n\\[\nA = W \\cdot \\frac{400 - \\pi W}{2} = 200W - \\frac{\\pi}{2}W^2.\n\\]\nThis is a quadratic in \\(W\\) that opens downward. The maximum occurs at the vertex:\n\\[\nW = \\frac{-b}{2a} = \\frac{-200}{2 \\cdot (-\\pi/2)} = \\frac{200}{\\pi}.\n\\]\nThen\n\\[\nL = \\frac{400 - \\pi \\cdot \\frac{200}{\\pi}}{2} = \\frac{400 - 200}{2} = 100.\n\\]\nThe maximum area is\n\\[\nA = 100 \\cdot \\frac{200}{\\pi} = \\frac{20000}{\\pi}.\n\\]\n\nAnswer: \\frac{20000}{\\pi}",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The track consists of two straight edges of the rectangular field (length \\(L\\)) and two semicircles with radius \\(r = \\frac{W}{2}\\), where \\(W\\) is the width of the field. The total track length is  \n\\[\n2L + \\pi W = 400.\n\\]\nThe area of the rectangular field is \\(A = L \\cdot W\\).  \nExpress \\(L\\) in terms of \\(W\\):  \n\\[\nL = \\frac{400 - \\pi W}{2}.\n\\]\nSubstitute into the area formula:  \n\\[\nA = W \\cdot \\frac{400 - \\pi W}{2} = \\frac{400W - \\pi W^2}{2}.\n\\]\nThis is a downward-opening quadratic; its maximum occurs at  \n\\[\n\\frac{dA}{dW} = \\frac{400 - 2\\pi W}{2} = 0 \\implies W = \\frac{200}{\\pi}.\n\\]\nThen  \n\\[\nL = \\frac{400 - \\pi \\cdot",
+     "prompt_tokens": 269,
+     "completion_tokens": 1600,
+     "seconds": 10.979879041959066,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "The track consists of a rectangle with semicircles on its two ends. Let the rectangle have length \\(L\\) and width \\(W\\). The semicircles have radius \\(r = \\frac{W}{2}\\). The total length of the track is the sum of the two straight edges and the two semicircular arcs:\n\n\\[\n2L + ",
+     "prompt_tokens": 269,
+     "completion_tokens": 1600,
+     "seconds": 13.511305125022773,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "The track consists of two straight sides (length \\(L\\) each) and two semicircles with diameter \\(W\\) (the width of the rectangle). The total track length is\n\\[\n2L + \\pi W = 400.\n\\]\nThe area of the rectangular field is \\(A = L \\cdot W\\). Solving for \\(L\\) gives\n\\[\nL = \\frac{400 - \\pi W}{2}.\n\\]\nSubstituting into the area formula:\n\\[\nA = W \\cdot \\frac{400 - \\pi W}{2} = 200W - \\frac{\\pi}{2}W^2.\n\\]\nThis is a quadratic in \\(W\\) that opens downward. The maximum occurs at the vertex:\n\\[\nW = \\frac{-b}{2a} = \\frac{-200}{2 \\cdot (-\\pi/2)} = \\frac{200}{\\pi}.\n\\]\nThen\n\\[\nL = \\frac{400 - \\pi \\cdot \\frac{200}{\\pi}}{2} = \\frac{400 - 200}{2} = 100.\n\\]\nThe maximum area is\n\\[\nA = 100 \\cdot \\frac{200}{\\pi} = \\frac{20000}{\\pi}.\n\\]\n\nAnswer: \\frac{20000}{\\pi}",
+     "prompt_tokens": 269,
+     "completion_tokens": 1408,
+     "seconds": 12.284788332995959,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 640,
+     "completion_tokens": 1066,
+     "seconds": 10.028598000004422,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/intermediate_algebra/1111.json",
+   "repeat": 2,
+   "gold": "\\frac{20000}{\\pi}",
+   "predicted": "\\frac{20000}{\\pi}",
+   "correct": true,
+   "prompt_tokens": 2117,
+   "completion_tokens": 6057,
+   "total_tokens": 8174,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 49.867588832974434,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     null,
+     "\\frac{20000}{\\pi}",
+     "\\frac{20000}{\\pi}"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 2,
+    "chosen_index": 1
+   },
+   "text": "The track consists of two straight sides (length \\(L\\)) and two semicircles that together form a full circle of diameter \\(W\\) (the width of the field). The total length of the track is:\n\n\\[\n2L + \\pi W = 400\n\\]\n\nThe area of the rectangular field is \\(A = L \\cdot W\\). From the constraint, \\(L = \\frac{400 - \\pi W}{2}\\). Substituting:\n\n\\[\nA = W \\cdot \\frac{400 - \\pi W}{2} = -\\frac{\\pi}{2}W^2 + 200W\n\\]\n\nThis is a quadratic in \\(W\\) that opens downward. The maximum area occurs at the vertex:\n\n\\[\nW = \\frac{-b}{2a} = \\frac{-200}{2 \\cdot (-\\pi/2)} = \\frac{200}{\\pi}\n\\]\n\nThen:\n\n\\[\nL = \\frac{400 - \\pi \\cdot \\frac{200}{\\pi}}{2} = \\frac{200}{2} = 100\n\\]\n\nThe maximum area is:\n\n\\[\nA = L \\cdot W = 100 \\cdot \\frac{200}{\\pi} = \\frac{20000}{\\pi}\n\\]\n\nAnswer: \\frac{20000}{\\pi}",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 269,
+     "completion_tokens": 1600,
+     "seconds": 13.205790167034138,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "The track consists of two straight sides (length \\(L\\)) and two semicircles that together form a full circle of diameter \\(W\\) (the width of the field). The total length of the track is:\n\n\\[\n2L + \\pi W = 400\n\\]\n\nThe area of the rectangular field is \\(A = L \\cdot W\\). From the constraint, \\(L = \\frac{400 - \\pi W}{2}\\). Substituting:\n\n\\[\nA = W \\cdot \\frac{400 - \\pi W}{2} = -\\frac{\\pi}{2}W^2 + 200W\n\\]\n\nThis is a quadratic in \\(W\\) that opens downward. The maximum area occurs at the vertex:\n\n\\[\nW = \\frac{-b}{2a} = \\frac{-200}{2 \\cdot (-\\pi/2)} = \\frac{200}{\\pi}\n\\]\n\nThen:\n\n\\[\nL = \\frac{400 - \\pi \\cdot \\frac{200}{\\pi}}{2} = \\frac{200}{2} = 100\n\\]\n\nThe maximum area is:\n\n\\[\nA = L \\cdot W = 100 \\cdot \\frac{200}{\\pi} = \\frac{20000}{\\pi}\n\\]\n\nAnswer: \\frac{20000}{\\pi}",
+     "prompt_tokens": 269,
+     "completion_tokens": 970,
+     "seconds": 7.471562041027937,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The track consists of two straight edges (the length of the rectangle) and two semicircles whose diameters equal the width of the rectangle. Let the length of the rectangle be \\(L\\) and its width be \\(W\\). The radius of each semicircle is \\(r = W/2\\). The total length of the track is the sum of the two straight edges and the circumferences of the two semicircles (which together make a full circle):\n\n\\[\n2L + 2\\pi r = 400.\n\\]\n\nThe area of the rectangular field is\n\n\\[\nA = L \\cdot W = L \\cdot 2r.\n\\]\n\nFrom the track length constraint, solve for \\(L\\):\n\n\\[\nL = 200 - \\pi r.\n\\]\n\nSubstitute into the area formula:\n\n\\[\nA = 2r(200 - \\pi r) = 400r - 2\\pi r^2.\n\\]\n\nThis is a quadratic in \\(r\\) that opens downward. The maximum area occurs at the vertex:\n\n\\[\nr = \\frac{-b}{2a} = \\frac{-400}{2(-2\\pi)} = \\frac{100}{\\pi}.\n\\]\n\nThen\n\n\\[\nL = 200 - \\pi\\left(\\frac{100}{\\pi}\\right) = 100.\n\\]\n\nThe maximum area is\n\n\\[\nA = 2rL = 2\\left(\\frac{100}{\\pi}\\right)(100) = \\frac{20000}{\\pi}.\n\\]\n\nAnswer: \\frac{20000}{\\pi}",
+     "prompt_tokens": 269,
+     "completion_tokens": 1355,
+     "seconds": 14.229048666951712,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 632,
+     "completion_tokens": 1066,
+     "seconds": 7.473532249976415,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 678,
+     "completion_tokens": 1066,
+     "seconds": 7.469508624984883,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/intermediate_algebra/1111.json",
+   "repeat": 3,
+   "gold": "\\frac{20000}{\\pi}",
+   "predicted": "\\frac{20000}{\\pi}",
+   "correct": true,
+   "prompt_tokens": 1430,
+   "completion_tokens": 5598,
+   "total_tokens": 7028,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 48.63944487500703,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     null,
+     null,
+     "\\frac{20000}{\\pi}"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 1,
+    "chosen_index": 2
+   },
+   "text": "The track consists of two straight sides (length \\(L\\)) and two semicircular ends (radius \\(r\\)). The total length of the track is  \n\\[\n2L + 2\\pi r = 400 \\quad\\Longrightarrow\\quad L = 200 - \\pi r.\n\\]\nThe rectangular field has width \\(W = 2r\\) and length \\(L\\), so its area is  \n\\[\nA = L \\cdot W = (200 - \\pi r)(2r) = 400r - 2\\pi r^2.\n\\]\nTo maximize \\(A\\), take the derivative with respect to \\(r\\) and set it to zero:\n\\[\n\\frac{dA}{dr} = 400 - 4\\pi r = 0 \\quad\\Longrightarrow\\quad r = \\frac{100}{\\pi}.\n\\]\nSubstitute back to find \\(L\\):\n\\[\nL = 200 - \\pi\\left(\\frac{100}{\\pi}\\right) = 100.\n\\]\nThe maximum area is  \n\\[\nA = L \\cdot 2r = 100 \\cdot 2\\left(\\frac{100}{\\pi}\\right) = \\frac{20000}{\\pi}.\n\\]\n\nAnswer: \\frac{20000}{\\pi}",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 269,
+     "completion_tokens": 1600,
+     "seconds": 18.12164870899869,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 269,
+     "completion_tokens": 1600,
+     "seconds": 10.440878083987627,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "The track consists of two straight sides (length \\(L\\)) and two semicircular ends (radius \\(r\\)). The total length of the track is  \n\\[\n2L + 2\\pi r = 400 \\quad\\Longrightarrow\\quad L = 200 - \\pi r.\n\\]\nThe rectangular field has width \\(W = 2r\\) and length \\(L\\), so its area is  \n\\[\nA = L \\cdot W = (200 - \\pi r)(2r) = 400r - 2\\pi r^2.\n\\]\nTo maximize \\(A\\), take the derivative with respect to \\(r\\) and set it to zero:\n\\[\n\\frac{dA}{dr} = 400 - 4\\pi r = 0 \\quad\\Longrightarrow\\quad r = \\frac{100}{\\pi}.\n\\]\nSubstitute back to find \\(L\\):\n\\[\nL = 200 - \\pi\\left(\\frac{100}{\\pi}\\right) = 100.\n\\]\nThe maximum area is  \n\\[\nA = L \\cdot 2r = 100 \\cdot 2\\left(\\frac{100}{\\pi}\\right) = \\frac{20000}{\\pi}.\n\\]\n\nAnswer: \\frac{20000}{\\pi}",
+     "prompt_tokens": 269,
+     "completion_tokens": 1332,
+     "seconds": 12.3891552920104,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 623,
+     "completion_tokens": 1066,
+     "seconds": 7.6748733749846,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/intermediate_algebra/1111.json",
+   "repeat": 4,
+   "gold": "\\frac{20000}{\\pi}",
+   "predicted": "\\frac{20000}{\\pi}",
+   "correct": true,
+   "prompt_tokens": 2012,
+   "completion_tokens": 6892,
+   "total_tokens": 8904,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 62.46528791700257,
+   "cut_off_calls": 4,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     null,
+     "\\frac{20000}{\\pi}",
+     "\\frac{20000}{\\pi}"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 2,
+    "chosen_index": 1
+   },
+   "text": "The track consists of two straight sides (length \\(L\\) each) and two semicircles of diameter \\(W\\) (width of the rectangle). The total track length is  \n\\[\n2L + \\pi W = 400.\n\\]\nThe area of the rectangular field is  \n\\[\nA = L \\cdot W.\n\\]\nSolving for \\(L\\) from the constraint:  \n\\[\nL = \\frac{400 - \\pi W}{2}.\n\\]\nSubstitute into the area formula:  \n\\[\nA = W \\cdot \\frac{400 - \\pi W}{2} = \\frac{400W - \\pi W^2}{2} = -\\frac{\\pi}{2}W^2 + 200W.\n\\]\nThis is a quadratic in \\(W\\) with maximum at  \n\\[\nW = -\\frac{b}{2a} = -\\frac{200}{2 \\cdot (-\\pi/2)} = \\frac{200}{\\pi}.\n\\]\nThen  \n\\[\nL = \\frac{400 - \\pi \\cdot \\frac{200}{\\pi}}{2} = \\frac{400 - 200}{2} = 100.\n\\]\nThe maximum area is  \n\\[\nA = L \\cdot W = 100 \\cdot \\frac{200}{\\pi} = \\frac{20000}{\\pi}.\n\\]\n\nAnswer: \\frac{20000}{\\pi}",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 269,
+     "completion_tokens": 1600,
+     "seconds": 13.099065709044226,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "The track consists of two straight sides (length \\(L\\) each) and two semicircles of diameter \\(W\\) (width of the rectangle). The total track length is  \n\\[\n2L + \\pi W = 400.\n\\]\nThe area of the rectangular field is  \n\\[\nA = L \\cdot W.\n\\]\nSolving for \\(L\\) from the constraint:  \n\\[\nL = \\frac{400 - \\pi W}{2}.\n\\]\nSubstitute into the area formula:  \n\\[\nA = W \\cdot \\frac{400 - \\pi W}{2} = \\frac{400W - \\pi W^2}{2} = -\\frac{\\pi}{2}W^2 + 200W.\n\\]\nThis is a quadratic in \\(W\\) with maximum at  \n\\[\nW = -\\frac{b}{2a} = -\\frac{200}{2 \\cdot (-\\pi/2)} = \\frac{200}{\\pi}.\n\\]\nThen  \n\\[\nL = \\frac{400 - \\pi \\cdot \\frac{200}{\\pi}}{2} = \\frac{400 - 200}{2} = 100.\n\\]\nThe maximum area is  \n\\[\nA = L \\cdot W = 100 \\cdot \\frac{200}{\\pi} = \\frac{20000}{\\pi}.\n\\]\n\nAnswer: \\frac{20000}{\\pi}",
+     "prompt_tokens": 269,
+     "completion_tokens": 1560,
+     "seconds": 13.927449957991485,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The track consists of two straight sides (length \\(L\\)) and two semicircular ends (diameter \\(W\\)), so the total length is \\(2L + \\pi W = 400\\). The area of the rectangular field is \\(A = L \\cdot W\\).  \nSolving for \\(L\\): \\(L = \\frac{400 - \\pi W}{2}\\).  \nThen \\(A = W \\cdot \\frac{400 - \\pi W}{2} = 200W - \\frac{\\pi}{2}W^2\\).  \nThis quadratic in \\(W\\) has its maximum at \\(W = \\frac{200}{\\pi}\\), giving \\(L = 100\\).  \nThe maximum area is \\(A = 100 \\cdot \\frac{200}{\\pi} = \\frac{20000}{\\pi}\\).\n\nAnswer: \\frac{20000}{\\pi}",
+     "prompt_tokens": 269,
+     "completion_tokens": 1600,
+     "seconds": 13.717636167013552,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 667,
+     "completion_tokens": 1066,
+     "seconds": 10.749251583009027,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 538,
+     "completion_tokens": 1066,
+     "seconds": 10.953457958006766,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/number_theory/516.json",
+   "repeat": 0,
+   "gold": "2516_8",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 342,
+   "completion_tokens": 4800,
+   "total_tokens": 5142,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 46.487562874972355,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     null,
+     null,
+     null
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 0,
+    "chosen_index": 0
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 114,
+     "completion_tokens": 1600,
+     "seconds": 14.122778500022832,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 114,
+     "completion_tokens": 1600,
+     "seconds": 13.205034292011987,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 114,
+     "completion_tokens": 1600,
+     "seconds": 19.14672033401439,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/number_theory/516.json",
+   "repeat": 1,
+   "gold": "2516_8",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 342,
+   "completion_tokens": 4800,
+   "total_tokens": 5142,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 41.775523209013045,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     null,
+     null,
+     null
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 0,
+    "chosen_index": 0
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 114,
+     "completion_tokens": 1600,
+     "seconds": 13.304680707980879,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 114,
+     "completion_tokens": 1600,
+     "seconds": 13.309725957980845,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 114,
+     "completion_tokens": 1600,
+     "seconds": 15.148406957974657,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/number_theory/516.json",
+   "repeat": 2,
+   "gold": "2516_8",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 342,
+   "completion_tokens": 4800,
+   "total_tokens": 5142,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 43.72463862498989,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     null,
+     null,
+     null
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 0,
+    "chosen_index": 0
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 114,
+     "completion_tokens": 1600,
+     "seconds": 15.662979500018992,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 114,
+     "completion_tokens": 1600,
+     "seconds": 14.127987749991007,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 114,
+     "completion_tokens": 1600,
+     "seconds": 13.921120000013616,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/number_theory/516.json",
+   "repeat": 3,
+   "gold": "2516_8",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 342,
+   "completion_tokens": 4800,
+   "total_tokens": 5142,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 50.790622833010275,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     null,
+     null,
+     null
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 0,
+    "chosen_index": 0
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 114,
+     "completion_tokens": 1600,
+     "seconds": 16.686041457985993,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "To convert the",
+     "prompt_tokens": 114,
+     "completion_tokens": 1600,
+     "seconds": 17.404130209004506,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 114,
+     "completion_tokens": 1600,
+     "seconds": 16.686494958004914,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/number_theory/516.json",
+   "repeat": 4,
+   "gold": "2516_8",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 342,
+   "completion_tokens": 4800,
+   "total_tokens": 5142,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 43.004719500022475,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     null,
+     null,
+     null
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 0,
+    "chosen_index": 0
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 114,
+     "completion_tokens": 1600,
+     "seconds": 13.610547917021904,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 114,
+     "completion_tokens": 1600,
+     "seconds": 12.488912000029813,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 114,
+     "completion_tokens": 1600,
+     "seconds": 16.890795207989868,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/precalculus/1146.json",
+   "repeat": 0,
+   "gold": "\\frac{35}{64}",
+   "predicted": "\\frac{35}{64}",
+   "correct": true,
+   "prompt_tokens": 1017,
+   "completion_tokens": 5512,
+   "total_tokens": 6529,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 58.46782279101899,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     null,
+     null,
+     "35/64"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 1,
+    "chosen_index": 2
+   },
+   "text": "The identity \\((\\sin x)^7 = a \\sin 7x + b \\sin 5x + c \\sin 3x + d \\sin x\\) can be expanded using the formula for odd powers of sine:\n\n\\[\n\\sin^n x = \\frac{1}{2^{n-1}} \\sum_{k=0}^{(n-1)/2} (-1)^{\\frac{n-1}{2}-k} \\binom{n}{k} \\sin\\big((n-2k)x\\big).\n\\]\n\nFor \\(n = 7\\), we have \\(\\frac{n-1}{2} = 3\\), so:\n\n\\[\n\\begin{aligned}\nk=0 &: (-1)^3 \\binom{7}{0} \\sin 7x = -\\sin 7x, \\\\\nk=1 &: (-1)^2 \\binom{7}{1} \\sin 5x = +7 \\sin 5x, \\\\\nk=2 &: (-1)^1 \\binom{7}{2} \\sin 3x = -21 \\sin 3x, \\\\\nk=3 &: (-1)^0 \\binom{7}{3} \\sin x = +35 \\sin x.\n\\end{aligned}\n\\]\n\nSumming these and dividing by \\(2^{6} = 64\\) gives:\n\n\\[\n(\\sin x)^7 = \\frac{35 \\sin x - 21 \\sin 3x + 7 \\sin 5x - \\sin 7x}{64}.\n\\]\n\nComparing coefficients with the given form, we identify \\(d = \\frac{35}{64}\\).\n\nAnswer: \\frac{35}{64}",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The identity \\((\\sin x)^7 = a \\sin 7x + b \\sin 5x + c \\sin 3x + d \\sin x\\) can be verified by expressing \\(\\sin x\\) in terms of complex exponentials:\n\n\\[\n\\sin x = \\frac{e^{ix} - e^{-ix}}{2i}.\n\\]\n\nRaising to the 7th power:\n\n\\[\n(\\sin x)^7 = \\frac{(e^{ix} - e^{-ix})^7}{(2i)^7}.\n\\]\n\nExpand the numerator using the binomial theorem:\n\n\\[\n(e^{ix} - e^{-ix})^7 = \\sum_{k=0}^7 \\binom{7}{k} (-1)^k e^{i(7-2k)x}.\n\\]\n\nThe terms pair up as \\(e^{inx} - e^{-inx} = 2i \\sin nx\\):\n\n- \\(e^{i7x} - e^{-i7x} = 2i \\sin 7x\\),\n- \\(-7e",
+     "prompt_tokens": 150,
+     "completion_tokens": 1600,
+     "seconds": 13.204281582962722,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 150,
+     "completion_tokens": 1600,
+     "seconds": 15.04761975002475,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "The identity \\((\\sin x)^7 = a \\sin 7x + b \\sin 5x + c \\sin 3x + d \\sin x\\) can be expanded using the formula for odd powers of sine:\n\n\\[\n\\sin^n x = \\frac{1}{2^{n-1}} \\sum_{k=0}^{(n-1)/2} (-1)^{\\frac{n-1}{2}-k} \\binom{n}{k} \\sin\\big((n-2k)x\\big).\n\\]\n\nFor \\(n = 7\\), we have \\(\\frac{n-1}{2} = 3\\), so:\n\n\\[\n\\begin{aligned}\nk=0 &: (-1)^3 \\binom{7}{0} \\sin 7x = -\\sin 7x, \\\\\nk=1 &: (-1)^2 \\binom{7}{1} \\sin 5x = +7 \\sin 5x, \\\\\nk=2 &: (-1)^1 \\binom{7}{2} \\sin 3x = -21 \\sin 3x, \\\\\nk=3 &: (-1)^0 \\binom{7}{3} \\sin x = +35 \\sin x.\n\\end{aligned}\n\\]\n\nSumming these and dividing by \\(2^{6} = 64\\) gives:\n\n\\[\n(\\sin x)^7 = \\frac{35 \\sin x - 21 \\sin 3x + 7 \\sin 5x - \\sin 7x}{64}.\n\\]\n\nComparing coefficients with the given form, we identify \\(d = \\frac{35}{64}\\).\n\nAnswer: \\frac{35}{64}",
+     "prompt_tokens": 150,
+     "completion_tokens": 1246,
+     "seconds": 20.480913000006694,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 567,
+     "completion_tokens": 1066,
+     "seconds": 9.716720208991319,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/precalculus/1146.json",
+   "repeat": 1,
+   "gold": "\\frac{35}{64}",
+   "predicted": "\\frac{35}{64}",
+   "correct": true,
+   "prompt_tokens": 1041,
+   "completion_tokens": 5840,
+   "total_tokens": 6881,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 51.094866707979236,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "35/64",
+     null,
+     null
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 1,
+    "chosen_index": 0
+   },
+   "text": "The expression \\((\\sin x)^7\\) can be expanded using complex exponentials. Write \\(\\sin x = \\frac{e^{ix} - e^{-ix}}{2i}\\). Then\n\n\\[\n(\\sin x)^7 = \\frac{1}{(2i)^7}(e^{ix} - e^{-ix})^7.\n\\]\n\nSince \\((2i)^7 = 128i^7 = -128i\\), and expanding \\((e^{ix} - e^{-ix})^7\\) via the binomial theorem gives\n\n\\[\n(e^{ix} - e^{-ix})^7 = \\sum_{k=0}^7 \\binom{7}{k}(-1)^k e^{i(7-2k)x},\n\\]\n\nwe group the terms into sines:\n\n\\[\n(e^{ix} - e^{-ix})^7 = 2i\\bigl(\\sin 7x - 7\\sin 5x + 21\\sin 3x - 35\\sin x\\bigr).\n\\]\n\nSubstituting back,\n\n\\[\n(\\sin x)^7 = \\frac{2i}{-128i}\\bigl(\\sin 7x - 7\\sin 5x + 21\\sin 3x - 35\\sin x\\bigr)\n= -\\frac{1}{64}\\sin 7x + \\frac{7}{64}\\sin 5x - \\frac{21}{64}\\sin 3x + \\frac{35}{64}\\sin x.\n\\]\n\nComparing with the given form \\(a\\sin 7x + b\\sin 5x + c\\sin 3x + d\\sin x\\), we identify \\(d = \\frac{35}{64}\\).\n\nAnswer: \\frac{35}{64}",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The expression \\((\\sin x)^7\\) can be expanded using complex exponentials. Write \\(\\sin x = \\frac{e^{ix} - e^{-ix}}{2i}\\). Then\n\n\\[\n(\\sin x)^7 = \\frac{1}{(2i)^7}(e^{ix} - e^{-ix})^7.\n\\]\n\nSince \\((2i)^7 = 128i^7 = -128i\\), and expanding \\((e^{ix} - e^{-ix})^7\\) via the binomial theorem gives\n\n\\[\n(e^{ix} - e^{-ix})^7 = \\sum_{k=0}^7 \\binom{7}{k}(-1)^k e^{i(7-2k)x},\n\\]\n\nwe group the terms into sines:\n\n\\[\n(e^{ix} - e^{-ix})^7 = 2i\\bigl(\\sin 7x - 7\\sin 5x + 21\\sin 3x - 35\\sin x\\bigr).\n\\]\n\nSubstituting back,\n\n\\[\n(\\sin x)^7 = \\frac{2i}{-128i}\\bigl(\\sin 7x - 7\\sin 5x + 21\\sin 3x - 35\\sin x\\bigr)\n= -\\frac{1}{64}\\sin 7x + \\frac{7}{64}\\sin 5x - \\frac{21}{64}\\sin 3x + \\frac{35}{64}\\sin x.\n\\]\n\nComparing with the given form \\(a\\sin 7x + b\\sin 5x + c\\sin 3x + d\\sin x\\), we identify \\(d = \\frac{35}{64}\\).\n\nAnswer: \\frac{35}{64}",
+     "prompt_tokens": 150,
+     "completion_tokens": 1574,
+     "seconds": 13.102614749979693,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 150,
+     "completion_tokens": 1600,
+     "seconds": 17.608145709033124,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "The identity \\((\\sin x)^7 = a \\sin 7x + b \\sin 5x + c \\sin 3x + d \\sin x\\) can be derived using complex exponentials. Write \\(\\sin x = \\frac{e^{ix} - e^{-ix}}{2i}\\), then raise to the 7th power:\n\n\\[\n(\\sin x)^7 = \\frac{1}{(2i)^7}(e",
+     "prompt_tokens": 150,
+     "completion_tokens": 1600,
+     "seconds": 11.567878041998483,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 591,
+     "completion_tokens": 1066,
+     "seconds": 8.802125082991552,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/precalculus/1146.json",
+   "repeat": 2,
+   "gold": "\\frac{35}{64}",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 450,
+   "completion_tokens": 4800,
+   "total_tokens": 5250,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 35.73885445902124,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     null,
+     null,
+     null
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 0,
+    "chosen_index": 0
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 150,
+     "completion_tokens": 1600,
+     "seconds": 11.157747165998444,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 150,
+     "completion_tokens": 1600,
+     "seconds": 11.36448291601846,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "The given identity expresses \\((\\sin x)^7\\) as a linear combination of \\(\\sin 7x\\), \\(\\sin 5x\\), \\(\\sin 3x\\), and \\(\\sin x\\). To find the coefficient \\(d\\) of \\(\\sin x\\), we can use complex exponentials.\n\nRecall that \\(\\sin x = \\frac{e^{ix} - e^{-ix}}{2i}\\). Then\n\\[\n(\\sin x)^7 = \\frac{(e^{ix} - e^{-ix})^7}{(2i)^7}.\n\\]\nExpand the numerator using the binomial theorem:\n\\[\n(e^{ix} - e^{-ix})^7 = \\sum_{k=0}^{7} \\binom{7}{k} e^{i(7-2k)x} (-1)^k.\n\\]\nSeparating terms with positive and negative exponents and using \\(e^{imx} - e^{-imx} = 2i \\sin(mx)\\), we obtain\n\\[\n(e^{ix} - e^{-ix})^7 = 2i\\left(\\sin 7x - 7\\sin 5x + 21\\sin 3x - 35\\sin x\\right).\n\\]\nThe denominator is \\((2i)^7 = 128 i^7 = -128i\\). Dividing gives\n\\[\n(\\sin x)^7 = \\frac{2i\\left(\\sin 7x - 7\\sin 5x + 21\\sin 3x - 35\\sin x\\right)}{-128i} = -\\frac{1}{64}\\sin 7x + \\frac{7}{64}\\sin 5x - \\frac{21}{64}\\sin 3x + \\frac{35}{64}\\sin x.\n\\]\nComparing with the given form \\(a \\sin 7",
+     "prompt_tokens": 150,
+     "completion_tokens": 1600,
+     "seconds": 13.205611124983989,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/precalculus/1146.json",
+   "repeat": 3,
+   "gold": "\\frac{35}{64}",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 450,
+   "completion_tokens": 4800,
+   "total_tokens": 5250,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 45.360061625018716,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     null,
+     null,
+     null
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 0,
+    "chosen_index": 0
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 150,
+     "completion_tokens": 1600,
+     "seconds": 13.204895708011463,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 150,
+     "completion_tokens": 1600,
+     "seconds": 12.795538624981418,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 150,
+     "completion_tokens": 1600,
+     "seconds": 19.34938016702654,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/precalculus/1146.json",
+   "repeat": 4,
+   "gold": "\\frac{35}{64}",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 450,
+   "completion_tokens": 4800,
+   "total_tokens": 5250,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 38.7064841670217,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     null,
+     null,
+     null
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 0,
+    "chosen_index": 0
+   },
+   "text": "The identity \\((\\sin x)^7 = a \\sin 7x + b \\sin 5x + c \\sin 3x + d \\sin x\\) can be derived using complex exponentials. Write \\(\\sin x = \\frac{e^{ix} - e^{-ix}}{2i}\\). Then\n\\[\n(\\sin x)^7 = \\frac{1}{(2i)^7}(e^{ix} - e^{-ix})^7.\n\\]\nExpand the binomial:\n\\[\n(e^{ix} - e^{-ix})^7 = \\sum_{k=0}^7 \\binom{7}{k} (-1)^k e^{i(7-2k)x}.\n\\]\nGroup terms to form sines:\n\\[\n= (e^{i7x} - e^{-i7x}) - 7(e^{i5x} - e^{-i5x}) + 21(e^{i3x} - e^{-i3x}) - 35(e^{ix} - e^{-ix}).\n\\]\nSince \\(e^{inx} - e^{-inx} = 2i \\sin nx\\), this becomes\n\\[\n2i\\bigl(\\sin 7x - 7\\sin 5x + 21\\sin 3x - 35\\sin x\\bigr).\n\\]\nNow \\((2i)^7 = 128i^7 = 128(-i) = -128i\\). Thus\n\\[\n(\\sin x)^7 = \\frac{2i}{-128i}\\bigl(\\sin 7x - 7\\sin 5x +",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The identity \\((\\sin x)^7 = a \\sin 7x + b \\sin 5x + c \\sin 3x + d \\sin x\\) can be derived using complex exponentials. Write \\(\\sin x = \\frac{e^{ix} - e^{-ix}}{2i}\\). Then\n\\[\n(\\sin x)^7 = \\frac{1}{(2i)^7}(e^{ix} - e^{-ix})^7.\n\\]\nExpand the binomial:\n\\[\n(e^{ix} - e^{-ix})^7 = \\sum_{k=0}^7 \\binom{7}{k} (-1)^k e^{i(7-2k)x}.\n\\]\nGroup terms to form sines:\n\\[\n= (e^{i7x} - e^{-i7x}) - 7(e^{i5x} - e^{-i5x}) + 21(e^{i3x} - e^{-i3x}) - 35(e^{ix} - e^{-ix}).\n\\]\nSince \\(e^{inx} - e^{-inx} = 2i \\sin nx\\), this becomes\n\\[\n2i\\bigl(\\sin 7x - 7\\sin 5x + 21\\sin 3x - 35\\sin x\\bigr).\n\\]\nNow \\((2i)^7 = 128i^7 = 128(-i) = -128i\\). Thus\n\\[\n(\\sin x)^7 = \\frac{2i}{-128i}\\bigl(\\sin 7x - 7\\sin 5x +",
+     "prompt_tokens": 150,
+     "completion_tokens": 1600,
+     "seconds": 12.638550625008065,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 150,
+     "completion_tokens": 1600,
+     "seconds": 13.362389625050128,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 150,
+     "completion_tokens": 1600,
+     "seconds": 12.695126667036675,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/intermediate_algebra/1837.json",
+   "repeat": 0,
+   "gold": "34",
+   "predicted": "34",
+   "correct": true,
+   "prompt_tokens": 1672,
+   "completion_tokens": 5412,
+   "total_tokens": 7084,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 46.080082250002306,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "34",
+     "34",
+     "34"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 3,
+    "chosen_index": 0
+   },
+   "text": "The function \\( f(x) = x^3 - 49x^2 + 623x - 2015 \\) has roots \\( r_1, r_2, r_3 \\). By Vieta's formulas, the sum of the roots of \\( f \\) is \\( r_1 + r_2 + r_3 = 49 \\).\n\nGiven \\( g(x) = f(x + 5) \\), the roots of \\( g \\) are the values \\( x \\) such that \\( x + 5 = r_i \\), i.e., \\( x = r_i - 5 \\). Therefore, the roots of \\( g \\) are \\( r_1 - 5, r_2 - 5, r_3 - 5 \\).\n\nThe sum of the roots of \\( g \\) is:\n\\[\n(r_1 - 5) + (r_2 - 5) + (r_3 - 5) = (r_1 + r_2 + r_3) - 15 = 49 - 15 = 34.\n\\]\n\nAnswer: 34",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The function \\( f(x) = x^3 - 49x^2 + 623x - 2015 \\) has roots \\( r_1, r_2, r_3 \\). By Vieta's formulas, the sum of the roots of \\( f \\) is \\( r_1 + r_2 + r_3 = 49 \\).\n\nGiven \\( g(x) = f(x + 5) \\), the roots of \\( g \\) are the values \\( x \\) such that \\( x + 5 = r_i \\), i.e., \\( x = r_i - 5 \\). Therefore, the roots of \\( g \\) are \\( r_1 - 5, r_2 - 5, r_3 - 5 \\).\n\nThe sum of the roots of \\( g \\) is:\n\\[\n(r_1 - 5) + (r_2 - 5) + (r_3 - 5) = (r_1 + r_2 + r_3) - 15 = 49 - 15 = 34.\n\\]\n\nAnswer: 34",
+     "prompt_tokens": 149,
+     "completion_tokens": 660,
+     "seconds": 7.163170208979864,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The roots of \\(g(x) = f(x + 5)\\) are the numbers \\(r_i - 5\\), where \\(r_i\\) are the roots of \\(f(x)\\). By Vieta's formulas, the sum of the roots of \\(f(x) = x^3 - 49x^2 + 623x - 2015\\) is \\(49\\). Therefore, the sum of the roots of \\(g\\) is \\(49 - 3 \\cdot 5 = 34\\).\n\nAnswer: 34",
+     "prompt_tokens": 149,
+     "completion_tokens": 611,
+     "seconds": 5.721159624983557,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The function \\(g(x) = f(x+5)\\) shifts the graph of \\(f\\) left by 5 units. If the roots of \\(f(x)\\) are \\(r_1, r_2, r_3\\), then the roots of \\(g(x)\\) are \\(r_1 - 5, r_2 - 5, r_3 - 5\\). By Vieta's formulas, the sum of the roots of \\(f\\) is \\(49\\) (since the coefficient of \\(x^2\\) is \\(-49\\)). Therefore, the sum of the roots of \\(g\\) is \\(49 - 3 \\times 5 = 34\\).\n\nAlternatively, expanding \\(g(x) = (x+5)^3 - 49(x+5)^2 + 623(x+5) - 2015\\) gives \\(g(x) = x^3 - 34x^2 + 208x\\), and the sum of its roots is again \\(34\\).\n\nAnswer: 34",
+     "prompt_tokens": 149,
+     "completion_tokens": 943,
+     "seconds": 6.762131374969613,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 460,
+     "completion_tokens": 1066,
+     "seconds": 8.494481417001225,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_2",
+     "text": "The roots of \\(g(x) = f(x+5)\\) are \\(r_i -",
+     "prompt_tokens": 330,
+     "completion_tokens": 1066,
+     "seconds": 9.622186208958738,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 435,
+     "completion_tokens": 1066,
+     "seconds": 8.29363133298466,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/intermediate_algebra/1837.json",
+   "repeat": 1,
+   "gold": "34",
+   "predicted": "34",
+   "correct": true,
+   "prompt_tokens": 1728,
+   "completion_tokens": 5849,
+   "total_tokens": 7577,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 73.21250500000315,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "34",
+     "34",
+     "34"
+    ],
+    "verifier_scores": [
+     10.0,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 2,
+    "chosen_index": 0
+   },
+   "text": "The roots of \\(g(x) = f(x+5)\\) are the values of \\(x\\) such that \\(f(x+5)=0\\). If \\(r_1, r_2, r_3\\) are the roots of \\(f\\), then the roots of \\(g\\) are \\(r_1 - 5\\), \\(r_2 - 5\\), \\(r_3 - 5\\). Their sum is \\((r_1 + r_2 + r_3) - 15\\).\n\nBy Vieta's formulas for \\(f(x) = x^3 - 49x^2 + 623x - 2015\\), the sum of the roots is \\(-\\text{(coefficient of }x^2) = -(-49) = 49\\).\n\nTherefore, the sum of the roots of \\(g\\) is \\(49 - 15 = 34\\).\n\nAnswer: 34",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The roots of \\(g(x) = f(x+5)\\) are the values of \\(x\\) such that \\(f(x+5)=0\\). If \\(r_1, r_2, r_3\\) are the roots of \\(f\\), then the roots of \\(g\\) are \\(r_1 - 5\\), \\(r_2 - 5\\), \\(r_3 - 5\\). Their sum is \\((r_1 + r_2 + r_3) - 15\\).\n\nBy Vieta's formulas for \\(f(x) = x^3 - 49x^2 + 623x - 2015\\), the sum of the roots is \\(-\\text{(coefficient of }x^2) = -(-49) = 49\\).\n\nTherefore, the sum of the roots of \\(g\\) is \\(49 - 15 = 34\\).\n\nAnswer: 34",
+     "prompt_tokens": 149,
+     "completion_tokens": 711,
+     "seconds": 13.100259834027383,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The sum of the roots of \\(g\\) can be found by analyzing the effect of the substitution \\(x \\to x+5\\). \n\nGiven \\(f(x) = x^3 - 49x^2 + 623x - 2015\\), the sum of its roots is \\(49\\) (by Vieta's formulas, since the coefficient of \\(x^2\\) is \\(-49\\) and the leading coefficient is \\(1\\)). \n\nThe function \\(g(x) = f(x+5)\\) has roots that are each \\(5\\) less than the roots of \\(f\\). Therefore, the sum of the roots of \\(g\\) is \\(49 - 3 \\cdot 5 = 34\\).\n\nAlternatively, expanding \\(g(x)\\) directly yields:\n\\[\ng(x) = (x+5)^3 - 49(x+5)^2 + 623(x+5) - 2015 = x^3 - 34x^2 + 208x,\n\\]\nand the sum of its roots is \\(34\\).\n\nAnswer: 34",
+     "prompt_tokens": 149,
+     "completion_tokens": 1316,
+     "seconds": 10.237017416977324,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The function \\(f(x) = x^3 - 49x^2 + 623x - 2015\\) is a cubic polynomial. By Vieta's formulas, the sum of its roots is equal to the coefficient of \\(x^2\\) taken with the opposite sign, which is \\(49\\).\n\nThe function \\(g(x) = f(x + 5)\\) is a horizontal shift of \\(f\\) to the left by 5 units. If \\(r_1, r_2, r_3\\) are the roots of \\(f\\), then the roots of \\(g\\) are \\(r_1 - 5, r_2 - 5, r_3 - 5\\). The sum of the roots of \\(g\\) is therefore:\n\\[\n(r_1 + r_2 + r_3) - 3 \\cdot 5 = 49 - 15 = 34.\n\\]\n\nAnswer: 34",
+     "prompt_tokens": 149,
+     "completion_tokens": 624,
+     "seconds": 5.932338625018019,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "Score: 10  \nAnswer",
+     "prompt_tokens": 412,
+     "completion_tokens": 1066,
+     "seconds": 24.780470333993435,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 452,
+     "completion_tokens": 1066,
+     "seconds": 8.59456804196816,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 417,
+     "completion_tokens": 1066,
+     "seconds": 10.543991082988214,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/intermediate_algebra/1837.json",
+   "repeat": 2,
+   "gold": "34",
+   "predicted": "34",
+   "correct": true,
+   "prompt_tokens": 1695,
+   "completion_tokens": 5243,
+   "total_tokens": 6938,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 47.41211733297678,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "34",
+     "34",
+     "34"
+    ],
+    "verifier_scores": [
+     10.0,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 2,
+    "chosen_index": 0
+   },
+   "text": "The function \\( f(x) = x^3 - 49x^2 + 623x - 2015 \\) is a cubic polynomial. By Vieta's formulas, the sum of its roots is equal to the coefficient of \\( x^2 \\) with the opposite sign, which is \\( 49 \\).\n\nThe function \\( g(x) = f(x + 5) \\) shifts the graph of \\( f \\) left by 5 units. If \\( r_1, r_2, r_3 \\) are the roots of \\( f \\), then the roots of \\( g \\) are \\( r_1 - 5, r_2 - 5, r_3 - 5 \\). Their sum is:\n\\[\n(r_1 - 5) + (r_2 - 5) + (r_3 - 5) = (r_1 + r_2 + r_3) - 15 = 49 - 15 = 34.\n\\]\n\nAnswer: 34",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The function \\( f(x) = x^3 - 49x^2 + 623x - 2015 \\) is a cubic polynomial. By Vieta's formulas, the sum of its roots is equal to the coefficient of \\( x^2 \\) with the opposite sign, which is \\( 49 \\).\n\nThe function \\( g(x) = f(x + 5) \\) shifts the graph of \\( f \\) left by 5 units. If \\( r_1, r_2, r_3 \\) are the roots of \\( f \\), then the roots of \\( g \\) are \\( r_1 - 5, r_2 - 5, r_3 - 5 \\). Their sum is:\n\\[\n(r_1 - 5) + (r_2 - 5) + (r_3 - 5) = (r_1 + r_2 + r_3) - 15 = 49 - 15 = 34.\n\\]\n\nAnswer: 34",
+     "prompt_tokens": 149,
+     "completion_tokens": 582,
+     "seconds": 7.571568374987692,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The roots of \\(g(x) = f(x+5)\\) are the roots of \\(f\\) shifted by \\(-5\\). The sum of the roots of \\(f(x) = x^3 - 49x^2 + 623x - 2015\\) is \\(49\\) by Vieta's formulas. Shifting each root by \\(-5\\) subtracts \\(3 \\times 5 = 15\\) from the sum, giving \\(49 - 15 = 34\\). Alternatively, expanding \\(g(x)\\) yields \\(x^3 - 34x^2 + 208x\\), whose sum of roots is \\(34\\).\n\nAnswer: 34",
+     "prompt_tokens": 149,
+     "completion_tokens": 840,
+     "seconds": 7.265994792047422,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The function \\( f(x) = x^3 - 49x^2 + 623x - 2015 \\) is a cubic polynomial. By Vieta's formulas, the sum of its roots is equal to the coefficient of \\( x^2 \\) with the opposite sign. Here, the coefficient is \\(-49\\), so the sum of the roots of \\( f \\) is \\( 49 \\).\n\nThe function \\( g(x) = f(x + 5) \\) shifts the graph of \\( f \\) left by 5 units. If \\( r_1, r_2, r_3 \\) are the roots of \\( f \\), then the roots of \\( g \\) are \\( r_1 - 5, r_2 - 5, r_3 - 5 \\). The sum of the roots of \\( g \\) is therefore:\n\n\\[\n(r_1 + r_2 + r_3) - 3 \\cdot 5 = 49 - 15 = 34.\n\\]\n\nAnswer: 34",
+     "prompt_tokens": 149,
+     "completion_tokens": 623,
+     "seconds": 5.320560416963417,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "Score: 10  \nAnswer: 3",
+     "prompt_tokens": 440,
+     "completion_tokens": 1066,
+     "seconds": 8.806585457990877,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 364,
+     "completion_tokens": 1066,
+     "seconds": 9.108524291019421,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "The solution correctly applies Vieta's formulas to find the sum of the roots of \\(f\\) as 49, and then shifts each root by 5 to obtain the roots of \\(g\\), resulting in a sum of \\(49 -",
+     "prompt_tokens": 444,
+     "completion_tokens": 1066,
+     "seconds": 9.317164375039283,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/intermediate_algebra/1837.json",
+   "repeat": 3,
+   "gold": "34",
+   "predicted": "34",
+   "correct": true,
+   "prompt_tokens": 1710,
+   "completion_tokens": 5813,
+   "total_tokens": 7523,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 55.18947629199829,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "34",
+     "34",
+     "34"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 3,
+    "chosen_index": 0
+   },
+   "text": "The function \\( g(x) = f(x + 5) \\) has roots that are each 5 less than the roots of \\( f \\). Since \\( f(x) = x^3 - 49x^2 + 623x - 2015 \\) is a cubic polynomial, the sum of its roots is given by Vieta's formulas as 49. Shifting each root by \\(-5\\) reduces the sum by \\( 3 \\times 5 = 15 \\), so the sum of the roots of \\( g \\) is \\( 49 - 15 = 34 \\). Alternatively, expanding \\( g(x) \\) gives \\( x^3 - 34x^2 + 208x \\), and the sum of its roots is indeed 34.\n\nAnswer: 34",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The function \\( g(x) = f(x + 5) \\) has roots that are each 5 less than the roots of \\( f \\). Since \\( f(x) = x^3 - 49x^2 + 623x - 2015 \\) is a cubic polynomial, the sum of its roots is given by Vieta's formulas as 49. Shifting each root by \\(-5\\) reduces the sum by \\( 3 \\times 5 = 15 \\), so the sum of the roots of \\( g \\) is \\( 49 - 15 = 34 \\). Alternatively, expanding \\( g(x) \\) gives \\( x^3 - 34x^2 + 208x \\), and the sum of its roots is indeed 34.\n\nAnswer: 34",
+     "prompt_tokens": 149,
+     "completion_tokens": 1028,
+     "seconds": 9.412957084015943,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The roots of \\(g(x) = f(x+5)\\) are the values \\(x\\) such that \\(x+5\\) is a root of \\(f\\). If \\(t_1, t_2, t_3\\) are the roots of \\(f\\), then the roots of \\(g\\) are \\(t_1-5, t_2-5, t_3-5\\).\n\nThe sum of the roots of \\(f\\) is given by the coefficient of \\(x^2\\) with opposite sign: \\(t_1+t_2+t_3 = 49\\).\n\nThe sum of the roots of \\(g\\) is\n\\[\n(t_1-5) + (t_2-5) + (t_3-5) = (t_1+t_2+t_3) - 15 = 49 - 15 = 34.\n\\]\n\nAnswer: 34",
+     "prompt_tokens": 149,
+     "completion_tokens": 618,
+     "seconds": 5.122065500007011,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The function \\( f(x) = x^3 - 49x^2 + 623x - 2015 \\) has roots \\( r_1, r_2, r_3 \\). By Vieta's formulas, the sum of the roots of \\( f \\) is \\( 49 \\).\n\nGiven \\( g(x) = f(x + 5) \\), the roots of \\( g \\) are the values \\( x \\) such that \\( x + 5 = r_i \\), i.e., \\( x = r_i - 5 \\). The sum of the roots of \\( g \\) is therefore\n\\[\n(r_1 - 5) + (r_2 - 5) + (r_3 - 5) = (r_1 + r_2 + r_3) - 15 = 49 - 15 = 34.\n\\]\n\nAlternatively, expanding \\( g(x) \\) gives \\( g(x) = x^3 - 34x^2 + 208x \\), and the sum of its roots is indeed 34.\n\nAnswer: 34",
+     "prompt_tokens": 149,
+     "completion_tokens": 969,
+     "seconds": 7.149947541998699,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 396,
+     "completion_tokens": 1066,
+     "seconds": 15.87560825003311,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 406,
+     "completion_tokens": 1066,
+     "seconds": 9.314724500000011,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 461,
+     "completion_tokens": 1066,
+     "seconds": 8.290830791986082,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/intermediate_algebra/1837.json",
+   "repeat": 4,
+   "gold": "34",
+   "predicted": "34",
+   "correct": true,
+   "prompt_tokens": 1834,
+   "completion_tokens": 5832,
+   "total_tokens": 7666,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 55.39768116601044,
+   "cut_off_calls": 2,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "34",
+     "34",
+     "34"
+    ],
+    "verifier_scores": [
+     10.0,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 2,
+    "chosen_index": 0
+   },
+   "text": "The roots of \\(g(x) = f(x+5)\\) are the values of \\(x\\) such that \\(f(x+5) = 0\\). If \\(r\\) is a root of \\(f\\), then \\(x+5 = r\\), so the roots of \\(g\\) are \\(r - 5\\).\n\nFor \\(f(x) = x^3 - 49x^2 + 623x - 2015\\), the sum of its roots (by Vieta's formulas) is \\(49\\) (the coefficient of \\(x^2\\) with opposite sign).\n\nThe three roots of \\(g\\) are each 5 less than the roots of \\(f\\), so their sum is \\(49 - 3 \\cdot 5 = 34\\).\n\nAnswer: 34",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The roots of \\(g(x) = f(x+5)\\) are the values of \\(x\\) such that \\(f(x+5) = 0\\). If \\(r\\) is a root of \\(f\\), then \\(x+5 = r\\), so the roots of \\(g\\) are \\(r - 5\\).\n\nFor \\(f(x) = x^3 - 49x^2 + 623x - 2015\\), the sum of its roots (by Vieta's formulas) is \\(49\\) (the coefficient of \\(x^2\\) with opposite sign).\n\nThe three roots of \\(g\\) are each 5 less than the roots of \\(f\\), so their sum is \\(49 - 3 \\cdot 5 = 34\\).\n\nAnswer: 34",
+     "prompt_tokens": 149,
+     "completion_tokens": 649,
+     "seconds": 6.126805208041333,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The function \\( f(x) = x^3 - 49x^2 + 623x - 2015 \\) is a cubic polynomial. The sum of its roots, by Vieta's formulas, is \\( 49 \\) (since the coefficient of \\( x^2 \\) is \\(-49\\)).\n\nGiven \\( g(x) = f(x + 5) \\), the roots of \\( g \\) are the roots of \\( f \\) shifted left by 5. If the roots of \\( f \\) are \\( r_1, r_2, r_3 \\), then the roots of \\( g \\) are \\( r_1 - 5, r_2 - 5, r_3 - 5 \\). Their sum is \\( (r_1 + r_2 + r_3) - 15 = 49 - 15 = 34 \\).\n\nAlternatively, expanding \\( g(x) \\):\n\\[\ng(x) = (x+5)^3 - 49(x+5)^2 + 623(x+5) - 2015 = x^3 - 34x^2 + 208x.\n\\]\nThe sum of the roots of this cubic is \\( 34 \\).\n\nAnswer: 34",
+     "prompt_tokens": 149,
+     "completion_tokens": 1008,
+     "seconds": 9.634079708019271,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The function \\(g(x) = f(x+5)\\) is obtained by shifting \\(f\\) left by 5 units. If the roots of \\(f(x)\\) are \\(r_1, r_2, r_3\\), then the roots of \\(g(x)\\) are \\(r_1 - 5, r_2 - 5, r_3 - 5\\). The sum of the roots of \\(f\\) is given by Vieta's formulas: the coefficient of \\(x^2\\) in \\(f(x) = x^3 - 49x^2 + 623x - 2015\\) is \\(-49\\), so the sum of the roots of \\(f\\) is \\(49\\). Therefore, the sum of the roots of \\(g\\) is \\(49 - 3 \\cdot 5 = 34\\).\n\nAlternatively, expanding \\(g(x)\\) directly:\n\\[\ng(x) = (x+5)^3 - 49(x+5)^2 + 623(x+5) - 2015 = x^3 - 34x^2 + 208x.\n\\]\nThe roots of \\(g(x)\\) are \\(0\\) and the roots of \\(x^2 - 34x + 208 = 0\\), and their sum is clearly \\(34\\).\n\nAnswer: 34",
+     "prompt_tokens": 149,
+     "completion_tokens": 1087,
+     "seconds": 13.6156938750064,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "Score: 10  \nAnswer: 34",
+     "prompt_tokens": 383,
+     "completion_tokens": 956,
+     "seconds": 7.163651124981698,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 497,
+     "completion_tokens": 1066,
+     "seconds": 7.778812417003792,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 507,
+     "completion_tokens": 1066,
+     "seconds": 11.056743875029497,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/algebra/1078.json",
+   "repeat": 0,
+   "gold": "(-\\sqrt{3}, \\sqrt{3})",
+   "predicted": "(-\\sqrt{3}, \\sqrt{3})",
+   "correct": true,
+   "prompt_tokens": 1649,
+   "completion_tokens": 6597,
+   "total_tokens": 8246,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 65.43114637502003,
+   "cut_off_calls": 1,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "(-\\sqrt{3},\\sqrt{3})",
+     "(-\\sqrt{3},\\sqrt{3})",
+     "(-\\sqrt{3},\\sqrt{3})"
+    ],
+    "verifier_scores": [
+     10.0,
+     10.0,
+     null
+    ],
+    "verifier_parse_failures": 1,
+    "chosen_index": 0
+   },
+   "text": "The inequality is \\(-4 < x^4 + 4x^2 < 21\\).  \nSince \\(x^4 + 4x^2 = (x^2)^2 + 4x^2 \\ge 0\\) for all real \\(x\\), the left part \\(-4 < x^4 + 4x^2\\) is always true.  \nWe only need to solve \\(x^4 + 4x^2 < 21\\).  \nLet \\(y = x^2 \\ge 0\\). Then \\(y^2 + 4y - 21 < 0\\).  \nFactor: \\((y + 7)(y - 3) < 0\\). The roots are \\(y = -7\\) and \\(y = 3\\).  \nSince \\(y \\ge 0\\), the inequality holds for \\(0 \\le y < 3\\).  \nThus \\(x^2 < 3\\), which gives \\(-\\sqrt{3} < x < \\sqrt{3}\\).\n\nAnswer: (-\\sqrt{3}, \\sqrt{3})",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The inequality is \\(-4 < x^4 + 4x^2 < 21\\).  \nSince \\(x^4 + 4x^2 = (x^2)^2 + 4x^2 \\ge 0\\) for all real \\(x\\), the left part \\(-4 < x^4 + 4x^2\\) is always true.  \nWe only need to solve \\(x^4 + 4x^2 < 21\\).  \nLet \\(y = x^2 \\ge 0\\). Then \\(y^2 + 4y - 21 < 0\\).  \nFactor: \\((y + 7)(y - 3) < 0\\). The roots are \\(y = -7\\) and \\(y = 3\\).  \nSince \\(y \\ge 0\\), the inequality holds for \\(0 \\le y < 3\\).  \nThus \\(x^2 < 3\\), which gives \\(-\\sqrt{3} < x < \\sqrt{3}\\).\n\nAnswer: (-\\sqrt{3}, \\sqrt{3})",
+     "prompt_tokens": 120,
+     "completion_tokens": 1599,
+     "seconds": 23.704137875000015,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The inequality is \\(-4 < x^4 + 4x^2 < 21\\). Let \\(y = x^2\\), so \\(y \\ge 0\\) and the expression becomes \\(y^2 + 4y\\). The inequality splits into two parts:\n\n1. \\(y^2 + 4y > -4 \\implies y^2 + 4y + 4 > 0 \\implies (y+2)^2 > 0\\), which holds for all \\(y \\neq -2\\). Since \\(y \\ge 0\\), this is always true.\n\n2. \\(y^2 + 4y < 21 \\implies y^2 + 4y - 21 < 0 \\implies (y+7)(y-3) < 0\\). The roots are \\(y = -7\\) and \\(y = 3\\), so the inequality holds for \\(-7 < y < 3\\). Intersecting with \\(y \\ge 0\\) gives \\(0 \\le y < 3\\).\n\nSince \\(y = x^2\\), we have \\(0 \\le x^2 < 3\\), which means \\(-\\sqrt{3} < x < \\sqrt{3}\\).\n\nAnswer: \\boxed{(-\\sqrt{3}, \\sqrt{3})}",
+     "prompt_tokens": 120,
+     "completion_tokens": 1078,
+     "seconds": 7.927377457963303,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The inequality is \\(-4 < x^4 + 4x^2 < 21\\). Since \\(x^4 + 4x^2 \\ge 0\\) for all real \\(x\\), the left part \\(-4 < x^4 + 4x^2\\) is always true. We only need to solve \\(x^4 + 4x^2 < 21\\).\n\nSubstitute \\(y = x^2 \\ge 0\\) to get \\(y^2 + 4y - 21 < 0\\). Factoring gives \\((y + 7)(y - 3) < 0\\). Because \\(y + 7 > 0\\) for \\(y \\ge 0\\), this simplifies to \\(y - 3 < 0\\), or \\(y < 3\\). Thus \\(x^2 < 3\\), which yields \\(-\\sqrt{3} < x < \\sqrt{3}\\).\n\nIn interval notation, the solution is \\((- \\sqrt{3}, \\sqrt{3})\\).\n\nAnswer: \\boxed{(-\\sqrt{3}, \\sqrt{3})}",
+     "prompt_tokens": 120,
+     "completion_tokens": 930,
+     "seconds": 9.315412500000093,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "Score: 10  \nAnswer: (-\\sqrt{3}, \\sqrt{3})",
+     "prompt_tokens": 415,
+     "completion_tokens": 997,
+     "seconds": 9.57805820798967,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_2",
+     "text": "Score: 10  \nAnswer: (-\\sqrt{3}, \\sqrt{3})",
+     "prompt_tokens": 456,
+     "completion_tokens": 927,
+     "seconds": 6.69342616701033,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 418,
+     "completion_tokens": 1066,
+     "seconds": 8.189067666011397,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/algebra/1078.json",
+   "repeat": 1,
+   "gold": "(-\\sqrt{3}, \\sqrt{3})",
+   "predicted": "(-\\sqrt{3}, \\sqrt{3})",
+   "correct": true,
+   "prompt_tokens": 1714,
+   "completion_tokens": 6080,
+   "total_tokens": 7794,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 57.445461291994434,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "(-\\sqrt{3},\\sqrt{3})",
+     "(-\\sqrt{3},\\sqrt{3})",
+     "(-\\sqrt{3},\\sqrt{3})"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 3,
+    "chosen_index": 0
+   },
+   "text": "The inequality \\(-4 < x^4 + 4x^2 < 21\\) can be split into two parts. Since \\(x^4 + 4x^2 \\ge 0\\) for all real \\(x\\), the left inequality \\(-4 < x^4 + 4x^2\\) is always true. We only need to solve \\(x^4 + 4x^2 < 21\\).\n\nLet \\(y = x^2 \\ge 0\\). The inequality becomes \\(y^2 + 4y - 21 < 0\\). Factoring the quadratic gives \\((y + 7)(y - 3) < 0\\), which holds for \\(-7 < y < 3\\). Because \\(y \\ge 0\\), this reduces to \\(0 \\le y < 3\\), or \\(x^2 < 3\\). Taking square roots yields \\(-\\sqrt{3} < x < \\sqrt{3}\\).\n\nThus the solution set in interval notation is \\((-\\sqrt{3}, \\sqrt{3})\\).\n\nAnswer: \\boxed{(-\\sqrt{3}, \\sqrt{3})}",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The inequality \\(-4 < x^4 + 4x^2 < 21\\) can be split into two parts. Since \\(x^4 + 4x^2 \\ge 0\\) for all real \\(x\\), the left inequality \\(-4 < x^4 + 4x^2\\) is always true. We only need to solve \\(x^4 + 4x^2 < 21\\).\n\nLet \\(y = x^2 \\ge 0\\). The inequality becomes \\(y^2 + 4y - 21 < 0\\). Factoring the quadratic gives \\((y + 7)(y - 3) < 0\\), which holds for \\(-7 < y < 3\\). Because \\(y \\ge 0\\), this reduces to \\(0 \\le y < 3\\), or \\(x^2 < 3\\). Taking square roots yields \\(-\\sqrt{3} < x < \\sqrt{3}\\).\n\nThus the solution set in interval notation is \\((-\\sqrt{3}, \\sqrt{3})\\).\n\nAnswer: \\boxed{(-\\sqrt{3}, \\sqrt{3})}",
+     "prompt_tokens": 120,
+     "completion_tokens": 735,
+     "seconds": 6.034546290989965,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The inequality is \\(-4 < x^4 + 4x^2 < 21\\). Since \\(x^4 + 4x^2 = (x^2)^2 + 4x^2 \\ge 0\\) for all real \\(x\\), the left part \\(-4 < x^4 + 4x^2\\) is always true. We only need to solve the right part:\n\n\\[\nx^4 + 4x^2 < 21\n\\]\n\nLet \\(y = x^2\\) (with \\(y \\ge 0\\)). Then the inequality becomes:\n\n\\[\ny^2 + 4y < 21 \\quad \\Longrightarrow \\quad y^2 + 4y - 21 < 0\n\\]\n\nFactor or use the quadratic formula: the roots are \\(y = 3\\) and \\(y = -7\\). The quadratic is negative between the roots:\n\n\\[\n-7 < y < 3\n\\]\n\nSince \\(y = x^2 \\ge 0\\), we intersect with \\(y \\ge 0\\) to get \\(0 \\le y < 3\\). Thus:\n\n\\[\n0 \\le x^2 < 3 \\quad \\Longrightarrow \\quad -\\sqrt{3} < x < \\sqrt{3}\n\\]\n\nThe endpoints are excluded because the original inequality is strict. In interval notation, the solution is:\n\nAnswer: \\((-\\sqrt{3}, \\sqrt{3})\\)",
+     "prompt_tokens": 120,
+     "completion_tokens": 1004,
+     "seconds": 10.951267833996098,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The inequality is \\(-4 < x^4 + 4x^2 < 21\\). Let \\(t = x^2 \\ge 0\\). Then the expression becomes \\(t^2 + 4t\\).\n\nThe inequality splits into two parts:\n1. \\(t^2 + 4t > -4 \\implies t^2 + 4t + 4 > 0 \\implies (t+2)^2 > 0\\), which is always true for all real \\(t\\).\n2. \\(t^2 + 4t < 21 \\implies t^2 + 4t - 21 < 0 \\implies (t - 3)(t + 7) < 0\\).\n\nThe quadratic \\((t - 3)(t + 7)\\) is negative between its roots \\(-7\\) and \\(3\\), so \\(-7 < t < 3\\). Since \\(t = x^2 \\ge 0\\), we intersect with \\(t \\ge 0\\) to get \\(0 \\le t < 3\\).\n\nThus \\(x^2 < 3\\), which gives \\(-\\sqrt{3} < x < \\sqrt{3}\\).\n\nAnswer: \\boxed{(-\\sqrt{3}, \\sqrt{3})}",
+     "prompt_tokens": 120,
+     "completion_tokens": 1143,
+     "seconds": 12.798485999985132,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 421,
+     "completion_tokens": 1066,
+     "seconds": 8.495573292020708,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 487,
+     "completion_tokens": 1066,
+     "seconds": 9.18414354196284,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 446,
+     "completion_tokens": 1066,
+     "seconds": 9.95857087499462,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/algebra/1078.json",
+   "repeat": 2,
+   "gold": "(-\\sqrt{3}, \\sqrt{3})",
+   "predicted": "(-\\sqrt{3}, \\sqrt{3})",
+   "correct": true,
+   "prompt_tokens": 1745,
+   "completion_tokens": 6320,
+   "total_tokens": 8065,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 65.42986266699154,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "(-\\sqrt{3},\\sqrt{3})",
+     "(-\\sqrt{3},\\sqrt{3})",
+     "(-\\sqrt{3},\\sqrt{3})"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     10.0
+    ],
+    "verifier_parse_failures": 2,
+    "chosen_index": 2
+   },
+   "text": "The inequality is \\(-4 < x^4 + 4x^2 < 21\\). Let \\(y = x^2\\), so \\(y \\ge 0\\) and the expression becomes \\(y^2 + 4y\\). The left part \\(-4 < y^2 + 4y\\) is always true because \\(y^2 + 4y \\ge 0 > -4\\). The right part \\(y^2 + 4y < 21\\) gives \\(y^2 + 4y - 21 < 0\\), which factors as \\((y + 7)(y - 3) < 0\\). This holds for \\(-7 < y < 3\\). Since \\(y \\ge 0\\), we have \\(0 \\le y < 3\\), so \\(x^2 < 3\\). This implies \\(-\\sqrt{3} < x < \\sqrt{3}\\). The endpoints are excluded because the inequality is strict.\n\nAnswer: (-\\sqrt{3}, \\sqrt{3})",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The inequality is \\(-4 < x^4 + 4x^2 < 21\\). Let \\(y = x^2 \\ge 0\\). Then the inequality becomes \\(-4 < y^2 + 4y < 21\\).\n\nFirst, solve the left inequality:  \n\\(y^2 + 4y > -4 \\implies y^2 + 4y + 4 > 0 \\implies (y+2)^2 > 0\\).  \nSince \\((y+2)^2 \\ge 0\\) for all real \\(y\\) and equality only at \\(y = -2\\), and \\(y \\ge 0\\), this inequality always holds.\n\nNow solve the right inequality:  \n\\(y^2 + 4y < 21 \\implies y^2 + 4y - 21 < 0 \\implies (y+7)(y-3) < 0\\).  \nThe roots are \\(y = -7\\) and \\(y = 3\\). The product is negative for \\(-7 < y < 3\\). With \\(y \\ge 0\\), this gives \\(0 \\le y < 3\\).\n\nSince \\(y = x^2\\), we have \\(0 \\le x^2 < 3\\), which means \\(-\\sqrt{3} < x < \\sqrt{3}\\).\n\nIn interval notation, the solution is \\((-\\sqrt{3}, \\sqrt{3})\\).\n\nAnswer: \\boxed{(-\\sqrt{3}, \\sqrt{3})}",
+     "prompt_tokens": 120,
+     "completion_tokens": 817,
+     "seconds": 6.237331375014037,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The inequality \\(-4 < x^4 + 4x^2 < 21\\) splits into two parts. Since \\(x^4 + 4x^2 \\ge 0\\) for all real \\(x\\), the left inequality \\(-4 < x^4 + 4x^2\\) is always true. The problem reduces to solving the right inequality:\n\n\\[x^4 + 4x^2 < 21\\]\n\nLet \\(y = x^2\\) (with \\(y \\ge 0\\)). The inequality becomes:\n\n\\[y^2 + 4y - 21 < 0\\]\n\nFactor or use the quadratic formula to find roots:\n\n\\[y = \\frac{-4 \\pm \\sqrt{16 + 84}}{2} = \\frac{-4 \\pm 10}{2}\\]\n\nThis gives \\(y = 3\\) and \\(y = -7\\). The quadratic is negative between its roots: \\(-7 < y < 3\\). Since \\(y = x^2 \\ge 0\\), we have:\n\n\\[0 \\le y < 3 \\quad\\Longrightarrow\\quad x^2 < 3\\]\n\nThus, \\(x\\) satisfies \\(-\\sqrt{3} < x < \\sqrt{3}\\).\n\nIn interval notation, the solution is:\n\n\\[\n\\boxed{(-\\sqrt{3}, \\sqrt{3})}\n\\]\n\nAnswer: \\((-\\sqrt{3}, \\sqrt{3})\\)",
+     "prompt_tokens": 120,
+     "completion_tokens": 946,
+     "seconds": 8.496034082956612,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The inequality is \\(-4 < x^4 + 4x^2 < 21\\). Let \\(y = x^2\\), so \\(y \\ge 0\\) and the expression becomes \\(y^2 + 4y\\). The left part \\(-4 < y^2 + 4y\\) is always true because \\(y^2 + 4y \\ge 0 > -4\\). The right part \\(y^2 + 4y < 21\\) gives \\(y^2 + 4y - 21 < 0\\), which factors as \\((y + 7)(y - 3) < 0\\). This holds for \\(-7 < y < 3\\). Since \\(y \\ge 0\\), we have \\(0 \\le y < 3\\), so \\(x^2 < 3\\). This implies \\(-\\sqrt{3} < x < \\sqrt{3}\\). The endpoints are excluded because the inequality is strict.\n\nAnswer: (-\\sqrt{3}, \\sqrt{3})",
+     "prompt_tokens": 120,
+     "completion_tokens": 1359,
+     "seconds": 17.40652262500953,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 502,
+     "completion_tokens": 1066,
+     "seconds": 8.493511000007857,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 484,
+     "completion_tokens": 1066,
+     "seconds": 16.278149499965366,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "Score: 10  \nAnswer: (-\\sqrt{3}, \\sqrt{3",
+     "prompt_tokens": 399,
+     "completion_tokens": 1066,
+     "seconds": 8.49523208400933,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/algebra/1078.json",
+   "repeat": 3,
+   "gold": "(-\\sqrt{3}, \\sqrt{3})",
+   "predicted": "(-\\sqrt{3}, \\sqrt{3})",
+   "correct": true,
+   "prompt_tokens": 1664,
+   "completion_tokens": 6613,
+   "total_tokens": 8277,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 62.56619958404917,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "(-\\sqrt{3},\\sqrt{3})",
+     "(-\\sqrt{3},\\sqrt{3})",
+     "(-\\sqrt{3},\\sqrt{3})"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 3,
+    "chosen_index": 0
+   },
+   "text": "The inequality is \\(-4 < x^4 + 4x^2 < 21\\). Let \\(t = x^2 \\ge 0\\). Then the inequality becomes \\(-4 < t^2 + 4t < 21\\).\n\nFirst, solve \\(-4 < t^2 + 4t\\):\n\\[t^2 + 4t + 4 > 0 \\implies (t+2)^2 > 0.\\]\nSince \\(t \\ge 0\\), \\(t+2 > 0\\), so this holds for all \\(t \\ge 0\\).\n\nNext, solve \\(t^2 + 4t < 21\\):\n\\[t^2 + 4t - 21 < 0 \\implies (t+7)(t-3) < 0.\\]\nThe roots are \\(t = -7\\) and \\(t = 3\\). The quadratic is negative between the roots: \\(-7 < t < 3\\). With \\(t \\ge 0\\), we get \\(0 \\le t < 3\\).\n\nSince \\(t = x^2\\), we have \\(0 \\le x^2 < 3\\), which gives \\(-\\sqrt{3} < x < \\sqrt{3}\\).\n\nAnswer: \\((-\\sqrt{3}, \\sqrt{3})\\)",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The inequality is \\(-4 < x^4 + 4x^2 < 21\\). Let \\(t = x^2 \\ge 0\\). Then the inequality becomes \\(-4 < t^2 + 4t < 21\\).\n\nFirst, solve \\(-4 < t^2 + 4t\\):\n\\[t^2 + 4t + 4 > 0 \\implies (t+2)^2 > 0.\\]\nSince \\(t \\ge 0\\), \\(t+2 > 0\\), so this holds for all \\(t \\ge 0\\).\n\nNext, solve \\(t^2 + 4t < 21\\):\n\\[t^2 + 4t - 21 < 0 \\implies (t+7)(t-3) < 0.\\]\nThe roots are \\(t = -7\\) and \\(t = 3\\). The quadratic is negative between the roots: \\(-7 < t < 3\\). With \\(t \\ge 0\\), we get \\(0 \\le t < 3\\).\n\nSince \\(t = x^2\\), we have \\(0 \\le x^2 < 3\\), which gives \\(-\\sqrt{3} < x < \\sqrt{3}\\).\n\nAnswer: \\((-\\sqrt{3}, \\sqrt{3})\\)",
+     "prompt_tokens": 120,
+     "completion_tokens": 1144,
+     "seconds": 7.876630332961213,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The given inequality is \\(-4 < x^4 + 4x^2 < 21\\). Since \\(x^4 + 4x^2 \\ge 0\\) for all real \\(x\\), the left part \\(-4 < x^4 + 4x^2\\) is always true. Thus we only need to solve the right part:\n\n\\[\nx^4 + 4x^2 < 21.\n\\]\n\nLet \\(y = x^2 \\ge 0\\). The inequality becomes:\n\n\\[\ny^2 + 4y - 21 < 0.\n\\]\n\nFactor the quadratic: \\((y - 3)(y + 7) < 0\\). Since \\(y + 7 > 0\\) for all \\(y \\ge 0\\), the product is negative when \\(y - 3 < 0\\), i.e., \\(0 \\le y < 3\\). Therefore, \\(x^2 < 3\\), which gives:\n\n\\[\n-\\sqrt{3} < x < \\sqrt{3}.\n\\]\n\nIn interval notation, the solution is \\((-\\sqrt{3}, \\sqrt{3})\\).\n\nAnswer: \\boxed{(-\\sqrt{3}, \\sqrt{3})}",
+     "prompt_tokens": 120,
+     "completion_tokens": 1152,
+     "seconds": 13.923311916994862,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The inequality is \\(-4 < x^4 + 4x^2 < 21\\). Since \\(x^4 + 4x^2 \\ge 0\\) for all real \\(x\\), the left inequality \\(-4 < x^4 + 4x^2\\) is always true. We only need to solve \\(x^4 + 4x^2 < 21\\).\n\nLet \\(y = x^2 \\ge 0\\). The inequality becomes \\(y^2 + 4y - 21 < 0\\). Factoring or using the quadratic formula gives roots \\(y = 3\\) and \\(y = -7\\). The quadratic is negative between its roots: \\(-7 < y < 3\\). With \\(y \\ge 0\\), this reduces to \\(0 \\le y < 3\\), so \\(x^2 < 3\\).\n\nThus \\(|x| < \\sqrt{3}\\), or \\(x \\in (-\\sqrt{3}, \\sqrt{3})\\).\n\nAnswer: (-\\sqrt{3}, \\sqrt{3})",
+     "prompt_tokens": 120,
+     "completion_tokens": 1119,
+     "seconds": 10.494867417030036,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 457,
+     "completion_tokens": 1066,
+     "seconds": 10.181431208970025,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_2",
+     "text": "The left inequality \\(-4 < x^4 + 4x^2\\) is always true because \\(x^4 + 4x^2 \\ge 0\\) for all real \\(x\\). The right inequality \\(x^4 + 4x^2 < 21\\) is solved by substituting \\(y = x^2 \\ge 0\\), giving \\(y^2 + 4y",
+     "prompt_tokens": 440,
+     "completion_tokens": 1066,
+     "seconds": 11.977813250035979,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "The left inequality \\(-4 < x^4 + 4x^2\\) is always true because \\(x^4 + ",
+     "prompt_tokens": 407,
+     "completion_tokens": 1066,
+     "seconds": 8.090382041991688,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/algebra/1078.json",
+   "repeat": 4,
+   "gold": "(-\\sqrt{3}, \\sqrt{3})",
+   "predicted": "(-\\sqrt{3}, \\sqrt{3})",
+   "correct": true,
+   "prompt_tokens": 1243,
+   "completion_tokens": 5654,
+   "total_tokens": 6897,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 52.21864525001729,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     null,
+     "(-\\sqrt{3},\\sqrt{3})",
+     "(-\\sqrt{3},\\sqrt{3})"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 2,
+    "chosen_index": 1
+   },
+   "text": "The inequality is \\(-4 < x^4 + 4x^2 < 21\\). Let \\(y = x^2 \\ge 0\\). Then the expression becomes \\(y^2 + 4y\\).\n\nFirst, check the left part: \\(-4 < y^2 + 4y\\).  \nSince \\(y^2 + 4y = (y+2)^2 - 4 \\ge -4\\) for all real \\(y\\), and for \\(y \\ge 0\\) it is always strictly greater than \\(-4\\), this condition is always satisfied.\n\nNow solve the right part: \\(y^2 + 4y < 21\\).  \nRearrange: \\(y^2 + 4y - 21 < 0\\). Factor: \\((y+7)(y-3) < 0\\).  \nThe roots are \\(y = -7\\) and \\(y = 3\\). The quadratic is negative between the roots, so \\(-7 < y < 3\\).  \nSince \\(y = x^2 \\ge 0\\), we intersect with \\(y \\ge 0\\) to get \\(0 \\le y < 3\\).\n\nThus \\(x^2 < 3\\), which gives \\(-\\sqrt{3} < x < \\sqrt{3}\\).\n\nAnswer: \\((-\\sqrt{3}, \\sqrt{3})\\)\n\n\\boxed{(-\\sqrt{3}, \\sqrt{3})}",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The inequality is \\(-4 < x^4 + 4x^2 < 21\\). Since \\(x^4 + 4x^2 \\ge 0\\) for all real \\(x\\), the left part \\(-4 < x^4 + 4x^2\\) is always true. Thus we only need to solve \\(x^4 + 4x^2 < 21\\).\n\nLet \\(y = x^2\\) (with \\(y \\ge 0\\)). The inequality becomes \\(y^2 + 4y - 21 < 0\\). Solving the quadratic equation \\(y^2 + 4",
+     "prompt_tokens": 120,
+     "completion_tokens": 1600,
+     "seconds": 13.571202791004907,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "The inequality is \\(-4 < x^4 + 4x^2 < 21\\). Let \\(y = x^2 \\ge 0\\). Then the expression becomes \\(y^2 + 4y\\).\n\nFirst, check the left part: \\(-4 < y^2 + 4y\\).  \nSince \\(y^2 + 4y = (y+2)^2 - 4 \\ge -4\\) for all real \\(y\\), and for \\(y \\ge 0\\) it is always strictly greater than \\(-4\\), this condition is always satisfied.\n\nNow solve the right part: \\(y^2 + 4y < 21\\).  \nRearrange: \\(y^2 + 4y - 21 < 0\\). Factor: \\((y+7)(y-3) < 0\\).  \nThe roots are \\(y = -7\\) and \\(y = 3\\). The quadratic is negative between the roots, so \\(-7 < y < 3\\).  \nSince \\(y = x^2 \\ge 0\\), we intersect with \\(y \\ge 0\\) to get \\(0 \\le y < 3\\).\n\nThus \\(x^2 < 3\\), which gives \\(-\\sqrt{3} < x < \\sqrt{3}\\).\n\nAnswer: \\((-\\sqrt{3}, \\sqrt{3})\\)\n\n\\boxed{(-\\sqrt{3}, \\sqrt{3})}",
+     "prompt_tokens": 120,
+     "completion_tokens": 1151,
+     "seconds": 12.222297542029992,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The inequality is \\(-4 < x^4 + 4x^2 < 21\\). Since \\(x^4 + 4x^2 \\ge 0\\) for all real \\(x\\) (with equality at \\(x = 0\\)), the left part \\(-4 < x^4 + 4x^2\\) is always true. We only need to solve \\(x^4 + 4x^2 < 21\\).\n\nSubstitute \\(y = x^2 \\ge 0\\) to get \\(y^2 + 4y - 21 < 0\\). Factoring gives \\((y + 7)(y - 3) < 0\\), so \\(-7 < y < 3\\). With \\(y \\ge 0\\), this reduces to \\(0 \\le y < 3\\), or \\(x^2 < 3\\).\n\nThus, \\(x \\in (-\\sqrt{3}, \\sqrt{3})\\).\n\nAnswer: (-\\sqrt{3}, \\sqrt{3})",
+     "prompt_tokens": 120,
+     "completion_tokens": 771,
+     "seconds": 6.481369207962416,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1600,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 486,
+     "completion_tokens": 1066,
+     "seconds": 10.939820000028703,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 397,
+     "completion_tokens": 1066,
+     "seconds": 8.986225500004366,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1066,
+     "finish_reason": "length"
+    }
+   ]
+  }
+ ]
+}

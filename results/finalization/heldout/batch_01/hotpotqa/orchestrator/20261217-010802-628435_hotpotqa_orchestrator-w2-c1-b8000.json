@@ -1,0 +1,1794 @@
+{
+ "summary": {
+  "run_date": "2026-12-17T01:08:02+04:00",
+  "task": "hotpotqa",
+  "task_options": {},
+  "method": "orchestrator",
+  "config": {
+   "workers": 2,
+   "concurrency": 1
+  },
+  "completion_budget": 8000,
+  "temperature": 0.7,
+  "model_override": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "seed": 0,
+  "offset": 0,
+  "n_items": 5,
+  "repeats": 5,
+  "git_commit": "9879173",
+  "items_sha256": "3f4ec368da1813a54b3eea6e2e40d0f6a7fb11596c1eea5300753b2510fde265",
+  "resolved_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "provider_fingerprint": "7ca1fa200f1e82535aa1c0528805a664662797e31b0bb80ac7ad72634c68fa27",
+  "sample_namespace": "heldout-v1/hotpotqa/orchestrator/b8000",
+  "finished": true,
+  "runs": 25,
+  "accuracy": 0.6,
+  "no_answer": 1,
+  "cut_off_calls": 21,
+  "runs_with_cut_off_calls": 20,
+  "prompt_tokens": 155349,
+  "completion_tokens": 109596,
+  "total_tokens": 264945,
+  "mean_total_tokens_per_run": 10597.8,
+  "runs_missing_token_counts": 0,
+  "calls": 100,
+  "cached_calls": 0,
+  "wall_clock_seconds": 1109.63,
+  "models": [
+   "nvidia/nemotron-3.5-lightning-30b-a3b"
+  ],
+  "mean_f1": 0.7809523809523808
+ },
+ "runs": [
+  {
+   "id": "hotpotqa-5ae3f1bb5542995ad6573cbe",
+   "repeat": 0,
+   "gold": "Achimenes",
+   "predicted": "Achimenes",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 5064,
+   "completion_tokens": 5642,
+   "total_tokens": 10706,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 47.91005537501769,
+   "cut_off_calls": 1,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Determine the botanical classification of Brassia from the supplied documents.",
+     "Determine the botanical classification of Achimenes from the supplied documents."
+    ],
+    "planner_fallback": false
+   },
+   "text": "Answer: Achimenes",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "[\n  \"Determine the botanical classification of Brassia from the supplied documents.\",\n  \"Determine the botanical classification of Achimenes from the supplied documents.\"\n]\nAnswer: Achimenes",
+     "prompt_tokens": 1231,
+     "completion_tokens": 1811,
+     "seconds": 20.005761832988355,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "worker_1",
+     "text": "",
+     "prompt_tokens": 1232,
+     "completion_tokens": 2000,
+     "seconds": 14.306858458963688,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_2",
+     "text": "Achimenes is explicitly classified in the documents as \"a genus of about 25 species of tropical and subtropical rhizomatous perennial herbs in the flowering plant family Gesneriaceae\" ([7]). Brassia, by contrast, is described as \"a genus of orchids classified in the Oncidiinae subtribe\" ([3]), with no designation as a herb. Therefore, Achimenes is the type of herb in question.\n\nAnswer: Achimenes",
+     "prompt_tokens": 1233,
+     "completion_tokens": 1294,
+     "seconds": 9.340705375012476,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "synthesizer",
+     "text": "Answer: Achimenes",
+     "prompt_tokens": 1368,
+     "completion_tokens": 537,
+     "seconds": 4.235175292007625,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae3f1bb5542995ad6573cbe",
+   "repeat": 1,
+   "gold": "Achimenes",
+   "predicted": "Achimenes",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 5177,
+   "completion_tokens": 4247,
+   "total_tokens": 9424,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 32.30569129198557,
+   "cut_off_calls": 1,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "Based on the provided documents, Brassia is explicitly described as \"a genus of orchids\" (Doc [3]), while Achimenes is defined as \"a genus of about 25 species of tropical and subtropical rhizomatous perennial herbs\" (Doc [7]). There are no contradictions between the workers' findings; both correctly identify Achimenes as the herb and Brassia as an orchid. Therefore, Achimenes is the type of herb in question.\n\nAnswer: Achimenes",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 1231,
+     "completion_tokens": 2000,
+     "seconds": 13.665324707981199,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "Subtask 1: Identify relevant facts and relationships.\n\n- **Brassia** (Doc [3]): Described as \"a genus of orchids classified in the Oncidiinae subtribe.\" Orchids are not classified as herbs in this context.\n- **Achimenes** (Doc [7]): Explicitly described as \"a genus of about 25 species of tropical and subtropical rhizomatous perennial herbs in the flowering plant family Gesneriaceae.\" The term \"herbs\" is directly used.\n\nConclusion: Based on the provided documents, Achimenes is the type of herb, while Brassia is a genus of orchids.\n\nAnswer: Achimenes",
+     "prompt_tokens": 1231,
+     "completion_tokens": 779,
+     "seconds": 5.827988541976083,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "worker_2",
+     "text": "Based on the provided documents: Brassia is described as \"a genus of orchids\" (Doc [3]), while Achimenes is explicitly defined as \"a genus of about 25 species of tropical and subtropical rhizomatous perennial herbs\" (Doc [7]). Therefore, Achimenes is the type of herb.\n\nAnswer: Achimenes",
+     "prompt_tokens": 1232,
+     "completion_tokens": 705,
+     "seconds": 5.7318463329575025,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "synthesizer",
+     "text": "Based on the provided documents, Brassia is explicitly described as \"a genus of orchids\" (Doc [3]), while Achimenes is defined as \"a genus of about 25 species of tropical and subtropical rhizomatous perennial herbs\" (Doc [7]). There are no contradictions between the workers' findings; both correctly identify Achimenes as the herb and Brassia as an orchid. Therefore, Achimenes is the type of herb in question.\n\nAnswer: Achimenes",
+     "prompt_tokens": 1483,
+     "completion_tokens": 763,
+     "seconds": 7.060488332994282,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae3f1bb5542995ad6573cbe",
+   "repeat": 2,
+   "gold": "Achimenes",
+   "predicted": "Achimenes",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 5057,
+   "completion_tokens": 3271,
+   "total_tokens": 8328,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 30.838203332968988,
+   "cut_off_calls": 1,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "Answer: Achimenes",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 1231,
+     "completion_tokens": 2000,
+     "seconds": 19.58369020797545,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "Answer: Achimenes",
+     "prompt_tokens": 1231,
+     "completion_tokens": 469,
+     "seconds": 3.904700540995691,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "worker_2",
+     "text": "Based on the provided documents, Achimenes is explicitly described as \"a genus of about 25 species of tropical and subtropical rhizomatous perennial herbs in the flowering plant family Gesneriaceae\" (Document [7]). Brassia, by contrast, is classified as \"a genus of orchids\" (Document [3]). Therefore, Achimenes is the type of herb in question.\n\nAnswer: Achimenes",
+     "prompt_tokens": 1232,
+     "completion_tokens": 610,
+     "seconds": 5.239507834019605,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "synthesizer",
+     "text": "Answer: Achimenes",
+     "prompt_tokens": 1363,
+     "completion_tokens": 192,
+     "seconds": 2.0897207500529476,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae3f1bb5542995ad6573cbe",
+   "repeat": 3,
+   "gold": "Achimenes",
+   "predicted": "Achimenes",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 5106,
+   "completion_tokens": 4218,
+   "total_tokens": 9324,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 45.82208683300996,
+   "cut_off_calls": 1,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "Answer: Achimenes",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 1231,
+     "completion_tokens": 2000,
+     "seconds": 22.412103749986272,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "Subtask 1: Relevant facts identified from the documents:\n- Brassia (doc [3]) is explicitly described as \"a genus of orchids classified in the Oncidiinae subtribe.\" Orchids are not categorized as herbs in this context.\n- Achimenes (doc [7]) is explicitly described as \"a genus of about 25 species of tropical and subtropical rhizomatous perennial herbs in the flowering plant family Gesneriaceae.\" The term \"herbs\" is directly used.\n- No overlap or ambiguity: Achimenes is the only one of the two that the source material classifies as a herb.\n\nAnswer: Achimenes",
+     "prompt_tokens": 1231,
+     "completion_tokens": 1126,
+     "seconds": 9.194302541960496,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "worker_2",
+     "text": "Answer: Achimenes",
+     "prompt_tokens": 1232,
+     "completion_tokens": 562,
+     "seconds": 5.220505709003191,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "synthesizer",
+     "text": "Answer: Achimenes",
+     "prompt_tokens": 1412,
+     "completion_tokens": 530,
+     "seconds": 8.070344208972529,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae3f1bb5542995ad6573cbe",
+   "repeat": 4,
+   "gold": "Achimenes",
+   "predicted": "Achimenes",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 5078,
+   "completion_tokens": 4589,
+   "total_tokens": 9667,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 44.86760062497342,
+   "cut_off_calls": 0,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Determine if Brassia is classified as a herb in the provided documents.",
+     "Determine if Achimenes is classified as a herb in the provided documents."
+    ],
+    "planner_fallback": false
+   },
+   "text": "Based on the provided documents, Brassia (Doc [3]) is explicitly classified as \"a genus of orchids,\" with no mention of it being a herb. Achimenes (Doc [7]) is explicitly described as \"a genus of about 25 species of tropical and subtropical rhizomatous perennial herbs.\" Therefore, Achimenes is the type of herb.\n\nAnswer: Achimenes",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "[\n  \"Determine if Brassia is classified as a herb in the provided documents.\",\n  \"Determine if Achimenes is classified as a herb in the provided documents.\"\n]\nAnswer: Achimenes",
+     "prompt_tokens": 1231,
+     "completion_tokens": 1938,
+     "seconds": 24.487693874980323,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "worker_1",
+     "text": "Based on the provided documents:\n- **Brassia** (Doc [3]) is explicitly classified as \"a genus of orchids,\" with no mention of it being a herb.\n- **Achimenes** (Doc [7]) is explicitly described as \"a genus of about 25 species of tropical and subtropical rhizomatous perennial herbs.\"\n\nThus, Achimenes is the type of herb, while Brassia is not classified as one in the documents.\n\nAnswer: Achimenes",
+     "prompt_tokens": 1233,
+     "completion_tokens": 1124,
+     "seconds": 9.927006375044584,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "worker_2",
+     "text": "Answer: Achimenes",
+     "prompt_tokens": 1234,
+     "completion_tokens": 659,
+     "seconds": 4.667933291988447,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "synthesizer",
+     "text": "Based on the provided documents, Brassia (Doc [3]) is explicitly classified as \"a genus of orchids,\" with no mention of it being a herb. Achimenes (Doc [7]) is explicitly described as \"a genus of about 25 species of tropical and subtropical rhizomatous perennial herbs.\" Therefore, Achimenes is the type of herb.\n\nAnswer: Achimenes",
+     "prompt_tokens": 1380,
+     "completion_tokens": 868,
+     "seconds": 5.763398292008787,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a8b56d655429949d91db557",
+   "repeat": 0,
+   "gold": "Nick on Sunset",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 4863,
+   "completion_tokens": 6290,
+   "total_tokens": 11153,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 47.76838458300335,
+   "cut_off_calls": 2,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 1171,
+     "completion_tokens": 2000,
+     "seconds": 17.483835333026946,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "The remaining two seasons of *Kenan & Kel* were filmed at the stage facility known as \"Nick on Sunset theater\" (formally *Nickelodeon on Sunset*), located at 6230 Sunset Boulevard in Hollywood, California, as stated in the production details.\n\nAnswer: Nick on Sunset theater",
+     "prompt_tokens": 1171,
+     "completion_tokens": 1106,
+     "seconds": 7.784089665976353,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "worker_2",
+     "text": "The remaining two seasons of *Kenan & Kel* were filmed at the \"Nick on Sunset theater\" in Hollywood, as explicitly stated in the series overview (Document [3]) and confirmed by the facility description (Document [4]), which identifies it as the stage facility at 6230 Sunset Boulevard in Hollywood, California.\n\nAnswer: Nick on Sunset theater",
+     "prompt_tokens": 1172,
+     "completion_tokens": 1184,
+     "seconds": 7.336878333007917,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "synthesizer",
+     "text": "",
+     "prompt_tokens": 1349,
+     "completion_tokens": 2000,
+     "seconds": 15.134624708036426,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a8b56d655429949d91db557",
+   "repeat": 1,
+   "gold": "Nick on Sunset",
+   "predicted": "Nick on Sunset theater",
+   "correct": false,
+   "f1": 0.8571428571428571,
+   "prompt_tokens": 5003,
+   "completion_tokens": 6083,
+   "total_tokens": 11086,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 62.91450708400225,
+   "cut_off_calls": 1,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "Answer: Nick on Sunset theater",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 1171,
+     "completion_tokens": 2000,
+     "seconds": 26.67757470801007,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "**Subtask 1: Identify relevant facts and relationships**\n\n- **Kenan & Kel** is a Nickelodeon teen sitcom (1996–2000), 4 seasons, 65 episodes + made-for-TV movie, created by Kim Bass, starring Kenan Thompson and Kel Mitchell.\n- **Season filming locations**: First two seasons were filmed at *Nickelodeon Studios* in Orlando, Florida. The remaining two seasons were filmed at *the Nick on Sunset theater in Hollywood* (per doc [3]).\n- **Facility identity**: *Nickelodeon on Sunset* (also called *Nick on Sunset*), formerly the Earl Carroll Theatre, is a stage facility located at **6230 Sunset Boulevard, Hollywood, California** (per doc [4]). It has housed West Coast production of Nickelodeon live-action original series since 1997, starting with the third season of *All That*.\n- **Relationship**: The \"Nick on Sunset theater\" at 6230 Sunset Boulevard is the specific stage facility where seasons 3–4 of *Kenan & Kel* were filmed. This facility is distinct from the Orlando studio used for seasons 1–2.\n\nUncertainty: None identified; all documents consistently corroborate the location and seasonal split.\n\nAnswer: Nick on Sunset theater",
+     "prompt_tokens": 1171,
+     "completion_tokens": 1671,
+     "seconds": 15.433124625007622,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "worker_2",
+     "text": "Answer: Nick on Sunset theater",
+     "prompt_tokens": 1172,
+     "completion_tokens": 1277,
+     "seconds": 9.719353416003287,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "synthesizer",
+     "text": "Answer: Nick on Sunset theater",
+     "prompt_tokens": 1489,
+     "completion_tokens": 1135,
+     "seconds": 11.054124582966324,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a8b56d655429949d91db557",
+   "repeat": 2,
+   "gold": "Nick on Sunset",
+   "predicted": "Nickelodeon on Sunset",
+   "correct": false,
+   "f1": 0.6666666666666666,
+   "prompt_tokens": 4924,
+   "completion_tokens": 4965,
+   "total_tokens": 9889,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 38.80143554095412,
+   "cut_off_calls": 1,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "Answer: Nickelodeon on Sunset",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 1171,
+     "completion_tokens": 2000,
+     "seconds": 16.265990540967323,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "**Subtask 1: Relevant facts & relationships**\n- *Kenan & Kel* is a Nickelodeon teen sitcom that ran for 4 seasons (1996–2000), with 65 episodes + a TV movie.\n- Doc [3] states: \"The first two seasons were filmed at Nickelodeon Studios in Orlando, Florida, and the remaining two were filmed at the Nick on Sunset theater in Hollywood.\"\n- Doc [4] identifies the stage facility at 6230 Sunset Boulevard as *Nickelodeon on Sunset* (also called *Nick on Sunset*), formerly the Earl Carroll Theatre, which has housed West Coast Nickelodeon productions since 1997, starting with the third season of *All That*.\n- Relationship: The \"remaining two seasons\" of *Kenan & Kel* correspond to the productions at *Nickelodeon on Sunset*, the facility at the specified address.\n\nAnswer: Nickelodeon on Sunset",
+     "prompt_tokens": 1171,
+     "completion_tokens": 1044,
+     "seconds": 7.4358694999828,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "worker_2",
+     "text": "Answer: Nickelodeon on Sunset",
+     "prompt_tokens": 1172,
+     "completion_tokens": 1198,
+     "seconds": 9.982296791975386,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "synthesizer",
+     "text": "Answer: Nickelodeon on Sunset",
+     "prompt_tokens": 1410,
+     "completion_tokens": 723,
+     "seconds": 5.097774291993119,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a8b56d655429949d91db557",
+   "repeat": 3,
+   "gold": "Nick on Sunset",
+   "predicted": "Nickelodeon on Sunset",
+   "correct": false,
+   "f1": 0.6666666666666666,
+   "prompt_tokens": 4840,
+   "completion_tokens": 4625,
+   "total_tokens": 9465,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 35.831892666989006,
+   "cut_off_calls": 1,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "Answer: Nickelodeon on Sunset",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 1171,
+     "completion_tokens": 2000,
+     "seconds": 15.195095166040119,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "Answer: Nickelodeon on Sunset",
+     "prompt_tokens": 1171,
+     "completion_tokens": 741,
+     "seconds": 5.878010792017449,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "worker_2",
+     "text": "Based on the provided documents, Doc [3] states: \"The first two seasons were filmed at Nickelodeon Studios in Orlando, Florida, and the remaining two were filmed at the Nick on Sunset theater in Hollywood.\" Doc [4] confirms the formal name and address: \"Nickelodeon on Sunset (also called Nick on Sunset), formerly known as Earl Carroll Theatre, was a stage facility located at 6230 Sunset Boulevard in Hollywood, California.\" Both sources consistently identify the facility as Nickelodeon on Sunset.\n\nAnswer: Nickelodeon on Sunset",
+     "prompt_tokens": 1172,
+     "completion_tokens": 1229,
+     "seconds": 9.005896207992919,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "synthesizer",
+     "text": "Answer: Nickelodeon on Sunset",
+     "prompt_tokens": 1326,
+     "completion_tokens": 655,
+     "seconds": 5.729174999985844,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a8b56d655429949d91db557",
+   "repeat": 4,
+   "gold": "Nick on Sunset",
+   "predicted": "Nickelodeon on Sunset",
+   "correct": false,
+   "f1": 0.6666666666666666,
+   "prompt_tokens": 4738,
+   "completion_tokens": 4234,
+   "total_tokens": 8972,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 38.56394333404023,
+   "cut_off_calls": 1,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "The remaining two seasons of *Kenan & Kel* were filmed at the Nickelodeon on Sunset theater, a stage facility at 6230 Sunset Boulevard in Hollywood, California. This is confirmed across the provided documents: Doc 3 states the remaining two seasons were filmed \"at the Nick on Sunset theater in Hollywood,\" and Doc 4 identifies the facility at that address as \"Nickelodeon on Sunset (also called Nick on Sunset), formerly known as Earl Carroll Theatre.\"\n\nAnswer: Nickelodeon on Sunset",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 1171,
+     "completion_tokens": 2000,
+     "seconds": 18.30310041597113,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "Answer: Nickelodeon on Sunset",
+     "prompt_tokens": 1171,
+     "completion_tokens": 769,
+     "seconds": 5.556865166989155,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "worker_2",
+     "text": "Answer: Nickelodeon on Sunset",
+     "prompt_tokens": 1172,
+     "completion_tokens": 761,
+     "seconds": 9.080671291972976,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "synthesizer",
+     "text": "The remaining two seasons of *Kenan & Kel* were filmed at the Nickelodeon on Sunset theater, a stage facility at 6230 Sunset Boulevard in Hollywood, California. This is confirmed across the provided documents: Doc 3 states the remaining two seasons were filmed \"at the Nick on Sunset theater in Hollywood,\" and Doc 4 identifies the facility at that address as \"Nickelodeon on Sunset (also called Nick on Sunset), formerly known as Earl Carroll Theatre.\"\n\nAnswer: Nickelodeon on Sunset",
+     "prompt_tokens": 1224,
+     "completion_tokens": 704,
+     "seconds": 5.593860333028715,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae4a2e25542996836b02cee",
+   "repeat": 0,
+   "gold": "1860",
+   "predicted": "1860",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 8573,
+   "completion_tokens": 2780,
+   "total_tokens": 11353,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 26.750256083032582,
+   "cut_off_calls": 0,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Identify the county that Milltown, Montana is located in",
+     "Determine the founding year of that county"
+    ],
+    "planner_fallback": false
+   },
+   "text": "The community of Milltown, Montana is located in Missoula County (document [5]), and that county was founded in 1860 (document [4]).\n\nAnswer: 1860",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "[\"Identify the county that Milltown, Montana is located in\", \"Determine the founding year of that county\"]",
+     "prompt_tokens": 2122,
+     "completion_tokens": 1524,
+     "seconds": 16.60894125001505,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "worker_1",
+     "text": "Milltown, Montana is located in Missoula County, as stated in document [5]. Document [4] explicitly states that Missoula County \"was founded in 1860.\"\n\nAnswer: 1860",
+     "prompt_tokens": 2121,
+     "completion_tokens": 513,
+     "seconds": 3.7888008339796215,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "worker_2",
+     "text": "Answer: 1860",
+     "prompt_tokens": 2117,
+     "completion_tokens": 348,
+     "seconds": 2.705451791000087,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "synthesizer",
+     "text": "The community of Milltown, Montana is located in Missoula County (document [5]), and that county was founded in 1860 (document [4]).\n\nAnswer: 1860",
+     "prompt_tokens": 2213,
+     "completion_tokens": 395,
+     "seconds": 3.3252659999998286,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae4a2e25542996836b02cee",
+   "repeat": 1,
+   "gold": "1860",
+   "predicted": "1860",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 8622,
+   "completion_tokens": 3613,
+   "total_tokens": 12235,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 26.926676624978427,
+   "cut_off_calls": 1,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "The community of Milltown, Montana is in Missoula County, which was founded in 1860 according to the provided documents.\n\nAnswer: 1860",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 2122,
+     "completion_tokens": 2000,
+     "seconds": 14.087224208982661,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "The community of Milltown, Montana is located in Missoula County (per document [5]), and Missoula County was founded in 1860 (per document [4]).\n\nAnswer: 1860",
+     "prompt_tokens": 2122,
+     "completion_tokens": 700,
+     "seconds": 5.404391292016953,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "worker_2",
+     "text": "The community of Milltown, Montana is located in Missoula County (doc [5]), and Missoula County was founded in 1860 (doc [4]).\n\nAnswer: 1860",
+     "prompt_tokens": 2123,
+     "completion_tokens": 507,
+     "seconds": 4.344081167015247,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "synthesizer",
+     "text": "The community of Milltown, Montana is in Missoula County, which was founded in 1860 according to the provided documents.\n\nAnswer: 1860",
+     "prompt_tokens": 2255,
+     "completion_tokens": 406,
+     "seconds": 3.0667691249982454,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae4a2e25542996836b02cee",
+   "repeat": 2,
+   "gold": "1860",
+   "predicted": "1860",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 8631,
+   "completion_tokens": 3038,
+   "total_tokens": 11669,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 26.515505207993556,
+   "cut_off_calls": 0,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Identify the county that Milltown, Montana is part of using the provided documents.",
+     "Determine the founding year of the county identified as containing Milltown, Montana using the provided documents."
+    ],
+    "planner_fallback": false
+   },
+   "text": "The county that Milltown, Montana is part of is Missoula County, which the documents explicitly state was founded in 1860.\n\nAnswer: 1860",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "[\n  \"Identify the county that Milltown, Montana is part of using the provided documents.\",\n  \"Determine the founding year of the county identified as containing Milltown, Montana using the provided documents.\"\n]\nAnswer: 1860",
+     "prompt_tokens": 2122,
+     "completion_tokens": 1358,
+     "seconds": 11.261278000019956,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "worker_1",
+     "text": "Milltown, Montana is located in Missoula County, as stated in document [5]. Document [4] explicitly states that Missoula County \"was founded in 1860.\"\n\nAnswer: 1860",
+     "prompt_tokens": 2126,
+     "completion_tokens": 740,
+     "seconds": 5.759418250003364,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "worker_2",
+     "text": "The county containing Milltown, Montana is Missoula County, which the documents state was founded in 1860.\n\nAnswer: 1860",
+     "prompt_tokens": 2129,
+     "completion_tokens": 427,
+     "seconds": 3.3039197079488076,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "synthesizer",
+     "text": "The county that Milltown, Montana is part of is Missoula County, which the documents explicitly state was founded in 1860.\n\nAnswer: 1860",
+     "prompt_tokens": 2254,
+     "completion_tokens": 513,
+     "seconds": 6.166949582984671,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae4a2e25542996836b02cee",
+   "repeat": 3,
+   "gold": "1860",
+   "predicted": "1860",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 8701,
+   "completion_tokens": 3764,
+   "total_tokens": 12465,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 33.887564791948535,
+   "cut_off_calls": 1,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "The community of Milltown, Montana is located in Missoula County (Document [5]), and Document [4] explicitly states that Missoula County was founded in 1860. There are no contradictions or uncertainties in this information.\n\nAnswer: 1860",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 2122,
+     "completion_tokens": 2000,
+     "seconds": 18.29733870801283,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "**Subtask 1: Identify relevant facts and relationships**\n- Document [5] states: \"Milltown is an unincorporated community in Missoula County, Montana, United States.\"\n- Document [4] states: \"Missoula County is a county in the State of Montana… The county was founded in 1860.\"\n- Relationship: Milltown, Montana is located in Missoula County, which was founded in 1860.\n\n**Uncertainty**: None identified; both facts are explicitly stated in the source documents.\n\nAnswer: 1860",
+     "prompt_tokens": 2122,
+     "completion_tokens": 866,
+     "seconds": 6.406659917032812,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "worker_2",
+     "text": "The community of Milltown, Montana is located in Missoula County (Document [5]), and Document [4] explicitly states that Missoula County was founded in 1860.\n\nAnswer: 1860",
+     "prompt_tokens": 2123,
+     "completion_tokens": 552,
+     "seconds": 4.251232667011209,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "synthesizer",
+     "text": "The community of Milltown, Montana is located in Missoula County (Document [5]), and Document [4] explicitly states that Missoula County was founded in 1860. There are no contradictions or uncertainties in this information.\n\nAnswer: 1860",
+     "prompt_tokens": 2334,
+     "completion_tokens": 346,
+     "seconds": 4.90755625005113,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae4a2e25542996836b02cee",
+   "repeat": 4,
+   "gold": "1860",
+   "predicted": "1860",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 8622,
+   "completion_tokens": 2817,
+   "total_tokens": 11439,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 24.56982033397071,
+   "cut_off_calls": 0,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Identify the county that the community of Milltown, Montana is located in.",
+     "Determine the founding year of the county that Milltown, Montana is part of."
+    ],
+    "planner_fallback": false
+   },
+   "text": "The community of Milltown, Montana is located in Missoula County, which the documents state was founded in 1860.\n\nAnswer: 1860",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "[\n  \"Identify the county that the community of Milltown, Montana is located in.\",\n  \"Determine the founding year of the county that Milltown, Montana is part of.\"\n]\nAnswer: 1860",
+     "prompt_tokens": 2122,
+     "completion_tokens": 1369,
+     "seconds": 10.12512537499424,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "worker_1",
+     "text": "The community of Milltown, Montana is located in Missoula County (Document [5]), and Missoula County was founded in 1860 (Document [4]).\n\nAnswer: 1860",
+     "prompt_tokens": 2125,
+     "completion_tokens": 638,
+     "seconds": 5.117060707998462,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "worker_2",
+     "text": "The community of Milltown, Montana is located in Missoula County, which the documents state was founded in 1860.\n\nAnswer: 1860",
+     "prompt_tokens": 2126,
+     "completion_tokens": 424,
+     "seconds": 5.9290676670498215,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "synthesizer",
+     "text": "The community of Milltown, Montana is located in Missoula County, which the documents state was founded in 1860.\n\nAnswer: 1860",
+     "prompt_tokens": 2249,
+     "completion_tokens": 386,
+     "seconds": 3.3743055000086315,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae6316d5542996de7b71b87",
+   "repeat": 0,
+   "gold": "Ricard Rubio i Vives",
+   "predicted": "Ricky Rubio",
+   "correct": false,
+   "f1": 0.3333333333333333,
+   "prompt_tokens": 7927,
+   "completion_tokens": 4003,
+   "total_tokens": 11930,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 30.260891457961407,
+   "cut_off_calls": 1,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "Answer: Ricky Rubio",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 1945,
+     "completion_tokens": 2000,
+     "seconds": 15.400971208990086,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "The documents identify Ricky Rubio as the FC Barcelona signee who was a contender for the Rookie of the Year Award during his time with the Minnesota Timberwolves. Document [5] explicitly states he was \"a contender for the Rookie of the Year Award\" during the 2011–12 season, and Document [2] confirms his signing with FC Barcelona in 2009 before joining the Timberwolves in 2011.\n\nAnswer: Ricky Rubio",
+     "prompt_tokens": 1945,
+     "completion_tokens": 650,
+     "seconds": 4.355089167016558,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "worker_2",
+     "text": "Answer: Ricky Rubio",
+     "prompt_tokens": 1946,
+     "completion_tokens": 721,
+     "seconds": 5.980517874995712,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "synthesizer",
+     "text": "Answer: Ricky Rubio",
+     "prompt_tokens": 2091,
+     "completion_tokens": 632,
+     "seconds": 4.498418834002223,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae6316d5542996de7b71b87",
+   "repeat": 1,
+   "gold": "Ricard Rubio i Vives",
+   "predicted": "Ricky Rubio",
+   "correct": false,
+   "f1": 0.3333333333333333,
+   "prompt_tokens": 8098,
+   "completion_tokens": 4897,
+   "total_tokens": 12995,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 38.248273791978136,
+   "cut_off_calls": 1,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "Answer: Ricky Rubio",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 1945,
+     "completion_tokens": 2000,
+     "seconds": 13.557773499982432,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "**Subtask 1 – Relevant Facts & Relationships:**\n- Ricky Rubio (Ricard Rubio i Vives) signed a six-year contract with FC Barcelona in 2009 after his Spanish club's rights were traded from Joventut (Doc [2]).\n- In 2011, Rubio joined the Minnesota Timberwolves and played his rookie season in 2011–12 (Doc [5]).\n- During that rookie season, Rubio was explicitly identified as \"a contender for the Rookie of the Year Award until he tore his ACL… and was out for the rest of the season\" (Doc [5]).\n- No other FC Barcelona signee in the documents is linked to the Timberwolves or Rookie of the Year contention.\n\n**Uncertainty:** None identified; all facts are directly supported by the supplied documents.\n\nAnswer: Ricky Rubio",
+     "prompt_tokens": 1945,
+     "completion_tokens": 1297,
+     "seconds": 11.963589499995578,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "worker_2",
+     "text": "Ricky Rubio was signed by FC Barcelona in 2009 (Doc [2]) and joined the Minnesota Timberwolves in 2011. According to Doc [5], he was a contender for the Rookie of the Year Award during his debut season before suffering a season-ending knee injury. No other FC Barcelona signee is mentioned in the documents as a Rookie of the Year contender with the Timberwolves.\n\nAnswer: Ricky Rubio",
+     "prompt_tokens": 1946,
+     "completion_tokens": 955,
+     "seconds": 8.493388000002597,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "synthesizer",
+     "text": "Answer: Ricky Rubio",
+     "prompt_tokens": 2262,
+     "completion_tokens": 645,
+     "seconds": 4.208605791965965,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae6316d5542996de7b71b87",
+   "repeat": 2,
+   "gold": "Ricard Rubio i Vives",
+   "predicted": "Ricky Rubio",
+   "correct": false,
+   "f1": 0.3333333333333333,
+   "prompt_tokens": 8021,
+   "completion_tokens": 4445,
+   "total_tokens": 12466,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 40.87120704195695,
+   "cut_off_calls": 1,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "Answer: Ricky Rubio",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 1945,
+     "completion_tokens": 2000,
+     "seconds": 15.035921750008129,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "**Subtask 1: Identify relevant facts and relationships**\n\n- Ricky Rubio (Ricard Rubio i Vives) is a Spanish professional basketball player who signed a six-year contract with FC Barcelona in 2009 (Doc [2]).\n- In 2011, Rubio joined the Minnesota Timberwolves after the Timberwolves acquired his NBA rights (Doc [2]).\n- During the 2011–12 NBA season, Rubio made his Timberwolves debut and was explicitly identified as \"a contender for the Rookie of the Year Award\" until a season-ending knee injury (Doc [5]).\n\n**Findings:** The only player matching all criteria (FC Barcelona signee, Timberwolves player, Rookie of the Year contender) is Ricky Rubio. No other candidates appear in the provided documents.\n\n**Uncertainty:** None identified; the connection is directly supported by multiple documents.\n\nAnswer: Ricky Rubio",
+     "prompt_tokens": 1945,
+     "completion_tokens": 1105,
+     "seconds": 12.909283042012248,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "worker_2",
+     "text": "Answer: Ricky Rubio",
+     "prompt_tokens": 1946,
+     "completion_tokens": 668,
+     "seconds": 7.2428325829678215,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "synthesizer",
+     "text": "Answer: Ricky Rubio",
+     "prompt_tokens": 2185,
+     "completion_tokens": 672,
+     "seconds": 5.662369166035205,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae6316d5542996de7b71b87",
+   "repeat": 3,
+   "gold": "Ricard Rubio i Vives",
+   "predicted": "Ricky Rubio",
+   "correct": false,
+   "f1": 0.3333333333333333,
+   "prompt_tokens": 7832,
+   "completion_tokens": 4078,
+   "total_tokens": 11910,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 39.97032708401093,
+   "cut_off_calls": 1,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "Answer: Ricky Rubio",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 1945,
+     "completion_tokens": 2000,
+     "seconds": 15.20867670798907,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "Answer: Ricky Rubio",
+     "prompt_tokens": 1945,
+     "completion_tokens": 586,
+     "seconds": 14.237234833010007,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "worker_2",
+     "text": "Answer: Ricky Rubio",
+     "prompt_tokens": 1946,
+     "completion_tokens": 828,
+     "seconds": 5.556357417022809,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "synthesizer",
+     "text": "Answer: Ricky Rubio",
+     "prompt_tokens": 1996,
+     "completion_tokens": 664,
+     "seconds": 4.9439630410051905,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae6316d5542996de7b71b87",
+   "repeat": 4,
+   "gold": "Ricard Rubio i Vives",
+   "predicted": "Ricky Rubio",
+   "correct": false,
+   "f1": 0.3333333333333333,
+   "prompt_tokens": 7832,
+   "completion_tokens": 4171,
+   "total_tokens": 12003,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 41.14202437503263,
+   "cut_off_calls": 1,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "Answer: Ricky Rubio",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 1945,
+     "completion_tokens": 2000,
+     "seconds": 19.670557915989775,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "Answer: Ricky Rubio",
+     "prompt_tokens": 1945,
+     "completion_tokens": 633,
+     "seconds": 5.076467917009722,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "worker_2",
+     "text": "Answer: Ricky Rubio",
+     "prompt_tokens": 1946,
+     "completion_tokens": 887,
+     "seconds": 10.784393957990687,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "synthesizer",
+     "text": "Answer: Ricky Rubio",
+     "prompt_tokens": 1996,
+     "completion_tokens": 651,
+     "seconds": 5.5858920000027865,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a75377c55429929fddd8514",
+   "repeat": 0,
+   "gold": "Adelaide Lightning",
+   "predicted": "Adelaide Lightning",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 4412,
+   "completion_tokens": 4471,
+   "total_tokens": 8883,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 35.644734625006095,
+   "cut_off_calls": 1,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "Answer: Adelaide Lightning",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 1071,
+     "completion_tokens": 2000,
+     "seconds": 15.429532709007617,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "Relevant facts identified:\n- The Adelaide Lightning is an Australian professional women's basketball team competing in the WNBL (Doc [6]).\n- Colleen Planeta is an American professional basketball player who currently plays for the Adelaide Lightning in the WNBL (Doc [5]).\n- No other Australian WNBL teams in the provided documents are linked to American players.\n\nAnswer: Adelaide Lightning",
+     "prompt_tokens": 1071,
+     "completion_tokens": 976,
+     "seconds": 7.618071874952875,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "worker_2",
+     "text": "Answer: Adelaide Lightning",
+     "prompt_tokens": 1072,
+     "completion_tokens": 851,
+     "seconds": 7.370642958034296,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "synthesizer",
+     "text": "Answer: Adelaide Lightning",
+     "prompt_tokens": 1198,
+     "completion_tokens": 644,
+     "seconds": 5.201486625010148,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a75377c55429929fddd8514",
+   "repeat": 1,
+   "gold": "Adelaide Lightning",
+   "predicted": "Adelaide Lightning",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 4471,
+   "completion_tokens": 5023,
+   "total_tokens": 9494,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 43.619050915993284,
+   "cut_off_calls": 1,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "The documents explicitly state that the Adelaide Lightning are an Australian professional women's basketball team in the WNBL, and that Colleen Planeta, an American professional basketball player, currently plays for them. No other Australian WNBL team in the provided context is linked to an American player.\n\nAnswer: Adelaide Lightning",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 1071,
+     "completion_tokens": 2000,
+     "seconds": 16.034400500007905,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "**Subtask 1: Identify relevant facts and relationships**\n- The Adelaide Lightning are an Australian professional women's basketball team competing in the WNBL (Doc [6]).\n- Colleen Planeta is an American professional basketball player who currently plays for the Adelaide Lightning in the WNBL (Doc [5]).\n- Relationship: The Adelaide Lightning roster includes an American player, making it the team in question.\n\nAnswer: Adelaide Lightning",
+     "prompt_tokens": 1071,
+     "completion_tokens": 1353,
+     "seconds": 11.107538582989946,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "worker_2",
+     "text": "The documents identify Colleen Planeta, an American professional basketball player, as currently playing for the Adelaide Lightning in the WNBL. The Adelaide Lightning are explicitly described as an Australian professional women's basketball team competing in the Women's National Basketball League.\n\nAnswer: Adelaide Lightning",
+     "prompt_tokens": 1072,
+     "completion_tokens": 956,
+     "seconds": 11.204415125015657,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "synthesizer",
+     "text": "The documents explicitly state that the Adelaide Lightning are an Australian professional women's basketball team in the WNBL, and that Colleen Planeta, an American professional basketball player, currently plays for them. No other Australian WNBL team in the provided context is linked to an American player.\n\nAnswer: Adelaide Lightning",
+     "prompt_tokens": 1257,
+     "completion_tokens": 714,
+     "seconds": 5.250089375011157,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a75377c55429929fddd8514",
+   "repeat": 2,
+   "gold": "Adelaide Lightning",
+   "predicted": "Adelaide Lightning",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 4515,
+   "completion_tokens": 4577,
+   "total_tokens": 9092,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 83.26346033299342,
+   "cut_off_calls": 1,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "Answer: Adelaide Lightning",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 1071,
+     "completion_tokens": 2000,
+     "seconds": 19.272747082985006,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "**Subtask 1: Identify relevant facts and relationships**\n\n- Document [5] states: \"Colleen Planeta (born September 3, 1988) is an American professional basketball player. She currently plays for the Adelaide Lightning in the WNBL.\"\n- Document [6] states: \"The Adelaide Lightning are an Australian professional women's basketball team competing in the Women's National Basketball League (WNBL). The club is based in the city of Adelaide, South Australia.\"\n- No other documents mention American players in Australian professional women's basketball teams. The Adelaide Lightning is the only team explicitly linked to an American player (Colleen Planeta) within the provided text.\n\n**Uncertainty**: The documents do not specify if other Australian WNBL teams also have American players, but based solely on the given text, the Adelaide Lightning is the confirmed team.\n\nAnswer: Adelaide Lightning",
+     "prompt_tokens": 1071,
+     "completion_tokens": 955,
+     "seconds": 8.58179641701281,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "worker_2",
+     "text": "Answer: Adelaide Lightning",
+     "prompt_tokens": 1072,
+     "completion_tokens": 967,
+     "seconds": 50.68572150002001,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "synthesizer",
+     "text": "Answer: Adelaide Lightning",
+     "prompt_tokens": 1301,
+     "completion_tokens": 655,
+     "seconds": 4.701999499986414,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a75377c55429929fddd8514",
+   "repeat": 3,
+   "gold": "Adelaide Lightning",
+   "predicted": "Adelaide Lightning",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 4726,
+   "completion_tokens": 5137,
+   "total_tokens": 9863,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 152.16410850000102,
+   "cut_off_calls": 0,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Identify all Australian professional women's basketball teams mentioned in the supplied documents, including their competition and base location.",
+     "Identify all American players mentioned in the supplied documents and the teams they play for."
+    ],
+    "planner_fallback": false
+   },
+   "text": "Answer: Adelaide Lightning",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "[\n  \"Identify all Australian professional women's basketball teams mentioned in the supplied documents, including their competition and base location.\",\n  \"Identify all American players mentioned in the supplied documents and the teams they play for.\"\n]\nAnswer: Adelaide Lightning",
+     "prompt_tokens": 1071,
+     "completion_tokens": 1885,
+     "seconds": 104.11414374999003,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "worker_1",
+     "text": "Australian professional women's basketball teams mentioned in the documents, with their competition and base location:\n\n- **University of Canberra Capitals**: Women's National Basketball League (WNBL), based in Canberra, Australian Capital Territory.\n- **South East Queensland Stars**: WNBL, based in Brisbane, Queensland.\n- **Dandenong Rangers**: WNBL, based in Dandenong, Melbourne, Victoria.\n- **Adelaide Lightning**: WNBL, based in Adelaide, South Australia.\n- **Melbourne Boomers**: WNBL (entered 1984 as Bulleen Boomers), based in Melbourne, Victoria.\n- **Logan Thunder**: WNBL, based in Logan, Queensland.\n\nThe only American player explicitly listed in an Australian professional women's basketball team is **Colleen Planeta** (born September 3, 1988), who currently plays for the **Adelaide Lightning** in the WNBL (Document [5]).\n\nAnswer: Adelaide Lightning",
+     "prompt_tokens": 1080,
+     "completion_tokens": 1569,
+     "seconds": 10.049385374994017,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "worker_2",
+     "text": "American players identified in the documents linked to Australian professional women's basketball teams:\n\n- **Colleen Planeta** (born September 3, 1988) is an American professional basketball player who currently plays for the **Adelaide Lightning** in the WNBL (Document [5] and [6]).\n\nNo other American players are mentioned in the supplied documents as playing for Australian professional women's basketball teams. Other teams listed (Canberra Capitals, South East Queensland Stars, Dandenong Rangers, Melbourne Boomers, Logan Thunder) have no American players noted. Nera White (Document [1]) is American but not associated with an Australian team. Liaoning Flying Eagles (Document [9]) is Chinese. Colorado Chill (Document [7]) played in a different (NWBL) league.\n\nAnswer: Adelaide Lightning",
+     "prompt_tokens": 1075,
+     "completion_tokens": 1012,
+     "seconds": 7.7767118330230005,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "synthesizer",
+     "text": "Answer: Adelaide Lightning",
+     "prompt_tokens": 1500,
+     "completion_tokens": 671,
+     "seconds": 30.200389667006675,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a75377c55429929fddd8514",
+   "repeat": 4,
+   "gold": "Adelaide Lightning",
+   "predicted": "Adelaide Lightning",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 4516,
+   "completion_tokens": 4618,
+   "total_tokens": 9134,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 39.98700666701188,
+   "cut_off_calls": 1,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "Answer: Adelaide Lightning",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 1071,
+     "completion_tokens": 2000,
+     "seconds": 19.769060333026573,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "Subtask 1: Identify relevant facts and relationships.\n- The Adelaide Lightning are an Australian professional women's basketball team competing in the WNBL (Doc 6).\n- Colleen Planeta is an American professional basketball player who currently plays for the Adelaide Lightning in the WNBL (Doc 5).\n- Therefore, the Adelaide Lightning is the Australian professional women's basketball team with an American player (Colleen Planeta) on its roster.\n\nAnswer: Adelaide Lightning",
+     "prompt_tokens": 1071,
+     "completion_tokens": 1201,
+     "seconds": 8.783712540986016,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "worker_2",
+     "text": "The documents identify **Adelaide Lightning** as the Australian professional women's basketball team with an American player. Specifically, document [5] states: \"Colleen Planeta (born September 3, 1988) is an American professional basketball player. She currently plays for the Adelaide Lightning in the WNBL,\" and document [6] confirms Adelaide Lightning as an Australian WNBL team based in Adelaide, South Australia.\n\nAnswer: Adelaide Lightning",
+     "prompt_tokens": 1072,
+     "completion_tokens": 675,
+     "seconds": 5.729625209001824,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "synthesizer",
+     "text": "Answer: Adelaide Lightning",
+     "prompt_tokens": 1302,
+     "completion_tokens": 742,
+     "seconds": 5.681261749996338,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2000,
+     "finish_reason": "stop"
+    }
+   ]
+  }
+ ]
+}

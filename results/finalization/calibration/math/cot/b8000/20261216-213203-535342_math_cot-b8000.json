@@ -1,0 +1,187 @@
+{
+ "summary": {
+  "run_date": "2026-12-16T21:32:03+04:00",
+  "task": "math",
+  "task_options": {
+   "min_level": 3
+  },
+  "method": "cot",
+  "config": {},
+  "completion_budget": 8000,
+  "temperature": 0.7,
+  "model_override": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "seed": 0,
+  "offset": 0,
+  "n_items": 5,
+  "repeats": 1,
+  "git_commit": "ec5ee40",
+  "items_sha256": "596a12f062d2ed8f9a7f31d768a4e60f2fb3e73df04d50f06750f6c45260088f",
+  "resolved_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "provider_fingerprint": "7ca1fa200f1e82535aa1c0528805a664662797e31b0bb80ac7ad72634c68fa27",
+  "sample_namespace": "calibration-v1/math/cot/b8000",
+  "finished": true,
+  "runs": 5,
+  "accuracy": 1.0,
+  "no_answer": 0,
+  "cut_off_calls": 0,
+  "runs_with_cut_off_calls": 0,
+  "prompt_tokens": 844,
+  "completion_tokens": 8805,
+  "total_tokens": 9649,
+  "mean_total_tokens_per_run": 1929.8,
+  "runs_missing_token_counts": 0,
+  "calls": 5,
+  "cached_calls": 0,
+  "wall_clock_seconds": 120.79,
+  "models": [
+   "nvidia/nemotron-3.5-lightning-30b-a3b"
+  ]
+ },
+ "runs": [
+  {
+   "id": "test/algebra/1578.json",
+   "repeat": 0,
+   "gold": "10",
+   "predicted": "10",
+   "correct": true,
+   "prompt_tokens": 151,
+   "completion_tokens": 975,
+   "total_tokens": 1126,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 8.844353083026363,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "Chris is currently 10 years old.\n\nLet \\(A\\), \\(B\\), and \\(C\\) be the current ages of Amy, Ben, and Chris. The given conditions yield the equations:\n\\[\n\\frac{A + B + C}{3} = 6 \\quad\\Rightarrow\\quad A + B + C = 18\n\\]\n\\[\nC - 4 = A \\quad\\Rightarrow\\quad A = C - 4\n\\]\n\\[\nB + 4 = \\frac{3}{5}(A + 4)\n\\]\n\nSubstitute \\(A = C - 4\\) into the other equations. From the sum equation:\n\\[\n(C - 4) + B + C = 18 \\quad\\Rightarrow\\quad B + 2C = 22 \\quad\\Rightarrow\\quad B = 22 - 2C\n\\]\n\nSubstitute into the third equation:\n\\[\n(22 - 2C) + 4 = \\frac{3}{5}((C - 4) + 4) \\quad\\Rightarrow\\quad 26 - 2C = \\frac{3}{5}C\n\\]\nMultiply by 5:\n\\[\n130 - 10C = 3C \\quad\\Rightarrow\\quad 130 = 13C \\quad\\Rightarrow\\quad C = 10\n\\]\n\nThus, Chris is 10 years old now.\n\nAnswer: 10",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "Chris is currently 10 years old.\n\nLet \\(A\\), \\(B\\), and \\(C\\) be the current ages of Amy, Ben, and Chris. The given conditions yield the equations:\n\\[\n\\frac{A + B + C}{3} = 6 \\quad\\Rightarrow\\quad A + B + C = 18\n\\]\n\\[\nC - 4 = A \\quad\\Rightarrow\\quad A = C - 4\n\\]\n\\[\nB + 4 = \\frac{3}{5}(A + 4)\n\\]\n\nSubstitute \\(A = C - 4\\) into the other equations. From the sum equation:\n\\[\n(C - 4) + B + C = 18 \\quad\\Rightarrow\\quad B + 2C = 22 \\quad\\Rightarrow\\quad B = 22 - 2C\n\\]\n\nSubstitute into the third equation:\n\\[\n(22 - 2C) + 4 = \\frac{3}{5}((C - 4) + 4) \\quad\\Rightarrow\\quad 26 - 2C = \\frac{3}{5}C\n\\]\nMultiply by 5:\n\\[\n130 - 10C = 3C \\quad\\Rightarrow\\quad 130 = 13C \\quad\\Rightarrow\\quad C = 10\n\\]\n\nThus, Chris is 10 years old now.\n\nAnswer: 10",
+     "prompt_tokens": 151,
+     "completion_tokens": 975,
+     "seconds": 8.839508333010599,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 8000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "test/precalculus/1133.json",
+   "repeat": 0,
+   "gold": "3R^2",
+   "predicted": "3R^2",
+   "correct": true,
+   "prompt_tokens": 165,
+   "completion_tokens": 4163,
+   "total_tokens": 4328,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 49.67991395801073,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "The sum of squared distances from the vertices to the midpoint of the segment joining the centroid and orthocenter is a constant depending only on the circumradius. Using vector methods with the circumcenter \\(O\\) as the origin, we have \\(\\vec{H} = \\vec{A} + \\vec{B} + \\vec{C}\\) and \\(\\vec{G} = \\frac{\\vec{A}+\\vec{B}+\\vec{C}}{3}\\). The midpoint \\(F\\) of \\(GH\\) is then \\(\\vec{F} = \\frac{\\vec{G}+\\vec{H}}{2} = \\frac{2(\\vec{A}+\\vec{B}+\\vec{C})}{3}\\). Computing \\(AF^2 + BF^2 + CF^2 = \\sum |\\vec{A} - \\vec{F}|^2\\) yields \\(\\sum |\\vec{A}|^2 = 3R^2\\) because \\(|\\vec{A}| = |\\vec{B}| = |\\vec{C}| = R\\).\n\nAnswer: 3R^2",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "The sum of squared distances from the vertices to the midpoint of the segment joining the centroid and orthocenter is a constant depending only on the circumradius. Using vector methods with the circumcenter \\(O\\) as the origin, we have \\(\\vec{H} = \\vec{A} + \\vec{B} + \\vec{C}\\) and \\(\\vec{G} = \\frac{\\vec{A}+\\vec{B}+\\vec{C}}{3}\\). The midpoint \\(F\\) of \\(GH\\) is then \\(\\vec{F} = \\frac{\\vec{G}+\\vec{H}}{2} = \\frac{2(\\vec{A}+\\vec{B}+\\vec{C})}{3}\\). Computing \\(AF^2 + BF^2 + CF^2 = \\sum |\\vec{A} - \\vec{F}|^2\\) yields \\(\\sum |\\vec{A}|^2 = 3R^2\\) because \\(|\\vec{A}| = |\\vec{B}| = |\\vec{C}| = R\\).\n\nAnswer: 3R^2",
+     "prompt_tokens": 165,
+     "completion_tokens": 4163,
+     "seconds": 49.674507542018546,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 8000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "test/counting_and_probability/230.json",
+   "repeat": 0,
+   "gold": "\\frac{2}{21}",
+   "predicted": "\\frac{2}{21}",
+   "correct": true,
+   "prompt_tokens": 175,
+   "completion_tokens": 1725,
+   "total_tokens": 1900,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 17.704958166985307,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "The grid consists of 9 points in a 3×3 arrangement. The total number of ways to choose 3 points from these 9 is \\(\\binom{9}{3} = 84\\).\n\nTo lie on the same straight line, the three points must be collinear. In a 3×3 grid, the only sets of three collinear points are:\n- The 3 horizontal rows (3 sets)\n- The 3 vertical columns (3 sets)\n- The 2 main diagonals (2 sets)\n\nNo other lines pass through exactly three points from the grid. Thus, there are \\(3 + 3 + 2 = 8\\) collinear triples.\n\nThe probability is therefore \\(\\frac{8}{84} = \\frac{2}{21}\\).\n\nAnswer: \\frac{2}{21}",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "The grid consists of 9 points in a 3×3 arrangement. The total number of ways to choose 3 points from these 9 is \\(\\binom{9}{3} = 84\\).\n\nTo lie on the same straight line, the three points must be collinear. In a 3×3 grid, the only sets of three collinear points are:\n- The 3 horizontal rows (3 sets)\n- The 3 vertical columns (3 sets)\n- The 2 main diagonals (2 sets)\n\nNo other lines pass through exactly three points from the grid. Thus, there are \\(3 + 3 + 2 = 8\\) collinear triples.\n\nThe probability is therefore \\(\\frac{8}{84} = \\frac{2}{21}\\).\n\nAnswer: \\frac{2}{21}",
+     "prompt_tokens": 175,
+     "completion_tokens": 1725,
+     "seconds": 17.701060416002292,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 8000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "test/algebra/1031.json",
+   "repeat": 0,
+   "gold": "\\frac{11}{2}",
+   "predicted": "\\frac{11}{2}",
+   "correct": true,
+   "prompt_tokens": 125,
+   "completion_tokens": 535,
+   "total_tokens": 660,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 9.111446666007396,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "The domain of \\( g(x) = \\sqrt{(x-3)^2 - (x-8)^2} \\) requires the expression inside the square root to be non-negative:\n\n\\[\n(x-3)^2 - (x-8)^2 \\ge 0.\n\\]\n\nFactor the difference of squares:\n\n\\[\n[(x-3) - (x-8)] \\cdot [(x-3) + (x-8)] = (5)(2x - 11) \\ge 0.\n\\]\n\nSince \\(5 > 0\\), this simplifies to \\(2x - 11 \\ge 0\\), which gives \\(x \\ge \\frac{11}{2}\\).\n\nTherefore, the domain is \\(\\left[\\frac{11}{2}, \\infty\\right)\\), and the smallest real number in the domain is \\(\\frac{11}{2}\\).\n\nAnswer: \\frac{11}{2}",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "The domain of \\( g(x) = \\sqrt{(x-3)^2 - (x-8)^2} \\) requires the expression inside the square root to be non-negative:\n\n\\[\n(x-3)^2 - (x-8)^2 \\ge 0.\n\\]\n\nFactor the difference of squares:\n\n\\[\n[(x-3) - (x-8)] \\cdot [(x-3) + (x-8)] = (5)(2x - 11) \\ge 0.\n\\]\n\nSince \\(5 > 0\\), this simplifies to \\(2x - 11 \\ge 0\\), which gives \\(x \\ge \\frac{11}{2}\\).\n\nTherefore, the domain is \\(\\left[\\frac{11}{2}, \\infty\\right)\\), and the smallest real number in the domain is \\(\\frac{11}{2}\\).\n\nAnswer: \\frac{11}{2}",
+     "prompt_tokens": 125,
+     "completion_tokens": 535,
+     "seconds": 9.107452666008612,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 8000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "test/prealgebra/1128.json",
+   "repeat": 0,
+   "gold": "64",
+   "predicted": "64",
+   "correct": true,
+   "prompt_tokens": 228,
+   "completion_tokens": 1407,
+   "total_tokens": 1635,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 35.43304441700457,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "The total number of different wacky personalities is found by multiplying the number of choices for each required or optional part:\n\n- **Hair**: 3 hairstyles + the option of being bald = 4 choices.\n- **Eyebrows**: 2 sets (cannot mix and match) = 2 choices.\n- **Eyes**: 1 pair of googly eyes = 1 choice.\n- **Ears**: 2 sets = 2 choices.\n- **Lips**: 2 sets = 2 choices.\n- **Shoes**: 1 pair of regular shoes + 1 pair of clown shoes = 2 choices.\n\nTotal personalities = \\(4 \\times 2 \\times 1 \\times 2 \\times 2 \\times 2 = 64\\).\n\nAnswer: 64",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "The total number of different wacky personalities is found by multiplying the number of choices for each required or optional part:\n\n- **Hair**: 3 hairstyles + the option of being bald = 4 choices.\n- **Eyebrows**: 2 sets (cannot mix and match) = 2 choices.\n- **Eyes**: 1 pair of googly eyes = 1 choice.\n- **Ears**: 2 sets = 2 choices.\n- **Lips**: 2 sets = 2 choices.\n- **Shoes**: 1 pair of regular shoes + 1 pair of clown shoes = 2 choices.\n\nTotal personalities = \\(4 \\times 2 \\times 1 \\times 2 \\times 2 \\times 2 = 64\\).\n\nAnswer: 64",
+     "prompt_tokens": 228,
+     "completion_tokens": 1407,
+     "seconds": 35.42865112499567,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 8000,
+     "finish_reason": "stop"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1655 @@
+{
+ "summary": {
+  "run_date": "2026-12-17T05:40:45+04:00",
+  "task": "hotpotqa",
+  "task_options": {},
+  "method": "self_consistency",
+  "config": {
+   "k": 3
+  },
+  "completion_budget": 8000,
+  "temperature": 0.7,
+  "model_override": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "seed": 0,
+  "offset": 10,
+  "n_items": 5,
+  "repeats": 5,
+  "git_commit": "9879173",
+  "items_sha256": "7cd20f3b2a7ec4d9a18b211b917958c6b04d9bcd1b83957d5412e613db560a76",
+  "resolved_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "provider_fingerprint": "7ca1fa200f1e82535aa1c0528805a664662797e31b0bb80ac7ad72634c68fa27",
+  "sample_namespace": "heldout-v1/hotpotqa/self_consistency/b8000",
+  "finished": true,
+  "runs": 25,
+  "accuracy": 0.64,
+  "no_answer": 0,
+  "cut_off_calls": 2,
+  "runs_with_cut_off_calls": 2,
+  "prompt_tokens": 106410,
+  "completion_tokens": 82334,
+  "total_tokens": 188744,
+  "mean_total_tokens_per_run": 7549.76,
+  "runs_missing_token_counts": 0,
+  "calls": 75,
+  "cached_calls": 0,
+  "wall_clock_seconds": 680.21,
+  "models": [
+   "nvidia/nemotron-3.5-lightning-30b-a3b"
+  ],
+  "mean_f1": 0.8746666666666667
+ },
+ "runs": [
+  {
+   "id": "hotpotqa-5ae2133e554299495565d9e3",
+   "repeat": 0,
+   "gold": "Kristine Leahy",
+   "predicted": "Kristine Leahy",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 4365,
+   "completion_tokens": 5253,
+   "total_tokens": 9618,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 46.54017570900032,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "kristine leahy",
+     "kristine leahy",
+     "kristine leahy"
+    ],
+    "votes": {
+     "kristine leahy": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "Kristine Leahy replaced Jenn Brown as sideline reporter on American Ninja Warrior. Jenn Brown was the first female correspondent for Inside the NFL, as stated in document [10], and document [7] confirms that Kristine Leahy joined as her replacement in season 7.\n\nAnswer: Kristine Leahy",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Kristine Leahy replaced Jenn Brown as sideline reporter on American Ninja Warrior. Jenn Brown was the first female correspondent for Inside the NFL, as stated in document [10], and document [7] confirms that Kristine Leahy joined as her replacement in season 7.\n\nAnswer: Kristine Leahy",
+     "prompt_tokens": 1455,
+     "completion_tokens": 2346,
+     "seconds": 17.933440209017135,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "From Document 10, Jennifer Lynne \"Jenn\" Brown is identified as \"the first female correspondent for Inside the NFL.\" Document 7 states that on the show *American Ninja Warrior*, \"newcomer Kristine Leahy joined as sideline reporter, replacing Jenn Brown.\" Therefore, Kristine Leahy replaced Brown (the first female correspondent for Inside the NFL) on *American Ninja Warrior*.\n\nAnswer: Kristine Leahy",
+     "prompt_tokens": 1455,
+     "completion_tokens": 2232,
+     "seconds": 23.58251500001643,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The first female correspondent for Inside the NFL was Jenn Brown, who was later replaced as sideline reporter on American Ninja Warrior by Kristine Leahy in season 7.\n\nAnswer: Kristine Leahy",
+     "prompt_tokens": 1455,
+     "completion_tokens": 675,
+     "seconds": 5.012551500054542,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae2133e554299495565d9e3",
+   "repeat": 1,
+   "gold": "Kristine Leahy",
+   "predicted": "Kristine Leahy",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 4365,
+   "completion_tokens": 3927,
+   "total_tokens": 8292,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 36.44077200000174,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "kristine leahy",
+     "kristine leahy",
+     "kristine leahy"
+    ],
+    "votes": {
+     "kristine leahy": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "Kristine Leahy replaced Jenn Brown as sideline reporter on American Ninja Warrior. According to Document 7, \"newcomer Kristine Leahy joined as sideline reporter, replacing Jenn Brown.\"\n\nAnswer: Kristine Leahy",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Kristine Leahy replaced Jenn Brown as sideline reporter on American Ninja Warrior. According to Document 7, \"newcomer Kristine Leahy joined as sideline reporter, replacing Jenn Brown.\"\n\nAnswer: Kristine Leahy",
+     "prompt_tokens": 1455,
+     "completion_tokens": 702,
+     "seconds": 8.29050391598139,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Kristine Leahy replaced Jenn Brown as sideline reporter on American Ninja Warrior. Document [10] identifies Brown as \"the first female correspondent for Inside the NFL,\" and document [7] states that \"newcomer Kristine Leahy joined as sideline reporter, replacing Jenn Brown.\"\n\nAnswer: Kristine Leahy",
+     "prompt_tokens": 1455,
+     "completion_tokens": 1130,
+     "seconds": 10.032100457989145,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Kristine Leahy replaced Jenn Brown as sideline reporter on American Ninja Warrior during season 7, as noted in Document [7]: \"newcomer Kristine Leahy joined as sideline reporter, replacing Jenn Brown.\" Document [10] confirms Jenn Brown was \"the first female correspondent for Inside the NFL.\"\n\nAnswer: Kristine Leahy",
+     "prompt_tokens": 1455,
+     "completion_tokens": 2095,
+     "seconds": 18.10850345797371,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae2133e554299495565d9e3",
+   "repeat": 2,
+   "gold": "Kristine Leahy",
+   "predicted": "Kristine Leahy",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 4365,
+   "completion_tokens": 4347,
+   "total_tokens": 8712,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 31.806667583994567,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "kristine leahy",
+     "kristine leahy",
+     "angela sun"
+    ],
+    "votes": {
+     "kristine leahy": 2,
+     "angela sun": 1
+    },
+    "agreement": 0.6666666666666666
+   },
+   "text": "From document [7], the seventh season of American Ninja Warrior introduced Kristine Leahy as the new sideline reporter, explicitly replacing Jenn Brown who had previously served in that role. Document [10] confirms Jenn Brown was the first female correspondent for Inside the NFL, and document [7] states she was replaced by Kristine Leahy.\n\nAnswer: Kristine Leahy",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "From document [7], the seventh season of American Ninja Warrior introduced Kristine Leahy as the new sideline reporter, explicitly replacing Jenn Brown who had previously served in that role. Document [10] confirms Jenn Brown was the first female correspondent for Inside the NFL, and document [7] states she was replaced by Kristine Leahy.\n\nAnswer: Kristine Leahy",
+     "prompt_tokens": 1455,
+     "completion_tokens": 868,
+     "seconds": 6.460575084027369,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The first female correspondent for Inside the NFL is identified in Document [10] as Jennifer Lynne \"Jenn\" Brown. Documents [6] and [7] show her role on *American Ninja Warrior*: she joined in season 5 replacing Angela Sun, and was later replaced herself. Specifically, Document [7] states: \"newcomer Kristine Leahy joined as sideline reporter, replacing Jenn Brown.\"\n\nAnswer: Kristine Leahy",
+     "prompt_tokens": 1455,
+     "completion_tokens": 1504,
+     "seconds": 10.952794582990464,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The first female correspondent for Inside the NFL was Jenn Brown, who later joined American Ninja Warrior. According to the documents, she replaced Angela Sun on the show.\n\nAnswer: Angela Sun",
+     "prompt_tokens": 1455,
+     "completion_tokens": 1975,
+     "seconds": 14.382215874968097,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae2133e554299495565d9e3",
+   "repeat": 3,
+   "gold": "Kristine Leahy",
+   "predicted": "Kristine Leahy",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 4365,
+   "completion_tokens": 5338,
+   "total_tokens": 9703,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 41.42188866599463,
+   "cut_off_calls": 1,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     null,
+     "kristine leahy",
+     "kristine leahy"
+    ],
+    "votes": {
+     "kristine leahy": 2
+    },
+    "agreement": 0.6666666666666666
+   },
+   "text": "From Document [10], Jennifer Lynne \"Jenn\" Brown is identified as \"the first female correspondent for Inside the NFL.\" Document [7] states that on *American Ninja Warrior*, \"newcomer Kristine Leahy joined as sideline reporter, replacing Jenn Brown.\" Therefore, Kristine Leahy replaced Brown on the show.\n\nAnswer: Kristine Leahy",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 1455,
+     "completion_tokens": 2666,
+     "seconds": 21.027808249986265,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "From Document [10], Jennifer Lynne \"Jenn\" Brown is identified as \"the first female correspondent for Inside the NFL.\" Document [7] states that on *American Ninja Warrior*, \"newcomer Kristine Leahy joined as sideline reporter, replacing Jenn Brown.\" Therefore, Kristine Leahy replaced Brown on the show.\n\nAnswer: Kristine Leahy",
+     "prompt_tokens": 1455,
+     "completion_tokens": 1459,
+     "seconds": 10.759884541039355,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The first female correspondent for Inside the NFL was Jennifer Lynne \"Jenn\" Brown, who later appeared on *American Ninja Warrior*. According to the documents, she was replaced as sideline reporter on the show by Kristine Leahy.\n\nAnswer: Kristine Leahy",
+     "prompt_tokens": 1455,
+     "completion_tokens": 1213,
+     "seconds": 9.623986207996495,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae2133e554299495565d9e3",
+   "repeat": 4,
+   "gold": "Kristine Leahy",
+   "predicted": "Kristine Leahy",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 4365,
+   "completion_tokens": 5238,
+   "total_tokens": 9603,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 41.468162333010696,
+   "cut_off_calls": 1,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     null,
+     "kristine leahy",
+     "kristine leahy"
+    ],
+    "votes": {
+     "kristine leahy": 2
+    },
+    "agreement": 0.6666666666666666
+   },
+   "text": "The first female correspondent for Inside the NFL was Jenn Brown (Document 10). Document 7 states that Kristine Leahy replaced Jenn Brown as the sideline reporter on American Ninja Warrior. \n\nAnswer: Kristine Leahy",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 1455,
+     "completion_tokens": 2666,
+     "seconds": 20.800784083025064,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "The first female correspondent for Inside the NFL was Jenn Brown (Document 10). Document 7 states that Kristine Leahy replaced Jenn Brown as the sideline reporter on American Ninja Warrior. \n\nAnswer: Kristine Leahy",
+     "prompt_tokens": 1455,
+     "completion_tokens": 2292,
+     "seconds": 17.89893983397633,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The seventh season of American Ninja Warrior introduced Kristine Leahy as the new sideline reporter, explicitly replacing Jenn Brown who had previously hosted the show. This replacement is documented in the season 7 premiere information.\n\nAnswer: Kristine Leahy",
+     "prompt_tokens": 1455,
+     "completion_tokens": 280,
+     "seconds": 2.7570858750259504,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ac0c84a554299012d1db633",
+   "repeat": 0,
+   "gold": "1949",
+   "predicted": "1949",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 4440,
+   "completion_tokens": 1438,
+   "total_tokens": 5878,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 13.616856959008146,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "1949",
+     "1949",
+     "1949"
+    ],
+    "votes": {
+     "1949": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "The track \"Fingerprint File\" features a highly jazz/funk-oriented bass guitar played by Mick Taylor. According to the documents, Michael Kevin Taylor was born on 17 January 1949.\n\nAnswer: 1949",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The track \"Fingerprint File\" features a highly jazz/funk-oriented bass guitar played by Mick Taylor. According to the documents, Michael Kevin Taylor was born on 17 January 1949.\n\nAnswer: 1949",
+     "prompt_tokens": 1480,
+     "completion_tokens": 373,
+     "seconds": 3.6400060409796424,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The question asks for the birth year of the musician who played the highly jazz/funk-oriented bass guitar on \"Fingerprint File.\" Document [1] identifies Mick Taylor as the bassist on that track, and Document [6] states that Michael Kevin Taylor was born on 17 January 1949.\n\nAnswer: 1949",
+     "prompt_tokens": 1480,
+     "completion_tokens": 527,
+     "seconds": 5.322593583026901,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The track \"Fingerprint File\" from the Rolling Stones' 1974 album lists Mick Taylor as the player of the highly jazz/funk-oriented bass guitar. Document [6] identifies him as Michael Kevin Taylor, born on 17 January 1949.\n\nAnswer: 1949",
+     "prompt_tokens": 1480,
+     "completion_tokens": 538,
+     "seconds": 4.399956499983091,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ac0c84a554299012d1db633",
+   "repeat": 1,
+   "gold": "1949",
+   "predicted": "1949",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 4440,
+   "completion_tokens": 1385,
+   "total_tokens": 5825,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 10.68903125001816,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "1949",
+     "1949",
+     "1949"
+    ],
+    "votes": {
+     "1949": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "The question refers to the track \"Fingerprint File\" from the Rolling Stones' 1974 album. Document [1] states that one of its key ingredients is \"the highly jazz/funk-oriented bass guitar played by Mick Taylor.\" Document [6] identifies this musician as Michael Kevin Taylor, who was \"born 17 January 1949.\" Therefore, the birth year in question is 1949.\n\nAnswer: 1949",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The question refers to the track \"Fingerprint File\" from the Rolling Stones' 1974 album. Document [1] states that one of its key ingredients is \"the highly jazz/funk-oriented bass guitar played by Mick Taylor.\" Document [6] identifies this musician as Michael Kevin Taylor, who was \"born 17 January 1949.\" Therefore, the birth year in question is 1949.\n\nAnswer: 1949",
+     "prompt_tokens": 1480,
+     "completion_tokens": 616,
+     "seconds": 4.707715791999362,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The musician referred to is Mick Taylor, who played the highly jazz/funk-oriented bass guitar on \"Fingerprint File.\" According to the documents, he is Michael Kevin Taylor, born on 17 January 1949.\n\nAnswer: 1949",
+     "prompt_tokens": 1480,
+     "completion_tokens": 426,
+     "seconds": 3.0663375000003725,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The musician who played the highly jazz/funk-oriented bass guitar on \"Fingerprint File\" is Michael Kevin Taylor, who was born on 17 January 1949.\n\nAnswer: 1949",
+     "prompt_tokens": 1480,
+     "completion_tokens": 343,
+     "seconds": 2.903175207960885,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ac0c84a554299012d1db633",
+   "repeat": 2,
+   "gold": "1949",
+   "predicted": "1949",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 4440,
+   "completion_tokens": 1407,
+   "total_tokens": 5847,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 12.862027333991136,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "1949",
+     "1949",
+     "1949"
+    ],
+    "votes": {
+     "1949": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "Michael Kevin Taylor, who played the highly jazz/funk-oriented bass guitar on \"Fingerprint File,\" was born on 17 January 1949.\n\nAnswer: 1949",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Michael Kevin Taylor, who played the highly jazz/funk-oriented bass guitar on \"Fingerprint File,\" was born on 17 January 1949.\n\nAnswer: 1949",
+     "prompt_tokens": 1480,
+     "completion_tokens": 369,
+     "seconds": 2.9256930840201676,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The track \"Fingerprint File\" features a highly jazz/funk-oriented bass guitar played by Mick Taylor, who was born on 17 January 1949.\n\nAnswer: 1949",
+     "prompt_tokens": 1480,
+     "completion_tokens": 526,
+     "seconds": 3.6020450000069104,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The bass guitar on \"Fingerprint File\" was played by Mick Taylor, who was born in 1949. Document [6] explicitly states his birth year.\n\nAnswer: 1949",
+     "prompt_tokens": 1480,
+     "completion_tokens": 512,
+     "seconds": 6.141259750002064,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ac0c84a554299012d1db633",
+   "repeat": 3,
+   "gold": "1949",
+   "predicted": "1949",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 4440,
+   "completion_tokens": 1301,
+   "total_tokens": 5741,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 10.238328459032346,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "1949",
+     "1949",
+     "1949"
+    ],
+    "votes": {
+     "1949": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "Michael Kevin Taylor was born on 17 January 1949, as stated in document [6]. He played the highly jazz/funk-oriented bass guitar on the Rolling Stones' track \"Fingerprint File\" from their 1974 album \"It's Only Rock 'n Roll,\" as noted in document [1].\n\nAnswer: 1949",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Michael Kevin Taylor was born on 17 January 1949, as stated in document [6]. He played the highly jazz/funk-oriented bass guitar on the Rolling Stones' track \"Fingerprint File\" from their 1974 album \"It's Only Rock 'n Roll,\" as noted in document [1].\n\nAnswer: 1949",
+     "prompt_tokens": 1480,
+     "completion_tokens": 343,
+     "seconds": 2.86020512500545,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The bass guitar on \"Fingerprint File\" was played by Mick Taylor, who is Michael Kevin Taylor, born on 17 January 1949.\n\nAnswer: 1949",
+     "prompt_tokens": 1480,
+     "completion_tokens": 592,
+     "seconds": 4.364765250007622,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Michael Kevin Taylor, who played the highly jazz/funk-oriented bass guitar on \"Fingerprint File,\" was born on 17 January 1949.\n\nAnswer: 1949",
+     "prompt_tokens": 1480,
+     "completion_tokens": 366,
+     "seconds": 2.863544167019427,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ac0c84a554299012d1db633",
+   "repeat": 4,
+   "gold": "1949",
+   "predicted": "1949",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 4440,
+   "completion_tokens": 1299,
+   "total_tokens": 5739,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 9.62360400002217,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "1949",
+     "1949",
+     "1949"
+    ],
+    "votes": {
+     "1949": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "The question asks for the birth year of the musician who played the highly jazz/funk-oriented bass guitar on the Rolling Stones' track \"Fingerprint File.\"  \n\nFrom Document [1], \"Fingerprint File\" is noted to feature \"the highly jazz/funk-oriented bass guitar played by Mick Taylor.\" Document [6] provides Michael Kevin Taylor's biography, stating he was \"born 17 January 1949.\" Therefore, the birth year in question is 1949.\n\nAnswer: 1949",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The question asks for the birth year of the musician who played the highly jazz/funk-oriented bass guitar on the Rolling Stones' track \"Fingerprint File.\"  \n\nFrom Document [1], \"Fingerprint File\" is noted to feature \"the highly jazz/funk-oriented bass guitar played by Mick Taylor.\" Document [6] provides Michael Kevin Taylor's biography, stating he was \"born 17 January 1949.\" Therefore, the birth year in question is 1949.\n\nAnswer: 1949",
+     "prompt_tokens": 1480,
+     "completion_tokens": 468,
+     "seconds": 3.3341087080189027,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Michael Kevin Taylor, who played the highly jazz/funk-oriented bass guitar on \"Fingerprint File,\" was born on 17 January 1949. This is confirmed in Document [6], which states: \"Michael Kevin Taylor (born 17 January 1949) is an English musician, best known as a former member of John Mayall's Bluesbreakers (1966–69) and the Rolling Stones (1969–74).\"\n\nAnswer: 1949",
+     "prompt_tokens": 1480,
+     "completion_tokens": 440,
+     "seconds": 3.068627250031568,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The bass guitar on \"Fingerprint File\" was played by Mick Taylor, who was born in 1949.\n\nAnswer: 1949",
+     "prompt_tokens": 1480,
+     "completion_tokens": 391,
+     "seconds": 3.070188292011153,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a887bc0554299206df2b2b6",
+   "repeat": 0,
+   "gold": "230",
+   "predicted": "more than 230",
+   "correct": false,
+   "f1": 0.5,
+   "prompt_tokens": 4359,
+   "completion_tokens": 2564,
+   "total_tokens": 6923,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 26.113877916999627,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "more than 230",
+     "more than 230",
+     "more than 230"
+    ],
+    "votes": {
+     "more than 230": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "The Argentine PGA Championship record holder is Roberto De Vicenzo, who won 16 victories in that tournament. According to document [10], Roberto De Vicenzo \"won more than 230 tournaments worldwide in his career.\"\n\nAnswer: more than 230",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The Argentine PGA Championship record holder is Roberto De Vicenzo, who won 16 victories in that tournament. According to document [10], Roberto De Vicenzo \"won more than 230 tournaments worldwide in his career.\"\n\nAnswer: more than 230",
+     "prompt_tokens": 1453,
+     "completion_tokens": 904,
+     "seconds": 9.110027999966405,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The Argentine PGA Championship record holder is Roberto De Vicenzo, who won 16 victories in that tournament. According to document [10], Roberto De Vicenzo \"won more than 230 tournaments worldwide in his career.\"\n\nAnswer: more than 230",
+     "prompt_tokens": 1453,
+     "completion_tokens": 485,
+     "seconds": 4.194596833025571,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The Argentine PGA Championship record holder is Roberto De Vicenzo, who won 16 Argentine PGA Championships. Document [10] states he \"won more than 230 tournaments worldwide in his career.\" \n\nAnswer: more than 230",
+     "prompt_tokens": 1453,
+     "completion_tokens": 1175,
+     "seconds": 12.79942179104546,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a887bc0554299206df2b2b6",
+   "repeat": 1,
+   "gold": "230",
+   "predicted": "more than 230",
+   "correct": false,
+   "f1": 0.5,
+   "prompt_tokens": 4359,
+   "completion_tokens": 4321,
+   "total_tokens": 8680,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 33.68552537501091,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "more than 230",
+     "more than 230",
+     "more than 230"
+    ],
+    "votes": {
+     "more than 230": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "The Argentine PGA Championship record holder, Roberto De Vicenzo, won more than 230 tournaments worldwide in his career, as stated in document [10].\n\nAnswer: more than 230",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The Argentine PGA Championship record holder, Roberto De Vicenzo, won more than 230 tournaments worldwide in his career, as stated in document [10].\n\nAnswer: more than 230",
+     "prompt_tokens": 1453,
+     "completion_tokens": 1725,
+     "seconds": 12.587411125015933,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The Argentine PGA Championship record holder is Roberto De Vicenzo (Document [4]), who recorded 16 victories in that tournament. Document [10] states he \"won more than 230 tournaments worldwide in his career.\" \n\nAnswer: more than 230",
+     "prompt_tokens": 1453,
+     "completion_tokens": 1264,
+     "seconds": 9.93024933396373,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The Argentine PGA Championship record holder is Roberto De Vicenzo, who won \"more than 230 tournaments worldwide in his career\" as stated in document [10].\n\nAnswer: more than 230",
+     "prompt_tokens": 1453,
+     "completion_tokens": 1332,
+     "seconds": 11.156511541979853,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a887bc0554299206df2b2b6",
+   "repeat": 2,
+   "gold": "230",
+   "predicted": "more than 230",
+   "correct": false,
+   "f1": 0.5,
+   "prompt_tokens": 4359,
+   "completion_tokens": 2861,
+   "total_tokens": 7220,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 33.7942139999941,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "more than 230",
+     "230",
+     "more than 230 tournaments worldwide"
+    ],
+    "votes": {
+     "more than 230": 1,
+     "230": 1,
+     "more than 230 tournaments worldwide": 1
+    },
+    "agreement": 0.3333333333333333
+   },
+   "text": "The Argentine PGA Championship record holder is Roberto De Vicenzo, who won more than 230 tournaments worldwide in his career, as stated in document [10].\n\nAnswer: more than 230",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The Argentine PGA Championship record holder is Roberto De Vicenzo, who won more than 230 tournaments worldwide in his career, as stated in document [10].\n\nAnswer: more than 230",
+     "prompt_tokens": 1453,
+     "completion_tokens": 845,
+     "seconds": 17.19639920903137,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The Argentine PGA Championship record holder is Roberto De Vicenzo, who won more than 230 tournaments worldwide in his career, as stated in Document [10].\n\nAnswer: 230",
+     "prompt_tokens": 1453,
+     "completion_tokens": 787,
+     "seconds": 7.267165667028166,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The Argentine PGA Championship record holder is Roberto De Vicenzo, who won more than 230 tournaments worldwide in his career, as stated in the documents.\n\nAnswer: more than 230 tournaments worldwide",
+     "prompt_tokens": 1453,
+     "completion_tokens": 1229,
+     "seconds": 9.313857583038043,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a887bc0554299206df2b2b6",
+   "repeat": 3,
+   "gold": "230",
+   "predicted": "230",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 4359,
+   "completion_tokens": 2356,
+   "total_tokens": 6715,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 21.088669207994826,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "230",
+     "230",
+     "more than 230"
+    ],
+    "votes": {
+     "230": 2,
+     "more than 230": 1
+    },
+    "agreement": 0.6666666666666666
+   },
+   "text": "The Argentine PGA Championship record holder is Roberto De Vicenzo, who won more than 230 tournaments worldwide in his career.\n\nAnswer: 230",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The Argentine PGA Championship record holder is Roberto De Vicenzo, who won more than 230 tournaments worldwide in his career.\n\nAnswer: 230",
+     "prompt_tokens": 1453,
+     "completion_tokens": 706,
+     "seconds": 5.1114054580102675,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The Argentine PGA Championship record holder is Roberto De Vicenzo. According to the documents, he won more than 230 tournaments worldwide in his career.\n\nAnswer: 230",
+     "prompt_tokens": 1453,
+     "completion_tokens": 1085,
+     "seconds": 9.925552374974359,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The Argentine PGA Championship record holder is Roberto De Vicenzo, who recorded 16 victories in that tournament. According to document [10], De Vicenzo \"won more than 230 tournaments worldwide in his career.\"\n\nAnswer: more than 230",
+     "prompt_tokens": 1453,
+     "completion_tokens": 565,
+     "seconds": 6.039556749979965,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a887bc0554299206df2b2b6",
+   "repeat": 4,
+   "gold": "230",
+   "predicted": "more than 230",
+   "correct": false,
+   "f1": 0.5,
+   "prompt_tokens": 4359,
+   "completion_tokens": 2255,
+   "total_tokens": 6614,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 20.784540291992016,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "more than 230",
+     "more than 230",
+     "more than 230"
+    ],
+    "votes": {
+     "more than 230": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "The Argentine PGA Championship record holder is Roberto De Vicenzo, who won 16 titles in that tournament. According to document [9], he \"won more than 230 tournaments worldwide in his career.\"\n\nAnswer: more than 230",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The Argentine PGA Championship record holder is Roberto De Vicenzo, who won 16 titles in that tournament. According to document [9], he \"won more than 230 tournaments worldwide in his career.\"\n\nAnswer: more than 230",
+     "prompt_tokens": 1453,
+     "completion_tokens": 493,
+     "seconds": 3.5768951670033857,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The Argentine PGA Championship record holder is Roberto De Vicenzo, who won 16 victories in that tournament. According to Document [10], he \"won more than 230 tournaments worldwide in his career.\"\n\nAnswer: more than 230",
+     "prompt_tokens": 1453,
+     "completion_tokens": 752,
+     "seconds": 8.733374042029027,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The Argentine PGA Championship record holder is Roberto De Vicenzo (Document [4]). Document [10] states he \"won more than 230 tournaments worldwide in his career.\"\n\nAnswer: more than 230",
+     "prompt_tokens": 1453,
+     "completion_tokens": 1010,
+     "seconds": 8.462753415980842,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a7c6b6655429935c91b519a",
+   "repeat": 0,
+   "gold": "town meeting legislative body",
+   "predicted": "town meeting legislative body",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 4152,
+   "completion_tokens": 3869,
+   "total_tokens": 8021,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 32.35689466702752,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "town meeting legislative body",
+     "town meeting legislative body",
+     "town meeting legislative body"
+    ],
+    "votes": {
+     "town meeting legislative body": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "Richford is identified in the documents as a town in Franklin County, Vermont. Document [9] explains that New England towns—the basic local government unit in the six New England states, which includes Vermont—are \"often governed by a town meeting legislative body.\" Since Richford is a Vermont town, it follows this governance model.\n\nAnswer: town meeting legislative body",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Richford is identified in the documents as a town in Franklin County, Vermont. Document [9] explains that New England towns—the basic local government unit in the six New England states, which includes Vermont—are \"often governed by a town meeting legislative body.\" Since Richford is a Vermont town, it follows this governance model.\n\nAnswer: town meeting legislative body",
+     "prompt_tokens": 1384,
+     "completion_tokens": 1290,
+     "seconds": 9.72212154098088,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Richford, Vermont, is a New England town. According to the provided documents, New England towns are \"the basic unit of local government and local division of state authority\" and \"are often governed by a town meeting legislative body.\"\n\nAnswer: town meeting legislative body",
+     "prompt_tokens": 1384,
+     "completion_tokens": 1428,
+     "seconds": 13.922065040969756,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Richford, Vermont is a New England town in Franklin County. Document 9 explains that New England towns are \"often governed by a town meeting legislative body,\" which describes the typical local governance structure for towns like Richford in Vermont.\n\nAnswer: town meeting legislative body",
+     "prompt_tokens": 1384,
+     "completion_tokens": 1151,
+     "seconds": 8.700141082983464,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a7c6b6655429935c91b519a",
+   "repeat": 1,
+   "gold": "town meeting legislative body",
+   "predicted": "a town meeting legislative body",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 4152,
+   "completion_tokens": 4213,
+   "total_tokens": 8365,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 31.436740208009724,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "town meeting legislative body",
+     "town meeting legislative body",
+     "town meeting"
+    ],
+    "votes": {
+     "town meeting legislative body": 2,
+     "town meeting": 1
+    },
+    "agreement": 0.6666666666666666
+   },
+   "text": "Richford, Vermont is a New England town, and according to the provided documents, New England towns are generally governed by a town meeting legislative body.\n\nAnswer: a town meeting legislative body",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Richford, Vermont is a New England town, and according to the provided documents, New England towns are generally governed by a town meeting legislative body.\n\nAnswer: a town meeting legislative body",
+     "prompt_tokens": 1384,
+     "completion_tokens": 952,
+     "seconds": 7.674080541997682,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Richford, Vermont is a New England town, and according to the provided documents, New England towns are \"often governed by a town meeting legislative body.\"\n\nAnswer: town meeting legislative body",
+     "prompt_tokens": 1384,
+     "completion_tokens": 976,
+     "seconds": 8.086837667040527,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Richford, Vermont is a New England town, and as described in the documents, New England towns are typically governed by a town meeting legislative body. Since Richford is a town in Franklin County, Vermont (a New England state), its local government follows this model.\n\nAnswer: town meeting",
+     "prompt_tokens": 1384,
+     "completion_tokens": 2285,
+     "seconds": 15.665050791983958,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a7c6b6655429935c91b519a",
+   "repeat": 2,
+   "gold": "town meeting legislative body",
+   "predicted": "town meeting",
+   "correct": false,
+   "f1": 0.6666666666666666,
+   "prompt_tokens": 4152,
+   "completion_tokens": 2694,
+   "total_tokens": 6846,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 19.758797333051916,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "town meeting",
+     "town meeting legislative body",
+     "town meeting"
+    ],
+    "votes": {
+     "town meeting": 2,
+     "town meeting legislative body": 1
+    },
+    "agreement": 0.6666666666666666
+   },
+   "text": "Richford, Vermont is described as a \"town in Franklin County, Vermont\" in the documents. Document [9] explains that in New England states, \"The New England town... is the basic unit of local government and local division of state authority\" and that \"New England towns are often governed by a town meeting legislative body.\" Since Richford is a town in Vermont (a New England state), its governing body follows this model.\n\nAnswer: town meeting",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Richford, Vermont is described as a \"town in Franklin County, Vermont\" in the documents. Document [9] explains that in New England states, \"The New England town... is the basic unit of local government and local division of state authority\" and that \"New England towns are often governed by a town meeting legislative body.\" Since Richford is a town in Vermont (a New England state), its governing body follows this model.\n\nAnswer: town meeting",
+     "prompt_tokens": 1384,
+     "completion_tokens": 943,
+     "seconds": 6.748644165985752,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Richford, Vermont is a New England town, and according to the documents, New England towns are \"often governed by a town meeting legislative body.\"\n\nAnswer: town meeting legislative body",
+     "prompt_tokens": 1384,
+     "completion_tokens": 829,
+     "seconds": 6.451189832994714,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Richford is a town in Franklin County, Vermont (Docs 4, 7). Vermont is one of the six New England states, and Doc 9 states that New England towns \"are often governed by a town meeting legislative body.\" Since Richford is a New England town, it follows this governance structure.\n\nAnswer: town meeting",
+     "prompt_tokens": 1384,
+     "completion_tokens": 922,
+     "seconds": 6.549188625009265,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a7c6b6655429935c91b519a",
+   "repeat": 3,
+   "gold": "town meeting legislative body",
+   "predicted": "town meeting legislative body",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 4152,
+   "completion_tokens": 3414,
+   "total_tokens": 7566,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 23.24255758302752,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "town meeting legislative body",
+     "town meeting legislative body",
+     "town meeting"
+    ],
+    "votes": {
+     "town meeting legislative body": 2,
+     "town meeting": 1
+    },
+    "agreement": 0.6666666666666666
+   },
+   "text": "Richford is a New England town in Vermont, and according to the provided documents, New England towns are \"often governed by a town meeting legislative body.\"\n\nAnswer: town meeting legislative body",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Richford is a New England town in Vermont, and according to the provided documents, New England towns are \"often governed by a town meeting legislative body.\"\n\nAnswer: town meeting legislative body",
+     "prompt_tokens": 1384,
+     "completion_tokens": 1218,
+     "seconds": 8.083451249985956,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Richford is a New England town in Vermont, and according to the documents, New England towns are typically governed by a town meeting legislative body.\n\nAnswer: town meeting legislative body",
+     "prompt_tokens": 1384,
+     "completion_tokens": 869,
+     "seconds": 6.038712167006452,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Richford is described as a town in Franklin County, Vermont (Doc [4]). Document [9] explains the governance structure of New England towns, stating: \"New England towns are often governed by a town meeting legislative body.\" Since Vermont is a New England state and Richford follows the town model of local government, it is governed by a town meeting.\n\nAnswer: town meeting",
+     "prompt_tokens": 1384,
+     "completion_tokens": 1327,
+     "seconds": 9.109987124975305,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a7c6b6655429935c91b519a",
+   "repeat": 4,
+   "gold": "town meeting legislative body",
+   "predicted": "town meeting legislative body",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 4152,
+   "completion_tokens": 2992,
+   "total_tokens": 7144,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 20.414090915990528,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "town meeting legislative body",
+     "town meeting legislative body",
+     "town meeting legislative body"
+    ],
+    "votes": {
+     "town meeting legislative body": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "Richford, Vermont is a New England town, and according to the documents, New England towns are \"often governed by a town meeting legislative body.\"\n\nAnswer: town meeting legislative body",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Richford, Vermont is a New England town, and according to the documents, New England towns are \"often governed by a town meeting legislative body.\"\n\nAnswer: town meeting legislative body",
+     "prompt_tokens": 1384,
+     "completion_tokens": 966,
+     "seconds": 5.866694374999497,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Richford is a New England town in Vermont, and according to the documents, New England towns are \"often governed by a town meeting legislative body.\"\n\nAnswer: town meeting legislative body",
+     "prompt_tokens": 1384,
+     "completion_tokens": 881,
+     "seconds": 5.899950791965239,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Richford is a town in Franklin County, Vermont, which is a New England state. According to the provided documents, New England towns are the basic unit of local government and are \"often governed by a town meeting legislative body.\"\n\nAnswer: town meeting legislative body",
+     "prompt_tokens": 1384,
+     "completion_tokens": 1145,
+     "seconds": 8.637177375028841,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a8c493e554299653c1aa020",
+   "repeat": 0,
+   "gold": "marker pen",
+   "predicted": "marker pen drawing",
+   "correct": false,
+   "f1": 0.8,
+   "prompt_tokens": 3966,
+   "completion_tokens": 3911,
+   "total_tokens": 7877,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 30.949052457988728,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "marker pen",
+     "marker pen drawing",
+     "marker pen drawing"
+    ],
+    "votes": {
+     "marker pen drawing": 2,
+     "marker pen": 1
+    },
+    "agreement": 0.6666666666666666
+   },
+   "text": "The album \"I Gotta Rash\" by Nardwuar the Human Serviette (also known as John Ruskin) was named after an incident where Jello Biafra drew on his face with a marker pen, and the subsequent removal of those marks resulted in a rash.\n\nAnswer: marker pen drawing",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The album \"I Gotta Rash\" by Nardwuar the Human Serviette (real name John Ruskin) is named after an incident where Jello Biafra drew on Nardwuar's face with a marker pen, and the subsequent removal of the marker pen resulted in a rash.\n\nAnswer: the marker pen",
+     "prompt_tokens": 1322,
+     "completion_tokens": 2266,
+     "seconds": 18.58174966700608,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The album \"I Gotta Rash\" by Nardwuar the Human Serviette (also known as John Ruskin) was named after an incident where Jello Biafra drew on his face with a marker pen, and the subsequent removal of those marks resulted in a rash.\n\nAnswer: marker pen drawing",
+     "prompt_tokens": 1322,
+     "completion_tokens": 855,
+     "seconds": 5.675283958029468,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The album title \"I Gotta Rash\" comes from Jello Biafra drawing on Nardwuar's face with a marker pen, and the subsequent removal of that drawing resulting in a rash.\n\nAnswer: a marker pen drawing",
+     "prompt_tokens": 1322,
+     "completion_tokens": 790,
+     "seconds": 6.679646417032927,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a8c493e554299653c1aa020",
+   "repeat": 1,
+   "gold": "marker pen",
+   "predicted": "marker pen drawing",
+   "correct": false,
+   "f1": 0.8,
+   "prompt_tokens": 3966,
+   "completion_tokens": 3245,
+   "total_tokens": 7211,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 23.893632958002854,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "marker pen drawing",
+     "marker pen drawing",
+     "marker pen"
+    ],
+    "votes": {
+     "marker pen drawing": 2,
+     "marker pen": 1
+    },
+    "agreement": 0.6666666666666666
+   },
+   "text": "The album \"I Gotta Rash\" was named after a rash that resulted from the removal of a marker pen drawing Jello Biafra had made on Nardwuar's face. \n\nAnswer: marker pen drawing",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The album \"I Gotta Rash\" was named after a rash that resulted from the removal of a marker pen drawing Jello Biafra had made on Nardwuar's face. \n\nAnswer: marker pen drawing",
+     "prompt_tokens": 1322,
+     "completion_tokens": 992,
+     "seconds": 6.070500916976016,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The album \"I Gotta Rash\" by Nardwuar the Human Serviette (also known as John Ruskin) was named after an incident where Jello Biafra drew on his face with a marker pen, and the subsequent removal of that drawing resulted in a rash.\n\nAnswer: marker pen drawing",
+     "prompt_tokens": 1322,
+     "completion_tokens": 605,
+     "seconds": 5.1159458750044,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The album \"I Gotta Rash\" is by Nardwuar the Human Serviette (real name John Ruskin, born 1968). According to document [1], the title comes from an incident where Jello Biafra drew on Nardwuar's face with a marker pen, and its removal caused a rash. Document [9] confirms Nardwuar's real name is John Ruskin. Therefore, the album was named due to the removal of a marker pen.\n\nAnswer: a marker pen",
+     "prompt_tokens": 1322,
+     "completion_tokens": 1648,
+     "seconds": 12.693184250034392,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a8c493e554299653c1aa020",
+   "repeat": 2,
+   "gold": "marker pen",
+   "predicted": "the marker pen drawing",
+   "correct": false,
+   "f1": 0.8,
+   "prompt_tokens": 3966,
+   "completion_tokens": 4420,
+   "total_tokens": 8386,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 32.047730374964885,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "marker pen drawing",
+     "marker pen",
+     "marker pen drawing"
+    ],
+    "votes": {
+     "marker pen drawing": 2,
+     "marker pen": 1
+    },
+    "agreement": 0.6666666666666666
+   },
+   "text": "The question refers to John Ruskin's real name being Nardwuar the Human Serviette (document [9]), and the album \"I Gotta Rash\" (document [1]). Document [1] explicitly states: \"The name I Gotta Rash comes from the time Jello Biafra drew on Nardwuar's face with a marker pen, the subsequent removal of which resulted in a rash.\" Therefore, the album was named due to the removal of the marker pen drawing from his face.\n\nAnswer: the marker pen drawing",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The question refers to John Ruskin's real name being Nardwuar the Human Serviette (document [9]), and the album \"I Gotta Rash\" (document [1]). Document [1] explicitly states: \"The name I Gotta Rash comes from the time Jello Biafra drew on Nardwuar's face with a marker pen, the subsequent removal of which resulted in a rash.\" Therefore, the album was named due to the removal of the marker pen drawing from his face.\n\nAnswer: the marker pen drawing",
+     "prompt_tokens": 1322,
+     "completion_tokens": 2610,
+     "seconds": 18.414683208044153,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The album name \"I Gotta Rash\" comes from the time Jello Biafra drew on Nardwuar's face with a marker pen, and the subsequent removal of the marker pen drawing resulted in a rash.\n\nAnswer: marker pen",
+     "prompt_tokens": 1322,
+     "completion_tokens": 623,
+     "seconds": 4.921521042007953,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The album \"I Gotta Rash\" by Nardwuar the Human Serviette (real name John Ruskin) gets its name from an incident where Jello Biafra drew on Nardwuar's face with a marker pen, and the subsequent removal of that drawing resulted in a rash. \n\nAnswer: a marker pen drawing",
+     "prompt_tokens": 1322,
+     "completion_tokens": 1187,
+     "seconds": 8.700637541012838,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a8c493e554299653c1aa020",
+   "repeat": 3,
+   "gold": "marker pen",
+   "predicted": "a marker pen drawing",
+   "correct": false,
+   "f1": 0.8,
+   "prompt_tokens": 3966,
+   "completion_tokens": 4477,
+   "total_tokens": 8443,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 46.189963957993314,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "marker pen drawing",
+     "marker pen",
+     "marker pen drawing"
+    ],
+    "votes": {
+     "marker pen drawing": 2,
+     "marker pen": 1
+    },
+    "agreement": 0.6666666666666666
+   },
+   "text": "The album \"I Gotta Rash/We Are Thee Goblins From Canada\" by Nardwuar the Human Serviette (John Ruskin) gets its name from an incident where Jello Biafra drew on Nardwuar's face with a marker pen, and the subsequent removal of that drawing resulted in a rash.\n\nAnswer: a marker pen drawing",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The album \"I Gotta Rash/We Are Thee Goblins From Canada\" by Nardwuar the Human Serviette (John Ruskin) gets its name from an incident where Jello Biafra drew on Nardwuar's face with a marker pen, and the subsequent removal of that drawing resulted in a rash.\n\nAnswer: a marker pen drawing",
+     "prompt_tokens": 1322,
+     "completion_tokens": 1405,
+     "seconds": 9.722587166004814,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The album \"I Gotta Rash\" is named after Jello Biafra drawing on Nardwuar's face with a marker pen, and the subsequent removal of that marker pen resulted in a rash.  \n\nAnswer: marker pen",
+     "prompt_tokens": 1322,
+     "completion_tokens": 824,
+     "seconds": 5.7287449589930475,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The album \"I Gotta Rash\" by Nardwuar the Human Serviette (also called John Ruskin) was named after an incident where Jello Biafra drew on Nardwuar's face with a marker pen, and the subsequent removal of which resulted in a rash.\n\nAnswer: marker pen drawing",
+     "prompt_tokens": 1322,
+     "completion_tokens": 2248,
+     "seconds": 30.72663345799083,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a8c493e554299653c1aa020",
+   "repeat": 4,
+   "gold": "marker pen",
+   "predicted": "marker pen",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 3966,
+   "completion_tokens": 3809,
+   "total_tokens": 7775,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 29.685221292020287,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "marker pen",
+     "marker pen",
+     "marker pen drawing"
+    ],
+    "votes": {
+     "marker pen": 2,
+     "marker pen drawing": 1
+    },
+    "agreement": 0.6666666666666666
+   },
+   "text": "The album name \"I Gotta Rash\" comes from an incident where Jello Biafra drew on Nardwuar's face with a marker pen, and the subsequent removal of the marker pen caused a rash. \n\nAnswer: marker pen",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The album name \"I Gotta Rash\" comes from an incident where Jello Biafra drew on Nardwuar's face with a marker pen, and the subsequent removal of the marker pen caused a rash. \n\nAnswer: marker pen",
+     "prompt_tokens": 1322,
+     "completion_tokens": 1427,
+     "seconds": 10.428621833969373,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The album \"I Gotta Rash\" was named because Jello Biafra drew on Nardwuar's (real name John Ruskin) face with a marker pen, and the subsequent removal of the marker pen resulted in a rash.\n\nAnswer: marker pen",
+     "prompt_tokens": 1322,
+     "completion_tokens": 1087,
+     "seconds": 9.724824416975025,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The album \"I Gotta Rash\" by Nardwuar the Human Serviette (also known as John Ruskin, per document [8]) was named after an incident where Jello Biafra drew on Nardwuar's face with a marker pen, and the subsequent removal of those marks resulted in a rash.\n\nAnswer: marker pen drawing",
+     "prompt_tokens": 1322,
+     "completion_tokens": 1295,
+     "seconds": 9.519065166998189,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  }
+ ]
+}

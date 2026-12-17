@@ -1,0 +1,394 @@
+{
+ "summary": {
+  "run_date": "2026-12-16T21:25:43+04:00",
+  "task": "hotpotqa",
+  "task_options": {},
+  "method": "orchestrator",
+  "config": {
+   "workers": 2,
+   "concurrency": 1
+  },
+  "completion_budget": 4000,
+  "temperature": 0.7,
+  "model_override": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "seed": 0,
+  "offset": 0,
+  "n_items": 5,
+  "repeats": 1,
+  "git_commit": "ec5ee40",
+  "items_sha256": "e6f0a746b53827d629580738610603788f0e7f441022bf616e4b2321e9ef8181",
+  "resolved_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "provider_fingerprint": "7ca1fa200f1e82535aa1c0528805a664662797e31b0bb80ac7ad72634c68fa27",
+  "sample_namespace": "calibration-v1/hotpotqa/orchestrator/b4000",
+  "finished": true,
+  "runs": 5,
+  "accuracy": 0.8,
+  "no_answer": 0,
+  "cut_off_calls": 7,
+  "runs_with_cut_off_calls": 5,
+  "prompt_tokens": 26975,
+  "completion_tokens": 16123,
+  "total_tokens": 43098,
+  "mean_total_tokens_per_run": 8619.6,
+  "runs_missing_token_counts": 0,
+  "calls": 20,
+  "cached_calls": 0,
+  "wall_clock_seconds": 231.8,
+  "models": [
+   "nvidia/nemotron-3.5-lightning-30b-a3b"
+  ],
+  "mean_f1": 0.925
+ },
+ "runs": [
+  {
+   "id": "hotpotqa-5a80ad19554299485f5986a8",
+   "repeat": 0,
+   "gold": "Tommy Cannon",
+   "predicted": "Tommy Cannon",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 5288,
+   "completion_tokens": 2903,
+   "total_tokens": 8191,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 41.20623141701799,
+   "cut_off_calls": 1,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "Answer: Tommy Cannon",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 1309,
+     "completion_tokens": 1000,
+     "seconds": 11.298607792006806,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "Answer: Tommy Cannon",
+     "prompt_tokens": 1309,
+     "completion_tokens": 568,
+     "seconds": 9.95305729098618,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "worker_2",
+     "text": "Answer: Tommy Cannon",
+     "prompt_tokens": 1310,
+     "completion_tokens": 690,
+     "seconds": 12.688503999990644,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "synthesizer",
+     "text": "Answer: Tommy Cannon",
+     "prompt_tokens": 1360,
+     "completion_tokens": 645,
+     "seconds": 7.24057854199782,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a7633ff5542994ccc918712",
+   "repeat": 0,
+   "gold": "1932",
+   "predicted": "1932",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 4983,
+   "completion_tokens": 3254,
+   "total_tokens": 8237,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 57.127132833004,
+   "cut_off_calls": 2,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "Answer: 1932",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 1224,
+     "completion_tokens": 1000,
+     "seconds": 21.337448499980383,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "The Chief Aerodynamicist for Bloodhound SSC is Ronald Ayers, who is explicitly identified in the documents as being born in 1932.\n\nAnswer: 1932",
+     "prompt_tokens": 1224,
+     "completion_tokens": 593,
+     "seconds": 9.58789270799025,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "worker_2",
+     "text": "The British superson",
+     "prompt_tokens": 1225,
+     "completion_tokens": 1000,
+     "seconds": 18.83110279100947,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "synthesizer",
+     "text": "Answer: 1932",
+     "prompt_tokens": 1310,
+     "completion_tokens": 661,
+     "seconds": 7.3459825000027195,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5abcf70b55429959677d6b7e",
+   "repeat": 0,
+   "gold": "Diamond Rio",
+   "predicted": "Diamond Rio",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 5553,
+   "completion_tokens": 3407,
+   "total_tokens": 8960,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 35.81043433299055,
+   "cut_off_calls": 2,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "Answer: Diamond Rio",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 1305,
+     "completion_tokens": 1000,
+     "seconds": 10.479073791007977,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "Relevant facts from the documents:\n- Doc [2] identifies Diamond Rio as \"an American country and Christian country music band\" that \"was founded in 1982\" in Nashville, Tennessee.\n- Doc [9] directly states: \"'Wrinkles' is a song written by Neil Thrasher and Ronny Scaife, and recorded by American country music group Diamond Rio.\"\n- Doc [3] confirms Wrinkles was released in July 2003 as a single from Diamond Rio's album *Completely*.\n\nAll evidence consistently links the song \"Wrinkles\" to the band Diamond Rio, which matches the criteria of an American country and Christian country band founded in 1982.\n\nAnswer: Diamond Rio",
+     "prompt_tokens": 1305,
+     "completion_tokens": 1000,
+     "seconds": 10.459179208002752,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_2",
+     "text": "The question asks for the American country and Christian country band founded in 1982 that recorded the song \"Wrinkles.\" \n\nDocument [2] identifies Diamond Rio as \"an American country and Christian country music band\" that \"was founded in 1982.\" Document [9] explicitly states: \"\"Wrinkles\" is a song written by Neil Thrasher and Ronny Scaife, and recorded by American country music group Diamond Rio.\" Document [3] also lists \"Wrinkles\" as a single from Diamond Rio's album *Completely*.\n\nAll evidence consistently points to Diamond Rio.\n\nAnswer: Diamond Rio",
+     "prompt_tokens": 1306,
+     "completion_tokens": 799,
+     "seconds": 6.892461792012909,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "synthesizer",
+     "text": "Answer: Diamond Rio",
+     "prompt_tokens": 1637,
+     "completion_tokens": 608,
+     "seconds": 7.956971750012599,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae629215542995703ce8b34",
+   "repeat": 0,
+   "gold": "Adelaide",
+   "predicted": "Adelaide",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 4719,
+   "completion_tokens": 2941,
+   "total_tokens": 7660,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 42.61465537498589,
+   "cut_off_calls": 1,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "Answer: Adelaide",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 1132,
+     "completion_tokens": 1000,
+     "seconds": 11.69599316699896,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "The documents identify UFC Fight Night 65 (also called UFC Fight Night: Miocic vs. Hunt) as having taken place on 10 May 2015 at the Adelaide Entertainment Centre in Adelaide, Australia. Document [7] confirms Adelaide is the South Australian capital. Therefore, the South Australian capital that hosted the event is Adelaide.\n\nAnswer: Adelaide",
+     "prompt_tokens": 1132,
+     "completion_tokens": 868,
+     "seconds": 13.49192754199612,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "worker_2",
+     "text": "Based on the provided documents, UFC Fight Night 65 (also known as UFC Fight Night: Miocic vs. Hunt) took place on 10 May 2015 at the Adelaide Entertainment Centre in Adelaide, Australia. Doc. 7 explicitly identifies Adelaide as the South Australian capital where the Adelaide Entertainment Centre is located.\n\nAnswer: Adelaide",
+     "prompt_tokens": 1133,
+     "completion_tokens": 592,
+     "seconds": 11.38008608299424,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "synthesizer",
+     "text": "Answer: Adelaide",
+     "prompt_tokens": 1322,
+     "completion_tokens": 481,
+     "seconds": 6.024174917023629,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ab5ac345542992aa134a37f",
+   "repeat": 0,
+   "gold": "Frederick I, Elector of Saxony",
+   "predicted": "Frederick I, Elector of Saxony and William II, Margrave of Meissen",
+   "correct": false,
+   "f1": 0.625,
+   "prompt_tokens": 6432,
+   "completion_tokens": 3618,
+   "total_tokens": 10050,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 55.00039537498378,
+   "cut_off_calls": 1,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "Answer: Frederick I, Elector of Saxony and William II, Margrave of Meissen",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 1575,
+     "completion_tokens": 1000,
+     "seconds": 15.956375916983234,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "Answer: Frederick I, Elector of Saxony and William II, Margrave of Meissen",
+     "prompt_tokens": 1575,
+     "completion_tokens": 940,
+     "seconds": 13.927266334008891,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "worker_2",
+     "text": "The founding of Leipzig University is documented in [9], which states: \"The university was founded on December 2, 1409 by Frederick I, Elector of Saxony and his brother William II, Margrave of Meissen.\"\n\nAnswer: Frederick I, Elector of Saxony and William II, Margrave of Meissen",
+     "prompt_tokens": 1576,
+     "completion_tokens": 978,
+     "seconds": 15.579831333016045,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "synthesizer",
+     "text": "Answer: Frederick I, Elector of Saxony and William II, Margrave of Meissen",
+     "prompt_tokens": 1706,
+     "completion_tokens": 700,
+     "seconds": 9.509591041016392,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "stop"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1648 @@
+{
+ "summary": {
+  "run_date": "2026-12-17T14:36:15+04:00",
+  "task": "hotpotqa",
+  "task_options": {},
+  "method": "self_consistency",
+  "config": {
+   "k": 3
+  },
+  "completion_budget": 8000,
+  "temperature": 0.7,
+  "model_override": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "seed": 0,
+  "offset": 25,
+  "n_items": 5,
+  "repeats": 5,
+  "git_commit": "9879173",
+  "items_sha256": "a76566c4b75525610ab77940fa0c7ec3e2184f41f8eeb9ee5b898432fce96bee",
+  "resolved_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "provider_fingerprint": "7ca1fa200f1e82535aa1c0528805a664662797e31b0bb80ac7ad72634c68fa27",
+  "sample_namespace": "heldout-v1/hotpotqa/self_consistency/b8000",
+  "finished": true,
+  "runs": 25,
+  "accuracy": 0.8,
+  "no_answer": 0,
+  "cut_off_calls": 0,
+  "runs_with_cut_off_calls": 0,
+  "prompt_tokens": 115305,
+  "completion_tokens": 52718,
+  "total_tokens": 168023,
+  "mean_total_tokens_per_run": 6720.92,
+  "runs_missing_token_counts": 0,
+  "calls": 75,
+  "cached_calls": 0,
+  "wall_clock_seconds": 504.81,
+  "models": [
+   "nvidia/nemotron-3.5-lightning-30b-a3b"
+  ],
+  "mean_f1": 0.924
+ },
+ "runs": [
+  {
+   "id": "hotpotqa-5ae16bce5542997b2ef7d1e8",
+   "repeat": 0,
+   "gold": "November 6, 2018",
+   "predicted": "November 6, 2018",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 4482,
+   "completion_tokens": 1636,
+   "total_tokens": 6118,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 12.29896554199513,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "november 6 2018",
+     "november 6 2018",
+     "november 6 2018"
+    ],
+    "votes": {
+     "november 6 2018": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "Krishanti \"Krish\" Vignarajah is running for Governor of Maryland in the 2018 gubernatorial election. According to the provided documents, that election is scheduled for November 6, 2018.\n\nAnswer: November 6, 2018",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Krishanti \"Krish\" Vignarajah is running for Governor of Maryland in the 2018 gubernatorial election. According to the provided documents, that election is scheduled for November 6, 2018.\n\nAnswer: November 6, 2018",
+     "prompt_tokens": 1494,
+     "completion_tokens": 653,
+     "seconds": 4.66858862497611,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Krishanti \"Krish\" Vignarajah was running for Governor of Maryland in the 2018 gubernatorial election. According to the provided documents, that election was scheduled for November 6, 2018.\n\nAnswer: November 6, 2018",
+     "prompt_tokens": 1494,
+     "completion_tokens": 539,
+     "seconds": 3.4613551659858786,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The question asks when the election is held for the position former policy director Krishanti \"Krish\" Vignarajah is running in. From Document [5], Krishanti \"Krish\" Vignarajah is described as \"a declared Democratic candidate for Maryland's 2018 governor's race on August 9, 2017.\" Document [6] specifies that \"The 2018 Maryland gubernatorial election will take place on November 6, 2018, to elect the Governor of Maryland.\" Since Vignarajah is running in the 2018 Maryland gubernatorial election, the election date is November 6, 2018.\n\nAnswer: November 6, 2018",
+     "prompt_tokens": 1494,
+     "completion_tokens": 444,
+     "seconds": 4.1567404579836875,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae16bce5542997b2ef7d1e8",
+   "repeat": 1,
+   "gold": "November 6, 2018",
+   "predicted": "November 6, 2018",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 4482,
+   "completion_tokens": 1988,
+   "total_tokens": 6470,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 18.469450167031027,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "november 6 2018",
+     "november 6 2018",
+     "november 6 2018"
+    ],
+    "votes": {
+     "november 6 2018": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "Based on the documents, Krishanti \"Krish\" Vignarajah is running for Governor of Maryland in the 2018 gubernatorial election. Document [6] states that the 2018 Maryland gubernatorial election will take place on November 6, 2018.\n\nAnswer: November 6, 2018",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Based on the documents, Krishanti \"Krish\" Vignarajah is running for Governor of Maryland in the 2018 gubernatorial election. Document [6] states that the 2018 Maryland gubernatorial election will take place on November 6, 2018.\n\nAnswer: November 6, 2018",
+     "prompt_tokens": 1494,
+     "completion_tokens": 661,
+     "seconds": 4.505925125034992,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The 2018 Maryland gubernatorial election, which Krishanti \"Krish\" Vignarajah was running in, is scheduled for November 6, 2018, as stated in the documents.\n\nAnswer: November 6, 2018",
+     "prompt_tokens": 1494,
+     "completion_tokens": 719,
+     "seconds": 9.615945458004717,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Krishanti \"Krish\" Vignarajah is running for the 2018 Maryland gubernatorial election. According to the documents, that election is scheduled for November 6, 2018.\n\nAnswer: November 6, 2018",
+     "prompt_tokens": 1494,
+     "completion_tokens": 608,
+     "seconds": 4.339133000001311,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae16bce5542997b2ef7d1e8",
+   "repeat": 2,
+   "gold": "November 6, 2018",
+   "predicted": "November 6, 2018",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 4482,
+   "completion_tokens": 1860,
+   "total_tokens": 6342,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 17.880496083991602,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "november 6 2018",
+     "november 6 2018",
+     "november 6 2018"
+    ],
+    "votes": {
+     "november 6 2018": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "Krishanti \"Krish\" Vignarajah is running for the 2018 Maryland gubernatorial election. According to the documents, this election is scheduled for November 6, 2018.\n\nAnswer: November 6, 2018",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Krishanti \"Krish\" Vignarajah is running for the 2018 Maryland gubernatorial election. According to the documents, this election is scheduled for November 6, 2018.\n\nAnswer: November 6, 2018",
+     "prompt_tokens": 1494,
+     "completion_tokens": 685,
+     "seconds": 8.369047334010247,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Based on the documents, Krishanti \"Krish\" Vignarajah is running for Maryland's 2018 governor's race, and the general election for that position is scheduled for November 6, 2018.\n\nAnswer: November 6, 2018",
+     "prompt_tokens": 1494,
+     "completion_tokens": 644,
+     "seconds": 5.076281082991045,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Krishanti \"Krish\" Vignarajah is running for Maryland governor in the 2018 gubernatorial election. According to the documents, that election is scheduled for November 6, 2018.\n\nAnswer: November 6, 2018",
+     "prompt_tokens": 1494,
+     "completion_tokens": 531,
+     "seconds": 4.423912124999333,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae16bce5542997b2ef7d1e8",
+   "repeat": 3,
+   "gold": "November 6, 2018",
+   "predicted": "November 6, 2018",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 4482,
+   "completion_tokens": 2145,
+   "total_tokens": 6627,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 47.20484941697214,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "november 6 2018",
+     "november 6 2018",
+     "november 6 2018"
+    ],
+    "votes": {
+     "november 6 2018": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "Krishanti \"Krish\" Vignarajah is identified in Document [5] as a declared candidate for Maryland's 2018 governor's race. Document [6] specifies that the 2018 Maryland gubernatorial election will take place on November 6, 2018.\n\nAnswer: November 6, 2018",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Krishanti \"Krish\" Vignarajah is identified in Document [5] as a declared candidate for Maryland's 2018 governor's race. Document [6] specifies that the 2018 Maryland gubernatorial election will take place on November 6, 2018.\n\nAnswer: November 6, 2018",
+     "prompt_tokens": 1494,
+     "completion_tokens": 687,
+     "seconds": 5.592308416962624,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The 2018 Maryland gubernatorial election, which Krishanti \"Krish\" Vignarajah is running for, is scheduled for November 6, 2018, as stated in the document.\n\nAnswer: November 6, 2018",
+     "prompt_tokens": 1494,
+     "completion_tokens": 595,
+     "seconds": 4.537615125009324,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Krishanti \"Krish\" Vignarajah is running for Governor of Maryland in the 2018 election. According to the documents, the 2018 Maryland gubernatorial election is scheduled for November 6, 2018.\n\nAnswer: November 6, 2018",
+     "prompt_tokens": 1494,
+     "completion_tokens": 863,
+     "seconds": 37.06381795799825,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae16bce5542997b2ef7d1e8",
+   "repeat": 4,
+   "gold": "November 6, 2018",
+   "predicted": "November 6, 2018",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 4482,
+   "completion_tokens": 2453,
+   "total_tokens": 6935,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 18.638712457963265,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "november 6 2018",
+     "november 6 2018",
+     "november 6 2018"
+    ],
+    "votes": {
+     "november 6 2018": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "Krishanti \"Krish\" Vignarajah is identified in Document [5] as a declared Democratic candidate for Maryland's 2018 governor's race. Document [6] explicitly states: \"The 2018 Maryland gubernatorial election will take place on November 6, 2018, to elect the Governor of Maryland.\" Therefore, the election for the position she is running in is the 2018 Maryland gubernatorial election.\n\nAnswer: November 6, 2018",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Krishanti \"Krish\" Vignarajah is identified in Document [5] as a declared Democratic candidate for Maryland's 2018 governor's race. Document [6] explicitly states: \"The 2018 Maryland gubernatorial election will take place on November 6, 2018, to elect the Governor of Maryland.\" Therefore, the election for the position she is running in is the 2018 Maryland gubernatorial election.\n\nAnswer: November 6, 2018",
+     "prompt_tokens": 1494,
+     "completion_tokens": 1223,
+     "seconds": 8.292370542010758,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The 2018 Maryland gubernatorial election, which Krishanti \"Krish\" Vignarajah is running in, is scheduled for November 6, 2018, as stated in the document describing the election.\n\nAnswer: November 6, 2018",
+     "prompt_tokens": 1494,
+     "completion_tokens": 663,
+     "seconds": 5.669723125000019,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Krishanti \"Krish\" Vignarajah is running for Governor of Maryland in the 2018 gubernatorial election. According to the documents, the general election for this position is scheduled for November 6, 2018.\n\nAnswer: November 6, 2018",
+     "prompt_tokens": 1494,
+     "completion_tokens": 567,
+     "seconds": 4.66343454096932,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a85fb5e5542994775f606df",
+   "repeat": 0,
+   "gold": "\"lo Stivale\" (the Boot)",
+   "predicted": "lo Stivale",
+   "correct": false,
+   "f1": 0.8,
+   "prompt_tokens": 3636,
+   "completion_tokens": 3733,
+   "total_tokens": 7369,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 29.062685874989256,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "boot",
+     "lo stivale",
+     "lo stivale"
+    ],
+    "votes": {
+     "lo stivale": 2,
+     "boot": 1
+    },
+    "agreement": 0.6666666666666666
+   },
+   "text": "The Calabrian black squirrel is endemic to Calabria, which is located in the south of the Italian Peninsula (Document [7]). Document [10] explicitly states that the Italian Peninsula's nickname is \"lo Stivale\" (the Boot), referencing its boot-like shape (also noted in Document [1] as resembling a boot). \n\nAnswer: lo Stivale",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The Calabrian black squirrel is endemic to Calabria, which is in the south of the Italian Peninsula. Document [10] explicitly states that the Italian Peninsula's nickname is \"lo Stivale\" (the Boot), and Document [1] refers to Italy as resembling a boot, with Calabria as its \"toe.\"\n\nAnswer: the Boot",
+     "prompt_tokens": 1212,
+     "completion_tokens": 882,
+     "seconds": 6.264776249998249,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The Calabrian black squirrel is endemic to Calabria, which is located in the south of the Italian Peninsula (Document [7]). Document [10] explicitly states that the Italian Peninsula's nickname is \"lo Stivale\" (the Boot), referencing its boot-like shape (also noted in Document [1] as resembling a boot). \n\nAnswer: lo Stivale",
+     "prompt_tokens": 1212,
+     "completion_tokens": 1410,
+     "seconds": 11.125124583952129,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The Calabrian black squirrel is endemic to Calabria, which lies in the south of the Italian Peninsula (Doc [7]). Doc [10] explicitly states that the Italian Peninsula's nickname is \"lo Stivale\" (the Boot), referencing its boot-like shape.\n\nAnswer: lo Stivale",
+     "prompt_tokens": 1212,
+     "completion_tokens": 1441,
+     "seconds": 11.65910841699224,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a85fb5e5542994775f606df",
+   "repeat": 1,
+   "gold": "\"lo Stivale\" (the Boot)",
+   "predicted": "the Boot",
+   "correct": false,
+   "f1": 0.5,
+   "prompt_tokens": 3636,
+   "completion_tokens": 2445,
+   "total_tokens": 6081,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 28.439079999981914,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "boot",
+     "lo stivale",
+     "boot"
+    ],
+    "votes": {
+     "boot": 2,
+     "lo stivale": 1
+    },
+    "agreement": 0.6666666666666666
+   },
+   "text": "The Italian Peninsula, which is home to the Calabrian black squirrel (endemic to the region of Calabria), is described in the documents as resembling a boot, with its nickname given as \"lo Stivale\" (the Boot).\n\nAnswer: the Boot",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The Italian Peninsula, which is home to the Calabrian black squirrel (endemic to the region of Calabria), is described in the documents as resembling a boot, with its nickname given as \"lo Stivale\" (the Boot).\n\nAnswer: the Boot",
+     "prompt_tokens": 1212,
+     "completion_tokens": 781,
+     "seconds": 10.090798333985731,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The Calabrian black squirrel is endemic to the forests of Calabria and Basilicata, which are located in the south of the Italian Peninsula. According to the documents, the Italian Peninsula's nickname is \"lo Stivale\" (the Boot), derived from its boot-like shape.\n\nAnswer: lo Stivale",
+     "prompt_tokens": 1212,
+     "completion_tokens": 884,
+     "seconds": 12.547435500018764,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The Italian Peninsula, which is home to the Calabrian Black Squirrel (endemic to the Calabria region), has the nickname \"lo Stivale\" (the Boot), as stated in document [10].\n\nAnswer: the Boot",
+     "prompt_tokens": 1212,
+     "completion_tokens": 780,
+     "seconds": 5.787565667007584,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a85fb5e5542994775f606df",
+   "repeat": 2,
+   "gold": "\"lo Stivale\" (the Boot)",
+   "predicted": "the Boot",
+   "correct": false,
+   "f1": 0.5,
+   "prompt_tokens": 3636,
+   "completion_tokens": 4396,
+   "total_tokens": 8032,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 37.25622812501388,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "lo stivale",
+     "boot",
+     "boot"
+    ],
+    "votes": {
+     "boot": 2,
+     "lo stivale": 1
+    },
+    "agreement": 0.6666666666666666
+   },
+   "text": "The Italian Peninsula, which is home to the Calabrian black squirrel, is nicknamed \"the Boot\" (or *lo Stivale* in Italian), as both documents [1] and [10] confirm its boot-like shape.\n\nAnswer: the Boot",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The Calabrian black squirrel is endemic to the forests of Calabria, which is located in the Italian Peninsula. Document [10] explicitly states that the Italian Peninsula's nickname is \"lo Stivale\" (the Boot), describing its boot-like shape. While Calabria itself is referred to as the \"toe\" of the boot, the question asks for the nickname of the peninsula that hosts it, which is the Italian Peninsula.\n\nAnswer: lo Stivale",
+     "prompt_tokens": 1212,
+     "completion_tokens": 1357,
+     "seconds": 16.237825290998444,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The Italian Peninsula, which is home to the Calabrian black squirrel, is nicknamed \"the Boot\" (or *lo Stivale* in Italian), as both documents [1] and [10] confirm its boot-like shape.\n\nAnswer: the Boot",
+     "prompt_tokens": 1212,
+     "completion_tokens": 802,
+     "seconds": 5.476104667002801,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The Calabrian black squirrel is endemic to the forests of Calabria and Basilicata, in the south of the Italian Peninsula (Doc [7]). The Italian Peninsula is famously nicknamed \"lo Stivale,\" meaning \"the Boot,\" due to its shape (Doc [10]), and Doc [1] further confirms Calabria forms the \"toe\" of this boot-shaped peninsula. Therefore, the peninsula home to the Calabrian black squirrel bears the nickname \"the Boot.\"\n\nAnswer: the Boot",
+     "prompt_tokens": 1212,
+     "completion_tokens": 2237,
+     "seconds": 15.532156792003661,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a85fb5e5542994775f606df",
+   "repeat": 3,
+   "gold": "\"lo Stivale\" (the Boot)",
+   "predicted": "the Boot",
+   "correct": false,
+   "f1": 0.5,
+   "prompt_tokens": 3636,
+   "completion_tokens": 2628,
+   "total_tokens": 6264,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 19.83409037499223,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "lo stivale",
+     "boot",
+     "boot"
+    ],
+    "votes": {
+     "boot": 2,
+     "lo stivale": 1
+    },
+    "agreement": 0.6666666666666666
+   },
+   "text": "The Italian Peninsula, which includes Calabria (the \"toe\" of the boot-shaped peninsula), has the nickname \"the Boot\" (from the Italian \"lo Stivale\").\n\nAnswer: the Boot",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The Calabrian black squirrel is endemic to Calabria, which lies in the south of the Italian Peninsula (docs [7], [10]). According to doc [10], the Italian Peninsula's shape gives it the nickname \"lo Stivale\" (the Boot), as it resembles a boot.\n\nAnswer: lo Stivale",
+     "prompt_tokens": 1212,
+     "completion_tokens": 1301,
+     "seconds": 11.11768495902652,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The Italian Peninsula, which includes Calabria (the \"toe\" of the boot-shaped peninsula), has the nickname \"the Boot\" (from the Italian \"lo Stivale\").\n\nAnswer: the Boot",
+     "prompt_tokens": 1212,
+     "completion_tokens": 513,
+     "seconds": 3.810369750019163,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The Italian Peninsula, which is home to the Calabrian Black Squirrel (endemic to the Calabria region), is nicknamed \"lo Stivale,\" meaning \"the Boot\" in Italian, due to its boot-like shape.\n\nAnswer: the Boot",
+     "prompt_tokens": 1212,
+     "completion_tokens": 814,
+     "seconds": 4.896553208003752,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a85fb5e5542994775f606df",
+   "repeat": 4,
+   "gold": "\"lo Stivale\" (the Boot)",
+   "predicted": "lo Stivale",
+   "correct": false,
+   "f1": 0.8,
+   "prompt_tokens": 3636,
+   "completion_tokens": 4988,
+   "total_tokens": 8624,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 39.89782529202057,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "lo stivale",
+     "boot",
+     "lo stivale"
+    ],
+    "votes": {
+     "lo stivale": 2,
+     "boot": 1
+    },
+    "agreement": 0.6666666666666666
+   },
+   "text": "The Calabrian black squirrel is endemic to Calabria, which is in the Italian Peninsula. Document [10] states that the Italian Peninsula's nickname is \"lo Stivale\" (the Boot).\n\nAnswer: lo Stivale",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The Calabrian black squirrel is endemic to Calabria, which is in the Italian Peninsula. Document [10] states that the Italian Peninsula's nickname is \"lo Stivale\" (the Boot).\n\nAnswer: lo Stivale",
+     "prompt_tokens": 1212,
+     "completion_tokens": 1152,
+     "seconds": 8.217975708015729,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The Italian Peninsula, which is home to the Calabrian Black Squirrel (endemic to Calabria in southern Italy), has the nickname \"the Boot\" (or \"lo Stivale\" in Italian), as stated in the documents: \"The peninsula's shape gives it the nickname 'lo Stivale' (the Boot).\"\n\nAnswer: the Boot",
+     "prompt_tokens": 1212,
+     "completion_tokens": 1459,
+     "seconds": 13.465637499990407,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The Calabrian black squirrel (doc [7]) is endemic to Calabria, which is located in the Italian Peninsula. Doc [10] explicitly states that the Italian Peninsula's nickname is \"lo Stivale\" (the Boot), and doc [1] also describes Calabria as the \"toe\" of the boot-shaped peninsula. Thus, the nickname of the peninsula is \"lo Stivale\".\n\nAnswer: lo Stivale",
+     "prompt_tokens": 1212,
+     "completion_tokens": 2377,
+     "seconds": 18.20697541703703,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ac4ecea55429919431739fd",
+   "repeat": 0,
+   "gold": "2001 NBA All-Star Game",
+   "predicted": "2001 NBA All-Star Game",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 6174,
+   "completion_tokens": 1519,
+   "total_tokens": 7693,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 14.050521083001513,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "2001 nba allstar game",
+     "2001 nba allstar game",
+     "2001 nba allstar game"
+    ],
+    "votes": {
+     "2001 nba allstar game": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "Rasheed Abdul \"Sheed\" Wallace is a Philadelphia native who played college basketball at the University of North Carolina. According to document [2], he was selected for the 2001 NBA All-Star Game.\n\nAnswer: 2001 NBA All-Star Game",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Rasheed Abdul \"Sheed\" Wallace is a Philadelphia native who played college basketball at the University of North Carolina. According to document [2], he was selected for the 2001 NBA All-Star Game.\n\nAnswer: 2001 NBA All-Star Game",
+     "prompt_tokens": 2058,
+     "completion_tokens": 504,
+     "seconds": 4.930833582999185,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Rasheed Abdul \"Sheed\" Wallace, a Philadelphia native who played college basketball at the University of North Carolina, was selected for the 2001 NBA All-Star Game.\n\nAnswer: 2001 NBA All-Star Game",
+     "prompt_tokens": 2058,
+     "completion_tokens": 399,
+     "seconds": 3.152941667009145,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The documents identify Rasheed Abdul \"Sheed\" Wallace as a Philadelphia native who played college basketball at the University of North Carolina. Document [2] specifically states that \"Rasheed Wallace was selected for the 2001 NBA All-Star Game.\"\n\nAnswer: 2001 NBA All-Star Game",
+     "prompt_tokens": 2058,
+     "completion_tokens": 616,
+     "seconds": 5.953010082943365,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ac4ecea55429919431739fd",
+   "repeat": 1,
+   "gold": "2001 NBA All-Star Game",
+   "predicted": "2001 NBA All-Star Game",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 6174,
+   "completion_tokens": 2174,
+   "total_tokens": 8348,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 18.937658832990564,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "2001 nba allstar game",
+     "2001 nba allstar game",
+     "2001 nba allstar game"
+    ],
+    "votes": {
+     "2001 nba allstar game": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "Rasheed Abdul \"Sheed\" Wallace is a Philadelphia native who played college basketball at the University of North Carolina. According to document [2], he was selected for the 2001 NBA All-Star Game.\n\nAnswer: 2001 NBA All-Star Game",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Rasheed Abdul \"Sheed\" Wallace is a Philadelphia native who played college basketball at the University of North Carolina. According to document [2], he was selected for the 2001 NBA All-Star Game.\n\nAnswer: 2001 NBA All-Star Game",
+     "prompt_tokens": 2058,
+     "completion_tokens": 398,
+     "seconds": 2.8584214999573305,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The question describes a Philadelphia native who played college basketball at the University of North Carolina. Document 2 identifies this player as Rasheed Abdul \"Sheed\" Wallace and states: \"Rasheed Wallace was selected for the 2001 NBA All-Star Game.\" Document 4 confirms he is a Philadelphia native and UNC alumnus. No other document mentions a Philadelphia native who played at UNC being selected for a specific game.\n\nAnswer: 2001 NBA All-Star Game",
+     "prompt_tokens": 2058,
+     "completion_tokens": 1088,
+     "seconds": 7.9479021659935825,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Rasheed Abdul \"Sheed\" Wallace, a native of Philadelphia who played college basketball at the University of North Carolina, was selected for the 2001 NBA All-Star Game.\n\nAnswer: 2001 NBA All-Star Game",
+     "prompt_tokens": 2058,
+     "completion_tokens": 688,
+     "seconds": 7.982051709026564,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ac4ecea55429919431739fd",
+   "repeat": 2,
+   "gold": "2001 NBA All-Star Game",
+   "predicted": "2001 NBA All-Star Game",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 6174,
+   "completion_tokens": 1376,
+   "total_tokens": 7550,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 11.39849183295155,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "2001 nba allstar game",
+     "2001 nba allstar game",
+     "2001 nba allstar game"
+    ],
+    "votes": {
+     "2001 nba allstar game": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "Rasheed Abdul \"Sheed\" Wallace, a Philadelphia native who played college basketball at the University of North Carolina, was selected for the 2001 NBA All-Star Game.\n\nAnswer: 2001 NBA All-Star Game",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Rasheed Abdul \"Sheed\" Wallace, a Philadelphia native who played college basketball at the University of North Carolina, was selected for the 2001 NBA All-Star Game.\n\nAnswer: 2001 NBA All-Star Game",
+     "prompt_tokens": 2058,
+     "completion_tokens": 386,
+     "seconds": 2.6337232080404647,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Rasheed Abdul \"Sheed\" Wallace, a Philadelphia native who played college basketball at the University of North Carolina, was selected for the 2001 NBA All-Star Game.\n\nAnswer: 2001 NBA All-Star Game",
+     "prompt_tokens": 2058,
+     "completion_tokens": 560,
+     "seconds": 4.514880625007208,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The question asks about a Philadelphia native who played college basketball at the University of North Carolina and what game he was selected for. Document [4] identifies Rasheed Abdul \"Sheed\" Wallace as a native of Philadelphia who played college basketball at the University of North Carolina. Document [2] then states: \"Rasheed Wallace was selected for the 2001 NBA All-Star Game.\"\n\nAnswer: 2001 NBA All-Star Game",
+     "prompt_tokens": 2058,
+     "completion_tokens": 430,
+     "seconds": 3.870354458980728,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ac4ecea55429919431739fd",
+   "repeat": 3,
+   "gold": "2001 NBA All-Star Game",
+   "predicted": "2001 NBA All-Star Game",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 6174,
+   "completion_tokens": 1332,
+   "total_tokens": 7506,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 10.832445374981035,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "2001 nba allstar game",
+     "2001 nba allstar game",
+     "2001 nba allstar game"
+    ],
+    "votes": {
+     "2001 nba allstar game": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "Rasheed Abdul \"Sheed\" Wallace, a Philadelphia native who played college basketball at the University of North Carolina, was selected for the 2001 NBA All-Star Game.\n\nAnswer: 2001 NBA All-Star Game",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Rasheed Abdul \"Sheed\" Wallace, a Philadelphia native who played college basketball at the University of North Carolina, was selected for the 2001 NBA All-Star Game.\n\nAnswer: 2001 NBA All-Star Game",
+     "prompt_tokens": 2058,
+     "completion_tokens": 346,
+     "seconds": 3.038021915999707,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Rasheed Abdul \"Sheed\" Wallace is a Philadelphia native who played college basketball at the University of North Carolina. According to the documents, he was selected for the 2001 NBA All-Star Game.\n\nAnswer: 2001 NBA All-Star Game",
+     "prompt_tokens": 2058,
+     "completion_tokens": 494,
+     "seconds": 3.936791083018761,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Rasheed Abdul \"Sheed\" Wallace, a Philadelphia native who played college basketball at the University of North Carolina, was selected for the 2001 NBA All-Star Game.\n\nAnswer: 2001 NBA All-Star Game",
+     "prompt_tokens": 2058,
+     "completion_tokens": 492,
+     "seconds": 3.845031583972741,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ac4ecea55429919431739fd",
+   "repeat": 4,
+   "gold": "2001 NBA All-Star Game",
+   "predicted": "2001 NBA All-Star Game",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 6174,
+   "completion_tokens": 1784,
+   "total_tokens": 7958,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 13.339376292016823,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "2001 nba allstar game",
+     "2001 nba allstar game",
+     "2001 nba allstar game"
+    ],
+    "votes": {
+     "2001 nba allstar game": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "The question asks about a Philadelphia native who played college basketball at the University of North Carolina and what game he was selected for.\n\nFrom document [4], Rasheed Abdul \"Sheed\" Wallace is identified as \"a native of Philadelphia\" who \"played college basketball at the University of North Carolina.\" \n\nFrom document [2], which describes the 2000–01 Portland Trail Blazers season, it states: \"Rasheed Wallace was selected for the 2001 NBA All-Star Game.\"\n\nThis directly answers the question: the Philadelphia native who played at UNC was selected for the 2001 NBA All-Star Game.\n\nAnswer: 2001 NBA All-Star Game",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The question asks about a Philadelphia native who played college basketball at the University of North Carolina and what game he was selected for.\n\nFrom document [4], Rasheed Abdul \"Sheed\" Wallace is identified as \"a native of Philadelphia\" who \"played college basketball at the University of North Carolina.\" \n\nFrom document [2], which describes the 2000–01 Portland Trail Blazers season, it states: \"Rasheed Wallace was selected for the 2001 NBA All-Star Game.\"\n\nThis directly answers the question: the Philadelphia native who played at UNC was selected for the 2001 NBA All-Star Game.\n\nAnswer: 2001 NBA All-Star Game",
+     "prompt_tokens": 2058,
+     "completion_tokens": 638,
+     "seconds": 4.890305417007767,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Rasheed Abdul \"Sheed\" Wallace is a Philadelphia native who played college basketball at the University of North Carolina. According to the documents, he was selected for the 2001 NBA All-Star Game.\n\nAnswer: 2001 NBA All-Star Game",
+     "prompt_tokens": 2058,
+     "completion_tokens": 659,
+     "seconds": 4.402911957993638,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Rasheed Abdul \"Sheed\" Wallace is a Philadelphia native who played college basketball at the University of North Carolina. According to the documents, he was selected for the 2001 NBA All-Star Game.\n\nAnswer: 2001 NBA All-Star Game",
+     "prompt_tokens": 2058,
+     "completion_tokens": 487,
+     "seconds": 4.033966332965065,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a85ac1e5542997b5ce4001f",
+   "repeat": 0,
+   "gold": "4.8%–7.0%",
+   "predicted": "4.8%–7.0%",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 4437,
+   "completion_tokens": 2253,
+   "total_tokens": 6690,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 16.512690083007328,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "48–70",
+     "48–70",
+     "48–70"
+    ],
+    "votes": {
+     "48–70": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "The drink normally consumed alongside Rippchen is Apfelwein, which has an alcohol content of 4.8%–7.0% according to the documents.\n\nAnswer: 4.8%–7.0%",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The drink normally consumed alongside Rippchen is Apfelwein, which has an alcohol content of 4.8%–7.0% according to the documents.\n\nAnswer: 4.8%–7.0%",
+     "prompt_tokens": 1479,
+     "completion_tokens": 804,
+     "seconds": 5.276559167017695,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The drink normally consumed alongside Rippchen is Apfelwein, as stated in document [6]. Document [3] specifies that Apfelwein has an alcohol content of 4.8%–7.0%.\n\nAnswer: 4.8%–7.0%",
+     "prompt_tokens": 1479,
+     "completion_tokens": 800,
+     "seconds": 5.313684542023111,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The drink normally consumed alongside Rippchen is Apfelwein (German cider), and according to the documents, its alcohol content ranges from 4.8% to 7.0%.\n\nAnswer: 4.8%–7.0%",
+     "prompt_tokens": 1479,
+     "completion_tokens": 649,
+     "seconds": 5.9102264999528416,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a85ac1e5542997b5ce4001f",
+   "repeat": 1,
+   "gold": "4.8%–7.0%",
+   "predicted": "4.8%–7.0%",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 4437,
+   "completion_tokens": 2138,
+   "total_tokens": 6575,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 21.638164709031116,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "48–70",
+     "48–70",
+     "48–70"
+    ],
+    "votes": {
+     "48–70": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "The drink normally consumed alongside Rippchen is Apfelwein (German cider), as stated in document [6]. Document [3] specifies that Apfelwein has an alcohol content of 4.8%–7.0%.\n\nAnswer: 4.8%–7.0%",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The drink normally consumed alongside Rippchen is Apfelwein (German cider), as stated in document [6]. Document [3] specifies that Apfelwein has an alcohol content of 4.8%–7.0%.\n\nAnswer: 4.8%–7.0%",
+     "prompt_tokens": 1479,
+     "completion_tokens": 718,
+     "seconds": 9.45578525000019,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The drink normally consumed alongside Rippchen is Apfelwein, as stated in Document [6]. Document [3] specifies that Apfelwein has an alcohol content of 4.8%–7.0%.\n\nAnswer: 4.8%–7.0%",
+     "prompt_tokens": 1479,
+     "completion_tokens": 809,
+     "seconds": 4.7998735420405865,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The drink normally consumed alongside Rippchen is Apfelwein, which has an alcohol content of 4.8%–7.0%.\n\nAnswer: 4.8%–7.0%",
+     "prompt_tokens": 1479,
+     "completion_tokens": 611,
+     "seconds": 7.368474416958634,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a85ac1e5542997b5ce4001f",
+   "repeat": 2,
+   "gold": "4.8%–7.0%",
+   "predicted": "4.8%–7.0%",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 4437,
+   "completion_tokens": 2169,
+   "total_tokens": 6606,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 20.400667542009614,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "48–70",
+     "48–70",
+     "48–70"
+    ],
+    "votes": {
+     "48–70": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "The drink normally consumed alongside Rippchen is Apfelwein (German cider), as stated in Document [6]. Document [3] specifies that Apfelwein has an alcohol content of 4.8%–7.0%.\n\nAnswer: 4.8%–7.0%",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The drink normally consumed alongside Rippchen is Apfelwein (German cider), as stated in Document [6]. Document [3] specifies that Apfelwein has an alcohol content of 4.8%–7.0%.\n\nAnswer: 4.8%–7.0%",
+     "prompt_tokens": 1479,
+     "completion_tokens": 799,
+     "seconds": 11.369571208022535,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The document mentioning Rippchen (Doc. 6) states that Apfelwein (German cider) is normally consumed alongside it. Doc. 3 then specifies that Apfelwein has an alcohol content of 4.8%–7.0%.\n\nAnswer: 4.8%–7.0%",
+     "prompt_tokens": 1479,
+     "completion_tokens": 796,
+     "seconds": 4.888111417007167,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The drink normally consumed alongside Rippchen is Apfelwein (German cider), as stated in Document [6]. Document [3] specifies its alcohol content as 4.8%–7.0%.\n\nAnswer: 4.8%–7.0%",
+     "prompt_tokens": 1479,
+     "completion_tokens": 574,
+     "seconds": 4.130667250021361,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a85ac1e5542997b5ce4001f",
+   "repeat": 3,
+   "gold": "4.8%–7.0%",
+   "predicted": "4.8%–7.0%",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 4437,
+   "completion_tokens": 2247,
+   "total_tokens": 6684,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 21.370026500022504,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "48–70",
+     "48–70",
+     "48–70"
+    ],
+    "votes": {
+     "48–70": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "The drink normally consumed alongside Rippchen is Apfelwein (German cider), which has an alcohol content of 4.8%–7.0%.\n\nAnswer: 4.8%–7.0%",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The drink normally consumed alongside Rippchen is Apfelwein (German cider), which has an alcohol content of 4.8%–7.0%.\n\nAnswer: 4.8%–7.0%",
+     "prompt_tokens": 1479,
+     "completion_tokens": 779,
+     "seconds": 5.468560291978065,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The dish \"Frankfurter Rippchen\" is traditionally served with Apfelwein (German cider), as stated in document [6]. Document [3] specifies that Apfelwein has an alcohol content of 4.8%–7.0%.\n\nAnswer: 4.8%–7.0%",
+     "prompt_tokens": 1479,
+     "completion_tokens": 754,
+     "seconds": 5.934161874989513,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The drink normally consumed alongside Rippchen is Apfelwein (German cider), and its alcohol content is 4.8%–7.0%.\n\nAnswer: 4.8%–7.0%",
+     "prompt_tokens": 1479,
+     "completion_tokens": 714,
+     "seconds": 9.953404291998595,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a85ac1e5542997b5ce4001f",
+   "repeat": 4,
+   "gold": "4.8%–7.0%",
+   "predicted": "4.8%–7.0%",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 4437,
+   "completion_tokens": 1926,
+   "total_tokens": 6363,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 16.588825916987844,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "48–70",
+     "48–70",
+     "48–70"
+    ],
+    "votes": {
+     "48–70": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "The drink normally consumed alongside Rippchen is Apfelwein, and according to the documents, its alcohol content is 4.8%–7.0%.\n\nAnswer: 4.8%–7.0%",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The drink normally consumed alongside Rippchen is Apfelwein, and according to the documents, its alcohol content is 4.8%–7.0%.\n\nAnswer: 4.8%–7.0%",
+     "prompt_tokens": 1479,
+     "completion_tokens": 562,
+     "seconds": 4.808489374991041,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The drink normally consumed alongside Rippchen is Apfelwein (German cider), which has an alcohol content of 4.8%–7.0%.\n\nAnswer: 4.8%–7.0%",
+     "prompt_tokens": 1479,
+     "completion_tokens": 560,
+     "seconds": 4.094969041005243,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The traditional dish (Frankfurter) Rippchen mit Kraut is normally consumed alongside Apfelwein (German cider), as stated in document [6]. Document [3] specifies that Apfelwein has an alcohol content of 4.8%–7.0%.\n\nAnswer: 4.8%–7.0%",
+     "prompt_tokens": 1479,
+     "completion_tokens": 804,
+     "seconds": 7.671926416980568,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a7a06485542990198eaf04e",
+   "repeat": 0,
+   "gold": "December 17, 1974",
+   "predicted": "December 17, 1974",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 4332,
+   "completion_tokens": 1267,
+   "total_tokens": 5599,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 12.312985374999698,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "december 17 1974",
+     "december 17 1974",
+     "december 17 1974"
+    ],
+    "votes": {
+     "december 17 1974": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "The actor who plays Marius Josipovic in *Sneaky Pete* is Giovanni Ribisi. According to the provided documents, his full name and birth date are listed as \"Antonino Giovanni Ribisi... born December 17, 1974.\"\n\nAnswer: December 17, 1974",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The actor who plays Marius Josipovic in *Sneaky Pete* is Giovanni Ribisi. According to the provided documents, his full name and birth date are listed as \"Antonino Giovanni Ribisi... born December 17, 1974.\"\n\nAnswer: December 17, 1974",
+     "prompt_tokens": 1444,
+     "completion_tokens": 528,
+     "seconds": 5.317284082993865,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The actor who plays Marius Josipovic in *Sneaky Pete* is Giovanni Ribisi, as stated in document [2]: \"The series follows Marius Josipovic (Giovanni Ribisi)...\". Document [9] confirms his birth date: \"Antonino Giovanni Ribisi (] ; born December 17, 1974)\".\n\nAnswer: December 17, 1974",
+     "prompt_tokens": 1444,
+     "completion_tokens": 408,
+     "seconds": 3.776427041972056,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The actor who plays Marius Josipovic in Sneaky Pete is Giovanni Ribisi, who was born on December 17, 1974.\n\nAnswer: December 17, 1974",
+     "prompt_tokens": 1444,
+     "completion_tokens": 331,
+     "seconds": 3.2072947500273585,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a7a06485542990198eaf04e",
+   "repeat": 1,
+   "gold": "December 17, 1974",
+   "predicted": "December 17, 1974",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 4332,
+   "completion_tokens": 1032,
+   "total_tokens": 5364,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 18.301831874996424,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "december 17 1974",
+     "december 17 1974",
+     "december 17 1974"
+    ],
+    "votes": {
+     "december 17 1974": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "The actor who plays Marius Josipovic in \"Sneaky Pete\" is Giovanni Ribisi, who was born on December 17, 1974.\n\nAnswer: December 17, 1974",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The actor who plays Marius Josipovic in \"Sneaky Pete\" is Giovanni Ribisi, who was born on December 17, 1974.\n\nAnswer: December 17, 1974",
+     "prompt_tokens": 1444,
+     "completion_tokens": 287,
+     "seconds": 3.0709412920405157,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The actor who plays Marius Josipovic in Sneaky Pete is Giovanni Ribisi, who was born on December 17, 1974.\n\nAnswer: December 17, 1974",
+     "prompt_tokens": 1444,
+     "completion_tokens": 381,
+     "seconds": 12.910240457975306,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The actor who plays Marius Josipovic in Sneaky Pete is Giovanni Ribisi. According to Document [9], Antonino Giovanni Ribisi was born on December 17, 1974.\n\nAnswer: December 17, 1974",
+     "prompt_tokens": 1444,
+     "completion_tokens": 364,
+     "seconds": 2.310187582974322,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a7a06485542990198eaf04e",
+   "repeat": 2,
+   "gold": "December 17, 1974",
+   "predicted": "December 17, 1974",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 4332,
+   "completion_tokens": 1145,
+   "total_tokens": 5477,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 12.80062995897606,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "december 17 1974",
+     "december 17 1974",
+     null
+    ],
+    "votes": {
+     "december 17 1974": 2
+    },
+    "agreement": 0.6666666666666666
+   },
+   "text": "The actor who plays Marius Josipovic in Sneaky Pete is Giovanni Ribisi. According to Document [9], he was born on December 17, 1974.\n\nAnswer: December 17, 1974",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The actor who plays Marius Josipovic in Sneaky Pete is Giovanni Ribisi. According to Document [9], he was born on December 17, 1974.\n\nAnswer: December 17, 1974",
+     "prompt_tokens": 1444,
+     "completion_tokens": 343,
+     "seconds": 4.8854708329890855,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The actor who plays Marius Josipovic in *Sneaky Pete* is Giovanni Ribisi, who was born on December 17, 1974.\n\nAnswer: December 17, 1974",
+     "prompt_tokens": 1444,
+     "completion_tokens": 334,
+     "seconds": 3.3078317919862457,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 1444,
+     "completion_tokens": 468,
+     "seconds": 3.9108117920113727,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a7a06485542990198eaf04e",
+   "repeat": 3,
+   "gold": "December 17, 1974",
+   "predicted": "December 17, 1974",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 4332,
+   "completion_tokens": 1118,
+   "total_tokens": 5450,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 16.28343708399916,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "december 17 1974",
+     "december 17 1974",
+     "december 17 1974"
+    ],
+    "votes": {
+     "december 17 1974": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "The actor who plays Marius Josipovic in Sneaky Pete is Giovanni Ribisi. According to Document [9], he was born on December 17, 1974.\n\nAnswer: December 17, 1974",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The actor who plays Marius Josipovic in Sneaky Pete is Giovanni Ribisi. According to Document [9], he was born on December 17, 1974.\n\nAnswer: December 17, 1974",
+     "prompt_tokens": 1444,
+     "completion_tokens": 303,
+     "seconds": 5.614704500010703,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The actor who plays Marius Josipovic in Sneaky Pete is Giovanni Ribisi, and according to document [9], he was born on December 17, 1974.\n\nAnswer: December 17, 1974",
+     "prompt_tokens": 1444,
+     "completion_tokens": 465,
+     "seconds": 4.095994709001388,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The character Marius Josipovic in Sneaky Pete is played by Giovanni Ribisi. According to document [9], Giovanni Ribisi was born on December 17, 1974.\n\nAnswer: December 17, 1974",
+     "prompt_tokens": 1444,
+     "completion_tokens": 350,
+     "seconds": 6.563473084010184,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a7a06485542990198eaf04e",
+   "repeat": 4,
+   "gold": "December 17, 1974",
+   "predicted": "December 17, 1974",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 4332,
+   "completion_tokens": 966,
+   "total_tokens": 5298,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 11.004383958003018,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "december 17 1974",
+     "december 17 1974",
+     "december 17 1974"
+    ],
+    "votes": {
+     "december 17 1974": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "The actor who plays Marius Josipovic in *Sneaky Pete* is Giovanni Ribisi, who was born on December 17, 1974.\n\nAnswer: December 17, 1974",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The actor who plays Marius Josipovic in *Sneaky Pete* is Giovanni Ribisi, who was born on December 17, 1974.\n\nAnswer: December 17, 1974",
+     "prompt_tokens": 1444,
+     "completion_tokens": 318,
+     "seconds": 2.944166542030871,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The actor who plays Marius Josipovic in \"Sneaky Pete\" is Giovanni Ribisi, as stated in document [2]. Document [9] provides his birth date: \"born December 17, 1974.\"\n\nAnswer: December 17, 1974",
+     "prompt_tokens": 1444,
+     "completion_tokens": 338,
+     "seconds": 3.020023791992571,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The actor who plays Marius Josipovic in Sneaky Pete is Giovanni Ribisi, who was born on December 17, 1974.\n\nAnswer: December 17, 1974",
+     "prompt_tokens": 1444,
+     "completion_tokens": 310,
+     "seconds": 4.970845208968967,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  }
+ ]
+}

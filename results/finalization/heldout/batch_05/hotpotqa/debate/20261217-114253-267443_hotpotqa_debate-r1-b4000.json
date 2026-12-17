@@ -1,0 +1,1943 @@
+{
+ "summary": {
+  "run_date": "2026-12-17T11:42:53+04:00",
+  "task": "hotpotqa",
+  "task_options": {},
+  "method": "debate",
+  "config": {
+   "rounds": 1
+  },
+  "completion_budget": 4000,
+  "temperature": 0.7,
+  "model_override": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "seed": 0,
+  "offset": 20,
+  "n_items": 5,
+  "repeats": 5,
+  "git_commit": "9879173",
+  "items_sha256": "6fb19b4b103dfcd161f5c93e667a4292b476fb0ae446e4e7ac96a77bb8246577",
+  "resolved_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "provider_fingerprint": "7ca1fa200f1e82535aa1c0528805a664662797e31b0bb80ac7ad72634c68fa27",
+  "sample_namespace": "heldout-v1/hotpotqa/debate/b4000",
+  "finished": true,
+  "runs": 25,
+  "accuracy": 0.16,
+  "no_answer": 19,
+  "cut_off_calls": 88,
+  "runs_with_cut_off_calls": 23,
+  "prompt_tokens": 196693,
+  "completion_tokens": 93095,
+  "total_tokens": 289788,
+  "mean_total_tokens_per_run": 11591.52,
+  "runs_missing_token_counts": 0,
+  "calls": 125,
+  "cached_calls": 0,
+  "wall_clock_seconds": 997.03,
+  "models": [
+   "nvidia/nemotron-3.5-lightning-30b-a3b"
+  ],
+  "mean_f1": 0.20266666666666666
+ },
+ "runs": [
+  {
+   "id": "hotpotqa-5ab7d33d5542992aa3b8c859",
+   "repeat": 0,
+   "gold": "Donald Wayne Johnson",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 8332,
+   "completion_tokens": 3556,
+   "total_tokens": 11888,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 86.12754283298273,
+   "cut_off_calls": 3,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "Answer: Don Johnson",
+     "prompt_tokens": 1650,
+     "completion_tokens": 468,
+     "seconds": 4.328042208042461,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "solver_2",
+     "text": "Answer: Don Johnson",
+     "prompt_tokens": 1643,
+     "completion_tokens": 688,
+     "seconds": 5.934993750008289,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1682,
+     "completion_tokens": 800,
+     "seconds": 58.74238112499006,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1682,
+     "completion_tokens": 800,
+     "seconds": 8.319815124967135,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1675,
+     "completion_tokens": 800,
+     "seconds": 8.770706959010568,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ab7d33d5542992aa3b8c859",
+   "repeat": 1,
+   "gold": "Donald Wayne Johnson",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 8332,
+   "completion_tokens": 3380,
+   "total_tokens": 11712,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 68.04544908402022,
+   "cut_off_calls": 3,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "Answer: Don Johnson",
+     "prompt_tokens": 1650,
+     "completion_tokens": 548,
+     "seconds": 8.603978709026705,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "solver_2",
+     "text": "Answer: Don Johnson",
+     "prompt_tokens": 1643,
+     "completion_tokens": 432,
+     "seconds": 34.0096495829639,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1682,
+     "completion_tokens": 800,
+     "seconds": 6.758307709009387,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1682,
+     "completion_tokens": 800,
+     "seconds": 8.485881500004325,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1675,
+     "completion_tokens": 800,
+     "seconds": 10.156455124961212,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ab7d33d5542992aa3b8c859",
+   "repeat": 2,
+   "gold": "Donald Wayne Johnson",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 8474,
+   "completion_tokens": 3981,
+   "total_tokens": 12455,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 37.96174154098844,
+   "cut_off_calls": 4,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "The actor who starred in both \"Word of Honor\" and \"Miami Vice\" is Don Johnson. Document [10] lists him as a star of the 2003 film \"Word of Honor,\" and Document [1] confirms he played James \"Sonny\" Crockett in the 1980s television series \"Miami Vice.\"\n\nAnswer: Don Johnson",
+     "prompt_tokens": 1650,
+     "completion_tokens": 781,
+     "seconds": 6.518346792028751,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 1643,
+     "completion_tokens": 800,
+     "seconds": 6.779962999979034,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1753,
+     "completion_tokens": 800,
+     "seconds": 6.520596624992322,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1753,
+     "completion_tokens": 800,
+     "seconds": 11.156821875018068,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1675,
+     "completion_tokens": 800,
+     "seconds": 6.9592209159745835,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ab7d33d5542992aa3b8c859",
+   "repeat": 3,
+   "gold": "Donald Wayne Johnson",
+   "predicted": "Don Johnson",
+   "correct": false,
+   "f1": 0.4,
+   "prompt_tokens": 8774,
+   "completion_tokens": 3336,
+   "total_tokens": 12110,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 34.011635125032626,
+   "cut_off_calls": 1,
+   "details": {
+    "rounds": 1
+   },
+   "text": "Answer: Don Johnson",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "The question asks for an actor who appeared in both \"Word of Honor\" and \"Miami Vice.\"  \n\n- Document [10] lists the cast of the 2003 television film \"Word of Honor\" as Don Johnson, Jeanne Tripplehorn, Sharon Lawrence, John Heard, and Arliss Howard.  \n- Document [1] identifies Don Johnson as the American actor who played James \"Sonny\" Crockett in the 1980s television series \"Miami Vice.\"  \n\nCross-referencing these two sources confirms that Don Johnson is the only actor common to both productions.\n\nAnswer: Don Johnson",
+     "prompt_tokens": 1650,
+     "completion_tokens": 677,
+     "seconds": 6.232564250007272,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "solver_2",
+     "text": "Answer: Don Johnson",
+     "prompt_tokens": 1643,
+     "completion_tokens": 535,
+     "seconds": 6.979608958004974,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "**Reasoning Review:**  \n- Document [10] lists the cast of the 2003 TV film *Word of Honor* as Don Johnson, Jeanne Tripplehorn, Sharon Lawrence, John Heard, and Arliss Howard.  \n- Document [1] identifies Don Johnson as the American actor who played James \"Sonny\" Crockett in the 1980s series *Miami Vice*.  \n- Cross-referencing these two sources confirms Don Johnson is the only actor common to both productions. The other solver's answer of \"Don Johnson\" is correct and aligns exactly with the documentary evidence.\n\nAnswer: Don Johnson",
+     "prompt_tokens": 1812,
+     "completion_tokens": 718,
+     "seconds": 8.470622459019069,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "The question asks for an actor who appeared in both \"Word of Honor\" and \"Miami Vice.\"  \n- Document [10] lists the cast of the 2003 television film \"Word of",
+     "prompt_tokens": 1812,
+     "completion_tokens": 800,
+     "seconds": 6.840049042017199,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "Answer: Don Johnson",
+     "prompt_tokens": 1857,
+     "completion_tokens": 606,
+     "seconds": 5.46306979196379,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ab7d33d5542992aa3b8c859",
+   "repeat": 4,
+   "gold": "Donald Wayne Johnson",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 8420,
+   "completion_tokens": 3382,
+   "total_tokens": 11802,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 37.661149749998,
+   "cut_off_calls": 2,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "Answer: Don Johnson",
+     "prompt_tokens": 1650,
+     "completion_tokens": 570,
+     "seconds": 4.989545917022042,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "solver_2",
+     "text": "Answer: Don Johnson",
+     "prompt_tokens": 1643,
+     "completion_tokens": 499,
+     "seconds": 4.190676541998982,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "The overlap between the two is clearly established in the documents: Document [10] lists Don Johnson as a star of the 2003 film *Word of Honor*, and Document [1] identifies him as the actor who played James \"Sonny\" Crockett in the 1980s series *Miami Vice*. No other actor from the *Word of Honor* cast is mentioned as",
+     "prompt_tokens": 1682,
+     "completion_tokens": 800,
+     "seconds": 14.944605333032086,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "Answer: Don Johnson",
+     "prompt_tokens": 1682,
+     "completion_tokens": 713,
+     "seconds": 6.29920129198581,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1763,
+     "completion_tokens": 800,
+     "seconds": 7.209684500005096,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a74a26a55429979e28829d6",
+   "repeat": 0,
+   "gold": "Béla Viktor János Bartók",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 8721,
+   "completion_tokens": 4000,
+   "total_tokens": 12721,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 33.16856187500525,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 1731,
+     "completion_tokens": 800,
+     "seconds": 7.049320041027386,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 1724,
+     "completion_tokens": 800,
+     "seconds": 6.890164708020166,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1755,
+     "completion_tokens": 800,
+     "seconds": 6.620188624947332,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1755,
+     "completion_tokens": 800,
+     "seconds": 6.034523667010944,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1756,
+     "completion_tokens": 800,
+     "seconds": 6.546456957992632,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a74a26a55429979e28829d6",
+   "repeat": 1,
+   "gold": "Béla Viktor János Bartók",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 8827,
+   "completion_tokens": 3813,
+   "total_tokens": 12640,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 32.774479957995936,
+   "cut_off_calls": 4,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "Béla Bartók was born on 25 March 1881, while Paul Hindemith was born on 16 November 1895, making Bartók the earlier composer by 14 years.\n\nAnswer: Béla Bartók",
+     "prompt_tokens": 1731,
+     "completion_tokens": 613,
+     "seconds": 4.693314249976538,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 1724,
+     "completion_tokens": 800,
+     "seconds": 6.325812708004378,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1808,
+     "completion_tokens": 800,
+     "seconds": 6.1718345420085825,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1808,
+     "completion_tokens": 800,
+     "seconds": 6.4344300830271095,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1756,
+     "completion_tokens": 800,
+     "seconds": 9.120527874969412,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a74a26a55429979e28829d6",
+   "repeat": 2,
+   "gold": "Béla Viktor János Bartók",
+   "predicted": "Béla Bartók",
+   "correct": false,
+   "f1": 0.6666666666666666,
+   "prompt_tokens": 8736,
+   "completion_tokens": 3533,
+   "total_tokens": 12269,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 31.82992883300176,
+   "cut_off_calls": 2,
+   "details": {
+    "rounds": 1
+   },
+   "text": "Answer: Béla Bartók",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 1731,
+     "completion_tokens": 800,
+     "seconds": 10.217196542012971,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "Answer: Béla Bartók",
+     "prompt_tokens": 1724,
+     "completion_tokens": 719,
+     "seconds": 6.341529915982392,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "Answer: Béla Bartók",
+     "prompt_tokens": 1760,
+     "completion_tokens": 792,
+     "seconds": 5.525909082964063,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1760,
+     "completion_tokens": 800,
+     "seconds": 5.933694499952253,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "Answer: Béla Bartók",
+     "prompt_tokens": 1761,
+     "completion_tokens": 422,
+     "seconds": 3.7847896669991314,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a74a26a55429979e28829d6",
+   "repeat": 3,
+   "gold": "Béla Viktor János Bartók",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 8721,
+   "completion_tokens": 4000,
+   "total_tokens": 12721,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 35.73191412497545,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 1731,
+     "completion_tokens": 800,
+     "seconds": 6.95096674998058,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 1724,
+     "completion_tokens": 800,
+     "seconds": 6.753142250003293,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1755,
+     "completion_tokens": 800,
+     "seconds": 6.341235833009705,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1755,
+     "completion_tokens": 800,
+     "seconds": 7.060021791025065,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1756,
+     "completion_tokens": 800,
+     "seconds": 8.5962018329883,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a74a26a55429979e28829d6",
+   "repeat": 4,
+   "gold": "Béla Viktor János Bartók",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 8950,
+   "completion_tokens": 3880,
+   "total_tokens": 12830,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 41.41688316699583,
+   "cut_off_calls": 3,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "Béla Viktor János Bartók (25 March 1881) was born earlier than Paul Hindemith (16 November 1895), as stated in documents [2] and [10].\n\nAnswer: Béla Viktor János Bartók (25 March 1881)",
+     "prompt_tokens": 1731,
+     "completion_tokens": 770,
+     "seconds": 6.951994207978714,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "solver_2",
+     "text": "Béla Viktor János Bartók was born on 25 March 1881, while Paul Hindemith was born on 16 November 1895, making Bartók the earlier-born composer.\n\nAnswer: Béla Bartók",
+     "prompt_tokens": 1724,
+     "completion_tokens": 710,
+     "seconds": 6.138133833010215,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1869,
+     "completion_tokens": 800,
+     "seconds": 14.64496829197742,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1870,
+     "completion_tokens": 800,
+     "seconds": 7.7075833340059035,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1756,
+     "completion_tokens": 800,
+     "seconds": 5.945898125006352,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a8db19d5542994ba4e3dd00",
+   "repeat": 0,
+   "gold": "yes",
+   "predicted": "yes",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 7531,
+   "completion_tokens": 2938,
+   "total_tokens": 10469,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 29.116693916963413,
+   "cut_off_calls": 1,
+   "details": {
+    "rounds": 1
+   },
+   "text": "Answer: yes",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "Answer: yes",
+     "prompt_tokens": 1490,
+     "completion_tokens": 466,
+     "seconds": 4.236854124988895,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "solver_2",
+     "text": "Answer: yes",
+     "prompt_tokens": 1483,
+     "completion_tokens": 452,
+     "seconds": 4.711372042016592,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "Answer: yes",
+     "prompt_tokens": 1520,
+     "completion_tokens": 766,
+     "seconds": 8.385847375029698,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1520,
+     "completion_tokens": 800,
+     "seconds": 8.055200290982611,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "Answer: yes",
+     "prompt_tokens": 1518,
+     "completion_tokens": 454,
+     "seconds": 3.7024609999498352,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a8db19d5542994ba4e3dd00",
+   "repeat": 1,
+   "gold": "yes",
+   "predicted": "yes",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 7534,
+   "completion_tokens": 2963,
+   "total_tokens": 10497,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 30.62055195897119,
+   "cut_off_calls": 0,
+   "details": {
+    "rounds": 1
+   },
+   "text": "Answer: yes",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "Answer: yes",
+     "prompt_tokens": 1490,
+     "completion_tokens": 462,
+     "seconds": 4.296789042011369,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "solver_2",
+     "text": "Answer: yes",
+     "prompt_tokens": 1483,
+     "completion_tokens": 498,
+     "seconds": 4.50117008300731,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "Answer: yes",
+     "prompt_tokens": 1520,
+     "completion_tokens": 601,
+     "seconds": 5.698101708025206,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "Answer: yes",
+     "prompt_tokens": 1520,
+     "completion_tokens": 615,
+     "seconds": 9.2460359170218,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "judge",
+     "text": "Answer: yes",
+     "prompt_tokens": 1521,
+     "completion_tokens": 787,
+     "seconds": 6.8554283330449834,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a8db19d5542994ba4e3dd00",
+   "repeat": 2,
+   "gold": "yes",
+   "predicted": "yes",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 7522,
+   "completion_tokens": 3759,
+   "total_tokens": 11281,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 38.602216458006296,
+   "cut_off_calls": 3,
+   "details": {
+    "rounds": 1
+   },
+   "text": "Answer: yes",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 1490,
+     "completion_tokens": 800,
+     "seconds": 11.049531291995663,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "Answer: yes",
+     "prompt_tokens": 1483,
+     "completion_tokens": 580,
+     "seconds": 4.905294292024337,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1517,
+     "completion_tokens": 800,
+     "seconds": 9.351578583999071,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1517,
+     "completion_tokens": 800,
+     "seconds": 7.472818541980814,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "Answer: yes",
+     "prompt_tokens": 1515,
+     "completion_tokens": 779,
+     "seconds": 5.799511290970258,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a8db19d5542994ba4e3dd00",
+   "repeat": 3,
+   "gold": "yes",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 7750,
+   "completion_tokens": 3530,
+   "total_tokens": 11280,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 42.08335933298804,
+   "cut_off_calls": 2,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "Local H is documented as an American rock band from Zion, Illinois (Doc [5]), and For Against is documented as a United States post-punk/dream pop band from Lincoln, Nebraska (Doc [7]). Both are explicitly identified as U.S. bands.\n\nAnswer: yes",
+     "prompt_tokens": 1490,
+     "completion_tokens": 610,
+     "seconds": 4.901517791033257,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "solver_2",
+     "text": "Answer: yes",
+     "prompt_tokens": 1483,
+     "completion_tokens": 522,
+     "seconds": 3.9900567079894245,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "Both bands are explicitly documented as originating in the United States: Local H from Zion, Illinois (Doc [5]), and For Against from Lincoln, Nebraska (Doc",
+     "prompt_tokens": 1573,
+     "completion_tokens": 800,
+     "seconds": 8.008611334022135,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "Both bands are explicitly identified as originating from the United States in the given documents. Doc [5] states Local H is \"an American rock band originally formed... in Zion, Illinois,\" and Doc [7] describes For Against as \"a United States post-punk/dream pop band from Lincoln, Nebraska.\" There are no errors in the identification; both are correctly placed in the U.S. context.\n\nAnswer: yes",
+     "prompt_tokens": 1573,
+     "completion_tokens": 798,
+     "seconds": 6.866033333004452,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1631,
+     "completion_tokens": 800,
+     "seconds": 18.28757379099261,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a8db19d5542994ba4e3dd00",
+   "repeat": 4,
+   "gold": "yes",
+   "predicted": "yes",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 7534,
+   "completion_tokens": 3044,
+   "total_tokens": 10578,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 29.685525958018843,
+   "cut_off_calls": 0,
+   "details": {
+    "rounds": 1
+   },
+   "text": "Answer: yes",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "Answer: yes",
+     "prompt_tokens": 1490,
+     "completion_tokens": 573,
+     "seconds": 5.611841875012033,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "solver_2",
+     "text": "Answer: yes",
+     "prompt_tokens": 1483,
+     "completion_tokens": 629,
+     "seconds": 6.551771167025436,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "Answer: yes",
+     "prompt_tokens": 1520,
+     "completion_tokens": 740,
+     "seconds": 6.172893917013425,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "Answer: yes",
+     "prompt_tokens": 1520,
+     "completion_tokens": 627,
+     "seconds": 5.801880624960177,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "judge",
+     "text": "Answer: yes",
+     "prompt_tokens": 1521,
+     "completion_tokens": 475,
+     "seconds": 5.5228157920064405,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a889d18554299206df2b310",
+   "repeat": 0,
+   "gold": "band",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 8021,
+   "completion_tokens": 4000,
+   "total_tokens": 12021,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 39.00863441597903,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 1591,
+     "completion_tokens": 800,
+     "seconds": 10.63838083401788,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 1584,
+     "completion_tokens": 800,
+     "seconds": 7.7768259170115925,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1615,
+     "completion_tokens": 800,
+     "seconds": 6.751378416956868,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1615,
+     "completion_tokens": 800,
+     "seconds": 6.548022874980234,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1616,
+     "completion_tokens": 800,
+     "seconds": 7.265157249988988,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a889d18554299206df2b310",
+   "repeat": 1,
+   "gold": "band",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 8021,
+   "completion_tokens": 4000,
+   "total_tokens": 12021,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 38.90739083295921,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 1591,
+     "completion_tokens": 800,
+     "seconds": 6.940809458028525,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 1584,
+     "completion_tokens": 800,
+     "seconds": 6.691058124997653,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1615,
+     "completion_tokens": 800,
+     "seconds": 10.409628875029739,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1615,
+     "completion_tokens": 800,
+     "seconds": 7.266018291993532,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1616,
+     "completion_tokens": 800,
+     "seconds": 7.570663458027411,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a889d18554299206df2b310",
+   "repeat": 2,
+   "gold": "band",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 8021,
+   "completion_tokens": 4000,
+   "total_tokens": 12021,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 40.647728624986485,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 1591,
+     "completion_tokens": 800,
+     "seconds": 6.031288416997995,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 1584,
+     "completion_tokens": 800,
+     "seconds": 6.954532915959135,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1615,
+     "completion_tokens": 800,
+     "seconds": 15.047111916996073,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1615,
+     "completion_tokens": 800,
+     "seconds": 6.240787332993932,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1616,
+     "completion_tokens": 800,
+     "seconds": 6.344218999962322,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a889d18554299206df2b310",
+   "repeat": 3,
+   "gold": "band",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 8021,
+   "completion_tokens": 4000,
+   "total_tokens": 12021,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 31.63478500000201,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 1591,
+     "completion_tokens": 800,
+     "seconds": 6.7051805420196615,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 1584,
+     "completion_tokens": 800,
+     "seconds": 6.89889770897571,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1615,
+     "completion_tokens": 800,
+     "seconds": 6.237691582995467,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1615,
+     "completion_tokens": 800,
+     "seconds": 5.936939292005263,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1616,
+     "completion_tokens": 800,
+     "seconds": 5.828532041981816,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a889d18554299206df2b310",
+   "repeat": 4,
+   "gold": "band",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 8021,
+   "completion_tokens": 4000,
+   "total_tokens": 12021,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 36.75623420899501,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 1591,
+     "completion_tokens": 800,
+     "seconds": 6.335395000001881,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 1584,
+     "completion_tokens": 800,
+     "seconds": 6.03801337495679,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1615,
+     "completion_tokens": 800,
+     "seconds": 7.057066166016739,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1615,
+     "completion_tokens": 800,
+     "seconds": 10.95243191596819,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1616,
+     "completion_tokens": 800,
+     "seconds": 6.342780040984508,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae4957155429970de88d9bc",
+   "repeat": 0,
+   "gold": "Peter James Yates",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 6486,
+   "completion_tokens": 4000,
+   "total_tokens": 10486,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 34.30022237502271,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 1284,
+     "completion_tokens": 800,
+     "seconds": 6.5416304169921204,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 1277,
+     "completion_tokens": 800,
+     "seconds": 6.445571749994997,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1308,
+     "completion_tokens": 800,
+     "seconds": 7.160756999976002,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1308,
+     "completion_tokens": 800,
+     "seconds": 6.5425480420235544,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1309,
+     "completion_tokens": 800,
+     "seconds": 7.577746625000145,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae4957155429970de88d9bc",
+   "repeat": 1,
+   "gold": "Peter James Yates",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 6486,
+   "completion_tokens": 4000,
+   "total_tokens": 10486,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 32.75781395798549,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 1284,
+     "completion_tokens": 800,
+     "seconds": 5.968695916002616,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 1277,
+     "completion_tokens": 800,
+     "seconds": 6.195523832982872,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1308,
+     "completion_tokens": 800,
+     "seconds": 6.138126333011314,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1308,
+     "completion_tokens": 800,
+     "seconds": 7.879002375004347,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1309,
+     "completion_tokens": 800,
+     "seconds": 6.548410249990411,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae4957155429970de88d9bc",
+   "repeat": 2,
+   "gold": "Peter James Yates",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 6486,
+   "completion_tokens": 4000,
+   "total_tokens": 10486,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 54.63777608401142,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 1284,
+     "completion_tokens": 800,
+     "seconds": 12.583249791990966,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 1277,
+     "completion_tokens": 800,
+     "seconds": 17.330734584014863,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1308,
+     "completion_tokens": 800,
+     "seconds": 6.516448875016067,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1308,
+     "completion_tokens": 800,
+     "seconds": 10.747340124973562,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1309,
+     "completion_tokens": 800,
+     "seconds": 7.432286542025395,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae4957155429970de88d9bc",
+   "repeat": 3,
+   "gold": "Peter James Yates",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 6486,
+   "completion_tokens": 4000,
+   "total_tokens": 10486,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 34.84857445897069,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 1284,
+     "completion_tokens": 800,
+     "seconds": 7.502958374971058,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 1277,
+     "completion_tokens": 800,
+     "seconds": 6.241199875017628,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1308,
+     "completion_tokens": 800,
+     "seconds": 6.036026249988936,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1308,
+     "completion_tokens": 800,
+     "seconds": 7.779094333993271,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1309,
+     "completion_tokens": 800,
+     "seconds": 7.264377625018824,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae4957155429970de88d9bc",
+   "repeat": 4,
+   "gold": "Peter James Yates",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 6486,
+   "completion_tokens": 4000,
+   "total_tokens": 10486,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 44.53876245801803,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 1284,
+     "completion_tokens": 800,
+     "seconds": 11.764560500043444,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 1277,
+     "completion_tokens": 800,
+     "seconds": 7.776909875043202,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1308,
+     "completion_tokens": 800,
+     "seconds": 10.95051091699861,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1308,
+     "completion_tokens": 800,
+     "seconds": 6.955825624987483,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1309,
+     "completion_tokens": 800,
+     "seconds": 7.063451250025537,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  }
+ ]
+}

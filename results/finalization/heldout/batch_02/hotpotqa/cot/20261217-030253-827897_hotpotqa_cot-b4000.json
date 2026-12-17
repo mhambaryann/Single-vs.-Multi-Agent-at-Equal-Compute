@@ -1,0 +1,791 @@
+{
+ "summary": {
+  "run_date": "2026-12-17T03:02:53+04:00",
+  "task": "hotpotqa",
+  "task_options": {},
+  "method": "cot",
+  "config": {},
+  "completion_budget": 4000,
+  "temperature": 0.7,
+  "model_override": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "seed": 0,
+  "offset": 5,
+  "n_items": 5,
+  "repeats": 5,
+  "git_commit": "9879173",
+  "items_sha256": "ea9ab2140b72541deb4c859bb9e8000d6cd33ee269e3b3551a43c625c83e6911",
+  "resolved_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "provider_fingerprint": "7ca1fa200f1e82535aa1c0528805a664662797e31b0bb80ac7ad72634c68fa27",
+  "sample_namespace": "heldout-v1/hotpotqa/cot/b4000",
+  "finished": true,
+  "runs": 25,
+  "accuracy": 0.96,
+  "no_answer": 1,
+  "cut_off_calls": 1,
+  "runs_with_cut_off_calls": 1,
+  "prompt_tokens": 36685,
+  "completion_tokens": 24614,
+  "total_tokens": 61299,
+  "mean_total_tokens_per_run": 2451.96,
+  "runs_missing_token_counts": 0,
+  "calls": 25,
+  "cached_calls": 0,
+  "wall_clock_seconds": 239.09,
+  "models": [
+   "nvidia/nemotron-3.5-lightning-30b-a3b"
+  ],
+  "mean_f1": 0.96
+ },
+ "runs": [
+  {
+   "id": "hotpotqa-5ac55e835542993e66e82375",
+   "repeat": 0,
+   "gold": "October 25, 1881",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 1747,
+   "completion_tokens": 4000,
+   "total_tokens": 5747,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 36.6388943750062,
+   "cut_off_calls": 1,
+   "details": {},
+   "text": "",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "",
+     "prompt_tokens": 1747,
+     "completion_tokens": 4000,
+     "seconds": 36.63483108300716,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 4000,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ac55e835542993e66e82375",
+   "repeat": 1,
+   "gold": "October 25, 1881",
+   "predicted": "October 25, 1881",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 1747,
+   "completion_tokens": 744,
+   "total_tokens": 2491,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 8.59098316699965,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "Thomas Fitch defended Doc Holliday and the Earps during the October 25, 1881 Gunfight at the O.K. Corral, as stated in the record of his legal work.\n\nAnswer: October 25, 1881",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "Thomas Fitch defended Doc Holliday and the Earps during the October 25, 1881 Gunfight at the O.K. Corral, as stated in the record of his legal work.\n\nAnswer: October 25, 1881",
+     "prompt_tokens": 1747,
+     "completion_tokens": 744,
+     "seconds": 8.586346291995142,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 4000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ac55e835542993e66e82375",
+   "repeat": 2,
+   "gold": "October 25, 1881",
+   "predicted": "October 25, 1881",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 1747,
+   "completion_tokens": 1282,
+   "total_tokens": 3029,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 11.275250124977902,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "Thomas Fitch defended Doc Holliday and the Earps during the October 25, 1881 Gunfight at the O.K. Corral, as stated in the historical record provided.\n\nAnswer: October 25, 1881",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "Thomas Fitch defended Doc Holliday and the Earps during the October 25, 1881 Gunfight at the O.K. Corral, as stated in the historical record provided.\n\nAnswer: October 25, 1881",
+     "prompt_tokens": 1747,
+     "completion_tokens": 1282,
+     "seconds": 11.270913917047437,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 4000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ac55e835542993e66e82375",
+   "repeat": 3,
+   "gold": "October 25, 1881",
+   "predicted": "October 25, 1881",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 1747,
+   "completion_tokens": 886,
+   "total_tokens": 2633,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 8.083248834009282,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "Answer: October 25, 1881",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "Answer: October 25, 1881",
+     "prompt_tokens": 1747,
+     "completion_tokens": 886,
+     "seconds": 8.07929108402459,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 4000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ac55e835542993e66e82375",
+   "repeat": 4,
+   "gold": "October 25, 1881",
+   "predicted": "October 25, 1881",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 1747,
+   "completion_tokens": 3724,
+   "total_tokens": 5471,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 36.90890716697322,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "Thomas Fitch defended John Henry \"Doc\" Holliday and the Earp brothers after they were accused of murder in connection with the Gunfight at the O.K. Corral. Document [2] explicitly links this defense to the events surrounding the gunfight, stating he \"successfully defended Virgil, Morgan, and Wyatt Earp along with Doc Holliday when they were accused of murdering Billy Clanton, and Tom and Frank McLaury during the October 25, 1881 Gunfight at the O.K. Corral.\" While other documents place the actual gunfight on October 26, 1881, Doc [2] is the only source connecting Thomas Fitch's defense to a specific date in this context.\n\nAnswer: October 25, 1881",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "Thomas Fitch defended John Henry \"Doc\" Holliday and the Earp brothers after they were accused of murder in connection with the Gunfight at the O.K. Corral. Document [2] explicitly links this defense to the events surrounding the gunfight, stating he \"successfully defended Virgil, Morgan, and Wyatt Earp along with Doc Holliday when they were accused of murdering Billy Clanton, and Tom and Frank McLaury during the October 25, 1881 Gunfight at the O.K. Corral.\" While other documents place the actual gunfight on October 26, 1881, Doc [2] is the only source connecting Thomas Fitch's defense to a specific date in this context.\n\nAnswer: October 25, 1881",
+     "prompt_tokens": 1747,
+     "completion_tokens": 3724,
+     "seconds": 36.90504799998598,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 4000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ab48a7c5542991751b4d7ab",
+   "repeat": 0,
+   "gold": "Aircraft",
+   "predicted": "aircraft",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 1628,
+   "completion_tokens": 618,
+   "total_tokens": 2246,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 4.762278709036764,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "Answer: aircraft",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "Answer: aircraft",
+     "prompt_tokens": 1628,
+     "completion_tokens": 618,
+     "seconds": 4.75879137503216,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 4000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ab48a7c5542991751b4d7ab",
+   "repeat": 1,
+   "gold": "Aircraft",
+   "predicted": "aircraft",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 1628,
+   "completion_tokens": 552,
+   "total_tokens": 2180,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 5.221170415985398,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "The question describes a machine that flies by gaining support from the air, and notes that its maneuvering is referenced to a standard rate turn (ROT). Document [3] defines an aircraft as \"a machine that is able to fly by gaining support from the air,\" and Document [7] states \"Aircraft maneuvering is referenced to a standard rate turn, also known as a rate one turn (ROT).\" These two facts directly connect to identify the answer.\n\nAnswer: aircraft",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "The question describes a machine that flies by gaining support from the air, and notes that its maneuvering is referenced to a standard rate turn (ROT). Document [3] defines an aircraft as \"a machine that is able to fly by gaining support from the air,\" and Document [7] states \"Aircraft maneuvering is referenced to a standard rate turn, also known as a rate one turn (ROT).\" These two facts directly connect to identify the answer.\n\nAnswer: aircraft",
+     "prompt_tokens": 1628,
+     "completion_tokens": 552,
+     "seconds": 5.215352667029947,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 4000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ab48a7c5542991751b4d7ab",
+   "repeat": 2,
+   "gold": "Aircraft",
+   "predicted": "aircraft",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 1628,
+   "completion_tokens": 533,
+   "total_tokens": 2161,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 3.6765883750049397,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "The question describes a machine able to fly by gaining support from the air, and explicitly links aircraft maneuvering to a standard rate turn (rate one turn). Document [3] defines this as an \"aircraft,\" and Document [7] confirms that aircraft maneuvering is referenced to a standard rate turn.\n\nAnswer: aircraft",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "The question describes a machine able to fly by gaining support from the air, and explicitly links aircraft maneuvering to a standard rate turn (rate one turn). Document [3] defines this as an \"aircraft,\" and Document [7] confirms that aircraft maneuvering is referenced to a standard rate turn.\n\nAnswer: aircraft",
+     "prompt_tokens": 1628,
+     "completion_tokens": 533,
+     "seconds": 3.6731074589770287,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 4000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ab48a7c5542991751b4d7ab",
+   "repeat": 3,
+   "gold": "Aircraft",
+   "predicted": "aircraft",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 1628,
+   "completion_tokens": 520,
+   "total_tokens": 2148,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 5.026392625004519,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "The question combines the definition of a flying machine from Document [3] and the maneuvering reference from Document [7]. Document [3] defines an aircraft as \"a machine that is able to fly by gaining support from the air,\" and Document [7] states \"Aircraft maneuvering is referenced to a standard rate turn, also known as a rate one turn (ROT).\"\n\nAnswer: aircraft",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "The question combines the definition of a flying machine from Document [3] and the maneuvering reference from Document [7]. Document [3] defines an aircraft as \"a machine that is able to fly by gaining support from the air,\" and Document [7] states \"Aircraft maneuvering is referenced to a standard rate turn, also known as a rate one turn (ROT).\"\n\nAnswer: aircraft",
+     "prompt_tokens": 1628,
+     "completion_tokens": 520,
+     "seconds": 5.022349499980919,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 4000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ab48a7c5542991751b4d7ab",
+   "repeat": 4,
+   "gold": "Aircraft",
+   "predicted": "aircraft",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 1628,
+   "completion_tokens": 744,
+   "total_tokens": 2372,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 5.833344458020292,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "The question combines the definition of an aircraft (a machine that flies by gaining support from the air) with the concept of standard rate turns used in aircraft maneuvering. Document [3] defines an aircraft, and document [7] references standard rate turns (rate one turn) in aircraft maneuvering.\n\nAnswer: aircraft",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "The question combines the definition of an aircraft (a machine that flies by gaining support from the air) with the concept of standard rate turns used in aircraft maneuvering. Document [3] defines an aircraft, and document [7] references standard rate turns (rate one turn) in aircraft maneuvering.\n\nAnswer: aircraft",
+     "prompt_tokens": 1628,
+     "completion_tokens": 744,
+     "seconds": 5.829050125030335,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 4000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a87bc3f5542996432c57275",
+   "repeat": 0,
+   "gold": "Cascade Locks and Canal",
+   "predicted": "Cascade Locks and Canal",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 1246,
+   "completion_tokens": 393,
+   "total_tokens": 1639,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 5.015228915959597,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "The Cascade Locks and Canal is located in the Columbia River region of Oregon and Washington, which is in the Pacific Northwest of the United States, while the Lake Worth Lagoon is in Palm Beach County, Florida, on the southeastern coast. Therefore, the Cascade Locks and Canal is far west of the Lake Worth Lagoon.\n\nAnswer: Cascade Locks and Canal",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "The Cascade Locks and Canal is located in the Columbia River region of Oregon and Washington, which is in the Pacific Northwest of the United States, while the Lake Worth Lagoon is in Palm Beach County, Florida, on the southeastern coast. Therefore, the Cascade Locks and Canal is far west of the Lake Worth Lagoon.\n\nAnswer: Cascade Locks and Canal",
+     "prompt_tokens": 1246,
+     "completion_tokens": 393,
+     "seconds": 5.011346457991749,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 4000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a87bc3f5542996432c57275",
+   "repeat": 1,
+   "gold": "Cascade Locks and Canal",
+   "predicted": "Cascade Locks and Canal",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 1246,
+   "completion_tokens": 759,
+   "total_tokens": 2005,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 15.967463625012897,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "The Cascade Locks and Canal was on the Columbia River between Oregon and Washington, while the Lake Worth Lagoon is in Palm Beach County, Florida. The Cascade Locks and Canal is located far to the west in the Pacific Northwest, whereas Lake Worth Lagoon is in the southeastern United States.\n\nAnswer: Cascade Locks and Canal",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "The Cascade Locks and Canal was on the Columbia River between Oregon and Washington, while the Lake Worth Lagoon is in Palm Beach County, Florida. The Cascade Locks and Canal is located far to the west in the Pacific Northwest, whereas Lake Worth Lagoon is in the southeastern United States.\n\nAnswer: Cascade Locks and Canal",
+     "prompt_tokens": 1246,
+     "completion_tokens": 759,
+     "seconds": 15.96310029097367,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 4000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a87bc3f5542996432c57275",
+   "repeat": 2,
+   "gold": "Cascade Locks and Canal",
+   "predicted": "Cascade Locks and Canal",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 1246,
+   "completion_tokens": 929,
+   "total_tokens": 2175,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 7.2760532919783145,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "The Cascade Locks and Canal was a navigation project on the Columbia River between Oregon and Washington (Document [9]), placing it in the Pacific Northwest—far western United States. In contrast, the Lake Worth Lagoon is located in Palm Beach County, Florida (Document [6]), on the southeastern Atlantic coast. The Pacific Northwest is significantly west of the southeastern U.S., making the Cascade Locks and Canal the feature located farther west.\n\nAnswer: Cascade Locks and Canal",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "The Cascade Locks and Canal was a navigation project on the Columbia River between Oregon and Washington (Document [9]), placing it in the Pacific Northwest—far western United States. In contrast, the Lake Worth Lagoon is located in Palm Beach County, Florida (Document [6]), on the southeastern Atlantic coast. The Pacific Northwest is significantly west of the southeastern U.S., making the Cascade Locks and Canal the feature located farther west.\n\nAnswer: Cascade Locks and Canal",
+     "prompt_tokens": 1246,
+     "completion_tokens": 929,
+     "seconds": 7.271698583033867,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 4000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a87bc3f5542996432c57275",
+   "repeat": 3,
+   "gold": "Cascade Locks and Canal",
+   "predicted": "Cascade Locks and Canal",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 1246,
+   "completion_tokens": 541,
+   "total_tokens": 1787,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 7.100975000008475,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "The Cascade Locks and Canal is located on the Columbia River between Oregon and Washington in the Pacific Northwest, while the Lake Worth Lagoon is in Palm Beach County, Florida, on the Atlantic coast. The Pacific Northwest is far to the west of Florida.\n\nAnswer: Cascade Locks and Canal",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "The Cascade Locks and Canal is located on the Columbia River between Oregon and Washington in the Pacific Northwest, while the Lake Worth Lagoon is in Palm Beach County, Florida, on the Atlantic coast. The Pacific Northwest is far to the west of Florida.\n\nAnswer: Cascade Locks and Canal",
+     "prompt_tokens": 1246,
+     "completion_tokens": 541,
+     "seconds": 7.097826083016116,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 4000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a87bc3f5542996432c57275",
+   "repeat": 4,
+   "gold": "Cascade Locks and Canal",
+   "predicted": "Cascade Locks and Canal",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 1246,
+   "completion_tokens": 434,
+   "total_tokens": 1680,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 3.7076239999732934,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "The Cascade Locks and Canal is on the Columbia River between Oregon and Washington, while the Lake Worth Lagoon is in Palm Beach County, Florida. The Columbia River is in the Pacific Northwest, far to the west of Florida.\n\nAnswer: Cascade Locks and Canal",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "The Cascade Locks and Canal is on the Columbia River between Oregon and Washington, while the Lake Worth Lagoon is in Palm Beach County, Florida. The Columbia River is in the Pacific Northwest, far to the west of Florida.\n\nAnswer: Cascade Locks and Canal",
+     "prompt_tokens": 1246,
+     "completion_tokens": 434,
+     "seconds": 3.704975000000559,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 4000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ac2eaab5542990b17b154a4",
+   "repeat": 0,
+   "gold": "Ant-Man",
+   "predicted": "Ant-Man",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 1264,
+   "completion_tokens": 912,
+   "total_tokens": 2176,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 7.970493958040606,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "The 2011 British science fiction horror comedy film described is *Attack the Block*, written and directed by Joe Cornish. The director of that film, Joe Cornish, cowrote *Ant-Man* (2015) with Paul Rudd, as confirmed in the documents.\n\nAnswer: Ant-Man",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "The 2011 British science fiction horror comedy film described is *Attack the Block*, written and directed by Joe Cornish. The director of that film, Joe Cornish, cowrote *Ant-Man* (2015) with Paul Rudd, as confirmed in the documents.\n\nAnswer: Ant-Man",
+     "prompt_tokens": 1264,
+     "completion_tokens": 912,
+     "seconds": 7.967598417017143,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 4000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ac2eaab5542990b17b154a4",
+   "repeat": 1,
+   "gold": "Ant-Man",
+   "predicted": "Ant-Man",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 1264,
+   "completion_tokens": 657,
+   "total_tokens": 1921,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 5.7386624999926426,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "The 2011 British science fiction horror comedy film is *Attack the Block*, directed by Joe Cornish. Joe Cornish co-wrote *Ant-Man* (2015) with Paul Rudd and others. \n\nAnswer: Ant-Man",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "The 2011 British science fiction horror comedy film is *Attack the Block*, directed by Joe Cornish. Joe Cornish co-wrote *Ant-Man* (2015) with Paul Rudd and others. \n\nAnswer: Ant-Man",
+     "prompt_tokens": 1264,
+     "completion_tokens": 657,
+     "seconds": 5.735599083011039,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 4000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ac2eaab5542990b17b154a4",
+   "repeat": 2,
+   "gold": "Ant-Man",
+   "predicted": "Ant-Man",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 1264,
+   "completion_tokens": 1100,
+   "total_tokens": 2364,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 8.237080040969886,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "The question asks for a movie co-written by Paul Rudd and the director of *Attack the Block* (the 2011 British sci-fi horror comedy starring John Boyega, Nick Frost, Jodie Whittaker, and Luke Treadaway). From the documents, Joe Cornish directed *Attack the Block* (documents [5] and [8]), and document [8] states he co-wrote *Ant-Man* with Edgar Wright, Adam McKay, and Paul Rudd. Document [9] confirms *Ant-Man* is a 2015 film with a screenplay by Edgar Wright and Joe Cornish, and Adam McKay and Paul Rudd.\n\nAnswer: Ant-Man",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "The question asks for a movie co-written by Paul Rudd and the director of *Attack the Block* (the 2011 British sci-fi horror comedy starring John Boyega, Nick Frost, Jodie Whittaker, and Luke Treadaway). From the documents, Joe Cornish directed *Attack the Block* (documents [5] and [8]), and document [8] states he co-wrote *Ant-Man* with Edgar Wright, Adam McKay, and Paul Rudd. Document [9] confirms *Ant-Man* is a 2015 film with a screenplay by Edgar Wright and Joe Cornish, and Adam McKay and Paul Rudd.\n\nAnswer: Ant-Man",
+     "prompt_tokens": 1264,
+     "completion_tokens": 1100,
+     "seconds": 8.233806334028486,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 4000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ac2eaab5542990b17b154a4",
+   "repeat": 3,
+   "gold": "Ant-Man",
+   "predicted": "Ant-Man",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 1264,
+   "completion_tokens": 1117,
+   "total_tokens": 2381,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 11.774965999997221,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "The 2011 British sci-fi horror comedy film described is *Attack the Block*, written and directed by Joe Cornish. The question asks for the movie cowritten by Paul Rudd and the director of that film (Joe Cornish). According to the documents, Joe Cornish co-wrote *Ant-Man* with Edgar Wright, Adam McKay, and Paul Rudd.\n\nAnswer: Ant-Man",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "The 2011 British sci-fi horror comedy film described is *Attack the Block*, written and directed by Joe Cornish. The question asks for the movie cowritten by Paul Rudd and the director of that film (Joe Cornish). According to the documents, Joe Cornish co-wrote *Ant-Man* with Edgar Wright, Adam McKay, and Paul Rudd.\n\nAnswer: Ant-Man",
+     "prompt_tokens": 1264,
+     "completion_tokens": 1117,
+     "seconds": 11.771683124999981,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 4000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ac2eaab5542990b17b154a4",
+   "repeat": 4,
+   "gold": "Ant-Man",
+   "predicted": "Ant-Man",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 1264,
+   "completion_tokens": 661,
+   "total_tokens": 1925,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 4.444354875013232,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "The 2011 British science fiction horror comedy film described is *Attack the Block*, directed by Joe Cornish. The question asks for the movie cowritten by Paul Rudd and that director (Joe Cornish). According to the documents, *Ant-Man* (2015) was written by a team that includes Edgar Wright, Joe Cornish, Adam McKay, and Paul Rudd.\n\nAnswer: Ant-Man",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "The 2011 British science fiction horror comedy film described is *Attack the Block*, directed by Joe Cornish. The question asks for the movie cowritten by Paul Rudd and that director (Joe Cornish). According to the documents, *Ant-Man* (2015) was written by a team that includes Edgar Wright, Joe Cornish, Adam McKay, and Paul Rudd.\n\nAnswer: Ant-Man",
+     "prompt_tokens": 1264,
+     "completion_tokens": 661,
+     "seconds": 4.440758999960963,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 4000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae650fb55429929b0807b2e",
+   "repeat": 0,
+   "gold": "people working in film and the performing arts",
+   "predicted": "people working in film and the performing arts",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 1452,
+   "completion_tokens": 662,
+   "total_tokens": 2114,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 8.455077958991751,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "Christopher Oscar Peña was recognized by Backstage magazine, which is described as \"an entertainment-industry brand aimed at people working in film and the performing arts, with a special focus on casting, job opportunities, and career advice.\"\n\nAnswer: people working in film and the performing arts",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "Christopher Oscar Peña was recognized by Backstage magazine, which is described as \"an entertainment-industry brand aimed at people working in film and the performing arts, with a special focus on casting, job opportunities, and career advice.\"\n\nAnswer: people working in film and the performing arts",
+     "prompt_tokens": 1452,
+     "completion_tokens": 662,
+     "seconds": 8.450749334006105,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 4000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae650fb55429929b0807b2e",
+   "repeat": 1,
+   "gold": "people working in film and the performing arts",
+   "predicted": "people working in film and the performing arts",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 1452,
+   "completion_tokens": 524,
+   "total_tokens": 1976,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 10.125059417041484,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "Backstage is an entertainment-industry brand aimed at people working in film and the performing arts.\n\nAnswer: people working in film and the performing arts",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "Backstage is an entertainment-industry brand aimed at people working in film and the performing arts.\n\nAnswer: people working in film and the performing arts",
+     "prompt_tokens": 1452,
+     "completion_tokens": 524,
+     "seconds": 10.122534333029762,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 4000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae650fb55429929b0807b2e",
+   "repeat": 2,
+   "gold": "people working in film and the performing arts",
+   "predicted": "people working in film and the performing arts",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 1452,
+   "completion_tokens": 762,
+   "total_tokens": 2214,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 5.483231499965768,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "Christopher Oscar Peña was listed on the \"Future Broadway Power List\" by *Backstage* magazine in 2014. According to the document, *Backstage* is described as \"an entertainment-industry brand aimed at people working in film and the performing arts.\"\n\nAnswer: people working in film and the performing arts",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "Christopher Oscar Peña was listed on the \"Future Broadway Power List\" by *Backstage* magazine in 2014. According to the document, *Backstage* is described as \"an entertainment-industry brand aimed at people working in film and the performing arts.\"\n\nAnswer: people working in film and the performing arts",
+     "prompt_tokens": 1452,
+     "completion_tokens": 762,
+     "seconds": 5.479896333999932,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 4000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae650fb55429929b0807b2e",
+   "repeat": 3,
+   "gold": "people working in film and the performing arts",
+   "predicted": "people working in film and the performing arts",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 1452,
+   "completion_tokens": 1112,
+   "total_tokens": 2564,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 7.971197250008117,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "Christopher Oscar Peña was listed on the \"Future Broadway Power List\" by Backstage magazine in 2014 (Doc [3]). Doc [4] defines Backstage as \"an entertainment-industry brand aimed at people working in film and the performing arts, with a special focus on casting, job opportunities, and career advice.\" The question asks what this brand is aimed at.\n\nAnswer: people working in film and the performing arts",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "Christopher Oscar Peña was listed on the \"Future Broadway Power List\" by Backstage magazine in 2014 (Doc [3]). Doc [4] defines Backstage as \"an entertainment-industry brand aimed at people working in film and the performing arts, with a special focus on casting, job opportunities, and career advice.\" The question asks what this brand is aimed at.\n\nAnswer: people working in film and the performing arts",
+     "prompt_tokens": 1452,
+     "completion_tokens": 1112,
+     "seconds": 7.968030332995113,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 4000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae650fb55429929b0807b2e",
+   "repeat": 4,
+   "gold": "people working in film and the performing arts",
+   "predicted": "people working in film and the performing arts",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 1452,
+   "completion_tokens": 448,
+   "total_tokens": 1900,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 3.745174208015669,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "The brand that recognized Christopher Oscar Peña was Backstage, which is aimed at people working in film and the performing arts. \n\nAnswer: people working in film and the performing arts",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "The brand that recognized Christopher Oscar Peña was Backstage, which is aimed at people working in film and the performing arts. \n\nAnswer: people working in film and the performing arts",
+     "prompt_tokens": 1452,
+     "completion_tokens": 448,
+     "seconds": 3.741563583025709,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 4000,
+     "finish_reason": "stop"
+    }
+   ]
+  }
+ ]
+}

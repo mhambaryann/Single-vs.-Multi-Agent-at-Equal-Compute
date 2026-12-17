@@ -1,0 +1,1770 @@
+{
+ "summary": {
+  "run_date": "2026-12-17T10:33:10+04:00",
+  "task": "math",
+  "task_options": {
+   "min_level": 3
+  },
+  "method": "orchestrator",
+  "config": {
+   "workers": 2,
+   "concurrency": 1
+  },
+  "completion_budget": 4000,
+  "temperature": 0.7,
+  "model_override": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "seed": 0,
+  "offset": 20,
+  "n_items": 5,
+  "repeats": 5,
+  "git_commit": "9879173",
+  "items_sha256": "c6f6f91cfde1d321b64b9accbd082218fd679442a815d377b4d8abc328d0b701",
+  "resolved_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "provider_fingerprint": "7ca1fa200f1e82535aa1c0528805a664662797e31b0bb80ac7ad72634c68fa27",
+  "sample_namespace": "heldout-v1/math/orchestrator/b4000",
+  "finished": true,
+  "runs": 25,
+  "accuracy": 0.08,
+  "no_answer": 23,
+  "cut_off_calls": 92,
+  "runs_with_cut_off_calls": 25,
+  "prompt_tokens": 23590,
+  "completion_tokens": 98391,
+  "total_tokens": 121981,
+  "mean_total_tokens_per_run": 4879.24,
+  "runs_missing_token_counts": 0,
+  "calls": 100,
+  "cached_calls": 0,
+  "wall_clock_seconds": 944.95,
+  "models": [
+   "nvidia/nemotron-3.5-lightning-30b-a3b"
+  ]
+ },
+ "runs": [
+  {
+   "id": "test/intermediate_algebra/1111.json",
+   "repeat": 0,
+   "gold": "\\frac{20000}{\\pi}",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 1302,
+   "completion_tokens": 4000,
+   "total_tokens": 5302,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 31.719755417027045,
+   "cut_off_calls": 4,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 314,
+     "completion_tokens": 1000,
+     "seconds": 7.445317249977961,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "",
+     "prompt_tokens": 314,
+     "completion_tokens": 1000,
+     "seconds": 8.387494750029873,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_2",
+     "text": "",
+     "prompt_tokens": 315,
+     "completion_tokens": 1000,
+     "seconds": 7.678865832975134,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "synthesizer",
+     "text": "",
+     "prompt_tokens": 359,
+     "completion_tokens": 1000,
+     "seconds": 8.188069165975321,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/intermediate_algebra/1111.json",
+   "repeat": 1,
+   "gold": "\\frac{20000}{\\pi}",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 1302,
+   "completion_tokens": 4000,
+   "total_tokens": 5302,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 33.682250207988545,
+   "cut_off_calls": 4,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 314,
+     "completion_tokens": 1000,
+     "seconds": 8.997273875051178,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "",
+     "prompt_tokens": 314,
+     "completion_tokens": 1000,
+     "seconds": 9.004053958982695,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_2",
+     "text": "",
+     "prompt_tokens": 315,
+     "completion_tokens": 1000,
+     "seconds": 7.780609540990554,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "synthesizer",
+     "text": "",
+     "prompt_tokens": 359,
+     "completion_tokens": 1000,
+     "seconds": 7.88015224999981,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/intermediate_algebra/1111.json",
+   "repeat": 2,
+   "gold": "\\frac{20000}{\\pi}",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 1302,
+   "completion_tokens": 4000,
+   "total_tokens": 5302,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 42.38930683396757,
+   "cut_off_calls": 4,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 314,
+     "completion_tokens": 1000,
+     "seconds": 9.71162166702561,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "",
+     "prompt_tokens": 314,
+     "completion_tokens": 1000,
+     "seconds": 7.682146667037159,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_2",
+     "text": "",
+     "prompt_tokens": 315,
+     "completion_tokens": 1000,
+     "seconds": 15.865415084001143,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "synthesizer",
+     "text": "",
+     "prompt_tokens": 359,
+     "completion_tokens": 1000,
+     "seconds": 9.107607083045878,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/intermediate_algebra/1111.json",
+   "repeat": 3,
+   "gold": "\\frac{20000}{\\pi}",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 1415,
+   "completion_tokens": 4000,
+   "total_tokens": 5415,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 34.398326833033934,
+   "cut_off_calls": 4,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "The track consists of two lengths of the rectangular field and two semicircles (which together form a full circle). If the rectangle has length \\(L\\) and width \\(W\\), the track length is \\(2L + \\pi W = 400\\). The area of the field is \\(A = L \\cdot W\\).  \nUsing the constraint \\(L = \\frac{400 - \\pi W}{2}\\), the area becomes \\(A = \\frac{400W - \\pi W^2}{2}\\). Maximizing this quadratic gives \\(W = \\frac{200}{\\pi}\\) and \\(L = 100\\). The maximum area is \\(A = 100 \\cdot \\frac{200}{\\pi} =",
+     "prompt_tokens": 314,
+     "completion_tokens": 1000,
+     "seconds": 8.608632958028466,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "",
+     "prompt_tokens": 314,
+     "completion_tokens": 1000,
+     "seconds": 7.653429541969672,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_2",
+     "text": "The track consists of two straight sides (length \\(L\\)) and two semicircles of radius \\(r = \\frac{W}{2}\\), where \\(W\\) is the width of the rectangular field. The total track length is  \n\\[\n2L + \\pi W = 400.\n\\]\nThe area of the field is \\(A = L \\cdot W\\).  \nExpress \\(L\\) from the constraint:  \n\\[\nL = \\frac{400 - \\pi W}{2}.\n\\]\nSubstitute into the area:",
+     "prompt_tokens": 315,
+     "completion_tokens": 1000,
+     "seconds": 8.801224666996859,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "synthesizer",
+     "text": "",
+     "prompt_tokens": 472,
+     "completion_tokens": 1000,
+     "seconds": 9.314116334018763,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/intermediate_algebra/1111.json",
+   "repeat": 4,
+   "gold": "\\frac{20000}{\\pi}",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 1302,
+   "completion_tokens": 4000,
+   "total_tokens": 5302,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 43.6189034160343,
+   "cut_off_calls": 4,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 314,
+     "completion_tokens": 1000,
+     "seconds": 15.452610375010408,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "",
+     "prompt_tokens": 314,
+     "completion_tokens": 1000,
+     "seconds": 9.416787083027884,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_2",
+     "text": "",
+     "prompt_tokens": 315,
+     "completion_tokens": 1000,
+     "seconds": 8.186654667020775,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "synthesizer",
+     "text": "",
+     "prompt_tokens": 359,
+     "completion_tokens": 1000,
+     "seconds": 10.543825083004776,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/number_theory/516.json",
+   "repeat": 0,
+   "gold": "2516_8",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 682,
+   "completion_tokens": 4000,
+   "total_tokens": 4682,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 32.45617283298634,
+   "cut_off_calls": 4,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 159,
+     "completion_tokens": 1000,
+     "seconds": 8.179452583019156,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "",
+     "prompt_tokens": 159,
+     "completion_tokens": 1000,
+     "seconds": 9.108091166999657,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_2",
+     "text": "",
+     "prompt_tokens": 160,
+     "completion_tokens": 1000,
+     "seconds": 7.676561084052082,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "synthesizer",
+     "text": "",
+     "prompt_tokens": 204,
+     "completion_tokens": 1000,
+     "seconds": 7.472129124973435,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/number_theory/516.json",
+   "repeat": 1,
+   "gold": "2516_8",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 682,
+   "completion_tokens": 4000,
+   "total_tokens": 4682,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 38.59620474994881,
+   "cut_off_calls": 4,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 159,
+     "completion_tokens": 1000,
+     "seconds": 9.304104416980408,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "",
+     "prompt_tokens": 159,
+     "completion_tokens": 1000,
+     "seconds": 10.438540290982928,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_2",
+     "text": "",
+     "prompt_tokens": 160,
+     "completion_tokens": 1000,
+     "seconds": 8.188083291985095,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "synthesizer",
+     "text": "",
+     "prompt_tokens": 204,
+     "completion_tokens": 1000,
+     "seconds": 10.644392999995034,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/number_theory/516.json",
+   "repeat": 2,
+   "gold": "2516_8",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 682,
+   "completion_tokens": 4000,
+   "total_tokens": 4682,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 37.575978750013746,
+   "cut_off_calls": 4,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 159,
+     "completion_tokens": 1000,
+     "seconds": 8.898591500008479,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "",
+     "prompt_tokens": 159,
+     "completion_tokens": 1000,
+     "seconds": 7.36785795801552,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_2",
+     "text": "",
+     "prompt_tokens": 160,
+     "completion_tokens": 1000,
+     "seconds": 9.007076125009917,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "synthesizer",
+     "text": "",
+     "prompt_tokens": 204,
+     "completion_tokens": 1000,
+     "seconds": 12.283644582959823,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/number_theory/516.json",
+   "repeat": 3,
+   "gold": "2516_8",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 682,
+   "completion_tokens": 4000,
+   "total_tokens": 4682,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 36.343408457993064,
+   "cut_off_calls": 4,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 159,
+     "completion_tokens": 1000,
+     "seconds": 8.383973666990642,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "",
+     "prompt_tokens": 159,
+     "completion_tokens": 1000,
+     "seconds": 6.851968750008382,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_2",
+     "text": "",
+     "prompt_tokens": 160,
+     "completion_tokens": 1000,
+     "seconds": 11.8733063749969,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "synthesizer",
+     "text": "",
+     "prompt_tokens": 204,
+     "completion_tokens": 1000,
+     "seconds": 9.212018749967683,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/number_theory/516.json",
+   "repeat": 4,
+   "gold": "2516_8",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 682,
+   "completion_tokens": 4000,
+   "total_tokens": 4682,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 41.262924332986586,
+   "cut_off_calls": 4,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 159,
+     "completion_tokens": 1000,
+     "seconds": 14.323699250002392,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "",
+     "prompt_tokens": 159,
+     "completion_tokens": 1000,
+     "seconds": 8.598307792039122,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_2",
+     "text": "",
+     "prompt_tokens": 160,
+     "completion_tokens": 1000,
+     "seconds": 9.928060250007547,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "synthesizer",
+     "text": "",
+     "prompt_tokens": 204,
+     "completion_tokens": 1000,
+     "seconds": 8.39158229198074,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/precalculus/1146.json",
+   "repeat": 0,
+   "gold": "\\frac{35}{64}",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 826,
+   "completion_tokens": 4000,
+   "total_tokens": 4826,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 33.99113454198232,
+   "cut_off_calls": 4,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 195,
+     "completion_tokens": 1000,
+     "seconds": 8.1795798339881,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "",
+     "prompt_tokens": 195,
+     "completion_tokens": 1000,
+     "seconds": 7.982853916997556,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_2",
+     "text": "",
+     "prompt_tokens": 196,
+     "completion_tokens": 1000,
+     "seconds": 7.778266333043575,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "synthesizer",
+     "text": "",
+     "prompt_tokens": 240,
+     "completion_tokens": 1000,
+     "seconds": 10.0309385000146,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/precalculus/1146.json",
+   "repeat": 1,
+   "gold": "\\frac{35}{64}",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 826,
+   "completion_tokens": 4000,
+   "total_tokens": 4826,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 38.45350237499224,
+   "cut_off_calls": 4,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 195,
+     "completion_tokens": 1000,
+     "seconds": 11.139530249987729,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "",
+     "prompt_tokens": 195,
+     "completion_tokens": 1000,
+     "seconds": 9.628234541974962,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_2",
+     "text": "",
+     "prompt_tokens": 196,
+     "completion_tokens": 1000,
+     "seconds": 9.008131749986205,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "synthesizer",
+     "text": "",
+     "prompt_tokens": 240,
+     "completion_tokens": 1000,
+     "seconds": 8.656919666042086,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/precalculus/1146.json",
+   "repeat": 2,
+   "gold": "\\frac{35}{64}",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 826,
+   "completion_tokens": 4000,
+   "total_tokens": 4826,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 37.48332762502832,
+   "cut_off_calls": 4,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 195,
+     "completion_tokens": 1000,
+     "seconds": 10.828660292027052,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "",
+     "prompt_tokens": 195,
+     "completion_tokens": 1000,
+     "seconds": 10.392841166001745,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_2",
+     "text": "",
+     "prompt_tokens": 196,
+     "completion_tokens": 1000,
+     "seconds": 7.994632833986543,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "synthesizer",
+     "text": "",
+     "prompt_tokens": 240,
+     "completion_tokens": 1000,
+     "seconds": 8.246540834021289,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/precalculus/1146.json",
+   "repeat": 3,
+   "gold": "\\frac{35}{64}",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 826,
+   "completion_tokens": 4000,
+   "total_tokens": 4826,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 39.24481487495359,
+   "cut_off_calls": 4,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 195,
+     "completion_tokens": 1000,
+     "seconds": 9.442356333020143,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "",
+     "prompt_tokens": 195,
+     "completion_tokens": 1000,
+     "seconds": 7.468214874970727,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_2",
+     "text": "",
+     "prompt_tokens": 196,
+     "completion_tokens": 1000,
+     "seconds": 13.205085624998901,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "synthesizer",
+     "text": "",
+     "prompt_tokens": 240,
+     "completion_tokens": 1000,
+     "seconds": 9.107737458019983,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/precalculus/1146.json",
+   "repeat": 4,
+   "gold": "\\frac{35}{64}",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 826,
+   "completion_tokens": 4000,
+   "total_tokens": 4826,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 49.3511511249817,
+   "cut_off_calls": 4,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 195,
+     "completion_tokens": 1000,
+     "seconds": 12.584001582989004,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "",
+     "prompt_tokens": 195,
+     "completion_tokens": 1000,
+     "seconds": 16.070292708987836,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_2",
+     "text": "",
+     "prompt_tokens": 196,
+     "completion_tokens": 1000,
+     "seconds": 13.102279375016224,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "synthesizer",
+     "text": "",
+     "prompt_tokens": 240,
+     "completion_tokens": 1000,
+     "seconds": 7.573510541988071,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/intermediate_algebra/1837.json",
+   "repeat": 0,
+   "gold": "34",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 1165,
+   "completion_tokens": 3158,
+   "total_tokens": 4323,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 35.895716917002574,
+   "cut_off_calls": 1,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "The sum of the roots of \\(f(x)\\) is 49 by Vieta's formulas. Shifting the function horizontally by 5 units to obtain \\(g(x) = f(x+5)\\) shifts each root left by 5, so the three roots of \\(g\\) are each 5 less than the roots of \\(f\\). Their sum is \\(49 - 3 \\times 5 = 34\\). Expanding \\(g(x)\\) directly confirms this: \\(",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "The roots of \\(g(x) = f(x+5)\\) are the roots of \\(f\\) shifted by \\(-5\\). The sum of the roots of \\(f(x) = x^3 - 49x^2 + 623x - 2015\\) is 49 by Vieta's formulas. Shifting each root by \\(-5\\) reduces the sum by \\(3 \\times 5 = 15\\). Thus, the sum of the roots of \\(g\\) is \\(49 - 15 = 34\\).\n\nAnswer: 34",
+     "prompt_tokens": 194,
+     "completion_tokens": 492,
+     "seconds": 4.700128083000891,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "worker_1",
+     "text": "Subtask 1: Relevant facts and relationships. The polynomial \\(f(x) = x^3 - 49x^2 + 623x - 2015\\) has sum of roots \\(r_1 + r_2 + r_3 = 49\\) by Vieta's formulas. The function \\(g(x) = f(x+5)\\) has roots \\(x = r_i - 5\\) for \\(i=1,2,3\\), so the roots of \\(g\\) are simply the roots of \\(f\\) shifted left by 5. Therefore, the sum of the roots of \\(g\\) is \\((r_1+r_2+r_3) - 3\\cdot 5 = 49 - 15 = 34\\).\n\nAnswer: 34",
+     "prompt_tokens": 194,
+     "completion_tokens": 830,
+     "seconds": 7.060031125030946,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "worker_2",
+     "text": "The sum of the roots of \\(g(x) = f(x+5)\\) can be found using Vieta's formulas. For \\(f(x) = x^3 - 49x^2 + 623x - 2015\\), the sum of its roots is \\(49\\) (since the coefficient of \\(x^2\\) is \\(-49\\)). Shifting the argument by 5, the roots of \\(g\\) are each 5 less than the roots of \\(f\\). Therefore, the sum of the roots of \\(g\\) is \\(49 - 3 \\times 5 = 34\\). Expanding \\(g(x)\\) directly also yields \\(g(x) = x^3 - 34x^2 + 208x\\), confirming the sum is 34.\n\nAnswer: 34",
+     "prompt_tokens": 195,
+     "completion_tokens": 836,
+     "seconds": 16.80820745800156,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "synthesizer",
+     "text": "The sum of the roots of \\(f(x)\\) is 49 by Vieta's formulas. Shifting the function horizontally by 5 units to obtain \\(g(x) = f(x+5)\\) shifts each root left by 5, so the three roots of \\(g\\) are each 5 less than the roots of \\(f\\). Their sum is \\(49 - 3 \\times 5 = 34\\). Expanding \\(g(x)\\) directly confirms this: \\(",
+     "prompt_tokens": 582,
+     "completion_tokens": 1000,
+     "seconds": 7.308544334024191,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/intermediate_algebra/1837.json",
+   "repeat": 1,
+   "gold": "34",
+   "predicted": "34",
+   "correct": true,
+   "prompt_tokens": 1150,
+   "completion_tokens": 3411,
+   "total_tokens": 4561,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 33.623755042033736,
+   "cut_off_calls": 2,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "The function \\(f(x) = x^3 - 49x^2 + 623x - 2015\\) is a cubic polynomial. By Vieta's formulas, the sum of its roots \\(r_1 + r_2 + r_3\\) equals \\(49\\) (since the coefficient of \\(x^2\\) is \\(-49\\), and the sum of roots is \\(-(-49) = 49\\)).\n\nThe function \\(g(x) = f(x + 5)\\) horizontally shifts the graph of \\(f\\) left by 5 units. If \\(r\\) is a root of \\(f\\), then \\(f(r) = 0\\), and \\(g(r - 5) = f((r - 5) + 5) = f(r) = 0\\). Thus, the roots of \\(g\\) are \\(r_1 - 5,\\; r_2 - 5,\\; r_3 - 5\\).\n\nThe sum of the roots of \\(g\\) is\n\\[\n(r_1 - 5) + (r_2 - 5) + (r_3 - 5) = (r_1 + r_2 + r_3) - 15 = 49 - 15 = 34.\n\\]\n\nAnswer: 34",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 194,
+     "completion_tokens": 1000,
+     "seconds": 7.70887924998533,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "Subtask 1: Identify the relevant facts and relationships.\n\n- \\(f(x) = x^3 - 49x^2 + 623x - 2015\\) is a cubic polynomial. By Vieta's formulas, the sum of its roots \\(r_1+r_2+r_3 = 49\\).\n- \\(g(x) = f(x+5)\\) shifts the graph of \\(f\\) left by 5 units. The roots of \\(g\\) are \\(x\\) such that \\(x+5\\) is a root of \\(f\\), i.e., the roots of \\(g\\) are \\(r_1-5, r_2-5, r_3-5\\).\n- Therefore, the sum of the roots of \\(g\\) is \\((r_1+r_2+r_3) - 15 = 49 - ",
+     "prompt_tokens": 194,
+     "completion_tokens": 1000,
+     "seconds": 11.295764332986437,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_2",
+     "text": "The function \\(g(x) = f(x + 5)\\) has roots that are 5 less than the roots of \\(f\\).  \nFor \\(f(x) = x^3 - 49x^2 + 623x - 2015\\), Vieta's formula gives the sum of its roots as \\(r_1 + r_2 + r_3 = 49\\).  \nThus, the sum of the roots of \\(g\\) is \\((r_1 - 5) + (r_2 - 5) + (r_3 - 5) = 49 - 15 = 34\\).\n\nAnswer: 34",
+     "prompt_tokens": 195,
+     "completion_tokens": 456,
+     "seconds": 6.615237332996912,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "synthesizer",
+     "text": "The function \\(f(x) = x^3 - 49x^2 + 623x - 2015\\) is a cubic polynomial. By Vieta's formulas, the sum of its roots \\(r_1 + r_2 + r_3\\) equals \\(49\\) (since the coefficient of \\(x^2\\) is \\(-49\\), and the sum of roots is \\(-(-49) = 49\\)).\n\nThe function \\(g(x) = f(x + 5)\\) horizontally shifts the graph of \\(f\\) left by 5 units. If \\(r\\) is a root of \\(f\\), then \\(f(r) = 0\\), and \\(g(r - 5) = f((r - 5) + 5) = f(r) = 0\\). Thus, the roots of \\(g\\) are \\(r_1 - 5,\\; r_2 - 5,\\; r_3 - 5\\).\n\nThe sum of the roots of \\(g\\) is\n\\[\n(r_1 - 5) + (r_2 - 5) + (r_3 - 5) = (r_1 + r_2 + r_3) - 15 = 49 - 15 = 34.\n\\]\n\nAnswer: 34",
+     "prompt_tokens": 567,
+     "completion_tokens": 955,
+     "seconds": 7.983234666986391,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "test/intermediate_algebra/1837.json",
+   "repeat": 2,
+   "gold": "34",
+   "predicted": "34",
+   "correct": true,
+   "prompt_tokens": 1043,
+   "completion_tokens": 3898,
+   "total_tokens": 4941,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 34.91016033303458,
+   "cut_off_calls": 2,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "The roots of \\(g(x) = f(x+5)\\) are obtained by shifting the roots of \\(f\\) left by 5. If the roots of \\(f\\) are \\(a, b, c\\), then the roots of \\(g\\) are \\(a-5, b-5, c-5\\). By Vieta's formulas, the sum of the roots of \\(f\\) is \\(a+b+c = 49\\) (from the coefficient \\(-49\\) of \\(x^2\\)). Therefore, the sum of the roots of \\(g\\) is \\((a+b+c) - 15 = 49 - 15 = 34\\).\n\nAlternatively, expanding \\(g(x) = (x+5)^3 - 49(x+5)^2 + 623(x+5) - 2015\\) gives \\(g(x) = x^3 - 34x^2 + 208x\\), and the sum of the roots (from the \\(-34x^2\\) term) is 34.\n\nAnswer: 34",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 194,
+     "completion_tokens": 1000,
+     "seconds": 8.588796957978047,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "",
+     "prompt_tokens": 194,
+     "completion_tokens": 1000,
+     "seconds": 9.51767720800126,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_2",
+     "text": "The sum of the roots of \\(g(x) = f(x+5)\\) can be found by noting that if the roots of \\(f(x)\\) are \\(a, b, c\\), then the roots of \\(g(x)\\) are \\(a-5, b-5, c-5\\). The sum of the roots of \\(f\\) is \\(a+b+c = 49\\) (by Vieta's formulas from \\(x^3 - 49x^2 + 623x - 2015\\)). Therefore, the sum of the roots of \\(g\\) is \\((a+b+c) - 15 = 49 - 15 = 34\\).\n\nAlternatively, expanding \\(g(x) = (x+5)^3 - 49(x+5)^2 + 623(x+5) - 2015\\) gives \\(g(x) = x^3 - 34x^2 + 208x\\), and the sum of the roots is \\(34\\).\n\nAnswer: 34",
+     "prompt_tokens": 195,
+     "completion_tokens": 976,
+     "seconds": 9.828059708001092,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "synthesizer",
+     "text": "The roots of \\(g(x) = f(x+5)\\) are obtained by shifting the roots of \\(f\\) left by 5. If the roots of \\(f\\) are \\(a, b, c\\), then the roots of \\(g\\) are \\(a-5, b-5, c-5\\). By Vieta's formulas, the sum of the roots of \\(f\\) is \\(a+b+c = 49\\) (from the coefficient \\(-49\\) of \\(x^2\\)). Therefore, the sum of the roots of \\(g\\) is \\((a+b+c) - 15 = 49 - 15 = 34\\).\n\nAlternatively, expanding \\(g(x) = (x+5)^3 - 49(x+5)^2 + 623(x+5) - 2015\\) gives \\(g(x) = x^3 - 34x^2 + 208x\\), and the sum of the roots (from the \\(-34x^2\\) term) is 34.\n\nAnswer: 34",
+     "prompt_tokens": 460,
+     "completion_tokens": 922,
+     "seconds": 6.957097291015089,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "test/intermediate_algebra/1837.json",
+   "repeat": 3,
+   "gold": "34",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 893,
+   "completion_tokens": 4000,
+   "total_tokens": 4893,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 32.96606729202904,
+   "cut_off_calls": 4,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 194,
+     "completion_tokens": 1000,
+     "seconds": 10.230016582994722,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "",
+     "prompt_tokens": 194,
+     "completion_tokens": 1000,
+     "seconds": 8.079266708053183,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_2",
+     "text": "The function \\(f(x) = x^3 - 49x^2 + 623x - 2015\\) has roots \\(r_1, r_2, r_3\\) whose sum is 49 by Vieta's formulas. The function \\(g(x) = f(x+5)\\) has roots \\(",
+     "prompt_tokens": 195,
+     "completion_tokens": 1000,
+     "seconds": 7.059454333037138,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "synthesizer",
+     "text": "",
+     "prompt_tokens": 310,
+     "completion_tokens": 1000,
+     "seconds": 7.574422167032026,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/intermediate_algebra/1837.json",
+   "repeat": 4,
+   "gold": "34",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 1163,
+   "completion_tokens": 3924,
+   "total_tokens": 5087,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 31.944141916988883,
+   "cut_off_calls": 3,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 194,
+     "completion_tokens": 1000,
+     "seconds": 8.898180083022453,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "**Subtask 1: Identify the relevant facts and relationships**\n\n- The function \\(f(x) = x^3 - 49x^2 + 623x - 2015\\) is a cubic polynomial.  \n- \\(g(x) = f(x+5)\\) represents a horizontal translation of \\(f\\) left by 5 units.  \n- If \\(\\alpha, \\beta, \\gamma\\) are the roots of \\(f\\), then the roots of \\(g\\) are \\(\\",
+     "prompt_tokens": 194,
+     "completion_tokens": 1000,
+     "seconds": 8.844313667039387,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_2",
+     "text": "The function \\( g(x) = f(x+5) \\) shifts the graph of \\( f \\) left by 5 units. If \\( r_1, r_2, r_3 \\) are the roots of \\( f \\), then the roots of \\( g \\) are \\( r_1 - 5, r_2 - 5, r_3 - 5 \\). The sum of the roots of \\( f \\) is 49 (by Vieta's formula, since the coefficient of \\( x^2 \\) is \\(-49\\)). Thus, the sum of the roots of \\( g \\) is \\( 49 - 5 \\cdot 3 = 49 - 15 = 34 \\).\n\nAlternatively, expanding \\( g(x) = (x+5)^3 - 49(x+5)^2 + 623(x+5) - 2015 \\) yields \\( g(x) = x^3 - 34x^2 + 208x \\), and the sum of its roots is 34.\n\nAnswer: 34",
+     "prompt_tokens": 195,
+     "completion_tokens": 924,
+     "seconds": 6.5060320000047795,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "synthesizer",
+     "text": "",
+     "prompt_tokens": 580,
+     "completion_tokens": 1000,
+     "seconds": 7.675314916996285,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/algebra/1078.json",
+   "repeat": 0,
+   "gold": "(-\\sqrt{3}, \\sqrt{3})",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 947,
+   "completion_tokens": 4000,
+   "total_tokens": 4947,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 34.402217749971896,
+   "cut_off_calls": 4,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 165,
+     "completion_tokens": 1000,
+     "seconds": 10.542040583968628,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "",
+     "prompt_tokens": 165,
+     "completion_tokens": 1000,
+     "seconds": 8.076745458994992,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_2",
+     "text": "We need to solve the compound inequality \\(-4 < x^4 + 4x^2 < 21\\) for real \\(x\\).\n\nFirst, observe that \\(x^4 + 4x^2 = x^2(x^2 + 4)\\). Since \\(x^2 \\ge 0\\) and \\(x^2 + 4 \\ge 4 > 0\\), the expression is always non-negative, so \\(x^4 + 4x^2 \\ge 0 > -4\\). Thus the left inequality \\(-4 < x^4 + 4x^2\\) holds for all real \\(x\\).\n\nWe only need to solve \\(x^4 + 4x^2 < 21\\). Substitute \\(y = x^2 \\ge 0\\) to get \\(y^2 + 4y - 21 < 0\\). Factoring or using the quadratic formula gives roots \\(y = 3\\) and \\(y = -7\\). The quadratic is negative between its roots, so \\(-7 < y < 3\\). With \\(y \\ge 0\\), this reduces to \\(0 \\le y < 3\\), i.e",
+     "prompt_tokens": 166,
+     "completion_tokens": 1000,
+     "seconds": 7.165253915998619,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "synthesizer",
+     "text": "",
+     "prompt_tokens": 451,
+     "completion_tokens": 1000,
+     "seconds": 8.597867458011024,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/algebra/1078.json",
+   "repeat": 1,
+   "gold": "(-\\sqrt{3}, \\sqrt{3})",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 876,
+   "completion_tokens": 4000,
+   "total_tokens": 4876,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 36.958137874957174,
+   "cut_off_calls": 4,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 165,
+     "completion_tokens": 1000,
+     "seconds": 7.459921499947086,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "",
+     "prompt_tokens": 165,
+     "completion_tokens": 1000,
+     "seconds": 8.787505125044845,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_2",
+     "text": "The given inequality is \\(-4 < x^4 + 4x^2 < 21\\). Since \\(x^4 + 4x^2 = x^2(x^2 + 4) \\ge 0\\) for all real \\(x\\), the left part \\(-4 < x^4 + 4x^2\\) is always true. Thus we only need to solve \\(x^4 + 4x^2 < 21\\).\n\nLet \\(y = x^2 \\ge 0\\). The inequality becomes \\(y^2 + 4y - 21 < 0\\). Solving the quadratic equation \\(y^2 + 4y - 21 = 0\\) gives \\(y = \\frac{-4 \\pm \\sqrt{16 + 84}}{2} = \\",
+     "prompt_tokens": 166,
+     "completion_tokens": 1000,
+     "seconds": 10.86427229095716,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "synthesizer",
+     "text": "",
+     "prompt_tokens": 380,
+     "completion_tokens": 1000,
+     "seconds": 9.826214708969928,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/algebra/1078.json",
+   "repeat": 2,
+   "gold": "(-\\sqrt{3}, \\sqrt{3})",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 755,
+   "completion_tokens": 4000,
+   "total_tokens": 4755,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 55.292320457985625,
+   "cut_off_calls": 4,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 165,
+     "completion_tokens": 1000,
+     "seconds": 9.00098979100585,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "",
+     "prompt_tokens": 165,
+     "completion_tokens": 1000,
+     "seconds": 9.211438458994962,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_2",
+     "text": "The inequality is \\(-4 < x^4 + 4x^2 < 21\\). Let \\(y = x^2 \\ge 0\\), so the expression becomes \\(y^2 + 4y\\).\n\n1. Lower bound:",
+     "prompt_tokens": 166,
+     "completion_tokens": 1000,
+     "seconds": 23.54691295902012,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "synthesizer",
+     "text": "",
+     "prompt_tokens": 259,
+     "completion_tokens": 1000,
+     "seconds": 13.512993667041883,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/algebra/1078.json",
+   "repeat": 3,
+   "gold": "(-\\sqrt{3}, \\sqrt{3})",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 729,
+   "completion_tokens": 4000,
+   "total_tokens": 4729,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 34.80893383297371,
+   "cut_off_calls": 4,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "The inequality is \\(-4 < x^4 + 4x^2 < 21\\). Since \\(x^4",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 165,
+     "completion_tokens": 1000,
+     "seconds": 9.406787124986295,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "",
+     "prompt_tokens": 165,
+     "completion_tokens": 1000,
+     "seconds": 10.539288708998356,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_2",
+     "text": "The inequality is \\(-4 < x^4 + 4x^2 < 21\\). Since \\(x^",
+     "prompt_tokens": 166,
+     "completion_tokens": 1000,
+     "seconds": 6.959864999982528,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "synthesizer",
+     "text": "The inequality is \\(-4 < x^4 + 4x^2 < 21\\). Since \\(x^4",
+     "prompt_tokens": 233,
+     "completion_tokens": 1000,
+     "seconds": 7.881168833991978,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/algebra/1078.json",
+   "repeat": 4,
+   "gold": "(-\\sqrt{3}, \\sqrt{3})",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 706,
+   "completion_tokens": 4000,
+   "total_tokens": 4706,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 43.41156687500188,
+   "cut_off_calls": 4,
+   "details": {
+    "n_workers": 2,
+    "tasks": [
+     "Subtask 1: Identify the relevant facts and relationships.",
+     "Subtask 2: Solve the problem independently and verify calculations."
+    ],
+    "planner_fallback": true
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "planner",
+     "text": "",
+     "prompt_tokens": 165,
+     "completion_tokens": 1000,
+     "seconds": 8.998509708035272,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_1",
+     "text": "",
+     "prompt_tokens": 165,
+     "completion_tokens": 1000,
+     "seconds": 13.82054641697323,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "worker_2",
+     "text": "",
+     "prompt_tokens": 166,
+     "completion_tokens": 1000,
+     "seconds": 10.439959249983076,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    },
+    {
+     "role": "synthesizer",
+     "text": "",
+     "prompt_tokens": 210,
+     "completion_tokens": 1000,
+     "seconds": 10.130838458018843,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 1000,
+     "finish_reason": "length"
+    }
+   ]
+  }
+ ]
+}

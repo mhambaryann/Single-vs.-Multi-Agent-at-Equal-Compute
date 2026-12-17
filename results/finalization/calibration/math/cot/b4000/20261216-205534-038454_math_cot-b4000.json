@@ -1,0 +1,187 @@
+{
+ "summary": {
+  "run_date": "2026-12-16T20:55:34+04:00",
+  "task": "math",
+  "task_options": {
+   "min_level": 3
+  },
+  "method": "cot",
+  "config": {},
+  "completion_budget": 4000,
+  "temperature": 0.7,
+  "model_override": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "seed": 0,
+  "offset": 0,
+  "n_items": 5,
+  "repeats": 1,
+  "git_commit": "ec5ee40",
+  "items_sha256": "596a12f062d2ed8f9a7f31d768a4e60f2fb3e73df04d50f06750f6c45260088f",
+  "resolved_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "provider_fingerprint": "7ca1fa200f1e82535aa1c0528805a664662797e31b0bb80ac7ad72634c68fa27",
+  "sample_namespace": "calibration-v1/math/cot/b4000",
+  "finished": true,
+  "runs": 5,
+  "accuracy": 0.6,
+  "no_answer": 1,
+  "cut_off_calls": 1,
+  "runs_with_cut_off_calls": 1,
+  "prompt_tokens": 844,
+  "completion_tokens": 8484,
+  "total_tokens": 9328,
+  "mean_total_tokens_per_run": 1865.6,
+  "runs_missing_token_counts": 0,
+  "calls": 5,
+  "cached_calls": 0,
+  "wall_clock_seconds": 125.36,
+  "models": [
+   "nvidia/nemotron-3.5-lightning-30b-a3b"
+  ]
+ },
+ "runs": [
+  {
+   "id": "test/algebra/1578.json",
+   "repeat": 0,
+   "gold": "10",
+   "predicted": "10",
+   "correct": true,
+   "prompt_tokens": 151,
+   "completion_tokens": 1225,
+   "total_tokens": 1376,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 12.114329417003319,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "Let \\(A\\), \\(B\\), and \\(C\\) represent the current ages of Amy, Ben, and Chris, respectively.\n\nFrom the problem, we have the following equations:\n\n1. The average of their ages is 6:  \n   \\[\n   \\frac{A + B + C}{3} = 6 \\quad\\Rightarrow\\quad A + B + C = 18.\n   \\]\n\n2. Four years ago, Chris was the same age as Amy is now:  \n   \\[\n   C - 4 = A \\quad\\Rightarrow\\quad A = C - 4.\n   \\]\n\n3. In four years, Ben's age will be \\(\\frac{3}{5}\\) of Amy's age at that time:  \n   \\[\n   B + 4 = \\frac{3}{5}(A + 4).\n   \\]\n\nSubstitute \\(A = C - 4\\) into the first equation:\n\\[\n(C - 4) + B + C = 18 \\quad\\Rightarrow\\quad 2C + B - 4 = 18 \\quad\\Rightarrow\\quad B = 22 - 2C.\n\\]\n\nNow substitute \\(A = C - 4\\) and \\(B = 22 - 2C\\) into the third equation:\n\\[\n(22 - 2C) + 4 = \\frac{3}{5}((C - 4) + 4) \\quad\\Rightarrow\\quad 26 - 2C = \\frac{3}{5}C.\n\\]\n\nMultiply both sides by 5:\n\\[\n5(26 - 2C) = 3C \\quad\\Rightarrow\\quad 130 - 10C = 3C \\quad\\Rightarrow\\quad 130 = 13C \\quad\\Rightarrow\\quad C = 10.\n\\]\n\nCheck the solution: \\(C = 10\\) gives \\(A = 6\\) and \\(B = 2\\). The sum is \\(6 + 2 + 10 = 18\\) (average 6). Four years ago Chris was 6, equal to Amy's current age. In four years Ben will be 6 and Amy will be 10, and \\(\\frac{3}{5} \\times 10 = 6\\). All conditions are satisfied.\n\nAnswer: \\boxed{10}",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "Let \\(A\\), \\(B\\), and \\(C\\) represent the current ages of Amy, Ben, and Chris, respectively.\n\nFrom the problem, we have the following equations:\n\n1. The average of their ages is 6:  \n   \\[\n   \\frac{A + B + C}{3} = 6 \\quad\\Rightarrow\\quad A + B + C = 18.\n   \\]\n\n2. Four years ago, Chris was the same age as Amy is now:  \n   \\[\n   C - 4 = A \\quad\\Rightarrow\\quad A = C - 4.\n   \\]\n\n3. In four years, Ben's age will be \\(\\frac{3}{5}\\) of Amy's age at that time:  \n   \\[\n   B + 4 = \\frac{3}{5}(A + 4).\n   \\]\n\nSubstitute \\(A = C - 4\\) into the first equation:\n\\[\n(C - 4) + B + C = 18 \\quad\\Rightarrow\\quad 2C + B - 4 = 18 \\quad\\Rightarrow\\quad B = 22 - 2C.\n\\]\n\nNow substitute \\(A = C - 4\\) and \\(B = 22 - 2C\\) into the third equation:\n\\[\n(22 - 2C) + 4 = \\frac{3}{5}((C - 4) + 4) \\quad\\Rightarrow\\quad 26 - 2C = \\frac{3}{5}C.\n\\]\n\nMultiply both sides by 5:\n\\[\n5(26 - 2C) = 3C \\quad\\Rightarrow\\quad 130 - 10C = 3C \\quad\\Rightarrow\\quad 130 = 13C \\quad\\Rightarrow\\quad C = 10.\n\\]\n\nCheck the solution: \\(C = 10\\) gives \\(A = 6\\) and \\(B = 2\\). The sum is \\(6 + 2 + 10 = 18\\) (average 6). Four years ago Chris was 6, equal to Amy's current age. In four years Ben will be 6 and Amy will be 10, and \\(\\frac{3}{5} \\times 10 = 6\\). All conditions are satisfied.\n\nAnswer: \\boxed{10}",
+     "prompt_tokens": 151,
+     "completion_tokens": 1225,
+     "seconds": 12.070135000016307,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 4000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "test/precalculus/1133.json",
+   "repeat": 0,
+   "gold": "3R^2",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 165,
+   "completion_tokens": 4000,
+   "total_tokens": 4165,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 53.5483683750208,
+   "cut_off_calls": 1,
+   "details": {},
+   "text": "To find \\(AF^2 + BF^2 + CF^2\\) in terms of \\(a, b, c\\) and \\(R\\), we use known properties of the centroid \\(G\\), orthocenter \\(H\\), and the Euler line.\n\n1. **Sum of squared distances from a point to the vertices**:  \n   For any point \\(P\\) and centroid \\(G\\),  \n   \\[\n   AP^2 + BP^2 + CP^2 = 3PG^2 + (AG^2 + BG^2 + CG^2).\n   \\]  \n   A standard formula gives \\(AG^2 + BG^2 + CG^2 = \\frac{a^2+b^2+c^2}{3}\\).\n\n2. **Distance from centroid to \\(F\\)**:  \n   \\(F\\) is the midpoint of \\(GH\\). On the Euler line, \\(OG:GH = 1:2\\), so \\(GH = 2\\,OG\\) and \\(GF = \\frac{1}{2}GH = OG\\).  \n   The distance from circumcenter \\(O\\) to centroid \\(G\\) is \\(OG^2 = R^2 - \\frac{a^2+b^2+c^2}{9}\\).  \n   Hence \\(GF^2 = R^2 - \\frac{a^2+b^2+c^2}{9}\\).\n\n3. **Substitute into the sum formula**:  \n   \\[\n   AF^2 + BF^2 + CF^2 = 3GF^2 + \\frac{a^2+b^2+c^2}{3}\n   = 3\\left(R^2 - \\frac{a^2+b^2+c^2}{9}\\right) + \\frac{a^2+b^2+c^2}{3}\n   = 3R^2 - \\frac{a^2+b^2+c^2}{3} + \\frac{a^2+b^2+c^2}{3}\n   =",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "To find \\(AF^2 + BF^2 + CF^2\\) in terms of \\(a, b, c\\) and \\(R\\), we use known properties of the centroid \\(G\\), orthocenter \\(H\\), and the Euler line.\n\n1. **Sum of squared distances from a point to the vertices**:  \n   For any point \\(P\\) and centroid \\(G\\),  \n   \\[\n   AP^2 + BP^2 + CP^2 = 3PG^2 + (AG^2 + BG^2 + CG^2).\n   \\]  \n   A standard formula gives \\(AG^2 + BG^2 + CG^2 = \\frac{a^2+b^2+c^2}{3}\\).\n\n2. **Distance from centroid to \\(F\\)**:  \n   \\(F\\) is the midpoint of \\(GH\\). On the Euler line, \\(OG:GH = 1:2\\), so \\(GH = 2\\,OG\\) and \\(GF = \\frac{1}{2}GH = OG\\).  \n   The distance from circumcenter \\(O\\) to centroid \\(G\\) is \\(OG^2 = R^2 - \\frac{a^2+b^2+c^2}{9}\\).  \n   Hence \\(GF^2 = R^2 - \\frac{a^2+b^2+c^2}{9}\\).\n\n3. **Substitute into the sum formula**:  \n   \\[\n   AF^2 + BF^2 + CF^2 = 3GF^2 + \\frac{a^2+b^2+c^2}{3}\n   = 3\\left(R^2 - \\frac{a^2+b^2+c^2}{9}\\right) + \\frac{a^2+b^2+c^2}{3}\n   = 3R^2 - \\frac{a^2+b^2+c^2}{3} + \\frac{a^2+b^2+c^2}{3}\n   =",
+     "prompt_tokens": 165,
+     "completion_tokens": 4000,
+     "seconds": 53.5440846660058,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 4000,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/counting_and_probability/230.json",
+   "repeat": 0,
+   "gold": "\\frac{2}{21}",
+   "predicted": "\\frac{2}{21}",
+   "correct": true,
+   "prompt_tokens": 175,
+   "completion_tokens": 1213,
+   "total_tokens": 1388,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 36.44133841598523,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "The grid has 3 rows and 3 columns of points, giving a total of 9 points. The number of ways to choose any 3 points is \\(\\binom{9}{3} = 84\\).\n\nWe need to count how many 3-point subsets are collinear. In a \\(3 \\times 3\\) grid, the only lines that contain exactly 3 points are:\n- 3 horizontal rows,\n- 3 vertical columns,\n- 2 main diagonals.\n\nThat gives \\(3 + 3 + 2 = 8\\) collinear triples.\n\nThus, the probability that three randomly chosen points are collinear is \\(\\frac{8}{84} = \\frac{2}{21}\\).\n\nAnswer: \\frac{2}{21}",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "The grid has 3 rows and 3 columns of points, giving a total of 9 points. The number of ways to choose any 3 points is \\(\\binom{9}{3} = 84\\).\n\nWe need to count how many 3-point subsets are collinear. In a \\(3 \\times 3\\) grid, the only lines that contain exactly 3 points are:\n- 3 horizontal rows,\n- 3 vertical columns,\n- 2 main diagonals.\n\nThat gives \\(3 + 3 + 2 = 8\\) collinear triples.\n\nThus, the probability that three randomly chosen points are collinear is \\(\\frac{8}{84} = \\frac{2}{21}\\).\n\nAnswer: \\frac{2}{21}",
+     "prompt_tokens": 175,
+     "completion_tokens": 1213,
+     "seconds": 36.437009916000534,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 4000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "test/algebra/1031.json",
+   "repeat": 0,
+   "gold": "\\frac{11}{2}",
+   "predicted": "\\frac{11}{2}",
+   "correct": true,
+   "prompt_tokens": 125,
+   "completion_tokens": 802,
+   "total_tokens": 927,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 8.698590749991126,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "The function is \\( g(x) = \\sqrt{(x-3)^2 - (x-8)^2} \\). For the square root to be defined, the expression inside must be non-negative:\n\n\\[\n(x-3)^2 - (x-8)^2 \\ge 0.\n\\]\n\nUsing the difference of squares:\n\n\\[\n(x-3)^2 - (x-8)^2 = \\bigl((x-3) - (x-8)\\bigr)\\bigl((x-3) + (x-8)\\bigr) = (5)(2x - 11) = 10x - 55.\n\\]\n\nThus the condition becomes:\n\n\\[\n10x - 55 \\ge 0 \\implies 10x \\ge 55 \\implies x \\ge \\frac{55}{10} = \\frac{11}{2}.\n\\]\n\nThe domain of \\( g \\) is \\( \\left[ \\frac{11}{2}, \\infty \\right) \\). The smallest real number in this domain is \\( \\frac{11}{2} \\).\n\nAnswer: \\frac{11}{2}",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "The function is \\( g(x) = \\sqrt{(x-3)^2 - (x-8)^2} \\). For the square root to be defined, the expression inside must be non-negative:\n\n\\[\n(x-3)^2 - (x-8)^2 \\ge 0.\n\\]\n\nUsing the difference of squares:\n\n\\[\n(x-3)^2 - (x-8)^2 = \\bigl((x-3) - (x-8)\\bigr)\\bigl((x-3) + (x-8)\\bigr) = (5)(2x - 11) = 10x - 55.\n\\]\n\nThus the condition becomes:\n\n\\[\n10x - 55 \\ge 0 \\implies 10x \\ge 55 \\implies x \\ge \\frac{55}{10} = \\frac{11}{2}.\n\\]\n\nThe domain of \\( g \\) is \\( \\left[ \\frac{11}{2}, \\infty \\right) \\). The smallest real number in this domain is \\( \\frac{11}{2} \\).\n\nAnswer: \\frac{11}{2}",
+     "prompt_tokens": 125,
+     "completion_tokens": 802,
+     "seconds": 8.695184582989896,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 4000,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "test/prealgebra/1128.json",
+   "repeat": 0,
+   "gold": "64",
+   "predicted": "32",
+   "correct": false,
+   "prompt_tokens": 228,
+   "completion_tokens": 1244,
+   "total_tokens": 1472,
+   "calls": 1,
+   "cached_calls": 0,
+   "wall_seconds": 14.539438416977646,
+   "cut_off_calls": 0,
+   "details": {},
+   "text": "The number of choices for each component:\n- Hair: 3 hairstyles + bald = 4 options\n- Eyebrows: 2 sets = 2 options\n- Eyes: 1 pair = 1 option\n- Ears: 2 sets = 2 options\n- Lips: 2 sets = 2 options\n- Shoes: regular + clown = 2 options\n\nSince choices are independent and you cannot mix parts from different sets, the total number of personalities is the product of these choices:  \n4 × 2 × 1 × 2 × 2 × 2 = 32.\n\nAnswer: 32",
+   "trace": [
+    {
+     "role": "solver",
+     "text": "The number of choices for each component:\n- Hair: 3 hairstyles + bald = 4 options\n- Eyebrows: 2 sets = 2 options\n- Eyes: 1 pair = 1 option\n- Ears: 2 sets = 2 options\n- Lips: 2 sets = 2 options\n- Shoes: regular + clown = 2 options\n\nSince choices are independent and you cannot mix parts from different sets, the total number of personalities is the product of these choices:  \n4 × 2 × 1 × 2 × 2 × 2 = 32.\n\nAnswer: 32",
+     "prompt_tokens": 228,
+     "completion_tokens": 1244,
+     "seconds": 14.53635991702322,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 4000,
+     "finish_reason": "stop"
+    }
+   ]
+  }
+ ]
+}

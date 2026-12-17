@@ -1,0 +1,413 @@
+{
+ "summary": {
+  "run_date": "2026-12-16T21:01:06+04:00",
+  "task": "math",
+  "task_options": {
+   "min_level": 3
+  },
+  "method": "best_of_n",
+  "config": {
+   "k": 3,
+   "verifier_share": 0.4
+  },
+  "completion_budget": 4000,
+  "temperature": 0.7,
+  "model_override": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "seed": 0,
+  "offset": 0,
+  "n_items": 5,
+  "repeats": 1,
+  "git_commit": "ec5ee40",
+  "items_sha256": "596a12f062d2ed8f9a7f31d768a4e60f2fb3e73df04d50f06750f6c45260088f",
+  "resolved_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "provider_fingerprint": "7ca1fa200f1e82535aa1c0528805a664662797e31b0bb80ac7ad72634c68fa27",
+  "sample_namespace": "calibration-v1/math/best_of_n/b4000",
+  "finished": true,
+  "runs": 5,
+  "accuracy": 0.2,
+  "no_answer": 4,
+  "cut_off_calls": 13,
+  "runs_with_cut_off_calls": 5,
+  "prompt_tokens": 3717,
+  "completion_tokens": 12564,
+  "total_tokens": 16281,
+  "mean_total_tokens_per_run": 3256.2,
+  "runs_missing_token_counts": 0,
+  "calls": 18,
+  "cached_calls": 0,
+  "wall_clock_seconds": 173.3,
+  "models": [
+   "nvidia/nemotron-3.5-lightning-30b-a3b"
+  ]
+ },
+ "runs": [
+  {
+   "id": "test/algebra/1578.json",
+   "repeat": 0,
+   "gold": "10",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 453,
+   "completion_tokens": 2400,
+   "total_tokens": 2853,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 25.215555500006303,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     null,
+     null,
+     null
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 0,
+    "chosen_index": 0
+   },
+   "text": "Let \\( A \\), \\( B \\), and \\( C \\) represent the current ages of Amy, Ben, and Chris, respectively.\n\nFrom the problem, we have the following conditions:\n\n1. The average of their ages is 6:\n   \\[\n   \\frac{A + B + C}{3} = 6 \\quad\\Rightarrow\\quad",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Let \\( A \\), \\( B \\), and \\( C \\) represent the current ages of Amy, Ben, and Chris, respectively.\n\nFrom the problem, we have the following conditions:\n\n1. The average of their ages is 6:\n   \\[\n   \\frac{A + B + C}{3} = 6 \\quad\\Rightarrow\\quad",
+     "prompt_tokens": 151,
+     "completion_tokens": 800,
+     "seconds": 9.957730666996213,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "Let \\(A\\) be Amy's current age, \\(B\\) be Ben's current age, and \\(C\\) be Chris's current age.\n\nWe have three conditions:\n1. The average of their ages is 6:\n   \\[\n   \\frac{A + B + C}{3} = 6 \\implies A + B + C = 18.\n   \\]\n2. Four years ago, Chris was the same age as Amy is now:\n   \\[\n   C - 4 = A \\implies C = A + 4.\n   \\]\n3. In four years, Ben's age will be \\(\\frac{3}{5}\\) of Amy's age at that time:\n   \\[\n   B + 4 = \\frac{3}{5}(A +",
+     "prompt_tokens": 151,
+     "completion_tokens": 800,
+     "seconds": 8.80112695900607,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "Chris is currently 10 years old.  \n\nLet Amy's age be \\(A\\), Ben's age be \\(B\\), and Chris's age be \\(C\\).  \nThe given conditions yield the equations:  \n\\[\n\\frac{A + B + C}{3} = 6 \\quad\\Rightarrow\\quad A + B + C = 18\n\\]  \n\\[\nC - 4 = A \\quad\\Rightarrow\\quad A = C - 4\n\\]  \n\\[\nB + 4 = \\frac",
+     "prompt_tokens": 151,
+     "completion_tokens": 800,
+     "seconds": 6.4449102919898,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/precalculus/1133.json",
+   "repeat": 0,
+   "gold": "3R^2",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 495,
+   "completion_tokens": 2400,
+   "total_tokens": 2895,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 30.81366816701484,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     null,
+     null,
+     null
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 0,
+    "chosen_index": 0
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 165,
+     "completion_tokens": 800,
+     "seconds": 11.86711020799703,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 165,
+     "completion_tokens": 800,
+     "seconds": 8.89301462500589,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 165,
+     "completion_tokens": 800,
+     "seconds": 10.0436988750007,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/counting_and_probability/230.json",
+   "repeat": 0,
+   "gold": "\\frac{2}{21}",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 525,
+   "completion_tokens": 2400,
+   "total_tokens": 2925,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 46.84108024998568,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     null,
+     null,
+     null
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 0,
+    "chosen_index": 0
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 175,
+     "completion_tokens": 800,
+     "seconds": 11.443887832982,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 175,
+     "completion_tokens": 800,
+     "seconds": 27.36856729100691,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 175,
+     "completion_tokens": 800,
+     "seconds": 8.019037666992517,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/algebra/1031.json",
+   "repeat": 0,
+   "gold": "\\frac{11}{2}",
+   "predicted": "\\frac{11}{2}",
+   "correct": true,
+   "prompt_tokens": 1560,
+   "completion_tokens": 2964,
+   "total_tokens": 4524,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 36.310039624979254,
+   "cut_off_calls": 1,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "11/2",
+     "11/2",
+     "11/2"
+    ],
+    "verifier_scores": [
+     10.0,
+     null,
+     10.0
+    ],
+    "verifier_parse_failures": 1,
+    "chosen_index": 0
+   },
+   "text": "The domain of \\( g(x) = \\sqrt{(x-3)^2 - (x-8)^2} \\) requires the expression inside the square root to be non-negative:\n\n\\[\n(x-3)^2 - (x-8)^2 \\ge 0.\n\\]\n\nSimplify the expression:\n\n\\[\n(x-3)^2 - (x-8)^2 = (x^2 - 6x + 9) - (x^2 - 16x + 64) = 10x - 55.\n\\]\n\nThus the inequality becomes:\n\n\\[\n10x - 55 \\ge 0 \\implies 10x \\ge 55 \\implies x \\ge \\frac{55}{10} = \\frac{11}{2}.\n\\]\n\nThe smallest real number in the domain is \\(\\frac{11}{2}\\).\n\nAnswer: \\frac{11}{2}",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The domain of \\( g(x) = \\sqrt{(x-3)^2 - (x-8)^2} \\) requires the expression inside the square root to be non-negative:\n\n\\[\n(x-3)^2 - (x-8)^2 \\ge 0.\n\\]\n\nSimplify the expression:\n\n\\[\n(x-3)^2 - (x-8)^2 = (x^2 - 6x + 9) - (x^2 - 16x + 64) = 10x - 55.\n\\]\n\nThus the inequality becomes:\n\n\\[\n10x - 55 \\ge 0 \\implies 10x \\ge 55 \\implies x \\ge \\frac{55}{10} = \\frac{11}{2}.\n\\]\n\nThe smallest real number in the domain is \\(\\frac{11}{2}\\).\n\nAnswer: \\frac{11}{2}",
+     "prompt_tokens": 125,
+     "completion_tokens": 498,
+     "seconds": 6.307169208012056,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The function is \\( g(x) = \\sqrt{(x-3)^2 - (x-8)^2} \\). The expression inside the square root must be non-negative:\n\n\\[\n(x-3)^2 - (x-8)^2 \\ge 0.\n\\]\n\nSimplify the difference of squares:\n\n\\[\n(x-3 - (x-8))(x-3 + (x-8)) = (5)(2x-11) = 10x - 55.\n\\]\n\nThus, the condition becomes:\n\n\\[\n10x - 55 \\ge 0 \\implies 10x \\ge 55 \\implies x \\ge \\frac{55}{10} = \\frac{11}{2}.\n\\]\n\nThe smallest real number in the domain is \\( \\frac{11}{2} \\).\n\nAnswer: \\frac{11}{2}",
+     "prompt_tokens": 125,
+     "completion_tokens": 540,
+     "seconds": 8.493341958994279,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The domain of \\(g(x) = \\sqrt{(x-3)^2 - (x-8)^2}\\) requires the expression inside the square root to be non-negative:\n\n\\[\n(x-3)^2 - (x-8)^2 \\ge 0.\n\\]\n\nUsing the difference of squares, let \\(A = x-3\\) and \\(B = x-8\\). Then:\n\n\\[\nA^2 - B^2 = (A - B)(A + B) = ((x-3) - (x-8))((x-3) + (x-8)) = (5)(2x - 11) = 10x - 55.\n\\]\n\nThe inequality becomes:\n\n\\[\n10x - 55 \\ge 0 \\implies 10x \\ge 55 \\implies x \\ge \\frac{55}{10} = \\frac{11}{2}.\n\\]\n\nThe smallest real number in the domain is therefore \\(\\frac{11}{2}\\).\n\nAnswer: \\frac{11}{2}",
+     "prompt_tokens": 125,
+     "completion_tokens": 593,
+     "seconds": 6.447944458021084,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "The candidate solution correctly simplifies the expression inside the square root to \\(10x - 55\\) and solves the inequality \\(10x - 55 \\ge 0\\) to find \\(x \\ge \\frac{11}{2}\\). The smallest real number in the domain is indeed \\(\\frac{11}{2}\\).\n\nScore: 10\n\nAnswer: \\frac{11}{2}",
+     "prompt_tokens": 388,
+     "completion_tokens": 460,
+     "seconds": 5.8312177500047255,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 382,
+     "completion_tokens": 533,
+     "seconds": 5.528351249988191,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "The expression inside the square root simplifies correctly: \\((x-3)^2 - (x-8)^2 = 10x - 55\\). The domain requires \\(10x - 55 \\ge 0\\), giving \\(x \\ge \\frac{11}{2}\\). The smallest real number in the domain is \\(\\frac{11}{2}\\).\n\nAnswer: \\frac{11}{2}\n\nScore: 10",
+     "prompt_tokens": 415,
+     "completion_tokens": 340,
+     "seconds": 3.679705874994397,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "test/prealgebra/1128.json",
+   "repeat": 0,
+   "gold": "64",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 684,
+   "completion_tokens": 2400,
+   "total_tokens": 3084,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 34.1040552080085,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     null,
+     null,
+     null
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 0,
+    "chosen_index": 0
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 228,
+     "completion_tokens": 800,
+     "seconds": 12.184840125002665,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 228,
+     "completion_tokens": 800,
+     "seconds": 10.30352125002537,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "The total number of different wacky personalities is calculated by multiplying the number of choices for each component, respecting the \"no mix and match\" rule and that hair is optional (including bald).\n\n- **Hairstyles**: 3 hairstyles + 1 bald option = 4 choices.\n- **Eyebrows**: 2 sets = 2 choices.\n- **Eyes**: 1 pair of googly eyes = 1 choice.\n- **Ears**: 2 sets = 2 choices.\n- **Lips**: 2",
+     "prompt_tokens": 228,
+     "completion_tokens": 800,
+     "seconds": 11.604762749979272,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  }
+ ]
+}

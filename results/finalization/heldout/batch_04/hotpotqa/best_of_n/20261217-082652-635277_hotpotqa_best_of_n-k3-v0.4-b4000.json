@@ -1,0 +1,2327 @@
+{
+ "summary": {
+  "run_date": "2026-12-17T08:26:52+04:00",
+  "task": "hotpotqa",
+  "task_options": {},
+  "method": "best_of_n",
+  "config": {
+   "k": 3,
+   "verifier_share": 0.4
+  },
+  "completion_budget": 4000,
+  "temperature": 0.7,
+  "model_override": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "seed": 0,
+  "offset": 15,
+  "n_items": 5,
+  "repeats": 5,
+  "git_commit": "9879173",
+  "items_sha256": "faa036a960cfa9ec244ed7813ef1865edb87df58f28ae4c5148cb300fa9d61d5",
+  "resolved_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "provider_fingerprint": "7ca1fa200f1e82535aa1c0528805a664662797e31b0bb80ac7ad72634c68fa27",
+  "sample_namespace": "heldout-v1/hotpotqa/best_of_n/b4000",
+  "finished": true,
+  "runs": 25,
+  "accuracy": 0.44,
+  "no_answer": 5,
+  "cut_off_calls": 70,
+  "runs_with_cut_off_calls": 25,
+  "prompt_tokens": 185136,
+  "completion_tokens": 70977,
+  "total_tokens": 256113,
+  "mean_total_tokens_per_run": 10244.52,
+  "runs_missing_token_counts": 0,
+  "calls": 128,
+  "cached_calls": 0,
+  "wall_clock_seconds": 701.19,
+  "models": [
+   "nvidia/nemotron-3.5-lightning-30b-a3b"
+  ],
+  "mean_f1": 0.6533333333333333
+ },
+ "runs": [
+  {
+   "id": "hotpotqa-5a88644455429938390d3f3f",
+   "repeat": 0,
+   "gold": "Scanian War",
+   "predicted": "Scanian War",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 11171,
+   "completion_tokens": 2550,
+   "total_tokens": 13721,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 20.599120084021706,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "scanian war",
+     "scanian war",
+     "scanian war"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 3,
+    "chosen_index": 0
+   },
+   "text": "The Battle of Uddevalla (1677) occurred during the Scanian War, which was fought from 1675 to 1679.\n\nAnswer: Scanian War",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The Battle of Uddevalla (1677) occurred during the Scanian War, which was fought from 1675 to 1679.\n\nAnswer: Scanian War",
+     "prompt_tokens": 1816,
+     "completion_tokens": 394,
+     "seconds": 2.671044999966398,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The Battle of Uddevalla took place on August 28, 1677 as part of the Scanian War, which was fought from 1675 to 1679.\n\nAnswer: Scanian War",
+     "prompt_tokens": 1816,
+     "completion_tokens": 291,
+     "seconds": 2.427396790997591,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The Battle of Uddevalla occurred during the Scanian War, which was fought from 1675 to 1679.\n\nAnswer: Scanian War",
+     "prompt_tokens": 1816,
+     "completion_tokens": 266,
+     "seconds": 1.8162932090344839,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 1907,
+     "completion_tokens": 533,
+     "seconds": 3.820359750010539,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 1915,
+     "completion_tokens": 533,
+     "seconds": 4.0749195830430835,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 1901,
+     "completion_tokens": 533,
+     "seconds": 3.666869458043948,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a88644455429938390d3f3f",
+   "repeat": 1,
+   "gold": "Scanian War",
+   "predicted": "Scanian War",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 11236,
+   "completion_tokens": 2619,
+   "total_tokens": 13855,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 30.4279641250032,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "scanian war",
+     "scanian war",
+     "scanian war"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 3,
+    "chosen_index": 0
+   },
+   "text": "The Battle of Uddevalla took place on August 28, 1677 as part of the Scanian War (Document [1]), which was fought from 1675 to 1679 (Document [10]).\n\nAnswer: Scanian War",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The Battle of Uddevalla took place on August 28, 1677 as part of the Scanian War (Document [1]), which was fought from 1675 to 1679 (Document [10]).\n\nAnswer: Scanian War",
+     "prompt_tokens": 1816,
+     "completion_tokens": 300,
+     "seconds": 2.304621124989353,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The Battle of Uddevalla took place on August 28, 1677 as part of the Scanian War, which was fought from 1675 to 1679. Document [1] explicitly states it was \"as part of the Scanian War,\" and Document [10] confirms this war spanned the exact dates mentioned in the question.\n\nAnswer: Scanian War",
+     "prompt_tokens": 1816,
+     "completion_tokens": 332,
+     "seconds": 3.2525012089754455,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The Battle of Uddevalla occurred during the Scanian War, which was fought from 1675 to 1679 as stated in Document [1] and Document [10].\n\nAnswer: Scanian War",
+     "prompt_tokens": 1816,
+     "completion_tokens": 388,
+     "seconds": 3.988575875002425,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 1924,
+     "completion_tokens": 533,
+     "seconds": 4.604236542014405,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 1951,
+     "completion_tokens": 533,
+     "seconds": 4.809763249999378,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 1913,
+     "completion_tokens": 533,
+     "seconds": 10.744857792044058,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a88644455429938390d3f3f",
+   "repeat": 2,
+   "gold": "Scanian War",
+   "predicted": "Scanian War",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 11243,
+   "completion_tokens": 3064,
+   "total_tokens": 14307,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 75.85519791598199,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "scanian war",
+     "scanian war",
+     "scanian war"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 3,
+    "chosen_index": 0
+   },
+   "text": "The Battle of Uddevalla is documented in [1] as having taken place on August 28, 1677, and is explicitly described as \"as part of the Scanian War.\" Document [10] confirms the Scanian War was fought from 1675 to 1679, matching the timeframe given in the question. Therefore, the battle occurred during the Scanian War.\n\nAnswer: Scanian War",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The Battle of Uddevalla is documented in [1] as having taken place on August 28, 1677, and is explicitly described as \"as part of the Scanian War.\" Document [10] confirms the Scanian War was fought from 1675 to 1679, matching the timeframe given in the question. Therefore, the battle occurred during the Scanian War.\n\nAnswer: Scanian War",
+     "prompt_tokens": 1816,
+     "completion_tokens": 600,
+     "seconds": 4.501326333032921,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The Battle of Uddevalla took place in 1677 as part of the Scanian War, which was fought from 1675 to 1679. This is explicitly stated in Document [1] and confirmed by the description of the Scanian War in Document [10].\n\nAnswer: Scanian War",
+     "prompt_tokens": 1816,
+     "completion_tokens": 447,
+     "seconds": 3.6788964589941315,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The Battle of Uddevalla occurred during the Scanian War, which was fought from 1675 to 1679.\n\nAnswer: Scanian War",
+     "prompt_tokens": 1816,
+     "completion_tokens": 418,
+     "seconds": 54.971170541015454,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 1959,
+     "completion_tokens": 533,
+     "seconds": 4.411891625029966,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 1935,
+     "completion_tokens": 533,
+     "seconds": 3.9999118329724297,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 1901,
+     "completion_tokens": 533,
+     "seconds": 4.261832749994937,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a88644455429938390d3f3f",
+   "repeat": 3,
+   "gold": "Scanian War",
+   "predicted": "Scanian War",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 11193,
+   "completion_tokens": 2689,
+   "total_tokens": 13882,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 23.063810167019255,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "scanian war",
+     "scanian war",
+     "scanian war"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 3,
+    "chosen_index": 0
+   },
+   "text": "The Battle of Uddevalla (1677) is explicitly documented as part of the Scanian War, which was fought from 1675 to 1679. The Scanian War is confirmed in the documents as the relevant conflict within that date range.\n\nAnswer: Scanian War",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The Battle of Uddevalla (1677) is explicitly documented as part of the Scanian War, which was fought from 1675 to 1679. The Scanian War is confirmed in the documents as the relevant conflict within that date range.\n\nAnswer: Scanian War",
+     "prompt_tokens": 1816,
+     "completion_tokens": 560,
+     "seconds": 3.6919415000011213,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The Battle of Uddevalla took place on August 28, 1677 as part of the Scanian War, which was fought from 1675 to 1679.\n\nAnswer: Scanian War",
+     "prompt_tokens": 1816,
+     "completion_tokens": 274,
+     "seconds": 2.272116750013083,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The Battle of Uddevalla occurred during the Scanian War, which was fought from 1675 to 1679.\n\nAnswer: Scanian War",
+     "prompt_tokens": 1816,
+     "completion_tokens": 256,
+     "seconds": 2.0898106249514967,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 1929,
+     "completion_tokens": 533,
+     "seconds": 3.513995959016029,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 1915,
+     "completion_tokens": 533,
+     "seconds": 3.7660935829626396,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 1901,
+     "completion_tokens": 533,
+     "seconds": 6.057990290981252,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a88644455429938390d3f3f",
+   "repeat": 4,
+   "gold": "Scanian War",
+   "predicted": "Scanian War",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 11209,
+   "completion_tokens": 2830,
+   "total_tokens": 14039,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 23.548370749980677,
+   "cut_off_calls": 2,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "scanian war",
+     "scanian war",
+     "scanian war"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 3,
+    "chosen_index": 0
+   },
+   "text": "The Battle of Uddevalla took place on August 28, 1677 as part of the Scanian War, which was fought from 1675 to 1679.\n\nAnswer: Scanian War",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The Battle of Uddevalla took place on August 28, 1677 as part of the Scanian War, which was fought from 1675 to 1679.\n\nAnswer: Scanian War",
+     "prompt_tokens": 1816,
+     "completion_tokens": 323,
+     "seconds": 3.473688791040331,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The Battle of Uddevalla is explicitly described in Document [1] as having taken place \"as part of the Scanian War.\" Document [10] confirms that the Scanian War was fought from 1675 to 1679, matching the timeframe given in the question.\n\nAnswer: Scanian War",
+     "prompt_tokens": 1816,
+     "completion_tokens": 632,
+     "seconds": 3.886522375047207,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The Battle of Uddevalla occurred during the Scanian War, which was fought from 1675 to 1679 as stated in Documents [1] and [10].\n\nAnswer: Scanian War",
+     "prompt_tokens": 1816,
+     "completion_tokens": 339,
+     "seconds": 3.1193441670038737,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 1915,
+     "completion_tokens": 533,
+     "seconds": 5.5742585840052925,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 1934,
+     "completion_tokens": 533,
+     "seconds": 4.196836124989204,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "The Battle of Uddevalla took place in 1677 as part of the Scanian War, which was fought from 1675 to 1679. Document [1] explicitly states it was part of the Scanian War, and Document [10] confirms the war's dates.\n\nAnswer: Scanian War",
+     "prompt_tokens": 1912,
+     "completion_tokens": 470,
+     "seconds": 3.2726427919697016,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a7de14a5542991319bc93fc",
+   "repeat": 0,
+   "gold": "Jeffersontown, Kentucky",
+   "predicted": "Jeffersontown",
+   "correct": false,
+   "f1": 0.6666666666666666,
+   "prompt_tokens": 6459,
+   "completion_tokens": 3055,
+   "total_tokens": 9514,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 24.43016799999168,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "jeffersontown",
+     "jeffersontown",
+     "jeffersontown"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 3,
+    "chosen_index": 0
+   },
+   "text": "The population figure of 26,595 matches Jeffersontown, Kentucky, which is explicitly described as a home rule-class city with that 2010 census population. Document [8] confirms that Plainview is a neighborhood within Jeffersontown.\n\nAnswer: Jeffersontown",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The population figure of 26,595 matches Jeffersontown, Kentucky, which is explicitly described as a home rule-class city with that 2010 census population. Document [8] confirms that Plainview is a neighborhood within Jeffersontown.\n\nAnswer: Jeffersontown",
+     "prompt_tokens": 1021,
+     "completion_tokens": 536,
+     "seconds": 3.6792340829852037,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The population figure 26,595 matches Jeffersontown, Kentucky, which is explicitly described as a home rule-class city with that exact 2010 census population. Document [8] confirms that Plainview is a neighborhood located within Jeffersontown.\n\nAnswer: Jeffersontown",
+     "prompt_tokens": 1021,
+     "completion_tokens": 533,
+     "seconds": 3.889919207955245,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Jeffersontown is the home rule-class city with a population of 26,595 (per the 2010 census), and document [8] confirms that Plainview is a neighborhood within Jeffersontown.\n\nAnswer: Jeffersontown",
+     "prompt_tokens": 1021,
+     "completion_tokens": 387,
+     "seconds": 2.4989110830356367,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 1134,
+     "completion_tokens": 533,
+     "seconds": 3.2914403330069035,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 1135,
+     "completion_tokens": 533,
+     "seconds": 5.37508499994874,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 1127,
+     "completion_tokens": 533,
+     "seconds": 5.167695290991105,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a7de14a5542991319bc93fc",
+   "repeat": 1,
+   "gold": "Jeffersontown, Kentucky",
+   "predicted": "Jeffersontown",
+   "correct": false,
+   "f1": 0.6666666666666666,
+   "prompt_tokens": 6439,
+   "completion_tokens": 2718,
+   "total_tokens": 9157,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 28.099276583991013,
+   "cut_off_calls": 2,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "jeffersontown",
+     "jeffersontown",
+     "jeffersontown"
+    ],
+    "verifier_scores": [
+     null,
+     10.0,
+     null
+    ],
+    "verifier_parse_failures": 2,
+    "chosen_index": 1
+   },
+   "text": "Jeffersontown is a home rule-class city with a population of 26,595 at the 2010 U.S. census, and Plainview is explicitly described as a neighborhood within Jeffersontown, Kentucky.\n\nAnswer: Jeffersontown",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Jeffersontown is the home rule-class city with a 2010 population of 26,595, and Plainview is explicitly identified as a neighborhood within Jeffersontown.\n\nAnswer: Jeffersontown",
+     "prompt_tokens": 1021,
+     "completion_tokens": 473,
+     "seconds": 5.052553749992512,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Jeffersontown is a home rule-class city with a population of 26,595 at the 2010 U.S. census, and Plainview is explicitly described as a neighborhood within Jeffersontown, Kentucky.\n\nAnswer: Jeffersontown",
+     "prompt_tokens": 1021,
+     "completion_tokens": 245,
+     "seconds": 6.893923332972918,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Jeffersontown is a home rule-class city in Jefferson County, Kentucky, with a 2010 population of 26,595. Document [8] confirms that Plainview is a neighborhood within Jeffersontown.\n\nAnswer: Jeffersontown",
+     "prompt_tokens": 1021,
+     "completion_tokens": 468,
+     "seconds": 4.053384750033729,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 1120,
+     "completion_tokens": 533,
+     "seconds": 3.582461374986451,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_2",
+     "text": "Answer: Jeffersontown  \nScore: 10",
+     "prompt_tokens": 1128,
+     "completion_tokens": 466,
+     "seconds": 3.782267000002321,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 1128,
+     "completion_tokens": 533,
+     "seconds": 4.708131083985791,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a7de14a5542991319bc93fc",
+   "repeat": 2,
+   "gold": "Jeffersontown, Kentucky",
+   "predicted": "Jeffersontown",
+   "correct": false,
+   "f1": 0.6666666666666666,
+   "prompt_tokens": 6412,
+   "completion_tokens": 2613,
+   "total_tokens": 9025,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 30.41916420898633,
+   "cut_off_calls": 2,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "jeffersontown",
+     "jeffersontown",
+     "jeffersontown"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     10.0
+    ],
+    "verifier_parse_failures": 2,
+    "chosen_index": 2
+   },
+   "text": "Jeffersontown is a home rule-class city with a population of 26,595, and Plainview is explicitly described as a neighborhood within Jeffersontown.\n\nAnswer: Jeffersontown",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Jeffersontown is a home rule-class city with a 2010 population of 26,595, and Plainview is explicitly noted as a neighborhood within Jeffersontown.\n\nAnswer: Jeffersontown",
+     "prompt_tokens": 1021,
+     "completion_tokens": 543,
+     "seconds": 4.599725583044346,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The population figure 26,595 matches Jeffersontown, Kentucky, and Document [8] explicitly identifies Plainview as a neighborhood within Jeffersontown.\n\nAnswer: Jeffersontown",
+     "prompt_tokens": 1021,
+     "completion_tokens": 441,
+     "seconds": 3.3767319999751635,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Jeffersontown is a home rule-class city with a population of 26,595, and Plainview is explicitly described as a neighborhood within Jeffersontown.\n\nAnswer: Jeffersontown",
+     "prompt_tokens": 1021,
+     "completion_tokens": 291,
+     "seconds": 5.933438333973754,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 1120,
+     "completion_tokens": 533,
+     "seconds": 10.624400625005364,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 1114,
+     "completion_tokens": 533,
+     "seconds": 3.847414417017717,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "Jeffersontown is a home rule-class city with a population of 26,595, and Plainview is explicitly described as a neighborhood within Jeffersontown.\n\nAnswer: Jeffersontown  \nScore: 10",
+     "prompt_tokens": 1115,
+     "completion_tokens": 272,
+     "seconds": 2.0145332499523647,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a7de14a5542991319bc93fc",
+   "repeat": 3,
+   "gold": "Jeffersontown, Kentucky",
+   "predicted": "Jeffersontown",
+   "correct": false,
+   "f1": 0.6666666666666666,
+   "prompt_tokens": 6474,
+   "completion_tokens": 3421,
+   "total_tokens": 9895,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 27.43185737496242,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "jeffersontown",
+     "jeffersontown",
+     "jeffersontown"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 3,
+    "chosen_index": 0
+   },
+   "text": "Jeffersontown is explicitly identified in Document [3] as a home rule-class city with a 2010 population of 26,595. Document [8] states that Plainview is a neighborhood within the city of Jeffersontown. Therefore, the city matching both criteria is Jeffersontown.\n\nAnswer: Jeffersontown",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Jeffersontown is explicitly identified in Document [3] as a home rule-class city with a 2010 population of 26,595. Document [8] states that Plainview is a neighborhood within the city of Jeffersontown. Therefore, the city matching both criteria is Jeffersontown.\n\nAnswer: Jeffersontown",
+     "prompt_tokens": 1021,
+     "completion_tokens": 548,
+     "seconds": 3.9962999999988824,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Jeffersontown is a home rule-class city in Jefferson County, Kentucky, with a 2010 U.S. census population of 26,595. Document [8] explicitly states that Plainview is a neighborhood within Jeffersontown.\n\nAnswer: Jeffersontown",
+     "prompt_tokens": 1021,
+     "completion_tokens": 635,
+     "seconds": 4.413483041978907,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Jeffersontown is a home rule-class city in Jefferson County, Kentucky, with a 2010 U.S. census population of 26,595. Document [8] confirms that Plainview is a neighborhood within Jeffersontown.\n\nAnswer: Jeffersontown",
+     "prompt_tokens": 1021,
+     "completion_tokens": 639,
+     "seconds": 5.218208333011717,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 1146,
+     "completion_tokens": 533,
+     "seconds": 4.0916115419822745,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 1133,
+     "completion_tokens": 533,
+     "seconds": 5.014149791968521,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 1132,
+     "completion_tokens": 533,
+     "seconds": 3.6828591249650344,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a7de14a5542991319bc93fc",
+   "repeat": 4,
+   "gold": "Jeffersontown, Kentucky",
+   "predicted": "Jeffersontown",
+   "correct": false,
+   "f1": 0.6666666666666666,
+   "prompt_tokens": 6437,
+   "completion_tokens": 3136,
+   "total_tokens": 9573,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 53.142578125,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "jeffersontown",
+     "jeffersontown",
+     "jeffersontown"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 3,
+    "chosen_index": 0
+   },
+   "text": "Jeffersontown is the home rule-class city with a 2010 census population of 26,595 that contains the Plainview neighborhood. \n\nAnswer: Jeffersontown",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Jeffersontown is the home rule-class city with a 2010 census population of 26,595 that contains the Plainview neighborhood. \n\nAnswer: Jeffersontown",
+     "prompt_tokens": 1021,
+     "completion_tokens": 354,
+     "seconds": 3.4742027909960598,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The population figure 26,595 matches Jeffersontown, Kentucky, which is described as a home rule-class city with that exact 2010 census population. Document [8] explicitly identifies Plainview as a neighborhood within Jeffersontown. No other city in the documents has this population or contains Plainview.\n\nAnswer: Jeffersontown",
+     "prompt_tokens": 1021,
+     "completion_tokens": 761,
+     "seconds": 7.063379209022969,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Jeffersontown is the home rule-class city with a population of 26,595 that contains the neighborhood Plainview, as explicitly stated in the documents.\n\nAnswer: Jeffersontown",
+     "prompt_tokens": 1021,
+     "completion_tokens": 422,
+     "seconds": 26.68803925003158,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 1114,
+     "completion_tokens": 533,
+     "seconds": 5.879557417007163,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 1147,
+     "completion_tokens": 533,
+     "seconds": 5.411726250022184,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 1113,
+     "completion_tokens": 533,
+     "seconds": 4.6041319579817355,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5aba9813554299232ef4a357",
+   "repeat": 0,
+   "gold": "Yuen Woo-ping",
+   "predicted": "Yuen Woo-ping",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 5937,
+   "completion_tokens": 2577,
+   "total_tokens": 8514,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 20.478776292002294,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "yuen wooping",
+     null,
+     "yuen wooping"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 2,
+    "chosen_index": 0
+   },
+   "text": "Yuen Woo-ping is explicitly described as a \"Chinese martial arts choreographer\" in document [5], while Basil Dean is only listed as an actor, writer, and film director/producer without any mention of choreography.\n\nAnswer: Yuen Woo-ping",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Yuen Woo-ping is explicitly described as a \"Chinese martial arts choreographer\" in document [5], while Basil Dean is only listed as an actor, writer, and film director/producer without any mention of choreography.\n\nAnswer: Yuen Woo-ping",
+     "prompt_tokens": 1155,
+     "completion_tokens": 313,
+     "seconds": 2.554131040989887,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Based on the documents, Yuen Woo-ping is explicitly identified as a \"Chinese martial arts choreographer and film director\" (Doc 5), while Basil Dean is described only as an \"",
+     "prompt_tokens": 1155,
+     "completion_tokens": 800,
+     "seconds": 5.976445625012275,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "Answer: Yuen Woo-ping",
+     "prompt_tokens": 1155,
+     "completion_tokens": 398,
+     "seconds": 3.1878062920295633,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 1259,
+     "completion_tokens": 533,
+     "seconds": 4.706542250001803,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 1213,
+     "completion_tokens": 533,
+     "seconds": 3.579800334002357,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5aba9813554299232ef4a357",
+   "repeat": 1,
+   "gold": "Yuen Woo-ping",
+   "predicted": "Yuen Woo-ping",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 7225,
+   "completion_tokens": 3254,
+   "total_tokens": 10479,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 28.67155729100341,
+   "cut_off_calls": 2,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "yuen wooping",
+     "yuen wooping",
+     "yuen wooping"
+    ],
+    "verifier_scores": [
+     null,
+     10.0,
+     null
+    ],
+    "verifier_parse_failures": 2,
+    "chosen_index": 1
+   },
+   "text": "Answer: Yuen Woo-ping",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Yuen Woo-ping is explicitly described as a \"Chinese martial arts choreographer\" in the documents, while Basil Dean is identified as an actor, writer, film producer/director, and theatrical producer/director with no mention of choreography.\n\nAnswer: Yuen Woo-ping",
+     "prompt_tokens": 1155,
+     "completion_tokens": 561,
+     "seconds": 6.238952708023135,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Answer: Yuen Woo-ping",
+     "prompt_tokens": 1155,
+     "completion_tokens": 436,
+     "seconds": 3.8555540409870446,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "From Doc [5]: Yuen Woo-ping is explicitly called a \"Chinese martial arts choreographer.\" From Doc [4]: Basil Dean is listed as an \"actor, writer, film producer/film director and theatrical producer/director,\" with no mention of choreography. The documents clearly identify Yuen Woo-ping as the choreographer.\n\nAnswer: Yuen Woo-ping",
+     "prompt_tokens": 1155,
+     "completion_tokens": 758,
+     "seconds": 5.941749749996234,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 1264,
+     "completion_tokens": 533,
+     "seconds": 5.564719583024271,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_2",
+     "text": "Answer: Yuen Woo-ping  \nScore: 10",
+     "prompt_tokens": 1213,
+     "completion_tokens": 433,
+     "seconds": 3.1822583749890327,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 1283,
+     "completion_tokens": 533,
+     "seconds": 3.861866374965757,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5aba9813554299232ef4a357",
+   "repeat": 2,
+   "gold": "Yuen Woo-ping",
+   "predicted": "Yuen Woo-ping",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 7245,
+   "completion_tokens": 2994,
+   "total_tokens": 10239,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 23.856150457984768,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "yuen wooping",
+     "yuen wooping",
+     "yuen wooping"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 3,
+    "chosen_index": 0
+   },
+   "text": "Yuen Woo-ping is explicitly identified as a \"martial arts choreographer\" in the documents, while Basil Dean is described only as an actor, writer, and producer/director with no choreographer role mentioned. \n\nAnswer: Yuen Woo-ping",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Yuen Woo-ping is explicitly identified as a \"martial arts choreographer\" in the documents, while Basil Dean is described only as an actor, writer, and producer/director with no choreographer role mentioned. \n\nAnswer: Yuen Woo-ping",
+     "prompt_tokens": 1155,
+     "completion_tokens": 553,
+     "seconds": 4.494258958962746,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Yuen Woo-ping is explicitly described as a \"Chinese martial arts choreographer,\" while Basil Dean is identified as an actor, writer, and film director without mention of choreography.\n\nAnswer: Yuen Woo-ping",
+     "prompt_tokens": 1155,
+     "completion_tokens": 205,
+     "seconds": 2.3749362910166383,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Yuen Woo-ping is explicitly described as a \"Chinese martial arts choreographer\" in document [5], while Basil Dean is listed as an actor, writer, film producer/director, and theatrical producer/director in document [4] with no mention of choreography.\n\nAnswer: Yuen Woo-ping",
+     "prompt_tokens": 1155,
+     "completion_tokens": 637,
+     "seconds": 3.953684875043109,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 1260,
+     "completion_tokens": 533,
+     "seconds": 4.60343695897609,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 1250,
+     "completion_tokens": 533,
+     "seconds": 3.7823652499937452,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 1270,
+     "completion_tokens": 533,
+     "seconds": 3.9918963329982944,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5aba9813554299232ef4a357",
+   "repeat": 3,
+   "gold": "Yuen Woo-ping",
+   "predicted": "Yuen Woo-ping",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 7271,
+   "completion_tokens": 2890,
+   "total_tokens": 10161,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 21.736076000030152,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "yuen wooping",
+     "yuen wooping",
+     "yuen wooping"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 3,
+    "chosen_index": 0
+   },
+   "text": "Based on the documents, Yuen Woo-ping is explicitly described as a \"Chinese martial arts choreographer\" in document [5], while Basil Dean (document [4]) is listed as an actor, writer, film producer/director, and theatrical producer/director — with no mention of choreography.\n\nAnswer: Yuen Woo-ping",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Based on the documents, Yuen Woo-ping is explicitly described as a \"Chinese martial arts choreographer\" in document [5], while Basil Dean (document [4]) is listed as an actor, writer, film producer/director, and theatrical producer/director — with no mention of choreography.\n\nAnswer: Yuen Woo-ping",
+     "prompt_tokens": 1155,
+     "completion_tokens": 468,
+     "seconds": 4.189288249996025,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Yuen Woo-ping is explicitly called a \"Chinese martial arts choreographer\" in document [5], while Basil Dean (document [4]) is described only as an actor, writer, and producer/director with no choreography role. \n\nAnswer: Yuen Woo-ping",
+     "prompt_tokens": 1155,
+     "completion_tokens": 560,
+     "seconds": 3.6810096670524217,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Yuen Woo-ping is explicitly described as a \"Chinese martial arts choreographer\" in document 5, while Basil Herbert Dean is identified as an actor, writer, film producer/director, and theatrical producer/director with no mention of choreography.\n\nAnswer: Yuen Woo-ping",
+     "prompt_tokens": 1155,
+     "completion_tokens": 263,
+     "seconds": 2.7605205830186605,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 1276,
+     "completion_tokens": 533,
+     "seconds": 3.436684750020504,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 1264,
+     "completion_tokens": 533,
+     "seconds": 3.805677333031781,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 1266,
+     "completion_tokens": 533,
+     "seconds": 3.591560875007417,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5aba9813554299232ef4a357",
+   "repeat": 4,
+   "gold": "Yuen Woo-ping",
+   "predicted": "Yuen Woo-ping",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 5937,
+   "completion_tokens": 2998,
+   "total_tokens": 8935,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 26.8955431249924,
+   "cut_off_calls": 2,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "yuen wooping",
+     "yuen wooping",
+     null
+    ],
+    "verifier_scores": [
+     10.0,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 1,
+    "chosen_index": 0
+   },
+   "text": "Answer: Yuen Woo-ping",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Answer: Yuen Woo-ping",
+     "prompt_tokens": 1155,
+     "completion_tokens": 758,
+     "seconds": 7.012271874991711,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Yuen Woo-ping is explicitly identified as a \"martial arts choreographer\" in the documents, while Basil Dean is described as an actor, writer, and film/producer/director with no choreography role listed.\n\nAnswer: Yuen Woo-ping",
+     "prompt_tokens": 1155,
+     "completion_tokens": 533,
+     "seconds": 3.5168221250060014,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 1155,
+     "completion_tokens": 800,
+     "seconds": 5.051819166983478,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_1",
+     "text": "Yuen Woo-ping is explicitly described as a \"Chinese martial arts choreographer\" in document 5, while Basil Dean is identified as an actor, writer, film producer/director, and theatrical producer/director with no mention of choreography. Therefore, Yuen Woo-ping is the choreographer.\n\nAnswer: Yuen Woo-ping  \nScore: 10",
+     "prompt_tokens": 1213,
+     "completion_tokens": 374,
+     "seconds": 2.8002201659837738,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 1259,
+     "completion_tokens": 533,
+     "seconds": 8.289574459020514,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5adebc51554299728e26c799",
+   "repeat": 0,
+   "gold": "E Street Band",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 5301,
+   "completion_tokens": 2400,
+   "total_tokens": 7701,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 19.76173775002826,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     null,
+     null,
+     null
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 0,
+    "chosen_index": 0
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 1767,
+     "completion_tokens": 800,
+     "seconds": 5.362087416986469,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 1767,
+     "completion_tokens": 800,
+     "seconds": 6.812269790971186,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 1767,
+     "completion_tokens": 800,
+     "seconds": 7.572655791998841,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5adebc51554299728e26c799",
+   "repeat": 1,
+   "gold": "E Street Band",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 5301,
+   "completion_tokens": 2400,
+   "total_tokens": 7701,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 19.810549124958925,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     null,
+     null,
+     null
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 0,
+    "chosen_index": 0
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 1767,
+     "completion_tokens": 800,
+     "seconds": 7.364434790972155,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 1767,
+     "completion_tokens": 800,
+     "seconds": 5.9932576669962145,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 1767,
+     "completion_tokens": 800,
+     "seconds": 6.4384927920182236,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5adebc51554299728e26c799",
+   "repeat": 2,
+   "gold": "E Street Band",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 5301,
+   "completion_tokens": 2400,
+   "total_tokens": 7701,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 19.293150999990758,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     null,
+     null,
+     null
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 0,
+    "chosen_index": 0
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 1767,
+     "completion_tokens": 800,
+     "seconds": 8.063022166956216,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 1767,
+     "completion_tokens": 800,
+     "seconds": 5.233122791978531,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 1767,
+     "completion_tokens": 800,
+     "seconds": 5.9837684169760905,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5adebc51554299728e26c799",
+   "repeat": 3,
+   "gold": "E Street Band",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 5301,
+   "completion_tokens": 2400,
+   "total_tokens": 7701,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 19.6583510839846,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     null,
+     null,
+     null
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 0,
+    "chosen_index": 0
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 1767,
+     "completion_tokens": 800,
+     "seconds": 7.260927917028312,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 1767,
+     "completion_tokens": 800,
+     "seconds": 6.794231958978344,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 1767,
+     "completion_tokens": 800,
+     "seconds": 5.589722290984355,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5adebc51554299728e26c799",
+   "repeat": 4,
+   "gold": "E Street Band",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 5301,
+   "completion_tokens": 2400,
+   "total_tokens": 7701,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 22.371895666990895,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     null,
+     null,
+     null
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 0,
+    "chosen_index": 0
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 1767,
+     "completion_tokens": 800,
+     "seconds": 7.0573271659668535,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 1767,
+     "completion_tokens": 800,
+     "seconds": 6.587776332977228,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 1767,
+     "completion_tokens": 800,
+     "seconds": 8.715547333005816,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ab4355555429942dd415ee3",
+   "repeat": 0,
+   "gold": "\"Traumnovelle\" (\"Dream Story\")",
+   "predicted": "Traumnovelle",
+   "correct": false,
+   "f1": 0.5,
+   "prompt_tokens": 7322,
+   "completion_tokens": 3030,
+   "total_tokens": 10352,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 29.43712549994234,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "traumnovelle",
+     "traumnovelle",
+     null
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 2,
+    "chosen_index": 0
+   },
+   "text": "The film *Eyes Wide Shut* is explicitly stated in the documents to be based on Arthur Schnitzler's 1926 novella \"Traumnovelle\" (\"Dream Story\").\n\nAnswer: Traumnovelle",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The film *Eyes Wide Shut* is explicitly stated in the documents to be based on Arthur Schnitzler's 1926 novella \"Traumnovelle\" (\"Dream Story\").\n\nAnswer: Traumnovelle",
+     "prompt_tokens": 1425,
+     "completion_tokens": 652,
+     "seconds": 6.903943042038009,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The novella \"Eyes Wide Shut\" was based on is Arthur Schnitzler's 1926 work \"Traumnovelle\" (\"Dream Story\"), as stated in document [3].\n\nAnswer: Traumnovelle",
+     "prompt_tokens": 1425,
+     "completion_tokens": 512,
+     "seconds": 3.722542415955104,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 1425,
+     "completion_tokens": 800,
+     "seconds": 10.093641165993176,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 1523,
+     "completion_tokens": 533,
+     "seconds": 4.180817582993768,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 1524,
+     "completion_tokens": 533,
+     "seconds": 4.511703165946528,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ab4355555429942dd415ee3",
+   "repeat": 1,
+   "gold": "\"Traumnovelle\" (\"Dream Story\")",
+   "predicted": "Traumnovelle",
+   "correct": false,
+   "f1": 0.5,
+   "prompt_tokens": 5821,
+   "completion_tokens": 2857,
+   "total_tokens": 8678,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 23.27138654200826,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     null,
+     null,
+     "traumnovelle"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 1,
+    "chosen_index": 2
+   },
+   "text": "The film \"Eyes Wide Shut\" was based on Arthur Schnitzler's 1926 novella \"Traumnovelle\" (\"Dream Story\"), as stated in Document [3]. Document [9] confirms Vinessa Elizabeth Shaw starred in this 1999 Stanley Kubrick film.\n\nAnswer: Traumnovelle",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 1425,
+     "completion_tokens": 800,
+     "seconds": 5.930994916008785,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 1425,
+     "completion_tokens": 800,
+     "seconds": 8.492998958972748,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "The film \"Eyes Wide Shut\" was based on Arthur Schnitzler's 1926 novella \"Traumnovelle\" (\"Dream Story\"), as stated in Document [3]. Document [9] confirms Vinessa Elizabeth Shaw starred in this 1999 Stanley Kubrick film.\n\nAnswer: Traumnovelle",
+     "prompt_tokens": 1425,
+     "completion_tokens": 724,
+     "seconds": 5.264011875027791,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 1546,
+     "completion_tokens": 533,
+     "seconds": 3.5670962079893798,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ab4355555429942dd415ee3",
+   "repeat": 2,
+   "gold": "\"Traumnovelle\" (\"Dream Story\")",
+   "predicted": "Traumnovelle",
+   "correct": false,
+   "f1": 0.5,
+   "prompt_tokens": 7360,
+   "completion_tokens": 3362,
+   "total_tokens": 10722,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 31.97524566599168,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "traumnovelle",
+     null,
+     "traumnovelle dream story"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 2,
+    "chosen_index": 0
+   },
+   "text": "The film *Eyes Wide Shut* was based on Arthur Schnitzler's 1926 novella \"Traumnovelle\" (also known as \"Dream Story\"), as stated in document [3].\n\nAnswer: Traumnovelle",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The film *Eyes Wide Shut* was based on Arthur Schnitzler's 1926 novella \"Traumnovelle\" (also known as \"Dream Story\"), as stated in document [3].\n\nAnswer: Traumnovelle",
+     "prompt_tokens": 1425,
+     "completion_tokens": 766,
+     "seconds": 5.177362582995556,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 1425,
+     "completion_tokens": 800,
+     "seconds": 10.447259042004589,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "The film \"Eyes Wide Shut\" was based on Arthur Schnitzler's 1926 novella \"Traumnovelle\" (also known as \"Dream Story\"). This is stated in document [3]: \"Based on Arthur Schnitzler's 1926 novella 'Traumnovelle' ('Dream Story').\"\n\nAnswer: Traumnovelle (Dream Story)",
+     "prompt_tokens": 1425,
+     "completion_tokens": 730,
+     "seconds": 8.393862791010179,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 1527,
+     "completion_tokens": 533,
+     "seconds": 4.192177749995608,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 1558,
+     "completion_tokens": 533,
+     "seconds": 3.741695333039388,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ab4355555429942dd415ee3",
+   "repeat": 3,
+   "gold": "\"Traumnovelle\" (\"Dream Story\")",
+   "predicted": "Traumnovelle",
+   "correct": false,
+   "f1": 0.5,
+   "prompt_tokens": 7343,
+   "completion_tokens": 2998,
+   "total_tokens": 10341,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 28.92519308300689,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "traumnovelle",
+     null,
+     "traumnovelle dream story"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 2,
+    "chosen_index": 0
+   },
+   "text": "The film \"Eyes Wide Shut\" was based on Arthur Schnitzler's 1926 novella \"Traumnovelle\" (\"Dream Story\"), as stated in document [3]. While Vinessa Elizabeth Shaw starred in the film (document [9]), the source material is the same regardless of cast.\n\nAnswer: Traumnovelle",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The film \"Eyes Wide Shut\" was based on Arthur Schnitzler's 1926 novella \"Traumnovelle\" (\"Dream Story\"), as stated in document [3]. While Vinessa Elizabeth Shaw starred in the film (document [9]), the source material is the same regardless of cast.\n\nAnswer: Traumnovelle",
+     "prompt_tokens": 1425,
+     "completion_tokens": 633,
+     "seconds": 11.606086041952949,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 1425,
+     "completion_tokens": 800,
+     "seconds": 5.727286166977137,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "The film *Eyes Wide Shut* was based on Arthur Schnitzler's 1926 novella \"Traumnovelle\" (\"Dream Story\").\n\nAnswer: Traumnovelle (Dream Story)",
+     "prompt_tokens": 1425,
+     "completion_tokens": 499,
+     "seconds": 3.5802737080375664,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 1548,
+     "completion_tokens": 533,
+     "seconds": 4.602270292001776,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 1520,
+     "completion_tokens": 533,
+     "seconds": 3.3847189999651164,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ab4355555429942dd415ee3",
+   "repeat": 4,
+   "gold": "\"Traumnovelle\" (\"Dream Story\")",
+   "predicted": "Traumnovelle (Dream Story)",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 8897,
+   "completion_tokens": 3322,
+   "total_tokens": 12219,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 27.942833915993106,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "traumnovelle dream story",
+     "traumnovelle",
+     "traumnovelle dream story"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 3,
+    "chosen_index": 0
+   },
+   "text": "The novella \"Eyes Wide Shut\" was based on is \"Traumnovelle\" (also known as \"Dream Story\") by Arthur Schnitzler.\n\nAnswer: Traumnovelle (Dream Story)",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The novella \"Eyes Wide Shut\" was based on is \"Traumnovelle\" (also known as \"Dream Story\") by Arthur Schnitzler.\n\nAnswer: Traumnovelle (Dream Story)",
+     "prompt_tokens": 1425,
+     "completion_tokens": 559,
+     "seconds": 4.8309175000176765,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The film \"Eyes Wide Shut\" is based on Arthur Schnitzler's 1926 novella \"Traumnovelle\" (also translated as \"Dream Story\"), as stated in Document [3].\n\nAnswer: Traumnovelle",
+     "prompt_tokens": 1425,
+     "completion_tokens": 710,
+     "seconds": 6.2787498329998925,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The novella that \"Eyes Wide Shut\" was based on is \"Traumnovelle\" (also known as \"Dream Story\") by Arthur Schnitzler. This is confirmed in document [3], which states the film is \"Based on Arthur Schnitzler's 1926 novella 'Traumnovelle' ('Dream Story').\" Document [9] confirms Vinessa Elizabeth Shaw starred in this film.\n\nAnswer: Traumnovelle (Dream Story)",
+     "prompt_tokens": 1425,
+     "completion_tokens": 454,
+     "seconds": 4.131105624954216,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 1520,
+     "completion_tokens": 533,
+     "seconds": 4.4152745000319555,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 1527,
+     "completion_tokens": 533,
+     "seconds": 3.8598537500365637,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 1575,
+     "completion_tokens": 533,
+     "seconds": 4.39880391699262,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    }
+   ]
+  }
+ ]
+}

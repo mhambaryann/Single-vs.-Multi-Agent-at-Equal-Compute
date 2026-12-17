@@ -1,0 +1,1603 @@
+{
+ "summary": {
+  "run_date": "2026-12-17T12:52:55+04:00",
+  "task": "math",
+  "task_options": {
+   "min_level": 3
+  },
+  "method": "self_consistency",
+  "config": {
+   "k": 3
+  },
+  "completion_budget": 8000,
+  "temperature": 0.7,
+  "model_override": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "seed": 0,
+  "offset": 25,
+  "n_items": 5,
+  "repeats": 5,
+  "git_commit": "9879173",
+  "items_sha256": "5e2b025e2f5f60c3a6e86ac2978af232f4bb18038ce1d8c805fa12b6a47c5bed",
+  "resolved_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "provider_fingerprint": "7ca1fa200f1e82535aa1c0528805a664662797e31b0bb80ac7ad72634c68fa27",
+  "sample_namespace": "heldout-v1/math/self_consistency/b8000",
+  "finished": true,
+  "runs": 25,
+  "accuracy": 0.48,
+  "no_answer": 10,
+  "cut_off_calls": 30,
+  "runs_with_cut_off_calls": 10,
+  "prompt_tokens": 20985,
+  "completion_tokens": 126008,
+  "total_tokens": 146993,
+  "mean_total_tokens_per_run": 5879.72,
+  "runs_missing_token_counts": 0,
+  "calls": 75,
+  "cached_calls": 0,
+  "wall_clock_seconds": 1443.33,
+  "models": [
+   "nvidia/nemotron-3.5-lightning-30b-a3b"
+  ]
+ },
+ "runs": [
+  {
+   "id": "test/prealgebra/1238.json",
+   "repeat": 0,
+   "gold": "2",
+   "predicted": "2",
+   "correct": true,
+   "prompt_tokens": 342,
+   "completion_tokens": 992,
+   "total_tokens": 1334,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 9.873929790977854,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "2",
+     "2",
+     "2"
+    ],
+    "votes": {
+     "2": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "The inequality is \\(\\frac{1}{4} < \\frac{x}{7} < \\frac{1}{3}\\). Multiply all parts by 7 to isolate \\(x\\):\n\n\\[\n\\frac{7}{4} < x < \\frac{7}{3}\n\\]\n\nCalculate the bounds:\n\\[\n\\frac{7}{4} = 1.75 \\quad \\text{and} \\quad \\frac{7}{3} \\approx 2.333\\ldots\n\\]\n\nThe only integer strictly between 1.75 and 2.333... is 2.\n\nAnswer: \\boxed{2}",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The inequality is \\(\\frac{1}{4} < \\frac{x}{7} < \\frac{1}{3}\\). Multiply all parts by 7 to isolate \\(x\\):\n\n\\[\n\\frac{7}{4} < x < \\frac{7}{3}\n\\]\n\nCalculate the bounds:\n\\[\n\\frac{7}{4} = 1.75 \\quad \\text{and} \\quad \\frac{7}{3} \\approx 2.333\\ldots\n\\]\n\nThe only integer strictly between 1.75 and 2.333... is 2.\n\nAnswer: \\boxed{2}",
+     "prompt_tokens": 114,
+     "completion_tokens": 268,
+     "seconds": 3.852430708007887,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "We start with the inequality:\n\\[\n\\frac{1}{4} < \\frac{x}{7} < \\frac{1}{3}\n\\]\nMultiply all parts by 7 to isolate \\(x\\):\n\\[\n7 \\cdot \\frac{1}{4} < x < 7 \\cdot \\frac{1}{3}\n\\]\n\\[\n\\frac{7}{4} < x < \\frac{7}{3}\n\\]\n\\[\n1.75 < x < 2.333\\ldots\n\\]\nThe only integer strictly between 1.75 and 2.333... is 2. Checking: \\(\\frac{2}{7} \\approx 0.2857\\), which satisfies \\(0.25 < 0.2857 < 0.3333\\).\n\nAnswer: 2",
+     "prompt_tokens": 114,
+     "completion_tokens": 411,
+     "seconds": 3.4781435420154594,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The inequality is \\(\\frac{1}{4} < \\frac{x}{7} < \\frac{1}{3}\\). Multiply all parts by 7 to isolate \\(x\\):\n\n\\[\n7 \\cdot \\frac{1}{4} < x < 7 \\cdot \\frac{1}{3}\n\\]\n\n\\[\n\\frac{7}{4} < x < \\frac{7}{3}\n\\]\n\n\\[\n1.75 < x < 2.333\\ldots\n\\]\n\nThe only integer \\(x\\) that satisfies this inequality is \\(x = 2\\).\n\nAnswer: 2",
+     "prompt_tokens": 114,
+     "completion_tokens": 313,
+     "seconds": 2.5356920000049286,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "test/prealgebra/1238.json",
+   "repeat": 1,
+   "gold": "2",
+   "predicted": "2",
+   "correct": true,
+   "prompt_tokens": 342,
+   "completion_tokens": 1131,
+   "total_tokens": 1473,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 10.569181916012894,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "2",
+     "2",
+     "2"
+    ],
+    "votes": {
+     "2": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "The inequality is \\(\\frac{1}{4} < \\frac{x}{7} < \\frac{1}{3}\\). Multiply all parts by 7 to isolate \\(x\\):\n\n\\[\n\\frac{7}{4} < x < \\frac{7}{3}\n\\]\n\nCalculate the bounds:\n\n\\[\n\\frac{7}{4} = 1.75, \\quad \\frac{7}{3} \\approx 2.333\\ldots\n\\]\n\nThe only integer strictly between 1.75 and 2.333 is 2. Check: \\(\\frac{1}{4} = 0.25\\), \\(\\frac{2}{7} \\approx 0.2857\\), \\(\\frac{1}{3} \\approx 0.3333\\), so \\(0.25 < 0.2857 < 0.3333\\) holds true.\n\nAnswer: 2",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The inequality is \\(\\frac{1}{4} < \\frac{x}{7} < \\frac{1}{3}\\). Multiply all parts by 7 to isolate \\(x\\):\n\n\\[\n\\frac{7}{4} < x < \\frac{7}{3}\n\\]\n\nCalculate the bounds:\n\n\\[\n\\frac{7}{4} = 1.75, \\quad \\frac{7}{3} \\approx 2.333\\ldots\n\\]\n\nThe only integer strictly between 1.75 and 2.333 is 2. Check: \\(\\frac{1}{4} = 0.25\\), \\(\\frac{2}{7} \\approx 0.2857\\), \\(\\frac{1}{3} \\approx 0.3333\\), so \\(0.25 < 0.2857 < 0.3333\\) holds true.\n\nAnswer: 2",
+     "prompt_tokens": 114,
+     "completion_tokens": 360,
+     "seconds": 2.7214574579847977,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The inequality is \\(\\frac{1}{4} < \\frac{x}{7} < \\frac{1}{3}\\). Multiply all parts by 7 to isolate \\(x\\):\n\n\\[\n7 \\cdot \\frac{1}{4} < x < 7 \\cdot \\frac{1}{3}\n\\]\n\\[\n\\frac{7}{4} < x < \\frac{7}{3}\n\\]\n\\[\n1.75 < x < 2.\\overline{3}\n\\]\n\nThe only integer \\(x\\) that satisfies this inequality is 2.\n\nAnswer: 2",
+     "prompt_tokens": 114,
+     "completion_tokens": 339,
+     "seconds": 2.381843500013929,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The inequality is \\(\\frac{1}{4} < \\frac{x}{7} < \\frac{1}{3}\\). Multiply all parts by 7 to isolate \\(x\\):\n\\[\n\\frac{7}{4} < x < \\frac{7}{3}\n\\]\nCalculating the bounds:\n\\[\n\\frac{7}{4} = 1.75 \\quad \\text{and} \\quad \\frac{7}{3} \\approx 2.333\\ldots\n\\]\nThe only integer strictly between 1.75 and 2.333... is 2. Verify: \\(\\frac{2}{7} \\approx 0.2857\\), which satisfies \\(0.25 < 0.2857 < 0.3333\\).\n\nAnswer: 2",
+     "prompt_tokens": 114,
+     "completion_tokens": 432,
+     "seconds": 4.084429166978225,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "test/prealgebra/1238.json",
+   "repeat": 2,
+   "gold": "2",
+   "predicted": "2",
+   "correct": true,
+   "prompt_tokens": 342,
+   "completion_tokens": 873,
+   "total_tokens": 1215,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 10.113926999969408,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "2",
+     "2",
+     "2"
+    ],
+    "votes": {
+     "2": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "The inequality is \\(\\frac{1}{4} < \\frac{x}{7} < \\frac{1}{3}\\). Multiply all parts by 7 to isolate \\(x\\):\n\n\\[\n\\frac{7}{4} < x < \\frac{7}{3}\n\\]\n\nCalculate the bounds:\n\\[\n\\frac{7}{4} = 1.75,\\quad \\frac{7}{3} \\approx 2.333\\ldots\n\\]\n\nThe only integer strictly between 1.75 and 2.333... is 2.\n\nAnswer: \\boxed{2}",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The inequality is \\(\\frac{1}{4} < \\frac{x}{7} < \\frac{1}{3}\\). Multiply all parts by 7 to isolate \\(x\\):\n\n\\[\n\\frac{7}{4} < x < \\frac{7}{3}\n\\]\n\nCalculate the bounds:\n\\[\n\\frac{7}{4} = 1.75,\\quad \\frac{7}{3} \\approx 2.333\\ldots\n\\]\n\nThe only integer strictly between 1.75 and 2.333... is 2.\n\nAnswer: \\boxed{2}",
+     "prompt_tokens": 114,
+     "completion_tokens": 273,
+     "seconds": 3.478175166004803,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The inequality is \\(\\frac{1}{4} < \\frac{x}{7} < \\frac{1}{3}\\). Multiply all parts by 7 (which is positive, so the inequalities remain unchanged):  \n\\(\\frac{7}{4} < x < \\frac{7}{3}\\).  \nCompute the bounds: \\(\\frac{7}{4} = 1.75\\) and \\(\\frac{7}{3} \\approx 2.333\\ldots\\).  \nThe only integer strictly between 1.75 and 2.333... is 2.  \nTherefore, \\(x = 2\\).\n\nAnswer: 2",
+     "prompt_tokens": 114,
+     "completion_tokens": 269,
+     "seconds": 2.9629080839804374,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The inequality is \\(\\frac{1}{4} < \\frac{x}{7} < \\frac{1}{3}\\). Multiply all parts by 7:\n\n\\[\n7 \\cdot \\frac{1}{4} < x < 7 \\cdot \\frac{1}{3}\n\\]\n\n\\[\n\\frac{7}{4} < x < \\frac{7}{3}\n\\]\n\n\\[\n1.75 < x < 2.333\\ldots\n\\]\n\nThe only integer strictly between 1.75 and \\(2.\\overline{3}\\) is 2.\n\nAnswer: 2",
+     "prompt_tokens": 114,
+     "completion_tokens": 331,
+     "seconds": 3.6195806660107337,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "test/prealgebra/1238.json",
+   "repeat": 3,
+   "gold": "2",
+   "predicted": "2",
+   "correct": true,
+   "prompt_tokens": 342,
+   "completion_tokens": 985,
+   "total_tokens": 1327,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 9.42678654199699,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "2",
+     "2",
+     "2"
+    ],
+    "votes": {
+     "2": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "The inequality is \\(\\frac{1}{4} < \\frac{x}{7} < \\frac{1}{3}\\). Multiply all parts by 7 (a positive number) to obtain \\(\\frac{7}{4} < x < \\frac{7}{3}\\). This simplifies to \\(1.75 < x < 2.333\\ldots\\). The only integer strictly between these bounds is 2.\n\nAnswer: 2",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The inequality is \\(\\frac{1}{4} < \\frac{x}{7} < \\frac{1}{3}\\). Multiply all parts by 7 (a positive number) to obtain \\(\\frac{7}{4} < x < \\frac{7}{3}\\). This simplifies to \\(1.75 < x < 2.333\\ldots\\). The only integer strictly between these bounds is 2.\n\nAnswer: 2",
+     "prompt_tokens": 114,
+     "completion_tokens": 302,
+     "seconds": 2.623253792000469,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "We start with the inequality:\n\n\\[\n\\frac{1}{4} < \\frac{x}{7} < \\frac{1}{3}\n\\]\n\nMultiply all parts by 7 (positive, so the inequality direction remains unchanged):\n\n\\[\n\\frac{7}{4} < x < \\frac{7}{3}\n\\]\n\nCompute the bounds:\n\n\\[\n\\frac{7}{4} = 1.75 \\quad \\text{and} \\quad \\frac{7}{3} \\approx 2.333\\ldots\n\\]\n\nWe need an integer \\(x\\) strictly between 1.75 and 2.333… The only integer satisfying this is 2.\n\nAnswer: 2",
+     "prompt_tokens": 114,
+     "completion_tokens": 291,
+     "seconds": 2.8786721670185216,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The inequality is \\(\\frac{1}{4} < \\frac{x}{7} < \\frac{1}{3}\\). Multiply all parts by 7 to isolate \\(x\\):\n\n\\[\n\\frac{7}{4} < x < \\frac{7}{3}\n\\]\n\nCalculate the bounds:\n\\[\n\\frac{7}{4} = 1.75, \\quad \\frac{7}{3} \\approx 2.333\\ldots\n\\]\n\nThe only integer strictly between 1.75 and 2.333... is 2. Check: \\(\\frac{2}{7} \\approx 0.2857\\), which satisfies \\(0.25 < 0.2857 < 0.3333\\).\n\nAnswer: 2\n\n\\boxed{2}",
+     "prompt_tokens": 114,
+     "completion_tokens": 392,
+     "seconds": 3.4116265840129927,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "test/prealgebra/1238.json",
+   "repeat": 4,
+   "gold": "2",
+   "predicted": "2",
+   "correct": true,
+   "prompt_tokens": 342,
+   "completion_tokens": 1024,
+   "total_tokens": 1366,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 8.329417125030886,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "2",
+     "2",
+     "2"
+    ],
+    "votes": {
+     "2": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "We start with the inequality:\n\\[\n\\frac{1}{4} < \\frac{x}{7} < \\frac{1}{3}\n\\]\nMultiply all parts by 7 to isolate \\(x\\):\n\\[\n7 \\cdot \\frac{1}{4} < x < 7 \\cdot \\frac{1}{3}\n\\]\n\\[\n\\frac{7}{4} < x < \\frac{7}{3}\n\\]\nCalculate the bounds:\n\\[\n\\frac{7}{4} = 1.75 \\quad \\text{and} \\quad \\frac{7}{3} \\approx 2.333\\ldots\n\\]\nThe only integer strictly between 1.75 and 2.333... is 2. Check: \\(\\frac{2}{7} \\approx 0.2857\\), which satisfies \\(0.25 < 0.2857 < 0.3333\\).\n\nAnswer: \\boxed{2}",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "We start with the inequality:\n\\[\n\\frac{1}{4} < \\frac{x}{7} < \\frac{1}{3}\n\\]\nMultiply all parts by 7 to isolate \\(x\\):\n\\[\n7 \\cdot \\frac{1}{4} < x < 7 \\cdot \\frac{1}{3}\n\\]\n\\[\n\\frac{7}{4} < x < \\frac{7}{3}\n\\]\nCalculate the bounds:\n\\[\n\\frac{7}{4} = 1.75 \\quad \\text{and} \\quad \\frac{7}{3} \\approx 2.333\\ldots\n\\]\nThe only integer strictly between 1.75 and 2.333... is 2. Check: \\(\\frac{2}{7} \\approx 0.2857\\), which satisfies \\(0.25 < 0.2857 < 0.3333\\).\n\nAnswer: \\boxed{2}",
+     "prompt_tokens": 114,
+     "completion_tokens": 413,
+     "seconds": 2.934146540996153,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The inequality is \\(\\frac{1}{4} < \\frac{x}{7} < \\frac{1}{3}\\). Multiply all parts by 7 to isolate \\(x\\):\n\\[\n7 \\cdot \\frac{1}{4} < x < 7 \\cdot \\frac{1}{3} \\quad\\Longrightarrow\\quad \\frac{7}{4} < x < \\frac{7}{3}.\n\\]\nSince \\(\\frac{7}{4} = 1.75\\) and \\(\\frac{7}{3} \\approx 2.333\\ldots\\), the only integer strictly between these values is \\(x = 2\\).\n\nAnswer: 2",
+     "prompt_tokens": 114,
+     "completion_tokens": 344,
+     "seconds": 2.5353643749840558,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The inequality is \\(\\frac{1}{4} < \\frac{x}{7} < \\frac{1}{3}\\). Multiply all parts by 7:\n\n\\[\n\\frac{7}{4} < x < \\frac{7}{3}\n\\]\n\nCalculate the bounds:\n\\[\n\\frac{7}{4} = 1.75, \\quad \\frac{7}{3} \\approx 2.333\\ldots\n\\]\n\nThe only integer strictly between 1.75 and 2.333... is 2.\n\nAnswer: 2",
+     "prompt_tokens": 114,
+     "completion_tokens": 267,
+     "seconds": 2.3229080410092138,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "test/algebra/892.json",
+   "repeat": 0,
+   "gold": "2",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 492,
+   "completion_tokens": 7998,
+   "total_tokens": 8490,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 81.69781174999662,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     null,
+     null,
+     null
+    ],
+    "votes": {},
+    "agreement": 0.0
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 164,
+     "completion_tokens": 2666,
+     "seconds": 23.448906791978516,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 164,
+     "completion_tokens": 2666,
+     "seconds": 29.490023584046867,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 164,
+     "completion_tokens": 2666,
+     "seconds": 28.063054500031285,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/algebra/892.json",
+   "repeat": 1,
+   "gold": "2",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 492,
+   "completion_tokens": 7998,
+   "total_tokens": 8490,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 75.77350487501826,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     null,
+     null,
+     null
+    ],
+    "votes": {},
+    "agreement": 0.0
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 164,
+     "completion_tokens": 2666,
+     "seconds": 29.995625458017457,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 164,
+     "completion_tokens": 2666,
+     "seconds": 20.502737000002526,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 164,
+     "completion_tokens": 2666,
+     "seconds": 25.262164874991868,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/algebra/892.json",
+   "repeat": 2,
+   "gold": "2",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 492,
+   "completion_tokens": 7998,
+   "total_tokens": 8490,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 84.99143525003456,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     null,
+     null,
+     null
+    ],
+    "votes": {},
+    "agreement": 0.0
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 164,
+     "completion_tokens": 2666,
+     "seconds": 21.908493333030492,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 164,
+     "completion_tokens": 2666,
+     "seconds": 43.51579329196829,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 164,
+     "completion_tokens": 2666,
+     "seconds": 19.554804750019684,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/algebra/892.json",
+   "repeat": 3,
+   "gold": "2",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 492,
+   "completion_tokens": 7998,
+   "total_tokens": 8490,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 71.9885516249924,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     null,
+     null,
+     null
+    ],
+    "votes": {},
+    "agreement": 0.0
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 164,
+     "completion_tokens": 2666,
+     "seconds": 26.106442791991867,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 164,
+     "completion_tokens": 2666,
+     "seconds": 21.39797016599914,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 164,
+     "completion_tokens": 2666,
+     "seconds": 24.470896082988475,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/algebra/892.json",
+   "repeat": 4,
+   "gold": "2",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 492,
+   "completion_tokens": 7998,
+   "total_tokens": 8490,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 62.22464345797198,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     null,
+     null,
+     null
+    ],
+    "votes": {},
+    "agreement": 0.0
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 164,
+     "completion_tokens": 2666,
+     "seconds": 20.984988374984823,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 164,
+     "completion_tokens": 2666,
+     "seconds": 24.572425791004207,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 164,
+     "completion_tokens": 2666,
+     "seconds": 16.65519937494537,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/precalculus/190.json",
+   "repeat": 0,
+   "gold": "\\frac{9}{256}",
+   "predicted": "\\frac{9}{256}",
+   "correct": true,
+   "prompt_tokens": 447,
+   "completion_tokens": 3974,
+   "total_tokens": 4421,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 45.54876895801863,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "9/256",
+     "9/256",
+     "9/256"
+    ],
+    "votes": {
+     "9/256": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "The product can be simplified using the symmetry of the sine function. Notice that \\(\\sin(180^\\circ - x) = \\sin x\\), so:\n\n\\[\n\\sin 100^\\circ = \\sin 80^\\circ,\\quad \\sin 120^\\circ = \\sin 60^\\circ,\\quad \\sin 140^\\circ = \\sin 40^\\circ,\\quad \\sin 160^\\circ = \\sin 20^\\circ.\n\\]\n\nThus the original product becomes:\n\n\\[\n\\sin 20^\\circ \\sin 40^\\circ \\sin 60^\\circ \\sin 80^\\circ \\sin 80^\\circ \\sin 60^\\circ \\sin 40^\\circ \\sin 20^\\circ = \\left(\\sin 20^\\circ \\sin 40^\\circ \\sin 60^\\circ \\sin 80^\\circ\\right)^2.\n\\]\n\nNow evaluate the inner product. Using the identity \\(\\sin \\theta \\sin(60^\\circ - \\theta) \\sin(60^\\circ + \\theta) = \\frac{1}{4}\\sin 3\\theta\\) with \\(\\theta = 20^\\circ\\):\n\n\\[\n\\sin 20^\\circ \\sin 40^\\circ \\sin 80^\\circ = \\sin 20^\\circ \\sin(60^\\circ - 20^\\circ) \\sin(60^\\circ + 20^\\circ) = \\frac{1}{4}\\sin 60^\\circ = \\frac{1}{4}\\cdot\\frac{\\sqrt{3}}{2} = \\frac{\\sqrt{3}}{8}.\n\\]\n\nMultiply by \\(\\sin 60^\\circ = \\frac{\\sqrt{3}}{2}\\):\n\n\\[\n\\sin 20^\\circ \\sin 40^\\circ \\sin 60^\\circ \\sin 80^\\circ = \\frac{\\sqrt{3}}{2} \\cdot \\frac{\\sqrt{3}}{8} = \\frac{3}{16}.\n\\]\n\nSquaring this gives the final product:\n\n\\[\n\\left(\\frac{3}{16}\\right)^2 = \\frac{9}{256}.\n\\]\n\nAnswer: \\frac{9}{256}",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The product can be simplified using the symmetry of the sine function. Notice that \\(\\sin(180^\\circ - x) = \\sin x\\), so:\n\n\\[\n\\sin 100^\\circ = \\sin 80^\\circ,\\quad \\sin 120^\\circ = \\sin 60^\\circ,\\quad \\sin 140^\\circ = \\sin 40^\\circ,\\quad \\sin 160^\\circ = \\sin 20^\\circ.\n\\]\n\nThus the original product becomes:\n\n\\[\n\\sin 20^\\circ \\sin 40^\\circ \\sin 60^\\circ \\sin 80^\\circ \\sin 80^\\circ \\sin 60^\\circ \\sin 40^\\circ \\sin 20^\\circ = \\left(\\sin 20^\\circ \\sin 40^\\circ \\sin 60^\\circ \\sin 80^\\circ\\right)^2.\n\\]\n\nNow evaluate the inner product. Using the identity \\(\\sin \\theta \\sin(60^\\circ - \\theta) \\sin(60^\\circ + \\theta) = \\frac{1}{4}\\sin 3\\theta\\) with \\(\\theta = 20^\\circ\\):\n\n\\[\n\\sin 20^\\circ \\sin 40^\\circ \\sin 80^\\circ = \\sin 20^\\circ \\sin(60^\\circ - 20^\\circ) \\sin(60^\\circ + 20^\\circ) = \\frac{1}{4}\\sin 60^\\circ = \\frac{1}{4}\\cdot\\frac{\\sqrt{3}}{2} = \\frac{\\sqrt{3}}{8}.\n\\]\n\nMultiply by \\(\\sin 60^\\circ = \\frac{\\sqrt{3}}{2}\\):\n\n\\[\n\\sin 20^\\circ \\sin 40^\\circ \\sin 60^\\circ \\sin 80^\\circ = \\frac{\\sqrt{3}}{2} \\cdot \\frac{\\sqrt{3}}{8} = \\frac{3}{16}.\n\\]\n\nSquaring this gives the final product:\n\n\\[\n\\left(\\frac{3}{16}\\right)^2 = \\frac{9}{256}.\n\\]\n\nAnswer: \\frac{9}{256}",
+     "prompt_tokens": 149,
+     "completion_tokens": 1265,
+     "seconds": 18.76554979197681,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The product can be simplified using the identity \\(\\sin(180^\\circ - x) = \\sin x\\):\n\n\\[\n\\sin 100^\\circ = \\sin 80^\\circ,\\quad \\sin 120^\\circ = \\sin 60^\\circ,\\quad \\sin 140^\\circ = \\sin 40^\\circ,\\quad \\sin 160^\\circ = \\sin 20^\\circ.\n\\]\n\nThus the original product becomes:\n\n\\[\nP = (\\sin 20^\\circ \\sin 40^\\circ \\sin 60^\\circ \\sin 80^\\circ)^2.\n\\]\n\nNow compute the inner product \\(Q = \\sin 20^\\circ \\sin 40^\\circ \\sin 60^\\circ \\sin 80^\\circ\\). Using \\(\\sin 60^\\circ = \\frac{\\sqrt{3}}{2}\\) and the triple-angle identity \\(\\sin \\theta \\sin(60^\\circ - \\theta) \\sin(60^\\circ + \\theta) = \\frac{1}{4}\\sin 3\\theta\\) with \\(\\theta = 20^\\circ\\):\n\n\\[\n\\sin 20^\\circ \\sin 40^\\circ \\sin 80^\\circ = \\sin 20^\\circ \\sin(60^\\circ - 20^\\circ) \\sin(60^\\circ + 20^\\circ) = \\frac{1}{4}\\sin 60^\\circ = \\frac{1}{4}\\cdot\\frac{\\sqrt{3}}{2} = \\frac{\\sqrt{3}}{8}.\n\\]\n\nTherefore,\n\n\\[\nQ = \\frac{\\sqrt{3}}{2} \\cdot \\frac{\\sqrt{3}}{8} = \\frac{3}{16}.\n\\]\n\nSquaring gives:\n\n\\[\nP = \\left(\\frac{3}{16}\\right)^2 = \\frac{9}{256}.\n\\]\n\nAnswer: \\frac{9}{256}",
+     "prompt_tokens": 149,
+     "completion_tokens": 1294,
+     "seconds": 15.565739916986786,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The product can be simplified using the identity \\(\\sin(180^\\circ - x) = \\sin x\\):\n\n\\[\n\\sin 100^\\circ = \\sin 80^\\circ,\\quad \\sin 120^\\circ = \\sin 60^\\circ,\\quad \\sin 140^\\circ = \\sin 40^\\circ,\\quad \\sin 160^\\circ = \\sin 20^\\circ.\n\\]\n\nThus the original product becomes\n\n\\[\nP = (\\sin 20^\\circ \\sin 40^\\circ \\sin 60^\\circ \\sin 80^\\circ)^2.\n\\]\n\nNow compute the inner product \\(Q = \\sin 20^\\circ \\sin 40^\\circ \\sin 60^\\circ \\sin 80^\\circ\\). Using \\(\\sin 60^\\circ = \\frac{\\sqrt{3}}{2}\\) and the triple-angle identity \\(\\sin x \\sin(60^\\circ - x) \\sin(60^\\circ + x) = \\frac{1}{4}\\sin 3x\\) with \\(x = 20^\\circ\\):\n\n\\[\n\\sin 20^\\circ \\sin 40^\\circ \\sin 80^\\circ = \\sin 20^\\circ \\sin(60^\\circ - 20^\\circ) \\sin(60^\\circ + 20^\\circ) = \\frac{1}{4}\\sin 60^\\circ = \\frac{1}{4} \\cdot \\frac{\\sqrt{3}}{2} = \\frac{\\sqrt{3}}{8}.\n\\]\n\nTherefore,\n\n\\[\nQ = \\frac{\\sqrt{3}}{2} \\cdot \\frac{\\sqrt{3}}{8} = \\frac{3}{16}.\n\\]\n\nSquaring gives the final product:\n\n\\[\nP = Q^2 = \\left(\\frac{3}{16}\\right)^2 = \\frac{9}{256}.\n\\]\n\nAnswer: \\frac{9}{256}",
+     "prompt_tokens": 149,
+     "completion_tokens": 1415,
+     "seconds": 11.201978291966952,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "test/precalculus/190.json",
+   "repeat": 1,
+   "gold": "\\frac{9}{256}",
+   "predicted": "\\frac{9}{256}",
+   "correct": true,
+   "prompt_tokens": 447,
+   "completion_tokens": 4209,
+   "total_tokens": 4656,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 42.851041582995094,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "9/256",
+     "9/256",
+     "9/256"
+    ],
+    "votes": {
+     "9/256": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "The product can be simplified using the identity \\(\\sin(180^\\circ - x) = \\sin x\\):\n\n\\[\n\\sin 100^\\circ = \\sin 80^\\circ,\\quad \\sin 120^\\circ = \\sin 60^\\circ,\\quad \\sin 140^\\circ = \\sin 40^\\circ,\\quad \\sin 160^\\circ = \\sin 20^\\circ.\n\\]\n\nThus the product becomes\n\\[\nP = (\\sin 20^\\circ \\sin 40^\\circ \\sin 60^\\circ \\sin 80^\\circ)^2.\n\\]\n\nNow compute the inner product \\(Q = \\sin 20^\\circ \\sin 40^\\circ \\sin 60^\\circ \\sin 80^\\circ\\). Using \\(\\sin 60^\\circ = \\frac{\\sqrt{3}}{2}\\) and the triple-angle identity \\(\\sin x \\sin(60^\\circ - x) \\sin(60^\\circ + x) = \\frac{1}{4}\\sin 3x\\) with \\(x = 20^\\circ\\):\n\\[\n\\sin 20^\\circ \\sin 40^\\circ \\sin 80^\\circ = \\sin 20^\\circ \\sin(60^\\circ - 20^\\circ) \\sin(60^\\circ + 20^\\circ) = \\frac{1}{4}\\sin 60^\\circ = \\frac{1}{4} \\cdot \\frac{\\sqrt{3}}{2} = \\frac{\\sqrt{3}}{8}.\n\\]\n\nTherefore,\n\\[\nQ = \\frac{\\sqrt{3}}{2} \\cdot \\frac{\\sqrt{3}}{8} = \\frac{3}{16}.\n\\]\n\nSquaring gives the final product:\n\\[\nP = Q^2 = \\left(\\frac{3}{16}\\right)^2 = \\frac{9}{256}.\n\\]\n\nAnswer: \\frac{9}{256}",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The product can be simplified using the identity \\(\\sin(180^\\circ - x) = \\sin x\\):\n\n\\[\n\\sin 100^\\circ = \\sin 80^\\circ,\\quad \\sin 120^\\circ = \\sin 60^\\circ,\\quad \\sin 140^\\circ = \\sin 40^\\circ,\\quad \\sin 160^\\circ = \\sin 20^\\circ.\n\\]\n\nThus the product becomes\n\\[\nP = (\\sin 20^\\circ \\sin 40^\\circ \\sin 60^\\circ \\sin 80^\\circ)^2.\n\\]\n\nNow compute the inner product \\(Q = \\sin 20^\\circ \\sin 40^\\circ \\sin 60^\\circ \\sin 80^\\circ\\). Using \\(\\sin 60^\\circ = \\frac{\\sqrt{3}}{2}\\) and the triple-angle identity \\(\\sin x \\sin(60^\\circ - x) \\sin(60^\\circ + x) = \\frac{1}{4}\\sin 3x\\) with \\(x = 20^\\circ\\):\n\\[\n\\sin 20^\\circ \\sin 40^\\circ \\sin 80^\\circ = \\sin 20^\\circ \\sin(60^\\circ - 20^\\circ) \\sin(60^\\circ + 20^\\circ) = \\frac{1}{4}\\sin 60^\\circ = \\frac{1}{4} \\cdot \\frac{\\sqrt{3}}{2} = \\frac{\\sqrt{3}}{8}.\n\\]\n\nTherefore,\n\\[\nQ = \\frac{\\sqrt{3}}{2} \\cdot \\frac{\\sqrt{3}}{8} = \\frac{3}{16}.\n\\]\n\nSquaring gives the final product:\n\\[\nP = Q^2 = \\left(\\frac{3}{16}\\right)^2 = \\frac{9}{256}.\n\\]\n\nAnswer: \\frac{9}{256}",
+     "prompt_tokens": 149,
+     "completion_tokens": 1274,
+     "seconds": 13.804547208012082,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The product can be simplified using the identity \\(\\sin(180^\\circ - x) = \\sin x\\):\n\n\\[\n\\sin 100^\\circ = \\sin 80^\\circ,\\quad \\sin 120^\\circ = \\sin 60^\\circ,\\quad \\sin 140^\\circ = \\sin 40^\\circ,\\quad \\sin 160^\\circ = \\sin 20^\\circ.\n\\]\n\nThus the original product becomes\n\\[\n(\\sin 20^\\circ \\sin 40^\\circ \\sin 60^\\circ \\sin 80^\\circ)^2.\n\\]\n\nNow evaluate \\(\\sin 20^\\circ \\sin 40^\\circ \\sin 80^\\circ\\). Using the identity \\(\\sin\\theta \\sin(60^\\circ - \\theta) \\sin(60^\\circ + \\theta) = \\frac{1}{4}\\sin 3\\theta\\) with \\(\\theta = 20^\\circ\\) gives\n\\[\n\\sin 20^\\circ \\sin 40^\\circ \\sin 80^\\circ = \\frac{1}{4}\\sin 60^\\circ = \\frac{\\sqrt{3}}{8}.\n\\]\n\nMultiply by \\(\\sin 60^\\circ = \\frac{\\sqrt{3}}{2}\\):\n\\[\n\\sin 20^\\circ \\sin 40^\\circ \\sin 60^\\circ \\sin 80^\\circ = \\frac{\\sqrt{3}}{8} \\cdot \\frac{\\sqrt{3}}{2} = \\frac{3}{16}.\n\\]\n\nSquaring this result yields the original product:\n\\[\n\\left(\\frac{3}{16}\\right)^2 = \\frac{9}{256}.\n\\]\n\nAnswer: \\frac{9}{256}",
+     "prompt_tokens": 149,
+     "completion_tokens": 1732,
+     "seconds": 18.950755333004054,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The product can be simplified using the identity \\(\\sin(180^\\circ - x) = \\sin x\\):\n\n\\[\n\\sin 100^\\circ = \\sin 80^\\circ,\\quad \\sin 120^\\circ = \\sin 60^\\circ,\\quad \\sin 140^\\circ = \\sin 40^\\circ,\\quad \\sin 160^\\circ = \\sin 20^\\circ.\n\\]\n\nThus the original product becomes:\n\n\\[\nP = (\\sin 20^\\circ \\sin 40^\\circ \\sin 60^\\circ \\sin 80^\\circ)^2.\n\\]\n\nWe first compute \\(\\sin 20^\\circ \\sin 40^\\circ \\sin 80^\\circ\\). Using the identity \\(\\sin x \\sin(60^\\circ - x) \\sin(60^\\circ + x) = \\frac{1}{4}\\sin 3x\\) with \\(x = 20^\\circ\\):\n\n\\[\n\\sin 20^\\circ \\sin 40^\\circ \\sin 80^\\circ = \\sin 20^\\circ \\sin(60^\\circ - 20^\\circ) \\sin(60^\\circ + 20^\\circ) = \\frac{1}{4}\\sin 60^\\circ = \\frac{1}{4} \\cdot \\frac{\\sqrt{3}}{2} = \\frac{\\sqrt{3}}{8}.\n\\]\n\nNow multiply by \\(\\sin 60^\\circ = \\frac{\\sqrt{3}}{2}\\):\n\n\\[\n\\sin 20^\\circ \\sin 40^\\circ \\sin 60^\\circ \\sin 80^\\circ = \\frac{\\sqrt{3}}{8} \\cdot \\frac{\\sqrt{3}}{2} = \\frac{3}{16}.\n\\]\n\nFinally, square the result:\n\n\\[\nP = \\left(\\frac{3}{16}\\right)^2 = \\frac{9}{256}.\n\\]\n\nAnswer: \\frac{9}{256}",
+     "prompt_tokens": 149,
+     "completion_tokens": 1203,
+     "seconds": 10.080151666945312,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "test/precalculus/190.json",
+   "repeat": 2,
+   "gold": "\\frac{9}{256}",
+   "predicted": "\\frac{9}{256}",
+   "correct": true,
+   "prompt_tokens": 447,
+   "completion_tokens": 4101,
+   "total_tokens": 4548,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 38.58695658296347,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "9/256",
+     "9/256",
+     "9/256"
+    ],
+    "votes": {
+     "9/256": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "The product can be simplified using the identity \\(\\sin(180^\\circ - x) = \\sin x\\):\n\n\\[\n\\sin 100^\\circ = \\sin 80^\\circ,\\quad \\sin 120^\\circ = \\sin 60^\\circ,\\quad \\sin 140^\\circ = \\sin 40^\\circ,\\quad \\sin 160^\\circ = \\sin 20^\\circ.\n\\]\n\nThus the original product becomes\n\n\\[\nP = (\\sin 20^\\circ \\sin 40^\\circ \\sin 60^\\circ \\sin 80^\\circ)^2.\n\\]\n\nWe first compute \\(Q = \\sin 20^\\circ \\sin 40^\\circ \\sin 60^\\circ \\sin 80^\\circ\\). Using \\(\\sin 60^\\circ = \\frac{\\sqrt{3}}{2}\\) and the triple-angle identity \\(\\sin x \\sin(60^\\circ - x) \\sin(60^\\circ + x) = \\frac{1}{4}\\sin 3x\\) with \\(x = 20^\\circ\\):\n\n\\[\n\\sin 20^\\circ \\sin 40^\\circ \\sin 80^\\circ = \\frac{1}{4}\\sin 60^\\circ = \\frac{\\sqrt{3}}{8}.\n\\]\n\nTherefore,\n\n\\[\nQ = \\frac{\\sqrt{3}}{2} \\cdot \\frac{\\sqrt{3}}{8} = \\frac{3}{16}.\n\\]\n\nSquaring gives\n\n\\[\nP = \\left(\\frac{3}{16}\\right)^2 = \\frac{9}{256}.\n\\]\n\nAnswer: \\(\\frac{9}{256}\\)",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The product can be simplified using the identity \\(\\sin(180^\\circ - x) = \\sin x\\):\n\n\\[\n\\sin 100^\\circ = \\sin 80^\\circ,\\quad \\sin 120^\\circ = \\sin 60^\\circ,\\quad \\sin 140^\\circ = \\sin 40^\\circ,\\quad \\sin 160^\\circ = \\sin 20^\\circ.\n\\]\n\nThus the original product becomes\n\n\\[\nP = (\\sin 20^\\circ \\sin 40^\\circ \\sin 60^\\circ \\sin 80^\\circ)^2.\n\\]\n\nWe first compute \\(Q = \\sin 20^\\circ \\sin 40^\\circ \\sin 60^\\circ \\sin 80^\\circ\\). Using \\(\\sin 60^\\circ = \\frac{\\sqrt{3}}{2}\\) and the triple-angle identity \\(\\sin x \\sin(60^\\circ - x) \\sin(60^\\circ + x) = \\frac{1}{4}\\sin 3x\\) with \\(x = 20^\\circ\\):\n\n\\[\n\\sin 20^\\circ \\sin 40^\\circ \\sin 80^\\circ = \\frac{1}{4}\\sin 60^\\circ = \\frac{\\sqrt{3}}{8}.\n\\]\n\nTherefore,\n\n\\[\nQ = \\frac{\\sqrt{3}}{2} \\cdot \\frac{\\sqrt{3}}{8} = \\frac{3}{16}.\n\\]\n\nSquaring gives\n\n\\[\nP = \\left(\\frac{3}{16}\\right)^2 = \\frac{9}{256}.\n\\]\n\nAnswer: \\(\\frac{9}{256}\\)",
+     "prompt_tokens": 149,
+     "completion_tokens": 1202,
+     "seconds": 13.304081290960312,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The given product is:\n\n\\[\n\\sin 20^\\circ \\sin 40^\\circ \\sin 60^\\circ \\sin 80^\\circ \\sin 100^\\circ \\sin 120^\\circ \\sin 140^\\circ \\sin 160^\\circ\n\\]\n\nUsing the identity \\(\\sin(180^\\circ - \\theta) = \\sin\\theta\\), we have:\n\\[\n\\sin 100^\\circ = \\sin 80^\\circ,\\quad \\sin 120^\\circ = \\sin 60^\\circ,\\quad \\sin 140^\\circ = \\sin 40^\\circ,\\quad \\sin 160^\\circ = \\sin 20^\\circ\n\\]\n\nThus the product becomes:\n\\[\n(\\sin 20^\\circ \\sin 40^\\circ \\sin 60^\\circ \\sin 80^\\circ)^2\n\\]\n\nNow compute the inner product \\(Q = \\sin 20^\\circ \\sin 40^\\circ \\sin 60^\\circ \\sin 80^\\circ\\). Using \\(\\sin 60^\\circ = \\frac{\\sqrt{3}}{2}\\) and the triple-angle product formula \\(\\sin\\theta \\sin(60^\\circ - \\theta) \\sin(60^\\circ + \\theta) = \\frac{1}{4}\\sin 3\\theta\\) with \\(\\theta = 20^\\circ\\):\n\\[\n\\sin 20^\\circ \\sin 40^\\circ \\sin 80^\\circ = \\sin 20^\\circ \\sin(60^\\circ - 20^\\circ) \\sin(60^\\circ + 20^\\circ) = \\frac{1}{4}\\sin 60^\\circ = \\frac{1}{4}\\cdot\\frac{\\sqrt{3}}{2} = \\frac{\\sqrt{3}}{8}\n\\]\n\nTherefore:\n\\[\nQ = \\frac{\\sqrt{3}}{2} \\cdot \\frac{\\sqrt{3}}{8} = \\frac{3}{16}\n\\]\n\nSquaring gives the final product:\n\\[\n\\left(\\frac{3}{16}\\right)^2 = \\frac{9}{256}\n\\]\n\n(Equivalently, recognizing the angles as \\(k\\pi/9\\) for \\(k=1\\) to \\(8\\) and using the known product \\(\\prod_{k=1}^{n-1}\\sin\\frac{k\\pi}{n} = \\frac{n}{2^{n-1}}\\) with \\(n=9\\) yields the same result.)\n\nAnswer: \\frac{9}{256}",
+     "prompt_tokens": 149,
+     "completion_tokens": 1644,
+     "seconds": 13.782912124996074,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The given product is:\n\n\\[\nP = \\sin 20^\\circ \\sin 40^\\circ \\sin 60^\\circ \\sin 80^\\circ \\sin 100^\\circ \\sin 120^\\circ \\sin 140^\\circ \\sin 160^\\circ\n\\]\n\nUsing the identity \\(\\sin(180^\\circ - \\theta) = \\sin \\theta\\), we have:\n\\[\n\\sin 100^\\circ = \\sin 80^\\circ,\\quad \\sin 120^\\circ = \\sin 60^\\circ,\\quad \\sin 140^\\circ = \\sin 40^\\circ,\\quad \\sin 160^\\circ = \\sin 20^\\circ\n\\]\nThus the product becomes:\n\\[\nP = \\bigl(\\sin 20^\\circ \\sin 40^\\circ \\sin 60^\\circ \\sin 80^\\circ\\bigr)^2\n\\]\n\nNow compute the inner product \\(Q = \\sin 20^\\circ \\sin 40^\\circ \\sin 80^\\circ\\). Using the identity \\(\\sin x \\sin(60^\\circ - x) \\sin(60^\\circ + x) = \\frac{1}{4}\\sin 3x\\) with \\(x = 20^\\circ\\):\n\\[\n\\sin 20^\\circ \\sin 40^\\circ \\sin 80^\\circ = \\frac{1}{4}\\sin 60^\\circ = \\frac{1}{4} \\cdot \\frac{\\sqrt{3}}{2} = \\frac{\\sqrt{3}}{8}\n\\]\n\nIncluding \\(\\sin 60^\\circ = \\frac{\\sqrt{3}}{2}\\):\n\\[\nQ = \\frac{\\sqrt{3}}{2} \\cdot \\frac{\\sqrt{3}}{8} = \\frac{3}{16}\n\\]\n\nFinally, squaring this gives:\n\\[\nP = Q^2 = \\left(\\frac{3}{16}\\right)^2 = \\frac{9}{256}\n\\]\n\nAnswer: \\frac{9}{256}",
+     "prompt_tokens": 149,
+     "completion_tokens": 1255,
+     "seconds": 11.485545750008896,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "test/precalculus/190.json",
+   "repeat": 3,
+   "gold": "\\frac{9}{256}",
+   "predicted": "\\frac{9}{256}",
+   "correct": true,
+   "prompt_tokens": 447,
+   "completion_tokens": 4625,
+   "total_tokens": 5072,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 45.68406058300752,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "9/256",
+     "9/256",
+     "9/256"
+    ],
+    "votes": {
+     "9/256": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "The product can be simplified using the identity \\(\\sin(180^\\circ - x) = \\sin x\\):\n\n\\[\n\\sin 100^\\circ = \\sin 80^\\circ,\\quad \\sin 120^\\circ = \\sin 60^\\circ,\\quad \\sin 140^\\circ = \\sin 40^\\circ,\\quad \\sin 160^\\circ = \\sin 20^\\circ.\n\\]\n\nThus the original product becomes\n\n\\[\nP = (\\sin 20^\\circ \\sin 40^\\circ \\sin 60^\\circ \\sin 80^\\circ)^2.\n\\]\n\nLet \\(Q = \\sin 20^\\circ \\sin 40^\\circ \\sin 60^\\circ \\sin 80^\\circ\\). Since \\(\\sin 60^\\circ = \\frac{\\sqrt{3}}{2}\\), we have\n\n\\[\nQ = \\frac{\\sqrt{3}}{2} \\cdot \\sin 20^\\circ \\sin 40^\\circ \\sin 80^\\circ.\n\\]\n\nUsing the identity \\(\\sin\\theta \\sin(60^\\circ - \\theta) \\sin(60^\\circ + \\theta) = \\frac{1}{4}\\sin 3\\theta\\) with \\(\\theta = 20^\\circ\\):\n\n\\[\n\\sin 20^\\circ \\sin 40^\\circ \\sin 80^\\circ = \\frac{1}{4}\\sin 60^\\circ = \\frac{1}{4} \\cdot \\frac{\\sqrt{3}}{2} = \\frac{\\sqrt{3}}{8}.\n\\]\n\nTherefore,\n\n\\[\nQ = \\frac{\\sqrt{3}}{2} \\cdot \\frac{\\sqrt{3}}{8} = \\frac{3}{16}.\n\\]\n\nFinally,\n\n\\[\nP = Q^2 = \\left(\\frac{3}{16}\\right)^2 = \\frac{9}{256}.\n\\]\n\nAnswer: \\frac{9}{256}",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The product can be simplified using the identity \\(\\sin(180^\\circ - x) = \\sin x\\):\n\n\\[\n\\sin 100^\\circ = \\sin 80^\\circ,\\quad \\sin 120^\\circ = \\sin 60^\\circ,\\quad \\sin 140^\\circ = \\sin 40^\\circ,\\quad \\sin 160^\\circ = \\sin 20^\\circ.\n\\]\n\nThus the original product becomes\n\n\\[\nP = (\\sin 20^\\circ \\sin 40^\\circ \\sin 60^\\circ \\sin 80^\\circ)^2.\n\\]\n\nLet \\(Q = \\sin 20^\\circ \\sin 40^\\circ \\sin 60^\\circ \\sin 80^\\circ\\). Since \\(\\sin 60^\\circ = \\frac{\\sqrt{3}}{2}\\), we have\n\n\\[\nQ = \\frac{\\sqrt{3}}{2} \\cdot \\sin 20^\\circ \\sin 40^\\circ \\sin 80^\\circ.\n\\]\n\nUsing the identity \\(\\sin\\theta \\sin(60^\\circ - \\theta) \\sin(60^\\circ + \\theta) = \\frac{1}{4}\\sin 3\\theta\\) with \\(\\theta = 20^\\circ\\):\n\n\\[\n\\sin 20^\\circ \\sin 40^\\circ \\sin 80^\\circ = \\frac{1}{4}\\sin 60^\\circ = \\frac{1}{4} \\cdot \\frac{\\sqrt{3}}{2} = \\frac{\\sqrt{3}}{8}.\n\\]\n\nTherefore,\n\n\\[\nQ = \\frac{\\sqrt{3}}{2} \\cdot \\frac{\\sqrt{3}}{8} = \\frac{3}{16}.\n\\]\n\nFinally,\n\n\\[\nP = Q^2 = \\left(\\frac{3}{16}\\right)^2 = \\frac{9}{256}.\n\\]\n\nAnswer: \\frac{9}{256}",
+     "prompt_tokens": 149,
+     "completion_tokens": 1932,
+     "seconds": 23.150418791978154,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The product is:\n\n\\[\nP = \\sin 20^\\circ \\sin 40^\\circ \\sin 60^\\circ \\sin 80^\\circ \\sin 100^\\circ \\sin 120^\\circ \\sin 140^\\circ \\sin 160^\\circ.\n\\]\n\nUsing \\(\\sin(180^\\circ - x) = \\sin x\\), we have \\(\\sin 100^\\circ = \\sin 80^\\circ\\), \\(\\sin 120^\\circ = \\sin 60^\\circ\\), \\(\\sin 140^\\circ = \\sin 40^\\circ\\), \\(\\sin 160^\\circ = \\sin 20^\\circ\\). Thus:\n\n\\[\nP = (\\sin 20^\\circ \\sin 40^\\circ \\sin 60^\\circ \\sin 80^\\circ)^2.\n\\]\n\nLet \\(Q = \\sin 20^\\circ \\sin 40^\\circ \\sin 60^\\circ \\sin 80^\\circ\\). Using \\(\\sin 60^\\circ = \\frac{\\sqrt{3}}{2}\\) and the identity \\(\\sin x \\sin(60^\\circ - x) \\sin(60^\\circ + x) = \\frac{1}{4}\\sin 3x\\) with \\(x = 20^\\circ\\):\n\n\\[\n\\sin 20^\\circ \\sin 40^\\circ \\sin 80^\\circ = \\frac{1}{4}\\sin 60^\\circ = \\frac{1}{4} \\cdot \\frac{\\sqrt{3}}{2} = \\frac{\\sqrt{3}}{8}.\n\\]\n\nTherefore,\n\n\\[\nQ = \\frac{\\sqrt{3}}{2} \\cdot \\frac{\\sqrt{3}}{8} = \\frac{3}{16}.\n\\]\n\nFinally,\n\n\\[\nP = Q^2 = \\left(\\frac{3}{16}\\right)^2 = \\frac{9}{256}.\n\\]\n\nAnswer: \\frac{9}{256}",
+     "prompt_tokens": 149,
+     "completion_tokens": 1287,
+     "seconds": 10.648777541005984,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The product is:\n\n\\[\n\\sin 20^\\circ \\sin 40^\\circ \\sin 60^\\circ \\sin 80^\\circ \\sin 100^\\circ \\sin 120^\\circ \\sin 140^\\circ \\sin 160^\\circ\n\\]\n\nUsing the identity \\(\\sin(180^\\circ - \\theta) = \\sin \\theta\\), we have:\n\\[\n\\sin 100^\\circ = \\sin 80^\\circ,\\quad \\sin 120^\\circ = \\sin 60^\\circ,\\quad \\sin 140^\\circ = \\sin 40^\\circ,\\quad \\sin 160^\\circ = \\sin 20^\\circ\n\\]\n\nThus the product becomes:\n\\[\n(\\sin 20^\\circ \\sin 40^\\circ \\sin 60^\\circ \\sin 80^\\circ)^2\n\\]\n\nNow compute \\(Q = \\sin 20^\\circ \\sin 40^\\circ \\sin 60^\\circ \\sin 80^\\circ\\).  Since \\(\\sin 60^\\circ = \\frac{\\sqrt{3}}{2}\\),\n\\[\nQ = \\frac{\\sqrt{3}}{2} \\cdot \\sin 20^\\circ \\sin 40^\\circ \\sin 80^\\circ\n\\]\n\nUsing the triple-angle identity \\(\\sin \\theta \\sin (60^\\circ - \\theta) \\sin (60^\\circ + \\theta) = \\frac{1}{4} \\sin 3\\theta\\) with \\(\\theta = 20^\\circ\\):\n\\[\n\\sin 20^\\circ \\sin 40^\\circ \\sin 80^\\circ = \\sin 20^\\circ \\sin (60^\\circ - 20^\\circ) \\sin (60^\\circ + 20^\\circ) = \\frac{1}{4} \\sin 60^\\circ = \\frac{1}{4} \\cdot \\frac{\\sqrt{3}}{2} = \\frac{\\sqrt{3}}{8}\n\\]\n\nTherefore,\n\\[\nQ = \\frac{\\sqrt{3}}{2} \\cdot \\frac{\\sqrt{3}}{8} = \\frac{3}{16}\n\\]\n\nSquaring gives the final product:\n\\[\nQ^2 = \\left(\\frac{3}{16}\\right)^2 = \\frac{9}{256}\n\\]\n\nAnswer: \\frac{9}{256}",
+     "prompt_tokens": 149,
+     "completion_tokens": 1406,
+     "seconds": 11.873245374998078,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "test/precalculus/190.json",
+   "repeat": 4,
+   "gold": "\\frac{9}{256}",
+   "predicted": "\\frac{9}{256}",
+   "correct": true,
+   "prompt_tokens": 447,
+   "completion_tokens": 4540,
+   "total_tokens": 4987,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 43.178808750002645,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "9/256",
+     "9/256",
+     "9/256"
+    ],
+    "votes": {
+     "9/256": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "The given product is \\(\\sin 20^\\circ \\sin 40^\\circ \\sin 60^\\circ \\sin 80^\\circ \\sin 100^\\circ \\sin 120^\\circ \\sin 140^\\circ \\sin 160^\\circ\\).\n\nNotice that \\(\\sin 100^\\circ = \\sin 80^\\circ\\), \\(\\sin 120^\\circ = \\sin 60^\\circ\\), \\(\\sin 140^\\circ = \\sin 40^\\circ\\), and \\(\\sin 160^\\circ = \\sin 20^\\circ\\). Thus the product becomes\n\\[\n(\\sin 20^\\circ \\sin 40^\\circ \\sin 60^\\circ \\sin 80^\\circ)^2.\n\\]\n\nNow evaluate \\(\\sin 20^\\circ \\sin 40^\\circ \\sin 80^\\circ\\). Using the identity \\(\\sin x \\sin(60^\\circ - x) \\sin(60^\\circ + x) = \\frac{1}{4}\\sin 3x\\) with \\(x = 20^\\circ\\):\n\\[\n\\sin 20^\\circ \\sin 40^\\circ \\sin 80^\\circ = \\sin 20^\\circ \\sin(60^\\circ - 20^\\circ) \\sin(60^\\circ + 20^\\circ) = \\frac{1}{4}\\sin 60^\\circ = \\frac{1}{4} \\cdot \\frac{\\sqrt{3}}{2} = \\frac{\\sqrt{3}}{8}.\n\\]\n\nMultiply by \\(\\sin 60^\\circ = \\frac{\\sqrt{3}}{2}\\):\n\\[\n\\sin 20^\\circ \\sin 40^\\circ \\sin 60^\\circ \\sin 80^\\circ = \\frac{\\sqrt{3}}{8} \\cdot \\frac{\\sqrt{3}}{2} = \\frac{3}{16}.\n\\]\n\nSquare the result:\n\\[\n\\left(\\frac{3}{16}\\right)^2 = \\frac{9}{256}.\n\\]\n\nAnswer: \\(\\frac{9}{256}\\)",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The given product is \\(\\sin 20^\\circ \\sin 40^\\circ \\sin 60^\\circ \\sin 80^\\circ \\sin 100^\\circ \\sin 120^\\circ \\sin 140^\\circ \\sin 160^\\circ\\).\n\nNotice that \\(\\sin 100^\\circ = \\sin 80^\\circ\\), \\(\\sin 120^\\circ = \\sin 60^\\circ\\), \\(\\sin 140^\\circ = \\sin 40^\\circ\\), and \\(\\sin 160^\\circ = \\sin 20^\\circ\\). Thus the product becomes\n\\[\n(\\sin 20^\\circ \\sin 40^\\circ \\sin 60^\\circ \\sin 80^\\circ)^2.\n\\]\n\nNow evaluate \\(\\sin 20^\\circ \\sin 40^\\circ \\sin 80^\\circ\\). Using the identity \\(\\sin x \\sin(60^\\circ - x) \\sin(60^\\circ + x) = \\frac{1}{4}\\sin 3x\\) with \\(x = 20^\\circ\\):\n\\[\n\\sin 20^\\circ \\sin 40^\\circ \\sin 80^\\circ = \\sin 20^\\circ \\sin(60^\\circ - 20^\\circ) \\sin(60^\\circ + 20^\\circ) = \\frac{1}{4}\\sin 60^\\circ = \\frac{1}{4} \\cdot \\frac{\\sqrt{3}}{2} = \\frac{\\sqrt{3}}{8}.\n\\]\n\nMultiply by \\(\\sin 60^\\circ = \\frac{\\sqrt{3}}{2}\\):\n\\[\n\\sin 20^\\circ \\sin 40^\\circ \\sin 60^\\circ \\sin 80^\\circ = \\frac{\\sqrt{3}}{8} \\cdot \\frac{\\sqrt{3}}{2} = \\frac{3}{16}.\n\\]\n\nSquare the result:\n\\[\n\\left(\\frac{3}{16}\\right)^2 = \\frac{9}{256}.\n\\]\n\nAnswer: \\(\\frac{9}{256}\\)",
+     "prompt_tokens": 149,
+     "completion_tokens": 1723,
+     "seconds": 16.991921708977316,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The product can be simplified using the identity \\(\\sin(180^\\circ - x) = \\sin x\\):\n\n\\[\n\\sin 100^\\circ = \\sin 80^\\circ,\\quad \\sin 120^\\circ = \\sin 60^\\circ,\\quad \\sin 140^\\circ = \\sin 40^\\circ,\\quad \\sin 160^\\circ = \\sin 20^\\circ.\n\\]\n\nThus the original product becomes:\n\n\\[\nP = (\\sin 20^\\circ \\sin 40^\\circ \\sin 60^\\circ \\sin 80^\\circ)^2.\n\\]\n\nLet \\(Q = \\sin 20^\\circ \\sin 40^\\circ \\sin 60^\\circ \\sin 80^\\circ\\). Using \\(\\sin 60^\\circ = \\frac{\\sqrt{3}}{2}\\) and the triple-angle identity \\(\\sin x \\sin(60^\\circ - x) \\sin(60^\\circ + x) = \\frac{1}{4}\\sin 3x\\) with \\(x = 20^\\circ\\):\n\n\\[\n\\sin 20^\\circ \\sin 40^\\circ \\sin 80^\\circ = \\sin 20^\\circ \\sin(60^\\circ - 20^\\circ) \\sin(60^\\circ + 20^\\circ) = \\frac{1}{4}\\sin 60^\\circ = \\frac{1}{4}\\cdot\\frac{\\sqrt{3}}{2} = \\frac{\\sqrt{3}}{8}.\n\\]\n\nTherefore,\n\n\\[\nQ = \\frac{\\sqrt{3}}{2} \\cdot \\frac{\\sqrt{3}}{8} = \\frac{3}{16}.\n\\]\n\nSquaring gives:\n\n\\[\nP = Q^2 = \\left(\\frac{3}{16}\\right)^2 = \\frac{9}{256}.\n\\]\n\nAnswer: \\frac{9}{256}",
+     "prompt_tokens": 149,
+     "completion_tokens": 1084,
+     "seconds": 10.951976665994152,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The product can be simplified by noting that \\(\\sin(180^\\circ - x) = \\sin x\\):\n\n\\[\n\\sin 100^\\circ = \\sin 80^\\circ,\\quad \\sin 120^\\circ = \\sin 60^\\circ,\\quad \\sin 140^\\circ = \\sin 40^\\circ,\\quad \\sin 160^\\circ = \\sin 20^\\circ.\n\\]\n\nThus the original product becomes\n\n\\[\nP = (\\sin 20^\\circ \\sin 40^\\circ \\sin 60^\\circ \\sin 80^\\circ)^2.\n\\]\n\nNow use the identity \\(\\sin x \\sin(60^\\circ - x) \\sin(60^\\circ + x) = \\frac{1}{4}\\sin 3x\\) with \\(x = 20^\\circ\\):\n\n\\[\n\\sin 20^\\circ \\sin 40^\\circ \\sin 80^\\circ = \\frac{1}{4}\\sin 60^\\circ = \\frac{1}{4}\\cdot\\frac{\\sqrt{3}}{2} = \\frac{\\sqrt{3}}{8}.\n\\]\n\nMultiply by \\(\\sin 60^\\circ = \\frac{\\sqrt{3}}{2}\\):\n\n\\[\n\\sin 20^\\circ \\sin 40^\\circ \\sin 60^\\circ \\sin 80^\\circ = \\frac{\\sqrt{3}}{8} \\cdot \\frac{\\sqrt{3}}{2} = \\frac{3}{16}.\n\\]\n\nSquaring gives\n\n\\[\nP = \\left(\\frac{3}{16}\\right)^2 = \\frac{9}{256}.\n\\]\n\n(Equivalently, the product is \\(\\prod_{k=1}^{8} \\sin\\left(\\frac{k\\pi}{9}\\right) = \\frac{9}{2^8} = \\frac{9}{256}\\).)\n\nAnswer: \\frac{9}{256}",
+     "prompt_tokens": 149,
+     "completion_tokens": 1733,
+     "seconds": 15.222319583990611,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "test/counting_and_probability/282.json",
+   "repeat": 0,
+   "gold": "\\frac{1}{2}",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 2427,
+   "completion_tokens": 7998,
+   "total_tokens": 10425,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 84.97375770803774,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     null,
+     null,
+     null
+    ],
+    "votes": {},
+    "agreement": 0.0
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 809,
+     "completion_tokens": 2666,
+     "seconds": 35.04683487501461,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 809,
+     "completion_tokens": 2666,
+     "seconds": 25.67797591595445,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 809,
+     "completion_tokens": 2666,
+     "seconds": 24.23601737502031,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/counting_and_probability/282.json",
+   "repeat": 1,
+   "gold": "\\frac{1}{2}",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 2427,
+   "completion_tokens": 7998,
+   "total_tokens": 10425,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 111.46209700003965,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     null,
+     null,
+     null
+    ],
+    "votes": {},
+    "agreement": 0.0
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 809,
+     "completion_tokens": 2666,
+     "seconds": 25.13327237498015,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 809,
+     "completion_tokens": 2666,
+     "seconds": 64.51138895895565,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 809,
+     "completion_tokens": 2666,
+     "seconds": 21.80586508300621,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/counting_and_probability/282.json",
+   "repeat": 2,
+   "gold": "\\frac{1}{2}",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 2427,
+   "completion_tokens": 7998,
+   "total_tokens": 10425,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 70.65668370801723,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     null,
+     null,
+     null
+    ],
+    "votes": {},
+    "agreement": 0.0
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 809,
+     "completion_tokens": 2666,
+     "seconds": 22.829344791010953,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 809,
+     "completion_tokens": 2666,
+     "seconds": 29.59120308398269,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 809,
+     "completion_tokens": 2666,
+     "seconds": 18.22406920895446,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/counting_and_probability/282.json",
+   "repeat": 3,
+   "gold": "\\frac{1}{2}",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 2427,
+   "completion_tokens": 7998,
+   "total_tokens": 10425,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 215.549164749973,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     null,
+     null,
+     null
+    ],
+    "votes": {},
+    "agreement": 0.0
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 809,
+     "completion_tokens": 2666,
+     "seconds": 34.015238584019244,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 809,
+     "completion_tokens": 2666,
+     "seconds": 91.82019216695335,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 809,
+     "completion_tokens": 2666,
+     "seconds": 89.70077112497529,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/counting_and_probability/282.json",
+   "repeat": 4,
+   "gold": "\\frac{1}{2}",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 2427,
+   "completion_tokens": 7998,
+   "total_tokens": 10425,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 87.55212841602042,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     null,
+     null,
+     null
+    ],
+    "votes": {},
+    "agreement": 0.0
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 809,
+     "completion_tokens": 2666,
+     "seconds": 28.318747459037695,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 809,
+     "completion_tokens": 2666,
+     "seconds": 33.130550500005484,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 809,
+     "completion_tokens": 2666,
+     "seconds": 26.090158208971843,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/precalculus/1300.json",
+   "repeat": 0,
+   "gold": "\\begin{pmatrix} -1/3 \\\\ 2/3 \\\\ 5/3 \\end{pmatrix}",
+   "predicted": "\\begin{pmatrix} -\\frac{1}{3} \\\\ \\frac{2}{3} \\\\ \\frac{5}{3} \\end{pmatrix}",
+   "correct": false,
+   "prompt_tokens": 489,
+   "completion_tokens": 3618,
+   "total_tokens": 4107,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 31.48483287502313,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "\\begin{pmatrix}-\\frac{1}{3}\\\\frac{2}{3}\\\\frac{5}{3}\\end{pmatrix}",
+     "\\begin{pmatrix}-\\frac{1}{3}\\\\frac{2}{3}\\\\frac{5}{3}\\end{pmatrix}",
+     "\\begin{pmatrix}-1/3\\2/3\\5/3\\end{pmatrix}"
+    ],
+    "votes": {
+     "\\begin{pmatrix}-\\frac{1}{3}\\\\frac{2}{3}\\\\frac{5}{3}\\end{pmatrix}": 2,
+     "\\begin{pmatrix}-1/3\\2/3\\5/3\\end{pmatrix}": 1
+    },
+    "agreement": 0.6666666666666666
+   },
+   "text": "We are given \\(\\mathbf{a} = \\begin{pmatrix} 1 \\\\ 1 \\\\ 1 \\end{pmatrix}\\) and need to find \\(\\mathbf{v} = \\begin{pmatrix} x \\\\ y \\\\ z \\end{pmatrix}\\) such that \\(\\mathbf{a} \\cdot \\mathbf{v} = 2\\) and \\(\\mathbf{a} \\times \\mathbf{v} = \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}\\).\n\nFirst, compute the dot product:\n\\[\n\\mathbf{a} \\cdot \\mathbf{v} = x + y + z = 2.\n\\]\n\nNext, compute the cross product \\(\\mathbf{a} \\times \\mathbf{v}\\):\n\\[\n\\mathbf{a} \\times \\mathbf{v} = \\begin{vmatrix} \\mathbf{i} & \\mathbf{j} & \\mathbf{k} \\\\ 1 & 1 & 1 \\\\ x & y & z \\end{vmatrix} = \\begin{pmatrix} z - y \\\\ x - z \\\\ y - x \\end{pmatrix}.\n\\]\nWe are given \\(\\mathbf{a} \\times \\mathbf{v} = \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}\\), so we have the system:\n\\[\n\\begin{cases}\nz - y = 1 \\\\\nx - z = -2 \\\\\ny - x = 1\n\\end{cases}\n\\]\n\nFrom \\(z - y = 1\\), we get \\(z = y + 1\\).\nFrom \\(x - z = -2\\), we get \\(x = z - 2 = (y + 1) - 2 = y - 1\\).\nThe third equation \\(y - x = 1\\) is consistent with \\(x = y - 1\\).\n\nNow substitute \\(x = y - 1\\) and \\(z = y + 1\\) into the sum equation \\(x + y + z = 2\\):\n\\[\n(y - 1) + y + (y + 1) = 3y = 2 \\quad\\Longrightarrow\\quad y = \\frac{2}{3}.\n\\]\nThen\n\\[\nx = y - 1 = \\frac{2}{3} - 1 = -\\frac{1}{3}, \\qquad\nz = y + 1 = \\frac{2}{3} + 1 = \\frac{5}{3}.\n\\]\n\nVerify:\n\\[\n\\mathbf{a} \\cdot \\mathbf{v} = -\\frac{1}{3} + \\frac{2}{3} + \\frac{5}{3} = \\frac{6}{3} = 2,\n\\]\n\\[\n\\mathbf{a} \\times \\mathbf{v} = \\begin{pmatrix} \\frac{5}{3} - \\frac{2}{3} \\\\[2pt] -\\frac{1}{3} - \\frac{5}{3} \\\\[2pt] \\frac{2}{3} - \\left(-\\frac{1}{3}\\right) \\end{pmatrix} = \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}.\n\\]\n\nAnswer: \\(\\begin{pmatrix} -\\frac{1}{3} \\\\ \\frac{2}{3} \\\\ \\frac{5}{3} \\end{pmatrix}\\)",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "We are given \\(\\mathbf{a} = \\begin{pmatrix} 1 \\\\ 1 \\\\ 1 \\end{pmatrix}\\) and need to find \\(\\mathbf{v} = \\begin{pmatrix} x \\\\ y \\\\ z \\end{pmatrix}\\) such that \\(\\mathbf{a} \\cdot \\mathbf{v} = 2\\) and \\(\\mathbf{a} \\times \\mathbf{v} = \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}\\).\n\nFirst, compute the dot product:\n\\[\n\\mathbf{a} \\cdot \\mathbf{v} = x + y + z = 2.\n\\]\n\nNext, compute the cross product \\(\\mathbf{a} \\times \\mathbf{v}\\):\n\\[\n\\mathbf{a} \\times \\mathbf{v} = \\begin{vmatrix} \\mathbf{i} & \\mathbf{j} & \\mathbf{k} \\\\ 1 & 1 & 1 \\\\ x & y & z \\end{vmatrix} = \\begin{pmatrix} z - y \\\\ x - z \\\\ y - x \\end{pmatrix}.\n\\]\nWe are given \\(\\mathbf{a} \\times \\mathbf{v} = \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}\\), so we have the system:\n\\[\n\\begin{cases}\nz - y = 1 \\\\\nx - z = -2 \\\\\ny - x = 1\n\\end{cases}\n\\]\n\nFrom \\(z - y = 1\\), we get \\(z = y + 1\\).\nFrom \\(x - z = -2\\), we get \\(x = z - 2 = (y + 1) - 2 = y - 1\\).\nThe third equation \\(y - x = 1\\) is consistent with \\(x = y - 1\\).\n\nNow substitute \\(x = y - 1\\) and \\(z = y + 1\\) into the sum equation \\(x + y + z = 2\\):\n\\[\n(y - 1) + y + (y + 1) = 3y = 2 \\quad\\Longrightarrow\\quad y = \\frac{2}{3}.\n\\]\nThen\n\\[\nx = y - 1 = \\frac{2}{3} - 1 = -\\frac{1}{3}, \\qquad\nz = y + 1 = \\frac{2}{3} + 1 = \\frac{5}{3}.\n\\]\n\nVerify:\n\\[\n\\mathbf{a} \\cdot \\mathbf{v} = -\\frac{1}{3} + \\frac{2}{3} + \\frac{5}{3} = \\frac{6}{3} = 2,\n\\]\n\\[\n\\mathbf{a} \\times \\mathbf{v} = \\begin{pmatrix} \\frac{5}{3} - \\frac{2}{3} \\\\[2pt] -\\frac{1}{3} - \\frac{5}{3} \\\\[2pt] \\frac{2}{3} - \\left(-\\frac{1}{3}\\right) \\end{pmatrix} = \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}.\n\\]\n\nAnswer: \\(\\begin{pmatrix} -\\frac{1}{3} \\\\ \\frac{2}{3} \\\\ \\frac{5}{3} \\end{pmatrix}\\)",
+     "prompt_tokens": 163,
+     "completion_tokens": 1250,
+     "seconds": 14.430295167025179,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The vector \\(\\mathbf{v} = \\begin{pmatrix} x \\\\ y \\\\ z \\end{pmatrix}\\) must satisfy \\(\\mathbf{a} \\cdot \\mathbf{v} = 2\\) and \\(\\mathbf{a} \\times \\mathbf{v} = \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}\\), with \\(\\mathbf{a} = \\begin{pmatrix} 1 \\\\ 1 \\\\ 1 \\end{pmatrix}\\).\n\nFirst, the dot product gives:\n\\[\nx + y + z = 2.\n\\]\n\nThe cross product \\(\\mathbf{a} \\times \\mathbf{v}\\) is computed as:\n\\[\n\\mathbf{a} \\times \\mathbf{v} = \\begin{pmatrix} z - y \\\\ x - z \\\\ y - x \\end{pmatrix} = \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}.\n\\]\nThis yields the system:\n\\[\n\\begin{cases}\nz - y = 1 \\\\\nx - z = -2 \\\\\ny - x = 1\n\\end{cases}\n\\]\n\nFrom the first equation, \\(z = y + 1\\). Substituting into the second gives \\(x = z - 2 = y - 1\\). The third equation becomes \\(y - (y - 1) = 1\\), which is consistent.\n\nUsing \\(x + y + z = 2\\) with \\(x = y - 1\\) and \\(z = y + 1\\):\n\\[\n(y - 1) + y + (y + 1) = 3y = 2 \\implies y = \\frac{2}{3}.\n\\]\nThen \\(x = \\frac{2}{3} - 1 = -\\frac{1}{3}\\) and \\(z = \\frac{2}{3} + 1 = \\frac{5}{3}\\).\n\nThus the vector \\(\\mathbf{v}\\) is \\(\\begin{pmatrix} -\\frac{1}{3} \\\\ \\frac{2}{3} \\\\ \\frac{5}{3} \\end{pmatrix}\\).\n\nAnswer: \\begin{pmatrix} -\\frac{1}{3} \\\\ \\frac{2}{3} \\\\ \\frac{5}{3} \\end{pmatrix}",
+     "prompt_tokens": 163,
+     "completion_tokens": 1118,
+     "seconds": 7.1645292089669965,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The vector \\(\\mathbf{v} = \\begin{pmatrix} x \\\\ y \\\\ z \\end{pmatrix}\\) must satisfy \\(\\mathbf{a} \\cdot \\mathbf{v} = 2\\) and \\(\\mathbf{a} \\times \\mathbf{v} = \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}\\), with \\(\\mathbf{a} = \\begin{pmatrix} 1 \\\\ 1 \\\\ 1 \\end{pmatrix}\\).\n\nFirst, compute the cross product:\n\\[\n\\mathbf{a} \\times \\mathbf{v} = \\begin{pmatrix} 1 \\\\ 1 \\\\ 1 \\end{pmatrix} \\times \\begin{pmatrix} x \\\\ y \\\\ z \\end{pmatrix} = \\begin{pmatrix} z - y \\\\ x - z \\\\ y - x \\end{pmatrix}.\n\\]\nSet this equal to \\(\\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}\\):\n\\[\n\\begin{cases}\nz - y = 1 \\\\\nx - z = -2 \\\\\ny - x = 1\n\\end{cases}\n\\]\nThe third equation is consistent with the first two. Solve for \\(x\\) and \\(y\\) in terms of \\(z\\):\n\\[\ny = z - 1, \\quad x = z - 2.\n\\]\n\nNow use the dot product condition \\(\\mathbf{a} \\cdot \\mathbf{v} = x + y + z = 2\\):\n\\[\n(z - 2) + (z - 1) + z = 3z - 3 = 2 \\implies 3z = 5 \\implies z = \\frac{5}{3}.\n\\]\nThen\n\\[\nx = \\frac{5}{3} - 2 = -\\frac{1}{3}, \\qquad y = \\frac{5}{3} - 1 = \\frac{2}{3}.\n\\]\n\nThus,\n\\[\n\\mathbf{v} = \\begin{pmatrix} -\\frac{1}{3} \\\\[2pt] \\frac{2}{3} \\\\[2pt] \\frac{5}{3} \\end{pmatrix}.\n\\]\n\nAnswer: \\begin{pmatrix} -1/3 \\\\ 2/3 \\\\ 5/3 \\end{pmatrix}",
+     "prompt_tokens": 163,
+     "completion_tokens": 1250,
+     "seconds": 9.877223125018645,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "test/precalculus/1300.json",
+   "repeat": 1,
+   "gold": "\\begin{pmatrix} -1/3 \\\\ 2/3 \\\\ 5/3 \\end{pmatrix}",
+   "predicted": "\\begin{pmatrix} -1/3 \\\\ 2/3 \\\\ 5/3 \\end{pmatrix}",
+   "correct": true,
+   "prompt_tokens": 489,
+   "completion_tokens": 3960,
+   "total_tokens": 4449,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 29.445770416001324,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "\\begin{pmatrix}-1/3\\2/3\\5/3\\end{pmatrix}",
+     "\\begin{pmatrix}-1/3\\2/3\\5/3\\end{pmatrix}",
+     "\\begin{pmatrix}-\\frac{1}{3}\\\\frac{2}{3}\\\\frac{5}{3}\\end{pmatrix}"
+    ],
+    "votes": {
+     "\\begin{pmatrix}-1/3\\2/3\\5/3\\end{pmatrix}": 2,
+     "\\begin{pmatrix}-\\frac{1}{3}\\\\frac{2}{3}\\\\frac{5}{3}\\end{pmatrix}": 1
+    },
+    "agreement": 0.6666666666666666
+   },
+   "text": "To find the vector \\(\\mathbf{v} = \\begin{pmatrix} x \\\\ y \\\\ z \\end{pmatrix}\\) satisfying \\(\\mathbf{a} \\cdot \\mathbf{v} = 2\\) and \\(\\mathbf{a} \\times \\mathbf{v} = \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}\\) with \\(\\mathbf{a} = \\begin{pmatrix} 1 \\\\ 1 \\\\ 1 \\end{pmatrix}\\), we set up the equations:\n\n1. Dot product: \\(\\mathbf{a} \\cdot \\mathbf{v} = x + y + z = 2\\).\n\n2. Cross product: \\(\\mathbf{a} \\times \\mathbf{v} = \\begin{pmatrix} z - y \\\\ x - z \\\\ y - x \\end{pmatrix} = \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}\\), giving:\n   - \\(z - y = 1\\)\n   - \\(x - z = -2\\)\n   - \\(y - x = 1\\)\n\nFrom the cross product equations: \\(z = y + 1\\) and \\(x = z - 2 = (y + 1) - 2 = y - 1\\). The third equation \\(y - x = 1\\) becomes \\(y - (y - 1) = 1\\), which is automatically satisfied.\n\nSubstitute into the dot product equation:\n\\[\nx + y + z = (y - 1) + y + (y + 1) = 3y = 2 \\implies y = \\frac{2}{3}.\n\\]\nThen \\(x = y - 1 = -\\frac{1}{3}\\) and \\(z = y + 1 = \\frac{5}{3}\\).\n\nThus, the vector is \\(\\begin{pmatrix} -1/3 \\\\ 2/3 \\\\ 5/3 \\end{pmatrix}\\).\n\nAnswer: \\begin{pmatrix} -1/3 \\\\ 2/3 \\\\ 5/3 \\end{pmatrix}",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "To find the vector \\(\\mathbf{v} = \\begin{pmatrix} x \\\\ y \\\\ z \\end{pmatrix}\\) satisfying \\(\\mathbf{a} \\cdot \\mathbf{v} = 2\\) and \\(\\mathbf{a} \\times \\mathbf{v} = \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}\\) with \\(\\mathbf{a} = \\begin{pmatrix} 1 \\\\ 1 \\\\ 1 \\end{pmatrix}\\), we set up the equations:\n\n1. Dot product: \\(\\mathbf{a} \\cdot \\mathbf{v} = x + y + z = 2\\).\n\n2. Cross product: \\(\\mathbf{a} \\times \\mathbf{v} = \\begin{pmatrix} z - y \\\\ x - z \\\\ y - x \\end{pmatrix} = \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}\\), giving:\n   - \\(z - y = 1\\)\n   - \\(x - z = -2\\)\n   - \\(y - x = 1\\)\n\nFrom the cross product equations: \\(z = y + 1\\) and \\(x = z - 2 = (y + 1) - 2 = y - 1\\). The third equation \\(y - x = 1\\) becomes \\(y - (y - 1) = 1\\), which is automatically satisfied.\n\nSubstitute into the dot product equation:\n\\[\nx + y + z = (y - 1) + y + (y + 1) = 3y = 2 \\implies y = \\frac{2}{3}.\n\\]\nThen \\(x = y - 1 = -\\frac{1}{3}\\) and \\(z = y + 1 = \\frac{5}{3}\\).\n\nThus, the vector is \\(\\begin{pmatrix} -1/3 \\\\ 2/3 \\\\ 5/3 \\end{pmatrix}\\).\n\nAnswer: \\begin{pmatrix} -1/3 \\\\ 2/3 \\\\ 5/3 \\end{pmatrix}",
+     "prompt_tokens": 163,
+     "completion_tokens": 1290,
+     "seconds": 9.057133457972668,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "To find the vector \\(\\mathbf{v} = \\begin{pmatrix} x \\\\ y \\\\ z \\end{pmatrix}\\) such that \\(\\mathbf{a} \\cdot \\mathbf{v} = 2\\) and \\(\\mathbf{a} \\times \\mathbf{v} = \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}\\) with \\(\\mathbf{a} = \\begin{pmatrix} 1 \\\\ 1 \\\\ 1 \\end{pmatrix}\\):\n\n1. **Dot product condition:**\n   \\[\n   \\mathbf{a} \\cdot \\mathbf{v} = x + y + z = 2\n   \\]\n\n2. **Cross product condition:**\n   \\[\n   \\mathbf{a} \\times \\mathbf{v} = \\begin{pmatrix} 1 \\\\ 1 \\\\ 1 \\end{pmatrix} \\times \\begin{pmatrix} x \\\\ y \\\\ z \\end{pmatrix} = \\begin{pmatrix} z - y \\\\ x - z \\\\ y - x \\end{pmatrix} = \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}\n   \\]\n   This gives the system:\n   \\[\n   \\begin{cases}\n   z - y = 1 \\\\\n   x - z = -2 \\\\\n   y - x = 1\n   \\end{cases}\n   \\]\n\n3. **Solve the cross product equations:**\n   From \\(z - y = 1\\): \\(z = y + 1\\).\n   From \\(x - z = -2\\): \\(x = z - 2 = (y + 1) - 2 = y - 1\\).\n   Check \\(y - x = y - (y - 1) = 1\\), which is consistent.\n\n4. **Substitute into the dot product equation:**\n   \\[\n   x + y + z = (y - 1) + y + (y + 1) = 3y = 2 \\implies y = \\frac{2}{3}\n   \\]\n   Then \\(x = y - 1 = \\frac{2}{3} - 1 = -\\frac{1}{3}\\) and \\(z = y + 1 = \\frac{2}{3} + 1 = \\frac{5}{3}\\).\n\n5. **Verification:**\n   - Dot product: \\(-\\frac{1}{3} + \\frac{2}{3} + \\frac{5}{3} = \\frac{6}{3} = 2\\).\n   - Cross product: \\(\\begin{pmatrix} \\frac{5}{3} - \\frac{2}{3} \\\\ -\\frac{1}{3} - \\frac{5}{3} \\\\ \\frac{2}{3} - \\left(-\\frac{1}{3}\\right) \\end{pmatrix} = \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}\\).\n\nThus the vector \\(\\mathbf{v}\\) is \\(\\begin{pmatrix} -1/3 \\\\ 2/3 \\\\ 5/3 \\end{pmatrix}\\).\n\nAnswer: \\boxed{\\begin{pmatrix} -1/3 \\\\ 2/3 \\\\ 5/3 \\end{pmatrix}}",
+     "prompt_tokens": 163,
+     "completion_tokens": 1357,
+     "seconds": 10.130613917019218,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "The vector \\(\\mathbf{v} = \\begin{pmatrix} x \\\\ y \\\\ z \\end{pmatrix}\\) must satisfy \\(\\mathbf{a} \\cdot \\mathbf{v} = 2\\) and \\(\\mathbf{a} \\times \\mathbf{v} = \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}\\) with \\(\\mathbf{a} = \\begin{pmatrix} 1 \\\\ 1 \\\\ 1 \\end{pmatrix}\\).\n\nFirst, the dot product gives:\n\\[\nx + y + z = 2. \\tag{1}\n\\]\n\nNext, compute the cross product \\(\\mathbf{a} \\times \\mathbf{v}\\):\n\\[\n\\mathbf{a} \\times \\mathbf{v} = \\begin{pmatrix} 1 \\\\ 1 \\\\ 1 \\end{pmatrix} \\times \\begin{pmatrix} x \\\\ y \\\\ z \\end{pmatrix} = \\begin{pmatrix} z - y \\\\ x - z \\\\ y - x \\end{pmatrix}.\n\\]\nSetting this equal to \\(\\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}\\) yields:\n\\[\n\\begin{cases}\nz - y = 1, \\\\\nx - z = -2, \\\\\ny - x = 1.\n\\end{cases}\n\\]\nFrom the first equation, \\(z = y + 1\\). Substituting into the second gives \\(x = z - 2 = y - 1\\). The third equation becomes \\(y - (y - 1) = 1\\), which is automatically satisfied.\n\nNow substitute \\(x = y - 1\\) and \\(z = y + 1\\) into the dot product equation (1):\n\\[\n(y - 1) + y + (y + 1) = 3y = 2 \\implies y = \\frac{2}{3}.\n\\]\nThen \\(x = \\frac{2}{3} - 1 = -\\frac{1}{3}\\) and \\(z = \\frac{2}{3} + 1 = \\frac{5}{3}\\).\n\nThus the vector \\(\\mathbf{v}\\) is\n\\[\n\\mathbf{v} = \\begin{pmatrix} -\\frac{1}{3} \\\\ \\frac{2}{3} \\\\ \\frac{5}{3} \\end{pmatrix}.\n\\]\n\nAnswer: \\begin{pmatrix} -\\frac{1}{3} \\\\ \\frac{2}{3} \\\\ \\frac{5}{3} \\end{pmatrix}",
+     "prompt_tokens": 163,
+     "completion_tokens": 1313,
+     "seconds": 10.24362195795402,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "test/precalculus/1300.json",
+   "repeat": 2,
+   "gold": "\\begin{pmatrix} -1/3 \\\\ 2/3 \\\\ 5/3 \\end{pmatrix}",
+   "predicted": "\\begin{pmatrix} -\\frac{1}{3} \\\\ \\frac{2}{3} \\\\ \\frac{5}{3} \\end{pmatrix}",
+   "correct": false,
+   "prompt_tokens": 489,
+   "completion_tokens": 4062,
+   "total_tokens": 4551,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 46.88828758301679,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "\\begin{pmatrix}-1/3\\2/3\\5/3\\end{pmatrix}",
+     "\\begin{pmatrix}-\\frac{1}{3}\\\\frac{2}{3}\\\\frac{5}{3}\\end{pmatrix}",
+     "\\begin{pmatrix}-\\frac{1}{3}\\\\frac{2}{3}\\\\frac{5}{3}\\end{pmatrix}"
+    ],
+    "votes": {
+     "\\begin{pmatrix}-\\frac{1}{3}\\\\frac{2}{3}\\\\frac{5}{3}\\end{pmatrix}": 2,
+     "\\begin{pmatrix}-1/3\\2/3\\5/3\\end{pmatrix}": 1
+    },
+    "agreement": 0.6666666666666666
+   },
+   "text": "The vector \\(\\mathbf{v} = \\begin{pmatrix} x \\\\ y \\\\ z \\end{pmatrix}\\) must satisfy \\(\\mathbf{a} \\cdot \\mathbf{v} = 2\\) and \\(\\mathbf{a} \\times \\mathbf{v} = \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}\\).  \n\nGiven \\(\\mathbf{a} = \\begin{pmatrix} 1 \\\\ 1 \\\\ 1 \\end{pmatrix}\\), the dot product gives:  \n\\[x + y + z = 2.\\]\n\nThe cross product \\(\\mathbf{a} \\times \\mathbf{v} = \\begin{pmatrix} z - y \\\\ x - z \\\\ y - x \\end{pmatrix}\\) yields the system:  \n\\[\n\\begin{cases}\nz - y = 1 \\\\\nx - z = -2 \\\\\ny - x = 1\n\\end{cases}\n\\]\n\nFrom the first two equations: \\(z = y + 1\\) and \\(x = z - 2 = y - 1\\). The third equation \\(y - x = 1\\) is automatically satisfied. Substituting into the dot product equation:  \n\\[(y - 1) + y + (y + 1) = 3y = 2 \\implies y = \\frac{2}{3}.\\]\n\nThen \\(x = \\frac{2}{3} - 1 = -\\frac{1}{3}\\) and \\(z = \\frac{2}{3} + 1 = \\frac{5}{3}\\).  \n\nThus, the vector \\(\\mathbf{v}\\) is  \n\\[\n\\boxed{\\begin{pmatrix} -\\frac{1}{3} \\\\ \\frac{2}{3} \\\\ \\frac{5}{3} \\end{pmatrix}}\n\\]",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "We need to find a vector \\(\\mathbf{v} = \\begin{pmatrix} x \\\\ y \\\\ z \\end{pmatrix}\\) such that:\n\n\\[\n\\mathbf{a} \\cdot \\mathbf{v} = 2 \\quad \\text{and} \\quad \\mathbf{a} \\times \\mathbf{v} = \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix},\n\\]\nwith \\(\\mathbf{a} = \\begin{pmatrix} 1 \\\\ 1 \\\\ 1 \\end{pmatrix}\\).\n\nFirst, compute the dot product condition:\n\\[\nx + y + z = 2.\n\\]\n\nNext, compute the cross product \\(\\mathbf{a} \\times \\mathbf{v}\\):\n\\[\n\\mathbf{a} \\times \\mathbf{v} = \\begin{pmatrix} 1 \\\\ 1 \\\\ 1 \\end{pmatrix} \\times \\begin{pmatrix} x \\\\ y \\\\ z \\end{pmatrix} = \\begin{pmatrix} z - y \\\\ x - z \\\\ y - x \\end{pmatrix}.\n\\]\nSet this equal to \\(\\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}\\), giving the system:\n\\[\n\\begin{cases}\nz - y = 1, \\\\\nx - z = -2, \\\\\ny - x = 1.\n\\end{cases}\n\\]\nFrom the first equation, \\(z = y + 1\\). Substitute into the second:\n\\[\nx - (y + 1) = -2 \\implies x = y - 1.\n\\]\nThe third equation becomes \\(y - (y - 1) = 1\\), which is automatically satisfied.\n\nNow substitute \\(x = y - 1\\) and \\(z = y + 1\\) into the dot product equation:\n\\[\n(y - 1) + y + (y + 1) = 2 \\implies 3y = 2 \\implies y = \\frac{2}{3}.\n\\]\nThen:\n\\[\nx = \\frac{2}{3} - 1 = -\\frac{1}{3}, \\qquad z = \\frac{2}{3} + 1 = \\frac{5}{3}.\n\\]\n\nThus the vector \\(\\mathbf{v}\\) is \\(\\begin{pmatrix} -\\frac{1}{3} \\\\ \\frac{2}{3} \\\\ \\frac{5}{3} \\end{pmatrix}\\).\n\nAnswer: \\begin{pmatrix} -1/3 \\\\ 2/3 \\\\ 5/3 \\end{pmatrix}",
+     "prompt_tokens": 163,
+     "completion_tokens": 1460,
+     "seconds": 12.272248000022955,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "The vector \\(\\mathbf{v} = \\begin{pmatrix} x \\\\ y \\\\ z \\end{pmatrix}\\) must satisfy \\(\\mathbf{a} \\cdot \\mathbf{v} = 2\\) and \\(\\mathbf{a} \\times \\mathbf{v} = \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}\\).  \n\nGiven \\(\\mathbf{a} = \\begin{pmatrix} 1 \\\\ 1 \\\\ 1 \\end{pmatrix}\\), the dot product gives:  \n\\[x + y + z = 2.\\]\n\nThe cross product \\(\\mathbf{a} \\times \\mathbf{v} = \\begin{pmatrix} z - y \\\\ x - z \\\\ y - x \\end{pmatrix}\\) yields the system:  \n\\[\n\\begin{cases}\nz - y = 1 \\\\\nx - z = -2 \\\\\ny - x = 1\n\\end{cases}\n\\]\n\nFrom the first two equations: \\(z = y + 1\\) and \\(x = z - 2 = y - 1\\). The third equation \\(y - x = 1\\) is automatically satisfied. Substituting into the dot product equation:  \n\\[(y - 1) + y + (y + 1) = 3y = 2 \\implies y = \\frac{2}{3}.\\]\n\nThen \\(x = \\frac{2}{3} - 1 = -\\frac{1}{3}\\) and \\(z = \\frac{2}{3} + 1 = \\frac{5}{3}\\).  \n\nThus, the vector \\(\\mathbf{v}\\) is  \n\\[\n\\boxed{\\begin{pmatrix} -\\frac{1}{3} \\\\ \\frac{2}{3} \\\\ \\frac{5}{3} \\end{pmatrix}}\n\\]",
+     "prompt_tokens": 163,
+     "completion_tokens": 1226,
+     "seconds": 13.61420720804017,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "We are given \\(\\mathbf{a} = \\begin{pmatrix} 1 \\\\ 1 \\\\ 1 \\end{pmatrix}\\) and need to find \\(\\mathbf{v} = \\begin{pmatrix} x \\\\ y \\\\ z \\end{pmatrix}\\) such that \\(\\mathbf{a} \\cdot \\mathbf{v} = 2\\) and \\(\\mathbf{a} \\times \\mathbf{v} = \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}\\).\n\nFirst, compute the cross product \\(\\mathbf{a} \\times \\mathbf{v}\\):\n\\[\n\\mathbf{a} \\times \\mathbf{v} = \\begin{vmatrix} \\mathbf{i} & \\mathbf{j} & \\mathbf{k} \\\\ 1 & 1 & 1 \\\\ x & y & z \\end{vmatrix} = \\begin{pmatrix} z - y \\\\ x - z \\\\ y - x \\end{pmatrix}.\n\\]\nSet this equal to \\(\\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}\\):\n\\[\n\\begin{cases}\nz - y = 1 & (1)\\\\\nx - z = -2 & (2)\\\\\ny - x = 1 & (3)\n\\end{cases}\n\\]\n\nFrom (1): \\(z = y + 1\\).  \nFrom (2): \\(x = z - 2 = (y + 1) - 2 = y - 1\\).  \nEquation (3) becomes \\(y - (y - 1) = 1\\), which is automatically satisfied.\n\nNow use the dot product condition \\(\\mathbf{a} \\cdot \\mathbf{v} = x + y + z = 2\\):\n\\[\n(y - 1) + y + (y + 1) = 3y = 2 \\quad\\Longrightarrow\\quad y = \\frac{2}{3}.\n\\]\nThen \\(x = y - 1 = \\frac{2}{3} - 1 = -\\frac{1}{3}\\) and \\(z = y + 1 = \\frac{2}{3} + 1 = \\frac{5}{3}\\).\n\nCheck:  \nCross product: \\(\\begin{pmatrix} 5/3 - 2/3 \\\\ -1/3 - 5/3 \\\\ 2/3 - (-1/3) \\end{pmatrix} = \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}\\).  \nDot product: \\(-\\frac{1}{3} + \\frac{2}{3} + \\frac{5}{3} = 2\\).\n\nThus the vector \\(\\mathbf{v}\\) is \\(\\begin{pmatrix} -1/3 \\\\ 2/3 \\\\ 5/3 \\end{pmatrix}\\).\n\nAnswer: \\boxed{\\begin{pmatrix} -\\frac{1}{3} \\\\ \\frac{2}{3} \\\\ \\frac{5}{3} \\end{pmatrix}}",
+     "prompt_tokens": 163,
+     "completion_tokens": 1376,
+     "seconds": 20.988768375013024,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "test/precalculus/1300.json",
+   "repeat": 3,
+   "gold": "\\begin{pmatrix} -1/3 \\\\ 2/3 \\\\ 5/3 \\end{pmatrix}",
+   "predicted": "\\begin{pmatrix} -1/3 \\\\ 2/3 \\\\ 5/3 \\end{pmatrix}",
+   "correct": true,
+   "prompt_tokens": 489,
+   "completion_tokens": 3618,
+   "total_tokens": 4107,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 82.01937950000865,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "\\begin{pmatrix}-\\frac{1}{3}\\\\frac{2}{3}\\\\frac{5}{3}\\end{pmatrix}",
+     "\\begin{pmatrix}-1/3\\2/3\\5/3\\end{pmatrix}",
+     "\\begin{pmatrix}-1/3\\2/3\\5/3\\end{pmatrix}"
+    ],
+    "votes": {
+     "\\begin{pmatrix}-1/3\\2/3\\5/3\\end{pmatrix}": 2,
+     "\\begin{pmatrix}-\\frac{1}{3}\\\\frac{2}{3}\\\\frac{5}{3}\\end{pmatrix}": 1
+    },
+    "agreement": 0.6666666666666666
+   },
+   "text": "We need to find \\(\\mathbf{v} = \\begin{pmatrix} x \\\\ y \\\\ z \\end{pmatrix}\\) such that \\(\\mathbf{a} \\cdot \\mathbf{v} = 2\\) and \\(\\mathbf{a} \\times \\mathbf{v} = \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}\\), with \\(\\mathbf{a} = \\begin{pmatrix} 1 \\\\ 1 \\\\ 1 \\end{pmatrix}\\).\n\nFirst, the dot product gives:\n\\[\nx + y + z = 2 \\tag{1}\n\\]\n\nThe cross product \\(\\mathbf{a} \\times \\mathbf{v}\\) is computed as:\n\\[\n\\mathbf{a} \\times \\mathbf{v} = \\begin{vmatrix} \\mathbf{i} & \\mathbf{j} & \\mathbf{k} \\\\ 1 & 1 & 1 \\\\ x & y & z \\end{vmatrix} = (z - y,\\; x - z,\\; y - x)\n\\]\nSetting this equal to \\(\\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}\\) gives:\n\\[\nz - y = 1 \\tag{2}\n\\]\n\\[\nx - z = -2 \\tag{3}\n\\]\n\\[\ny - x = 1 \\tag{4}\n\\]\n\nFrom (2): \\(z = y + 1\\).  \nFrom (3): \\(x = z - 2 = (y + 1) - 2 = y - 1\\).  \nCheck (4): \\(y - (y - 1) = 1\\), which is consistent.\n\nSubstitute \\(x = y - 1\\) and \\(z = y + 1\\) into (1):\n\\[\n(y - 1) + y + (y + 1) = 2 \\implies 3y = 2 \\implies y = \\frac{2}{3}\n\\]\nThen \\(x = \\frac{2}{3} - 1 = -\\frac{1}{3}\\) and \\(z = \\frac{2}{3} + 1 = \\frac{5}{3}\\).\n\nThus,\n\\[\n\\mathbf{v} = \\begin{pmatrix} -\\frac{1}{3} \\\\[2pt] \\frac{2}{3} \\\\[2pt] \\frac{5}{3} \\end{pmatrix}\n\\]\n\nAnswer: \\begin{pmatrix} -1/3 \\\\ 2/3 \\\\ 5/3 \\end{pmatrix}",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The vector \\(\\mathbf{v} = \\begin{pmatrix} x \\\\ y \\\\ z \\end{pmatrix}\\) must satisfy \\(\\mathbf{a} \\cdot \\mathbf{v} = 2\\) and \\(\\mathbf{a} \\times \\mathbf{v} = \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}\\), where \\(\\mathbf{a} = \\begin{pmatrix} 1 \\\\ 1 \\\\ 1 \\end{pmatrix}\\).\n\nFirst, the dot product gives:\n\\[\nx + y + z = 2.\n\\]\n\nThe cross product \\(\\mathbf{a} \\times \\mathbf{v}\\) is computed as:\n\\[\n\\mathbf{a} \\times \\mathbf{v} = \\begin{vmatrix} \\mathbf{i} & \\mathbf{j} & \\mathbf{k} \\\\ 1 & 1 & 1 \\\\ x & y & z \\end{vmatrix} = \\begin{pmatrix} z - y \\\\ x - z \\\\ y - x \\end{pmatrix}.\n\\]\nSetting this equal to \\(\\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}\\) yields the system:\n\\[\n\\begin{cases}\nz - y = 1 \\\\\nx - z = -2 \\\\\ny - x = 1\n\\end{cases}\n\\]\n\nFrom the first equation, \\(z = y + 1\\).  \nFrom the second, \\(x = z - 2 = (y + 1) - 2 = y - 1\\).  \nThe third equation \\(y - x = 1\\) becomes \\(y - (y - 1) = 1\\), which is automatically satisfied.\n\nSubstitute \\(x\\) and \\(z\\) into the dot product equation:\n\\[\n(y - 1) + y + (y + 1) = 3y = 2 \\implies y = \\frac{2}{3}.\n\\]\nThen \\(x = \\frac{2}{3} - 1 = -\\frac{1}{3}\\) and \\(z = \\frac{2}{3} + 1 = \\frac{5}{3}\\).\n\nThus the vector \\(\\mathbf{v}\\) is:\n\\[\n\\mathbf{v} = \\begin{pmatrix} -\\frac{1}{3} \\\\[2pt] \\frac{2}{3} \\\\[2pt] \\frac{5}{3} \\end{pmatrix}.\n\\]\n\nAnswer: \\begin{pmatrix} -\\frac{1}{3} \\\\ \\frac{2}{3} \\\\ \\frac{5}{3} \\end{pmatrix}",
+     "prompt_tokens": 163,
+     "completion_tokens": 1158,
+     "seconds": 9.012160290963948,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "We need to find \\(\\mathbf{v} = \\begin{pmatrix} x \\\\ y \\\\ z \\end{pmatrix}\\) such that \\(\\mathbf{a} \\cdot \\mathbf{v} = 2\\) and \\(\\mathbf{a} \\times \\mathbf{v} = \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}\\), with \\(\\mathbf{a} = \\begin{pmatrix} 1 \\\\ 1 \\\\ 1 \\end{pmatrix}\\).\n\nFirst, the dot product gives:\n\\[\nx + y + z = 2 \\tag{1}\n\\]\n\nThe cross product \\(\\mathbf{a} \\times \\mathbf{v}\\) is computed as:\n\\[\n\\mathbf{a} \\times \\mathbf{v} = \\begin{vmatrix} \\mathbf{i} & \\mathbf{j} & \\mathbf{k} \\\\ 1 & 1 & 1 \\\\ x & y & z \\end{vmatrix} = (z - y,\\; x - z,\\; y - x)\n\\]\nSetting this equal to \\(\\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}\\) gives:\n\\[\nz - y = 1 \\tag{2}\n\\]\n\\[\nx - z = -2 \\tag{3}\n\\]\n\\[\ny - x = 1 \\tag{4}\n\\]\n\nFrom (2): \\(z = y + 1\\).  \nFrom (3): \\(x = z - 2 = (y + 1) - 2 = y - 1\\).  \nCheck (4): \\(y - (y - 1) = 1\\), which is consistent.\n\nSubstitute \\(x = y - 1\\) and \\(z = y + 1\\) into (1):\n\\[\n(y - 1) + y + (y + 1) = 2 \\implies 3y = 2 \\implies y = \\frac{2}{3}\n\\]\nThen \\(x = \\frac{2}{3} - 1 = -\\frac{1}{3}\\) and \\(z = \\frac{2}{3} + 1 = \\frac{5}{3}\\).\n\nThus,\n\\[\n\\mathbf{v} = \\begin{pmatrix} -\\frac{1}{3} \\\\[2pt] \\frac{2}{3} \\\\[2pt] \\frac{5}{3} \\end{pmatrix}\n\\]\n\nAnswer: \\begin{pmatrix} -1/3 \\\\ 2/3 \\\\ 5/3 \\end{pmatrix}",
+     "prompt_tokens": 163,
+     "completion_tokens": 1286,
+     "seconds": 54.056183958018664,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "We are given \\(\\mathbf{a} = \\begin{pmatrix} 1 \\\\ 1 \\\\ 1 \\end{pmatrix}\\) and need to find \\(\\mathbf{v} = \\begin{pmatrix} x \\\\ y \\\\ z \\end{pmatrix}\\) such that \\(\\mathbf{a} \\cdot \\mathbf{v} = 2\\) and \\(\\mathbf{a} \\times \\mathbf{v} = \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}\\).\n\nFirst, compute the dot product condition:\n\\[\n\\mathbf{a} \\cdot \\mathbf{v} = 1 \\cdot x + 1 \\cdot y + 1 \\cdot z = x + y + z = 2.\n\\]\n\nNext, compute the cross product \\(\\mathbf{a} \\times \\mathbf{v}\\):\n\\[\n\\mathbf{a} \\times \\mathbf{v} = \\begin{vmatrix} \\mathbf{i} & \\mathbf{j} & \\mathbf{k} \\\\ 1 & 1 & 1 \\\\ x & y & z \\end{vmatrix} = \\begin{pmatrix} z - y \\\\ x - z \\\\ y - x \\end{pmatrix}.\n\\]\nWe are given \\(\\mathbf{a} \\times \\mathbf{v} = \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}\\), which yields the system:\n\\[\n\\begin{cases}\nz - y = 1 \\\\\nx - z = -2 \\\\\ny - x = 1\n\\end{cases}\n\\]\n\nFrom the first equation, \\(z = y + 1\\).  \nFrom the second, \\(x = z - 2 = (y + 1) - 2 = y - 1\\).  \nThe third equation becomes \\(y - (y - 1) = 1\\), which is consistent.\n\nNow substitute \\(x = y - 1\\) and \\(z = y + 1\\) into the dot product equation:\n\\[\n(y - 1) + y + (y + 1) = 3y = 2 \\implies y = \\frac{2}{3}.\n\\]\nThen \\(x = \\frac{2}{3} - 1 = -\\frac{1}{3}\\) and \\(z = \\frac{2}{3} + 1 = \\frac{5}{3}\\).\n\nThus the vector \\(\\mathbf{v}\\) is \\(\\begin{pmatrix} -1/3 \\\\ 2/3 \\\\ 5/3 \\end{pmatrix}\\).\n\nAnswer: \\begin{pmatrix} -1/3 \\\\ 2/3 \\\\ 5/3 \\end{pmatrix}",
+     "prompt_tokens": 163,
+     "completion_tokens": 1174,
+     "seconds": 18.938187166000716,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "test/precalculus/1300.json",
+   "repeat": 4,
+   "gold": "\\begin{pmatrix} -1/3 \\\\ 2/3 \\\\ 5/3 \\end{pmatrix}",
+   "predicted": "\\begin{pmatrix} -\\frac{1}{3} \\\\ \\frac{2}{3} \\\\ \\frac{5}{3} \\end{pmatrix}",
+   "correct": false,
+   "prompt_tokens": 489,
+   "completion_tokens": 4316,
+   "total_tokens": 4805,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 42.391232207999565,
+   "cut_off_calls": 0,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "sample_answers": [
+     "\\begin{pmatrix}-\\frac{1}{3}\\\\frac{2}{3}\\\\frac{5}{3}\\end{pmatrix}",
+     "\\begin{pmatrix}-\\frac{1}{3}\\\\frac{2}{3}\\\\frac{5}{3}\\end{pmatrix}",
+     "\\begin{pmatrix}-\\frac{1}{3}\\\\frac{2}{3}\\\\frac{5}{3}\\end{pmatrix}"
+    ],
+    "votes": {
+     "\\begin{pmatrix}-\\frac{1}{3}\\\\frac{2}{3}\\\\frac{5}{3}\\end{pmatrix}": 3
+    },
+    "agreement": 1.0
+   },
+   "text": "The vector \\(\\mathbf{v}\\) must satisfy \\(\\mathbf{a} \\cdot \\mathbf{v} = 2\\) and \\(\\mathbf{a} \\times \\mathbf{v} = \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}\\), with \\(\\mathbf{a} = \\begin{pmatrix} 1 \\\\ 1 \\\\ 1 \\end{pmatrix}\\).\n\nLet \\(\\mathbf{v} = \\begin{pmatrix} v_1 \\\\ v_2 \\\\ v_3 \\end{pmatrix}\\). The dot product gives:\n\\[\nv_1 + v_2 + v_3 = 2.\n\\]\nThe cross product gives:\n\\[\n\\mathbf{a} \\times \\mathbf{v} = \\begin{pmatrix} v_3 - v_2 \\\\ v_1 - v_3 \\\\ v_2 - v_1 \\end{pmatrix} = \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}.\n\\]\nThis yields the system:\n\\[\n\\begin{cases}\nv_3 - v_2 = 1 \\\\\nv_1 - v_3 = -2 \\\\\nv_2 - v_1 = 1\n\\end{cases}\n\\]\nFrom the first equation, \\(v_3 = v_2 + 1\\). From the second, \\(v_1 = v_3 - 2 = (v_2 + 1) - 2 = v_2 - 1\\). The third equation \\(v_2 - v_1 = 1\\) is then automatically satisfied.\n\nSubstitute into the sum:\n\\[\n(v_2 - 1) + v_2 + (v_2 + 1) = 3v_2 = 2 \\quad\\Longrightarrow\\quad v_2 = \\frac{2}{3}.\n\\]\nThen \\(v_1 = \\frac{2}{3} - 1 = -\\frac{1}{3}\\) and \\(v_3 = \\frac{2}{3} + 1 = \\frac{5}{3}\\).\n\nCheck: \\(\\mathbf{a} \\cdot \\mathbf{v} = -\\frac{1}{3} + \\frac{2}{3} + \\frac{5}{3} = 2\\) and \\(\\mathbf{a} \\times \\mathbf{v} = \\begin{pmatrix} 5/3 - 2/3 \\\\ -1/3 - 5/3 \\\\ 2/3 - (-1/3) \\end{pmatrix} = \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}\\).\n\nAnswer: \\(\\begin{pmatrix} -\\frac{1}{3} \\\\ \\frac{2}{3} \\\\ \\frac{5}{3} \\end{pmatrix}\\)",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "The vector \\(\\mathbf{v}\\) must satisfy \\(\\mathbf{a} \\cdot \\mathbf{v} = 2\\) and \\(\\mathbf{a} \\times \\mathbf{v} = \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}\\), with \\(\\mathbf{a} = \\begin{pmatrix} 1 \\\\ 1 \\\\ 1 \\end{pmatrix}\\).\n\nLet \\(\\mathbf{v} = \\begin{pmatrix} v_1 \\\\ v_2 \\\\ v_3 \\end{pmatrix}\\). The dot product gives:\n\\[\nv_1 + v_2 + v_3 = 2.\n\\]\nThe cross product gives:\n\\[\n\\mathbf{a} \\times \\mathbf{v} = \\begin{pmatrix} v_3 - v_2 \\\\ v_1 - v_3 \\\\ v_2 - v_1 \\end{pmatrix} = \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}.\n\\]\nThis yields the system:\n\\[\n\\begin{cases}\nv_3 - v_2 = 1 \\\\\nv_1 - v_3 = -2 \\\\\nv_2 - v_1 = 1\n\\end{cases}\n\\]\nFrom the first equation, \\(v_3 = v_2 + 1\\). From the second, \\(v_1 = v_3 - 2 = (v_2 + 1) - 2 = v_2 - 1\\). The third equation \\(v_2 - v_1 = 1\\) is then automatically satisfied.\n\nSubstitute into the sum:\n\\[\n(v_2 - 1) + v_2 + (v_2 + 1) = 3v_2 = 2 \\quad\\Longrightarrow\\quad v_2 = \\frac{2}{3}.\n\\]\nThen \\(v_1 = \\frac{2}{3} - 1 = -\\frac{1}{3}\\) and \\(v_3 = \\frac{2}{3} + 1 = \\frac{5}{3}\\).\n\nCheck: \\(\\mathbf{a} \\cdot \\mathbf{v} = -\\frac{1}{3} + \\frac{2}{3} + \\frac{5}{3} = 2\\) and \\(\\mathbf{a} \\times \\mathbf{v} = \\begin{pmatrix} 5/3 - 2/3 \\\\ -1/3 - 5/3 \\\\ 2/3 - (-1/3) \\end{pmatrix} = \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}\\).\n\nAnswer: \\(\\begin{pmatrix} -\\frac{1}{3} \\\\ \\frac{2}{3} \\\\ \\frac{5}{3} \\end{pmatrix}\\)",
+     "prompt_tokens": 163,
+     "completion_tokens": 1475,
+     "seconds": 14.226917291991413,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "We need to find \\(\\mathbf{v} = \\begin{pmatrix} x \\\\ y \\\\ z \\end{pmatrix}\\) such that \\(\\mathbf{a} \\cdot \\mathbf{v} = 2\\) and \\(\\mathbf{a} \\times \\mathbf{v} = \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}\\), with \\(\\mathbf{a} = \\begin{pmatrix} 1 \\\\ 1 \\\\ 1 \\end{pmatrix}\\).\n\n**Step 1: Dot product condition**\n\\[\n\\mathbf{a} \\cdot \\mathbf{v} = 1\\cdot x + 1\\cdot y + 1\\cdot z = x + y + z = 2.\n\\]\n\n**Step 2: Cross product condition**\n\\[\n\\mathbf{a} \\times \\mathbf{v} = \\begin{vmatrix} \\mathbf{i} & \\mathbf{j} & \\mathbf{k} \\\\ 1 & 1 & 1 \\\\ x & y & z \\end{vmatrix} = \\begin{pmatrix} z - y \\\\ x - z \\\\ y - x \\end{pmatrix} = \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}.\n\\]\nThis gives the system:\n\\[\n\\begin{cases}\nz - y = 1 \\\\\nx - z = -2 \\\\\ny - x = 1\n\\end{cases}\n\\]\n\n**Step 3: Solve the linear system**\nFrom \\(z - y = 1\\) we have \\(z = y + 1\\).\nFrom \\(x - z = -2\\) we have \\(x = z - 2 = (y + 1) - 2 = y - 1\\).\nCheck \\(y - x = y - (y - 1) = 1\\), which is automatically satisfied.\n\nSubstitute into the dot product equation:\n\\[\nx + y + z = (y - 1) + y + (y + 1) = 3y = 2 \\quad\\Longrightarrow\\quad y = \\frac{2}{3}.\n\\]\nThen\n\\[\nx = y - 1 = \\frac{2}{3} - 1 = -\\frac{1}{3}, \\qquad\nz = y + 1 = \\frac{2}{3} + 1 = \\frac{5}{3}.\n\\]\n\n**Step 4: Verify**\n- Dot product: \\(-\\frac{1}{3} + \\frac{2}{3} + \\frac{5}{3} = \\frac{6}{3} = 2\\).\n- Cross product: \\(\\begin{pmatrix} \\frac{5}{3} - \\frac{2}{3} \\\\ -\\frac{1}{3} - \\frac{5}{3} \\\\ \\frac{2}{3} - \\left(-\\frac{1}{3}\\right) \\end{pmatrix} = \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}\\).\n\nThe vector \\(\\mathbf{v}\\) is \\(\\begin{pmatrix} -\\frac{1}{3} \\\\ \\frac{2}{3} \\\\ \\frac{5}{3} \\end{pmatrix}\\).\n\nAnswer: \\(\\begin{pmatrix} -\\frac{1}{3} \\\\ \\frac{2}{3} \\\\ \\frac{5}{3} \\end{pmatrix}\\)",
+     "prompt_tokens": 163,
+     "completion_tokens": 1544,
+     "seconds": 16.584451083966997,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "We are given \\(\\mathbf{a} = \\begin{pmatrix} 1 \\\\ 1 \\\\ 1 \\end{pmatrix}\\) and need to find \\(\\mathbf{v} = \\begin{pmatrix} x \\\\ y \\\\ z \\end{pmatrix}\\) such that \\(\\mathbf{a} \\cdot \\mathbf{v} = 2\\) and \\(\\mathbf{a} \\times \\mathbf{v} = \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}\\).\n\nFirst, the dot product gives:\n\\[\nx + y + z = 2. \\tag{1}\n\\]\n\nThe cross product \\(\\mathbf{a} \\times \\mathbf{v}\\) is computed as:\n\\[\n\\mathbf{a} \\times \\mathbf{v} = \\begin{pmatrix} 1 \\\\ 1 \\\\ 1 \\end{pmatrix} \\times \\begin{pmatrix} x \\\\ y \\\\ z \\end{pmatrix} = \\begin{pmatrix} z - y \\\\ x - z \\\\ y - x \\end{pmatrix}.\n\\]\nSetting this equal to \\(\\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}\\) gives the system:\n\\[\n\\begin{cases}\nz - y = 1, \\\\\nx - z = -2, \\\\\ny - x = 1. \\tag{2}\n\\end{cases}\n\\]\n\nFrom the first equation, \\(z = y + 1\\).  \nFrom the second, \\(x = z - 2 = (y + 1) - 2 = y - 1\\).  \nThe third equation becomes \\(y - (y - 1) = 1\\), which is automatically satisfied.\n\nSubstitute \\(x = y - 1\\) and \\(z = y + 1\\) into (1):\n\\[\n(y - 1) + y + (y + 1) = 3y = 2 \\quad\\Longrightarrow\\quad y = \\frac{2}{3}.\n\\]\nThen \\(x = \\frac{2}{3} - 1 = -\\frac{1}{3}\\) and \\(z = \\frac{2}{3} + 1 = \\frac{5}{3}\\).\n\nThus,\n\\[\n\\mathbf{v} = \\begin{pmatrix} -\\frac{1}{3} \\\\ \\frac{2}{3} \\\\ \\frac{5}{3} \\end{pmatrix}.\n\\]\n\nAnswer: \\begin{pmatrix} -\\frac{1}{3} \\\\ \\frac{2}{3} \\\\ \\frac{5}{3} \\end{pmatrix}",
+     "prompt_tokens": 163,
+     "completion_tokens": 1297,
+     "seconds": 11.566526375012472,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 2666,
+     "finish_reason": "stop"
+    }
+   ]
+  }
+ ]
+}

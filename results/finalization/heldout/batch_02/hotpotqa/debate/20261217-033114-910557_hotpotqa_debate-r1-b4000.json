@@ -1,0 +1,1943 @@
+{
+ "summary": {
+  "run_date": "2026-12-17T03:31:14+04:00",
+  "task": "hotpotqa",
+  "task_options": {},
+  "method": "debate",
+  "config": {
+   "rounds": 1
+  },
+  "completion_budget": 4000,
+  "temperature": 0.7,
+  "model_override": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "seed": 0,
+  "offset": 5,
+  "n_items": 5,
+  "repeats": 5,
+  "git_commit": "9879173",
+  "items_sha256": "ea9ab2140b72541deb4c859bb9e8000d6cd33ee269e3b3551a43c625c83e6911",
+  "resolved_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "provider_fingerprint": "7ca1fa200f1e82535aa1c0528805a664662797e31b0bb80ac7ad72634c68fa27",
+  "sample_namespace": "heldout-v1/hotpotqa/debate/b4000",
+  "finished": true,
+  "runs": 25,
+  "accuracy": 0.2,
+  "no_answer": 20,
+  "cut_off_calls": 98,
+  "runs_with_cut_off_calls": 24,
+  "prompt_tokens": 189274,
+  "completion_tokens": 93714,
+  "total_tokens": 282988,
+  "mean_total_tokens_per_run": 11319.52,
+  "runs_missing_token_counts": 0,
+  "calls": 125,
+  "cached_calls": 0,
+  "wall_clock_seconds": 824.11,
+  "models": [
+   "nvidia/nemotron-3.5-lightning-30b-a3b"
+  ],
+  "mean_f1": 0.2
+ },
+ "runs": [
+  {
+   "id": "hotpotqa-5ac55e835542993e66e82375",
+   "repeat": 0,
+   "gold": "October 25, 1881",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 8851,
+   "completion_tokens": 4000,
+   "total_tokens": 12851,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 38.07105245802086,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 1757,
+     "completion_tokens": 800,
+     "seconds": 7.340400999994017,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 1750,
+     "completion_tokens": 800,
+     "seconds": 6.342627250007354,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1781,
+     "completion_tokens": 800,
+     "seconds": 7.209557417023461,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1781,
+     "completion_tokens": 800,
+     "seconds": 9.591593709017616,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1782,
+     "completion_tokens": 800,
+     "seconds": 7.560803666012362,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ac55e835542993e66e82375",
+   "repeat": 1,
+   "gold": "October 25, 1881",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 8851,
+   "completion_tokens": 4000,
+   "total_tokens": 12851,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 34.092685082985554,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 1757,
+     "completion_tokens": 800,
+     "seconds": 6.438859957968816,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 1750,
+     "completion_tokens": 800,
+     "seconds": 6.957542875024956,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1781,
+     "completion_tokens": 800,
+     "seconds": 6.652159457968082,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1781,
+     "completion_tokens": 800,
+     "seconds": 6.44992279203143,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1782,
+     "completion_tokens": 800,
+     "seconds": 7.570729834027588,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ac55e835542993e66e82375",
+   "repeat": 2,
+   "gold": "October 25, 1881",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 8851,
+   "completion_tokens": 4000,
+   "total_tokens": 12851,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 37.88290029199561,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 1757,
+     "completion_tokens": 800,
+     "seconds": 8.487372458039317,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 1750,
+     "completion_tokens": 800,
+     "seconds": 6.635268792044371,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1781,
+     "completion_tokens": 800,
+     "seconds": 7.161481207993347,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1781,
+     "completion_tokens": 800,
+     "seconds": 7.951329709030688,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1782,
+     "completion_tokens": 800,
+     "seconds": 7.623928833985701,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ac55e835542993e66e82375",
+   "repeat": 3,
+   "gold": "October 25, 1881",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 8851,
+   "completion_tokens": 4000,
+   "total_tokens": 12851,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 30.350568082998507,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 1757,
+     "completion_tokens": 800,
+     "seconds": 5.41656891698949,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 1750,
+     "completion_tokens": 800,
+     "seconds": 7.164739583036862,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1781,
+     "completion_tokens": 800,
+     "seconds": 5.524738291976973,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1781,
+     "completion_tokens": 800,
+     "seconds": 5.835392833047081,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1782,
+     "completion_tokens": 800,
+     "seconds": 6.386689915962052,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ac55e835542993e66e82375",
+   "repeat": 4,
+   "gold": "October 25, 1881",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 8851,
+   "completion_tokens": 4000,
+   "total_tokens": 12851,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 37.734640415990725,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 1757,
+     "completion_tokens": 800,
+     "seconds": 7.994039041979704,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 1750,
+     "completion_tokens": 800,
+     "seconds": 12.22070237499429,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1781,
+     "completion_tokens": 800,
+     "seconds": 5.422826458001509,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1781,
+     "completion_tokens": 800,
+     "seconds": 6.34608541597845,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1782,
+     "completion_tokens": 800,
+     "seconds": 5.72863679198781,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ab48a7c5542991751b4d7ab",
+   "repeat": 0,
+   "gold": "Aircraft",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 8572,
+   "completion_tokens": 3663,
+   "total_tokens": 12235,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 40.05952175002312,
+   "cut_off_calls": 3,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "The question combines two definitions from the provided documents: an aircraft is defined as \"a machine that is able to fly by gaining support from the air\" (Doc [3]), and aircraft maneuvering is referenced to a \"standard rate turn, also known as a rate one turn\" (Doc [7]). The machine described is an aircraft.\n\nAnswer: aircraft",
+     "prompt_tokens": 1638,
+     "completion_tokens": 511,
+     "seconds": 3.675592665967997,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "solver_2",
+     "text": "The question combines the definition of a flying machine from the documents with the concept of a standard rate turn. Document [3] defines an aircraft as \"a machine that is able to fly by gaining support from the air,\" and document [7] explicitly states \"Aircraft maneuvering is referenced to a standard rate turn, also known as a rate one turn (ROT).\" The machine described is therefore an aircraft.\n\nAnswer: aircraft",
+     "prompt_tokens": 1631,
+     "completion_tokens": 752,
+     "seconds": 6.958286333014257,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1820,
+     "completion_tokens": 800,
+     "seconds": 15.126319084025454,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1820,
+     "completion_tokens": 800,
+     "seconds": 5.360918124963064,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1663,
+     "completion_tokens": 800,
+     "seconds": 8.909503916976973,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ab48a7c5542991751b4d7ab",
+   "repeat": 1,
+   "gold": "Aircraft",
+   "predicted": "aircraft",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 8640,
+   "completion_tokens": 3296,
+   "total_tokens": 11936,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 26.388883333012927,
+   "cut_off_calls": 1,
+   "details": {
+    "rounds": 1
+   },
+   "text": "The question directly combines definitions from documents [3] and [7]. Document [3] defines an aircraft as \"a machine that is able to fly by gaining support from the air,\" and document [7] explicitly states that \"Aircraft maneuvering is referenced to a standard rate turn, also known as a rate one turn (ROT).\" Both definitions converge on the single term \"aircraft,\" with no other candidate appearing in the provided material.\n\nAnswer: aircraft",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "The question combines two definitions from the provided documents: Document [3] defines a machine that can fly by gaining support from the air as an \"aircraft,\" and Document [7] explicitly states that \"Aircraft maneuvering is referenced to a standard rate turn, also known as a rate one turn (ROT).\" Therefore, the machine being described",
+     "prompt_tokens": 1638,
+     "completion_tokens": 800,
+     "seconds": 5.817558625014499,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "The question combines the definition of a flying machine from document [3] with the maneuvering reference from document [7]. Both point to the same term.\n\nAnswer: aircraft",
+     "prompt_tokens": 1631,
+     "completion_tokens": 555,
+     "seconds": 4.5852650420274585,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "The question describes a machine that flies by gaining support from the air, and explicitly ties its maneuvering to a standard rate turn (rate one turn). Document [3] defines an aircraft as exactly that: \"An aircraft is a machine that is able to fly by gaining support from the air.\" Document [7] then states: \"Aircraft maneuvering is referenced to a standard rate turn, also known as a rate one turn (ROT).\" Both definitions point directly and exclusively to the term \"aircraft.\" No other candidate appears in the provided documents.\n\nAnswer: aircraft",
+     "prompt_tokens": 1767,
+     "completion_tokens": 608,
+     "seconds": 5.147658000001684,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "The question draws directly from two documents: [3] defines a flying machine gaining support from the air as an **aircraft**, and [7] explicitly ties aircraft maneuvering to a **standard rate turn** (rate one turn). Both definitions converge on the same term.\n\nAnswer: aircraft",
+     "prompt_tokens": 1767,
+     "completion_tokens": 694,
+     "seconds": 5.816798707994167,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "judge",
+     "text": "The question directly combines definitions from documents [3] and [7]. Document [3] defines an aircraft as \"a machine that is able to fly by gaining support from the air,\" and document [7] explicitly states that \"Aircraft maneuvering is referenced to a standard rate turn, also known as a rate one turn (ROT).\" Both definitions converge on the single term \"aircraft,\" with no other candidate appearing in the provided material.\n\nAnswer: aircraft",
+     "prompt_tokens": 1837,
+     "completion_tokens": 639,
+     "seconds": 4.9932744589750655,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ab48a7c5542991751b4d7ab",
+   "repeat": 2,
+   "gold": "Aircraft",
+   "predicted": "aircraft",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 8503,
+   "completion_tokens": 2499,
+   "total_tokens": 11002,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 24.417982375016436,
+   "cut_off_calls": 0,
+   "details": {
+    "rounds": 1
+   },
+   "text": "Answer: aircraft",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "The question combines two definitions from the provided documents: a machine that flies by gaining support from the air (aircraft, document [3]), and maneuvering referenced to a standard rate turn (document [7]). Together, they identify the subject as an aircraft.\n\nAnswer: aircraft",
+     "prompt_tokens": 1638,
+     "completion_tokens": 612,
+     "seconds": 5.109666834003292,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "solver_2",
+     "text": "Answer: aircraft",
+     "prompt_tokens": 1631,
+     "completion_tokens": 566,
+     "seconds": 9.107694415957667,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "The question combines two definitions from the provided documents: a machine that flies by gaining support from the air (aircraft, document [3]), and maneuvering referenced to a standard rate turn (document [7]). Together, they identify the subject as an aircraft.\n\nAnswer: aircraft",
+     "prompt_tokens": 1720,
+     "completion_tokens": 507,
+     "seconds": 3.693355249997694,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "The question draws directly from two provided definitions: Document [3] defines an aircraft as \"a machine that is able to fly by gaining support from the air,\" and Document [7] states \"Aircraft maneuvering is referenced to a standard rate turn, also known as a rate one turn (ROT).\" Both points consistently identify the subject as an aircraft.\n\nAnswer: aircraft",
+     "prompt_tokens": 1720,
+     "completion_tokens": 368,
+     "seconds": 2.6456786249764264,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "judge",
+     "text": "Answer: aircraft",
+     "prompt_tokens": 1794,
+     "completion_tokens": 446,
+     "seconds": 3.4839196669636294,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ab48a7c5542991751b4d7ab",
+   "repeat": 3,
+   "gold": "Aircraft",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 8338,
+   "completion_tokens": 3789,
+   "total_tokens": 12127,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 37.42086145898793,
+   "cut_off_calls": 4,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "Answer: aircraft",
+     "prompt_tokens": 1638,
+     "completion_tokens": 589,
+     "seconds": 7.9088297500275075,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 1631,
+     "completion_tokens": 800,
+     "seconds": 6.543988833029289,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1665,
+     "completion_tokens": 800,
+     "seconds": 8.545357708004303,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "The question describes a machine that flies by gaining support from the air, and explicitly ties its maneuvering to a \"standard rate turn\" (rate one turn). Document [3] defines an aircraft exactly as \"a machine that is able to fly by gaining support from the air,\" and Document [7] confirms that \"Aircraft maneuvering is referenced to a standard rate turn,",
+     "prompt_tokens": 1665,
+     "completion_tokens": 800,
+     "seconds": 7.644564582966268,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1739,
+     "completion_tokens": 800,
+     "seconds": 6.752677084004972,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ab48a7c5542991751b4d7ab",
+   "repeat": 4,
+   "gold": "Aircraft",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 8502,
+   "completion_tokens": 3743,
+   "total_tokens": 12245,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 30.70150075003039,
+   "cut_off_calls": 4,
+   "details": {
+    "rounds": 1
+   },
+   "text": "The question asks for the name of the machine that flies by gaining support from the air, with maneuvering referenced to a standard rate turn (rate one turn). Document [3] defines:",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "The question combines definitions from two documents: Document [3] defines an aircraft as \"a machine that is able to fly by gaining support from the air,\" and Document [7] states that \"Aircraft maneuvering is referenced to a standard rate turn, also known as a rate",
+     "prompt_tokens": 1638,
+     "completion_tokens": 800,
+     "seconds": 5.72338145901449,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "The question combines definitions from two documents: an aircraft is defined as \"a machine that is able to fly by gaining support from the air\" (doc [3]), and aircraft maneuvering is referenced to a standard rate turn, also known as a rate one turn (doc [7]). The machine described is an aircraft.\n\nAnswer: aircraft",
+     "prompt_tokens": 1631,
+     "completion_tokens": 543,
+     "seconds": 4.1923437909572385,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1785,
+     "completion_tokens": 800,
+     "seconds": 6.6683859580080025,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1785,
+     "completion_tokens": 800,
+     "seconds": 7.34205287497025,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "The question asks for the name of the machine that flies by gaining support from the air, with maneuvering referenced to a standard rate turn (rate one turn). Document [3] defines:",
+     "prompt_tokens": 1663,
+     "completion_tokens": 800,
+     "seconds": 6.750326540961396,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a87bc3f5542996432c57275",
+   "repeat": 0,
+   "gold": "Cascade Locks and Canal",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 6589,
+   "completion_tokens": 3511,
+   "total_tokens": 10100,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 28.67847075004829,
+   "cut_off_calls": 3,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "The Cascade Locks and Canal is located on the Columbia River between Oregon and Washington in the Pacific Northwest, while the Lake Worth Lagoon is in Palm Beach County, Florida, on the U.S. East Coast. The Columbia River is far to the west compared to Florida.\n\nAnswer: Cascade Locks and Canal",
+     "prompt_tokens": 1256,
+     "completion_tokens": 516,
+     "seconds": 3.4344024999882095,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "solver_2",
+     "text": "The Cascade Locks and Canal was a navigation project on the Columbia River between Oregon and Washington (Pacific Northwest), while the Lake Worth",
+     "prompt_tokens": 1249,
+     "completion_tokens": 800,
+     "seconds": 5.676464165968355,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "The Cascade Locks and Canal was a navigation project on the Columbia River between Oregon and Washington (Pacific Northwest), while the Lake Worth Lagoon is located in Palm Beach County, Florida, on the U.S. East Coast. The Columbia River is far to the west compared to Florida.\n\nAnswer: Cascade Locks and Canal",
+     "prompt_tokens": 1369,
+     "completion_tokens": 595,
+     "seconds": 4.8080249580089,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1369,
+     "completion_tokens": 800,
+     "seconds": 6.446797333017457,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1346,
+     "completion_tokens": 800,
+     "seconds": 8.288943124993239,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a87bc3f5542996432c57275",
+   "repeat": 1,
+   "gold": "Cascade Locks and Canal",
+   "predicted": "Cascade Locks and Canal",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 6609,
+   "completion_tokens": 3105,
+   "total_tokens": 9714,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 26.0880577499629,
+   "cut_off_calls": 1,
+   "details": {
+    "rounds": 1
+   },
+   "text": "The Cascade Locks and Canal is situated on the Columbia River between Oregon and Washington, which is in the far western United States. In contrast, the Lake Worth Lagoon is a lagoon in Palm Beach County, Florida, on the southeastern Atlantic coast. Since the Columbia River region is dramatically farther west than Florida, the Cascade Locks and Canal is the location that is farther west.\n\nAnswer: Cascade Locks and Canal",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "The Cascade Locks and Canal was a navigation project on the Columbia River between Oregon and Washington (document [9]), while the Lake Worth Lagoon is located in Palm Beach County, Florida (document [6]). Since Oregon and Washington are in the far western United States and Florida is on the southeastern Atlantic coast, the Cascade Locks and Canal is far to the west.\n\nAnswer: Cascade Locks and Canal",
+     "prompt_tokens": 1256,
+     "completion_tokens": 641,
+     "seconds": 5.316504665999673,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "solver_2",
+     "text": "Answer: Cascade Locks and Canal",
+     "prompt_tokens": 1249,
+     "completion_tokens": 685,
+     "seconds": 7.161386333988048,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "The Cascade Locks and Canal is located on the Columbia River between Oregon and Washington (document [9]), which is in the far western United States. The Lake Worth Lagoon is located in Palm Beach County, Florida (document [6]), on the southeastern Atlantic coast. Since the Columbia River region is dramatically farther west than Florida, the Cascade Locks and Canal is the location that is farther west.\n\nAnswer: Cascade Locks and Canal",
+     "prompt_tokens": 1368,
+     "completion_tokens": 605,
+     "seconds": 4.5006105420179665,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1368,
+     "completion_tokens": 800,
+     "seconds": 6.142136582988314,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "The Cascade Locks and Canal is situated on the Columbia River between Oregon and Washington, which is in the far western United States. In contrast, the Lake Worth Lagoon is a lagoon in Palm Beach County, Florida, on the southeastern Atlantic coast. Since the Columbia River region is dramatically farther west than Florida, the Cascade Locks and Canal is the location that is farther west.\n\nAnswer: Cascade Locks and Canal",
+     "prompt_tokens": 1368,
+     "completion_tokens": 374,
+     "seconds": 2.9433280000230297,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a87bc3f5542996432c57275",
+   "repeat": 2,
+   "gold": "Cascade Locks and Canal",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 6546,
+   "completion_tokens": 3262,
+   "total_tokens": 9808,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 29.608690374996513,
+   "cut_off_calls": 3,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "Cascade Locks and Canal is located on the Columbia River between Oregon and Washington, while Lake Worth Lagoon is in Palm Beach County, Florida. The Cascade Locks and Canal is far to the west.\n\nAnswer: Cascade Locks and Canal",
+     "prompt_tokens": 1256,
+     "completion_tokens": 679,
+     "seconds": 4.717162541055586,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "solver_2",
+     "text": "The Cascade Locks and Canal is located on the Columbia River between Oregon and Washington, while Lake Worth Lagoon is in Palm Beach County, Florida. Therefore, the Cascade Locks and Canal is far to the west.\n\nAnswer: Cascade Locks and Canal",
+     "prompt_tokens": 1249,
+     "completion_tokens": 183,
+     "seconds": 1.9806564170285128,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1380,
+     "completion_tokens": 800,
+     "seconds": 6.359804291976616,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1380,
+     "completion_tokens": 800,
+     "seconds": 8.566726207965985,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1281,
+     "completion_tokens": 800,
+     "seconds": 6.8860125420033,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a87bc3f5542996432c57275",
+   "repeat": 3,
+   "gold": "Cascade Locks and Canal",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 6664,
+   "completion_tokens": 3687,
+   "total_tokens": 10351,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 30.612523459014483,
+   "cut_off_calls": 4,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "**Step-by-step reasoning:**\n1. **Identify the locations from the documents:**\n   - *Cascade Locks and Canal* (Document [8]): \"a navigation project on the Columbia River between the U.S. states of Oregon and Washington, completed in 1896.\"\n   - *Lake Worth Lagoon* (Document [6]): \"a lagoon located in Palm Beach County, Florida.\"\n\n2. **Determine their general geographic positions:**\n   - The Columbia River flows through the Pacific Northwest, with Oregon and Washington being among the westernmost contiguous U.S. states.\n   - Palm Beach County, Florida, is on the",
+     "prompt_tokens": 1256,
+     "completion_tokens": 800,
+     "seconds": 7.060802208958194,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "Answer: Cascade Locks and Canal",
+     "prompt_tokens": 1249,
+     "completion_tokens": 487,
+     "seconds": 2.8535292919841595,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "The Cascade Locks and Canal is located on the Columbia River in Oregon and Washington (Pacific Northwest, roughly 120°–124° W), while the Lake Worth Lagoon",
+     "prompt_tokens": 1419,
+     "completion_tokens": 800,
+     "seconds": 6.60552841698518,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1419,
+     "completion_tokens": 800,
+     "seconds": 5.831740833004005,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1321,
+     "completion_tokens": 800,
+     "seconds": 8.084371666016523,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a87bc3f5542996432c57275",
+   "repeat": 4,
+   "gold": "Cascade Locks and Canal",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 6434,
+   "completion_tokens": 3593,
+   "total_tokens": 10027,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 29.076266999996733,
+   "cut_off_calls": 4,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 1256,
+     "completion_tokens": 800,
+     "seconds": 5.329351124993991,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "The Cascade Locks and Canal is in Oregon and Washington along the Columbia River, while Lake Worth Lagoon is in Florida. Therefore, the Cascade Locks and Canal is farther west.\n\nAnswer: Cascade Locks and Canal",
+     "prompt_tokens": 1249,
+     "completion_tokens": 393,
+     "seconds": 3.2182226669974625,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1324,
+     "completion_tokens": 800,
+     "seconds": 7.5370467500179075,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1324,
+     "completion_tokens": 800,
+     "seconds": 6.508271374972537,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1281,
+     "completion_tokens": 800,
+     "seconds": 6.457536874979269,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ac2eaab5542990b17b154a4",
+   "repeat": 0,
+   "gold": "Ant-Man",
+   "predicted": "Ant-Man",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 6585,
+   "completion_tokens": 3857,
+   "total_tokens": 10442,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 37.805816459003836,
+   "cut_off_calls": 4,
+   "details": {
+    "rounds": 1
+   },
+   "text": "The 2011 British science fiction horror comedy film is *Attack the Block*, written and directed by Joe Cornish. According to the provided documents, Joe Cornish cowrote *Ant-Man* with Paul Rudd (alongside Edgar Wright and Adam McKay). Therefore, the movie cowritten by Paul Rudd and the director of that film is *Ant-Man*.\n\nAnswer: Ant-Man",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "The 2011 British science fiction horror comedy film is *Attack the Block*, written and directed by Joe Cornish. The question asks for the movie cowritten by Paul Rudd and",
+     "prompt_tokens": 1274,
+     "completion_tokens": 800,
+     "seconds": 7.768868958053645,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 1267,
+     "completion_tokens": 800,
+     "seconds": 6.139016208006069,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1337,
+     "completion_tokens": 800,
+     "seconds": 5.173612375045195,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "The 2011 British science fiction horror comedy film described is *Attack the Block*, written and directed by Joe Cornish. The question asks for a movie cowritten by Paul Rudd and that director (Joe Cornish). According to the provided documents, Joe Cornish cowrote *Ant-Man* with Paul Rudd (alongside Edgar Wright",
+     "prompt_tokens": 1337,
+     "completion_tokens": 800,
+     "seconds": 12.216125584032852,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "The 2011 British science fiction horror comedy film is *Attack the Block*, written and directed by Joe Cornish. According to the provided documents, Joe Cornish cowrote *Ant-Man* with Paul Rudd (alongside Edgar Wright and Adam McKay). Therefore, the movie cowritten by Paul Rudd and the director of that film is *Ant-Man*.\n\nAnswer: Ant-Man",
+     "prompt_tokens": 1370,
+     "completion_tokens": 657,
+     "seconds": 6.484984042006545,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ac2eaab5542990b17b154a4",
+   "repeat": 1,
+   "gold": "Ant-Man",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 6724,
+   "completion_tokens": 3906,
+   "total_tokens": 10630,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 35.29567325004609,
+   "cut_off_calls": 4,
+   "details": {
+    "rounds": 1
+   },
+   "text": "The 2011 British science fiction horror comedy film described is *Attack the Block*, written and directed",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "The 2011 British sci-fi horror comedy described is *Attack the Block*, directed by Joe Cornish. According to the provided documents, Joe Cornish cowrote *Ant-Man* with Paul Rudd (along with Edgar Wright, Adam McKay, and others). \n\nAnswer: Ant-Man",
+     "prompt_tokens": 1274,
+     "completion_tokens": 706,
+     "seconds": 5.727063499973156,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "solver_2",
+     "text": "The 2011 British science fiction horror comedy film is *Attack the Block*, directed by Joe Cornish. Paul Rudd cowrote *Ant-Man* with Joe Cornish (alongside Edgar Wright, Adam McKay, etc.), making *Ant",
+     "prompt_tokens": 1267,
+     "completion_tokens": 800,
+     "seconds": 7.62777904199902,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1412,
+     "completion_tokens": 800,
+     "seconds": 6.132852250011638,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "The 2011 British science fiction horror comedy film described is *Attack the Block*, directed by Joe Cornish. According to the provided documents, Joe Cornish cowrote *Ant-Man* with Paul Rudd (alongside Edgar Wright, Adam McKay, and others). Therefore, the",
+     "prompt_tokens": 1412,
+     "completion_tokens": 800,
+     "seconds": 5.645969041972421,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "The 2011 British science fiction horror comedy film described is *Attack the Block*, written and directed",
+     "prompt_tokens": 1359,
+     "completion_tokens": 800,
+     "seconds": 10.140013750002254,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ac2eaab5542990b17b154a4",
+   "repeat": 2,
+   "gold": "Ant-Man",
+   "predicted": "Ant-Man",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 6436,
+   "completion_tokens": 3855,
+   "total_tokens": 10291,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 34.63755633297842,
+   "cut_off_calls": 4,
+   "details": {
+    "rounds": 1
+   },
+   "text": "The 2011 British science fiction horror comedy film is *Attack the Block*, directed by Joe Cornish. According to the provided documents, Joe Cornish cowrote *Ant-Man* with Paul Rudd (alongside Edgar Wright, Adam McKay, etc.). Therefore, the movie cowritten by Paul Rudd and the director of that film is *Ant-Man*.\n\nAnswer: Ant-Man",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 1274,
+     "completion_tokens": 800,
+     "seconds": 5.415616333018988,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 1267,
+     "completion_tokens": 800,
+     "seconds": 11.156653332989663,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1298,
+     "completion_tokens": 800,
+     "seconds": 5.20805262500653,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1298,
+     "completion_tokens": 800,
+     "seconds": 5.205105250002816,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "The 2011 British science fiction horror comedy film is *Attack the Block*, directed by Joe Cornish. According to the provided documents, Joe Cornish cowrote *Ant-Man* with Paul Rudd (alongside Edgar Wright, Adam McKay, etc.). Therefore, the movie cowritten by Paul Rudd and the director of that film is *Ant-Man*.\n\nAnswer: Ant-Man",
+     "prompt_tokens": 1299,
+     "completion_tokens": 655,
+     "seconds": 7.630045915953815,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ac2eaab5542990b17b154a4",
+   "repeat": 3,
+   "gold": "Ant-Man",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 6483,
+   "completion_tokens": 4000,
+   "total_tokens": 10483,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 29.350352750043385,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 1274,
+     "completion_tokens": 800,
+     "seconds": 5.405574166972656,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 1267,
+     "completion_tokens": 800,
+     "seconds": 5.719569667009637,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1298,
+     "completion_tokens": 800,
+     "seconds": 4.9999419579980895,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "The 2011 British science fiction horror comedy film described is *Attack the Block*, written and directed by Joe Cornish. The question asks for the movie cowritten by Paul Rudd and that director (Joe Cornish).",
+     "prompt_tokens": 1298,
+     "completion_tokens": 800,
+     "seconds": 6.653591624984983,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1346,
+     "completion_tokens": 800,
+     "seconds": 6.548207707994152,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ac2eaab5542990b17b154a4",
+   "repeat": 4,
+   "gold": "Ant-Man",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 6514,
+   "completion_tokens": 3948,
+   "total_tokens": 10462,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 34.31811049999669,
+   "cut_off_calls": 4,
+   "details": {
+    "rounds": 1
+   },
+   "text": "The 2011 British science fiction horror comedy film is *Attack the Block*, directed by Joe",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "The 2011 British science fiction",
+     "prompt_tokens": 1274,
+     "completion_tokens": 800,
+     "seconds": 6.848301999969408,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 1267,
+     "completion_tokens": 800,
+     "seconds": 6.392866874986794,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "The 2011 British science fiction horror comedy film is *Attack the Block*, directed by Joe Cornish. Paul Rudd cowrote *Ant-Man* with Joe Cornish (alongside Edgar Wright, Adam McKay, etc.), as confirmed in the provided documents.\n\nAnswer: Ant-Man",
+     "prompt_tokens": 1307,
+     "completion_tokens": 748,
+     "seconds": 9.420907624997199,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1307,
+     "completion_tokens": 800,
+     "seconds": 5.462506624986418,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "The 2011 British science fiction horror comedy film is *Attack the Block*, directed by Joe",
+     "prompt_tokens": 1359,
+     "completion_tokens": 800,
+     "seconds": 6.169299792032689,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae650fb55429929b0807b2e",
+   "repeat": 0,
+   "gold": "people working in film and the performing arts",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 7376,
+   "completion_tokens": 4000,
+   "total_tokens": 11376,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 31.308296000002883,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 1462,
+     "completion_tokens": 800,
+     "seconds": 5.15700545796426,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 1455,
+     "completion_tokens": 800,
+     "seconds": 4.352548207971267,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1486,
+     "completion_tokens": 800,
+     "seconds": 5.705845041025896,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1486,
+     "completion_tokens": 800,
+     "seconds": 5.998558333027177,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1487,
+     "completion_tokens": 800,
+     "seconds": 10.069027625024319,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae650fb55429929b0807b2e",
+   "repeat": 1,
+   "gold": "people working in film and the performing arts",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 7376,
+   "completion_tokens": 4000,
+   "total_tokens": 11376,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 30.409039749996737,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 1462,
+     "completion_tokens": 800,
+     "seconds": 5.861563417012803,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 1455,
+     "completion_tokens": 800,
+     "seconds": 6.667579707980622,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1486,
+     "completion_tokens": 800,
+     "seconds": 7.236591832945123,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1486,
+     "completion_tokens": 800,
+     "seconds": 5.362724292033818,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1487,
+     "completion_tokens": 800,
+     "seconds": 5.259287208027672,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae650fb55429929b0807b2e",
+   "repeat": 2,
+   "gold": "people working in film and the performing arts",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 7376,
+   "completion_tokens": 4000,
+   "total_tokens": 11376,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 33.20335791702382,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 1462,
+     "completion_tokens": 800,
+     "seconds": 10.32942899997579,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 1455,
+     "completion_tokens": 800,
+     "seconds": 5.404644624970388,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1486,
+     "completion_tokens": 800,
+     "seconds": 5.238778958970215,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1486,
+     "completion_tokens": 800,
+     "seconds": 7.00048045796575,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1487,
+     "completion_tokens": 800,
+     "seconds": 5.2077191669959575,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae650fb55429929b0807b2e",
+   "repeat": 3,
+   "gold": "people working in film and the performing arts",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 7376,
+   "completion_tokens": 4000,
+   "total_tokens": 11376,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 38.56758870801423,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 1462,
+     "completion_tokens": 800,
+     "seconds": 5.383751250046771,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 1455,
+     "completion_tokens": 800,
+     "seconds": 15.696503458020743,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1486,
+     "completion_tokens": 800,
+     "seconds": 6.856262624962255,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1486,
+     "completion_tokens": 800,
+     "seconds": 5.06977108301362,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1487,
+     "completion_tokens": 800,
+     "seconds": 5.534616791002918,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae650fb55429929b0807b2e",
+   "repeat": 4,
+   "gold": "people working in film and the performing arts",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 7376,
+   "completion_tokens": 4000,
+   "total_tokens": 11376,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 37.88144716696115,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 1462,
+     "completion_tokens": 800,
+     "seconds": 6.520594541972969,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 1455,
+     "completion_tokens": 800,
+     "seconds": 4.921189750020858,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1486,
+     "completion_tokens": 800,
+     "seconds": 15.158321416995022,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1486,
+     "completion_tokens": 800,
+     "seconds": 5.7400118339573964,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1487,
+     "completion_tokens": 800,
+     "seconds": 5.518352292012423,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  }
+ ]
+}

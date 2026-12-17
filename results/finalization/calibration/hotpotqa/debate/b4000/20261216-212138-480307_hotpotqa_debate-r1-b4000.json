@@ -1,0 +1,423 @@
+{
+ "summary": {
+  "run_date": "2026-12-16T21:21:38+04:00",
+  "task": "hotpotqa",
+  "task_options": {},
+  "method": "debate",
+  "config": {
+   "rounds": 1
+  },
+  "completion_budget": 4000,
+  "temperature": 0.7,
+  "model_override": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "seed": 0,
+  "offset": 0,
+  "n_items": 5,
+  "repeats": 1,
+  "git_commit": "ec5ee40",
+  "items_sha256": "e6f0a746b53827d629580738610603788f0e7f441022bf616e4b2321e9ef8181",
+  "resolved_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "provider_fingerprint": "7ca1fa200f1e82535aa1c0528805a664662797e31b0bb80ac7ad72634c68fa27",
+  "sample_namespace": "calibration-v1/hotpotqa/debate/b4000",
+  "finished": true,
+  "runs": 5,
+  "accuracy": 0.4,
+  "no_answer": 1,
+  "cut_off_calls": 14,
+  "runs_with_cut_off_calls": 5,
+  "prompt_tokens": 33154,
+  "completion_tokens": 18055,
+  "total_tokens": 51209,
+  "mean_total_tokens_per_run": 10241.8,
+  "runs_missing_token_counts": 0,
+  "calls": 25,
+  "cached_calls": 0,
+  "wall_clock_seconds": 244.46,
+  "models": [
+   "nvidia/nemotron-3.5-lightning-30b-a3b"
+  ],
+  "mean_f1": 0.525
+ },
+ "runs": [
+  {
+   "id": "hotpotqa-5a80ad19554299485f5986a8",
+   "repeat": 0,
+   "gold": "Tommy Cannon",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 6532,
+   "completion_tokens": 3614,
+   "total_tokens": 10146,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 78.91902516700793,
+   "cut_off_calls": 3,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "Answer: Tommy Cannon",
+     "prompt_tokens": 1290,
+     "completion_tokens": 578,
+     "seconds": 10.301764375006314,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "solver_2",
+     "text": "Answer: Tommy Cannon",
+     "prompt_tokens": 1283,
+     "completion_tokens": 636,
+     "seconds": 8.810135791980429,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1322,
+     "completion_tokens": 800,
+     "seconds": 8.041406709002331,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1322,
+     "completion_tokens": 800,
+     "seconds": 41.54260325001087,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1315,
+     "completion_tokens": 800,
+     "seconds": 10.195874708006158,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a7633ff5542994ccc918712",
+   "repeat": 0,
+   "gold": "1932",
+   "predicted": "19",
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 6241,
+   "completion_tokens": 3655,
+   "total_tokens": 9896,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 51.77338862497709,
+   "cut_off_calls": 3,
+   "details": {
+    "rounds": 1
+   },
+   "text": "The Chief Aerodynamicist for Bloodhound SSC is Ronald Ayers, and according to the provided documents, he was born in 1932.\n\nAnswer: 19",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "The Chief Aerodynamicist for Bloodhound SSC is Ronald Ayers, who is explicitly documented as being born in 1932.\n\nAnswer: 1932",
+     "prompt_tokens": 1205,
+     "completion_tokens": 648,
+     "seconds": 7.258444209001027,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "solver_2",
+     "text": "The Chief Aerodynamicist for Bloodhound SSC is Ronald Ayers, who is listed as \"born 1932\" in the provided documents.\n\nAnswer: 1932",
+     "prompt_tokens": 1198,
+     "completion_tokens": 607,
+     "seconds": 18.600809625000693,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1304,
+     "completion_tokens": 800,
+     "seconds": 8.696716749982443,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1304,
+     "completion_tokens": 800,
+     "seconds": 8.927191584021784,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "The Chief Aerodynamicist for Bloodhound SSC is Ronald Ayers, and according to the provided documents, he was born in 1932.\n\nAnswer: 19",
+     "prompt_tokens": 1230,
+     "completion_tokens": 800,
+     "seconds": 8.265595333010424,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5abcf70b55429959677d6b7e",
+   "repeat": 0,
+   "gold": "Diamond Rio",
+   "predicted": "Diamond Rio",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 6644,
+   "completion_tokens": 3560,
+   "total_tokens": 10204,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 34.19828145799693,
+   "cut_off_calls": 2,
+   "details": {
+    "rounds": 1
+   },
+   "text": "The song \"Wrinkles\" was recorded by Diamond Rio, an American country and Christian country band formed in 1982. This is confirmed in the provided documents: Document [9] identifies Diamond Rio as the recording artist, and Document [2] describes the band as an American country and Christian country music band founded in 1982.\n\nAnswer: Diamond Rio",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "The song \"Wrinkles\" was recorded by Diamond Rio, an American country and Christian country band founded in 1982.\n\nAnswer: Diamond Rio",
+     "prompt_tokens": 1286,
+     "completion_tokens": 611,
+     "seconds": 5.007865666993894,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "solver_2",
+     "text": "The song \"Wrinkles\" was recorded by the American country and Christian country band Diamond Rio, which was founded in 1982 as noted in the source materials.\n\nAnswer: Diamond Rio",
+     "prompt_tokens": 1279,
+     "completion_tokens": 597,
+     "seconds": 6.689319291996071,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1384,
+     "completion_tokens": 800,
+     "seconds": 7.065906584000913,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1384,
+     "completion_tokens": 800,
+     "seconds": 7.345478250004817,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "The song \"Wrinkles\" was recorded by Diamond Rio, an American country and Christian country band formed in 1982. This is confirmed in the provided documents: Document [9] identifies Diamond Rio as the recording artist, and Document [2] describes the band as an American country and Christian country music band founded in 1982.\n\nAnswer: Diamond Rio",
+     "prompt_tokens": 1311,
+     "completion_tokens": 752,
+     "seconds": 8.062541999999667,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae629215542995703ce8b34",
+   "repeat": 0,
+   "gold": "Adelaide",
+   "predicted": "Adelaide",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 5879,
+   "completion_tokens": 3230,
+   "total_tokens": 9109,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 30.17527483298909,
+   "cut_off_calls": 2,
+   "details": {
+    "rounds": 1
+   },
+   "text": "Answer: Adelaide",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "The documents confirm that UFC Fight Night 65 (also known as UFC Fight Night: Miocic vs. Hunt) took place on May 10, 2015, at the Adelaide Entertainment Centre in Adelaide, Australia. Document [7] explicitly identifies Adelaide as the South Australian capital where the Adelaide Entertainment Centre is located.\n\nAnswer: Adelaide",
+     "prompt_tokens": 1113,
+     "completion_tokens": 455,
+     "seconds": 4.796522832999472,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "solver_2",
+     "text": "The South Australian capital that hosted UFC Fight Night 65 in May 2015 is Adelaide, as confirmed by the event's location at the Adelaide Entertainment Centre and the definition of Adelaide as South Australia's capital in the provided documents.\n\nAnswer: Adelaide",
+     "prompt_tokens": 1106,
+     "completion_tokens": 465,
+     "seconds": 4.378130208002403,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1261,
+     "completion_tokens": 800,
+     "seconds": 6.982366415992146,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1261,
+     "completion_tokens": 800,
+     "seconds": 7.114588374999585,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "Answer: Adelaide",
+     "prompt_tokens": 1138,
+     "completion_tokens": 710,
+     "seconds": 6.879532958002528,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ab5ac345542992aa134a37f",
+   "repeat": 0,
+   "gold": "Frederick I, Elector of Saxony",
+   "predicted": "Frederick I, Elector of Saxony and William II, Margrave of Meissen",
+   "correct": false,
+   "f1": 0.625,
+   "prompt_tokens": 7858,
+   "completion_tokens": 3996,
+   "total_tokens": 11854,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 49.36583337499178,
+   "cut_off_calls": 4,
+   "details": {
+    "rounds": 1
+   },
+   "text": "Answer: Frederick I, Elector of Saxony and William II, Margrave of Meissen",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 1556,
+     "completion_tokens": 800,
+     "seconds": 8.559504542005016,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "Leipzig University was founded",
+     "prompt_tokens": 1549,
+     "completion_tokens": 800,
+     "seconds": 11.472089916991536,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1586,
+     "completion_tokens": 800,
+     "seconds": 12.18877966699074,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1586,
+     "completion_tokens": 800,
+     "seconds": 7.932345083012478,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "Answer: Frederick I, Elector of Saxony and William II, Margrave of Meissen",
+     "prompt_tokens": 1581,
+     "completion_tokens": 796,
+     "seconds": 9.186062332999427,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    }
+   ]
+  }
+ ]
+}

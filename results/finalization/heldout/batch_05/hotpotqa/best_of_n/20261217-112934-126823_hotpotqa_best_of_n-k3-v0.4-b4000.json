@@ -1,0 +1,2305 @@
+{
+ "summary": {
+  "run_date": "2026-12-17T11:29:34+04:00",
+  "task": "hotpotqa",
+  "task_options": {},
+  "method": "best_of_n",
+  "config": {
+   "k": 3,
+   "verifier_share": 0.4
+  },
+  "completion_budget": 4000,
+  "temperature": 0.7,
+  "model_override": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "seed": 0,
+  "offset": 20,
+  "n_items": 5,
+  "repeats": 5,
+  "git_commit": "9879173",
+  "items_sha256": "6fb19b4b103dfcd161f5c93e667a4292b476fb0ae446e4e7ac96a77bb8246577",
+  "resolved_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "provider_fingerprint": "7ca1fa200f1e82535aa1c0528805a664662797e31b0bb80ac7ad72634c68fa27",
+  "sample_namespace": "heldout-v1/hotpotqa/best_of_n/b4000",
+  "finished": true,
+  "runs": 25,
+  "accuracy": 0.4,
+  "no_answer": 4,
+  "cut_off_calls": 75,
+  "runs_with_cut_off_calls": 25,
+  "prompt_tokens": 201942,
+  "completion_tokens": 74079,
+  "total_tokens": 276021,
+  "mean_total_tokens_per_run": 11040.84,
+  "runs_missing_token_counts": 0,
+  "calls": 126,
+  "cached_calls": 0,
+  "wall_clock_seconds": 799.08,
+  "models": [
+   "nvidia/nemotron-3.5-lightning-30b-a3b"
+  ],
+  "mean_f1": 0.6066666666666667
+ },
+ "runs": [
+  {
+   "id": "hotpotqa-5ab7d33d5542992aa3b8c859",
+   "repeat": 0,
+   "gold": "Donald Wayne Johnson",
+   "predicted": "Don Johnson",
+   "correct": false,
+   "f1": 0.4,
+   "prompt_tokens": 10126,
+   "completion_tokens": 3449,
+   "total_tokens": 13575,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 32.45761508401483,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "don johnson",
+     "don johnson",
+     "don johnson"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 3,
+    "chosen_index": 0
+   },
+   "text": "Don Johnson\n\nAnswer: Don Johnson",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Don Johnson\n\nAnswer: Don Johnson",
+     "prompt_tokens": 1639,
+     "completion_tokens": 575,
+     "seconds": 5.147045209014323,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Don Johnson played James \"Sonny\" Crockett in the 1980s television series \"Miami Vice\" (Docs [1], [2]) and stars in the 2003 television film \"Word of Honor\" (Doc [10]).\n\nAnswer: Don Johnson",
+     "prompt_tokens": 1639,
+     "completion_tokens": 662,
+     "seconds": 7.883130917034578,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Don Johnson is the actor who starred in both productions. Document [10] lists him as a star of the 2003 film \"Word of Honor,\" while Document [1] confirms he played James \"Sonny\" Crockett in the 1980s TV series \"Miami Vice.\"\n\nAnswer: Don Johnson",
+     "prompt_tokens": 1639,
+     "completion_tokens": 613,
+     "seconds": 5.295002333994489,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 1698,
+     "completion_tokens": 533,
+     "seconds": 4.099190999986604,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 1751,
+     "completion_tokens": 533,
+     "seconds": 4.312669708975591,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 1760,
+     "completion_tokens": 533,
+     "seconds": 5.693503541988321,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ab7d33d5542992aa3b8c859",
+   "repeat": 1,
+   "gold": "Donald Wayne Johnson",
+   "predicted": "Don Johnson",
+   "correct": false,
+   "f1": 0.4,
+   "prompt_tokens": 8403,
+   "completion_tokens": 2939,
+   "total_tokens": 11342,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 33.825610457977746,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     null,
+     "don johnson",
+     "don johnson"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 2,
+    "chosen_index": 1
+   },
+   "text": "Don Johnson played James \"Sonny\" Crockett in the 1980s television series \"Miami Vice\" (Document [1]) and starred in the 2003 television film \"Word of Honor\" (Document [10]).\n\nAnswer: Don Johnson",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 1639,
+     "completion_tokens": 800,
+     "seconds": 6.890363792015705,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "Don Johnson played James \"Sonny\" Crockett in the 1980s television series \"Miami Vice\" (Document [1]) and starred in the 2003 television film \"Word of Honor\" (Document [10]).\n\nAnswer: Don Johnson",
+     "prompt_tokens": 1639,
+     "completion_tokens": 617,
+     "seconds": 5.319697249971796,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Don Johnson played James \"Sonny\" Crockett in the 1980s television series \"Miami Vice\" and also starred in the 2003 television film \"Word of Honor.\"\n\nAnswer: Don Johnson",
+     "prompt_tokens": 1639,
+     "completion_tokens": 456,
+     "seconds": 10.95292424998479,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 1748,
+     "completion_tokens": 533,
+     "seconds": 6.095616040984169,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 1738,
+     "completion_tokens": 533,
+     "seconds": 4.543525084038265,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ab7d33d5542992aa3b8c859",
+   "repeat": 2,
+   "gold": "Donald Wayne Johnson",
+   "predicted": "Don Johnson",
+   "correct": false,
+   "f1": 0.4,
+   "prompt_tokens": 10111,
+   "completion_tokens": 3749,
+   "total_tokens": 13860,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 48.63920470798621,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "don johnson",
+     "don johnson",
+     "don johnson"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 3,
+    "chosen_index": 0
+   },
+   "text": "Don Johnson played James \"Sonny\" Crockett in the 1980s TV series \"Miami Vice\" (Document [1]) and starred in the 2003 television film \"Word of Honor\" (Document [10]).\n\nAnswer: Don Johnson",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Don Johnson played James \"Sonny\" Crockett in the 1980s TV series \"Miami Vice\" (Document [1]) and starred in the 2003 television film \"Word of Honor\" (Document [10]).\n\nAnswer: Don Johnson",
+     "prompt_tokens": 1639,
+     "completion_tokens": 713,
+     "seconds": 6.03729549999116,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Don Johnson played James \"Sonny\" Crockett in the 1980s television series \"Miami Vice\" (Document [1]) and starred in the 2003 television film \"Word of Honor\" (Document [10]).\n\nAnswer: Don Johnson",
+     "prompt_tokens": 1639,
+     "completion_tokens": 675,
+     "seconds": 15.561562167014927,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Don Johnson\n\nAnswer: Don Johnson",
+     "prompt_tokens": 1639,
+     "completion_tokens": 762,
+     "seconds": 8.288854875019751,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 1748,
+     "completion_tokens": 533,
+     "seconds": 3.989867291995324,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 1748,
+     "completion_tokens": 533,
+     "seconds": 4.333496125007514,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 1698,
+     "completion_tokens": 533,
+     "seconds": 10.403845249966253,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ab7d33d5542992aa3b8c859",
+   "repeat": 3,
+   "gold": "Donald Wayne Johnson",
+   "predicted": "Don Johnson",
+   "correct": false,
+   "f1": 0.4,
+   "prompt_tokens": 10054,
+   "completion_tokens": 3187,
+   "total_tokens": 13241,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 55.39787524996791,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "don johnson",
+     "don johnson",
+     "don johnson"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 3,
+    "chosen_index": 0
+   },
+   "text": "Don Johnson\n\nAnswer: Don Johnson",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Don Johnson\n\nAnswer: Don Johnson",
+     "prompt_tokens": 1639,
+     "completion_tokens": 520,
+     "seconds": 5.012672000040766,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Don Johnson (Donald Wayne Johnson) played James \"Sonny\" Crockett in the 1980s series *Miami Vice* and stars in the 2003 television film *Word of Honor*.\n\nAnswer: Don Johnson",
+     "prompt_tokens": 1639,
+     "completion_tokens": 542,
+     "seconds": 4.2947501669987105,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Don Johnson\n\nAnswer: Don Johnson",
+     "prompt_tokens": 1639,
+     "completion_tokens": 526,
+     "seconds": 3.9346407909761183,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 1698,
+     "completion_tokens": 533,
+     "seconds": 5.990710875019431,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 1741,
+     "completion_tokens": 533,
+     "seconds": 4.807915791985579,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 1698,
+     "completion_tokens": 533,
+     "seconds": 31.331532291020267,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ab7d33d5542992aa3b8c859",
+   "repeat": 4,
+   "gold": "Donald Wayne Johnson",
+   "predicted": "Don Johnson",
+   "correct": false,
+   "f1": 0.4,
+   "prompt_tokens": 8363,
+   "completion_tokens": 3052,
+   "total_tokens": 11415,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 50.930185958975926,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "don johnson",
+     "don johnson",
+     null
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 2,
+    "chosen_index": 0
+   },
+   "text": "Don Johnson\n\nAnswer: Don Johnson",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Don Johnson\n\nAnswer: Don Johnson",
+     "prompt_tokens": 1639,
+     "completion_tokens": 626,
+     "seconds": 5.522809457965195,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Don Johnson played James \"Sonny\" Crockett in the 1980s television series \"Miami Vice\" (Document [1]) and starred in the 2003 television film \"Word of Honor\" (Document [10]).\n\nAnswer: Don Johnson",
+     "prompt_tokens": 1639,
+     "completion_tokens": 560,
+     "seconds": 4.7086818749667145,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 1639,
+     "completion_tokens": 800,
+     "seconds": 24.67451575002633,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 1698,
+     "completion_tokens": 533,
+     "seconds": 8.801834625017364,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 1748,
+     "completion_tokens": 533,
+     "seconds": 7.201461167016532,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a74a26a55429979e28829d6",
+   "repeat": 0,
+   "gold": "Béla Viktor János Bartók",
+   "predicted": "Béla Viktor János Bartók",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 10638,
+   "completion_tokens": 2653,
+   "total_tokens": 13291,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 26.377266541996505,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "béla viktor jános bartók",
+     "béla viktor jános bartók",
+     "béla bartók"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 3,
+    "chosen_index": 0
+   },
+   "text": "Béla Viktor János Bartók was born on 25 March 1881, while Paul Hindemith was born on 16 November 1895. Therefore, Béla Bartók was born earlier.\n\nAnswer: Béla Viktor János Bartók",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Béla Viktor János Bartók was born on 25 March 1881, while Paul Hindemith was born on 16 November 1895. Therefore, Béla Bartók was born earlier.\n\nAnswer: Béla Viktor János Bartók",
+     "prompt_tokens": 1721,
+     "completion_tokens": 394,
+     "seconds": 3.4487978750257753,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Béla Viktor János Bartók was born on 25 March 1881, while Paul Hindemith was born on 16 November 1895, making Bartók the earlier-born composer.\n\nAnswer: Béla Viktor János Bartók",
+     "prompt_tokens": 1721,
+     "completion_tokens": 368,
+     "seconds": 3.36272612499306,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Béla Viktor János Bartók was born on 25 March 1881, while Paul Hindemith was born on 16 November 1895. Therefore, Béla Bartók was born earlier.\n\nAnswer: Béla Bartók",
+     "prompt_tokens": 1721,
+     "completion_tokens": 292,
+     "seconds": 2.5572057910030708,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 1826,
+     "completion_tokens": 533,
+     "seconds": 4.263233374978881,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 1825,
+     "completion_tokens": 533,
+     "seconds": 4.5015157500165515,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 1824,
+     "completion_tokens": 533,
+     "seconds": 7.777512583998032,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a74a26a55429979e28829d6",
+   "repeat": 1,
+   "gold": "Béla Viktor János Bartók",
+   "predicted": "Béla Viktor János Bartók",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 10637,
+   "completion_tokens": 2626,
+   "total_tokens": 13263,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 21.122843332996126,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "béla viktor jános bartók",
+     "béla viktor jános bartók",
+     "béla viktor jános bartók"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 3,
+    "chosen_index": 0
+   },
+   "text": "Béla Viktor János Bartók, born 25 March 1881, was born earlier than Paul Hindemith, born 16 November 1895.\n\nAnswer: Béla Viktor János Bartók",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Béla Viktor János Bartók, born 25 March 1881, was born earlier than Paul Hindemith, born 16 November 1895.\n\nAnswer: Béla Viktor János Bartók",
+     "prompt_tokens": 1721,
+     "completion_tokens": 294,
+     "seconds": 2.34998275001999,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Béla Viktor János Bartók was born on 25 March 1881, while Paul Hindemith was born on 16 November 1895. Bartók was born 14 years earlier than Hindemith.\n\nAnswer: Béla Viktor János Bartók",
+     "prompt_tokens": 1721,
+     "completion_tokens": 350,
+     "seconds": 2.7207848749822006,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Béla Viktor János Bartók was born on 25 March 1881, while Paul Hindemith was born on 16 November 1895, making Bartók the earlier-born composer.\n\nAnswer: Béla Viktor János Bartók",
+     "prompt_tokens": 1721,
+     "completion_tokens": 383,
+     "seconds": 2.8034062079968862,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 1818,
+     "completion_tokens": 533,
+     "seconds": 3.9886299580102786,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 1831,
+     "completion_tokens": 533,
+     "seconds": 4.2953299170476384,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 1825,
+     "completion_tokens": 533,
+     "seconds": 3.811695041018538,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a74a26a55429979e28829d6",
+   "repeat": 2,
+   "gold": "Béla Viktor János Bartók",
+   "predicted": "Béla Bartók",
+   "correct": false,
+   "f1": 0.6666666666666666,
+   "prompt_tokens": 10645,
+   "completion_tokens": 2826,
+   "total_tokens": 13471,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 27.82254116697004,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "béla bartók",
+     "béla viktor jános bartók",
+     "béla bartók"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 3,
+    "chosen_index": 0
+   },
+   "text": "Béla Viktor János Bartók was born on 25 March 1881, while Paul Hindemith was born on 16 November 1895. Therefore, Bartók was born earlier.\n\nAnswer: Béla Bartók",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Béla Viktor János Bartók was born on 25 March 1881, while Paul Hindemith was born on 16 November 1895. Therefore, Bartók was born earlier.\n\nAnswer: Béla Bartók",
+     "prompt_tokens": 1721,
+     "completion_tokens": 418,
+     "seconds": 3.3318225410184823,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Béla Viktor János Bartók was born on 25 March 1881, while Paul Hindemith was born on 16 November 1895. Bartók was born earlier.\n\nAnswer: Béla Viktor János Bartók",
+     "prompt_tokens": 1721,
+     "completion_tokens": 298,
+     "seconds": 2.4151579580502585,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Béla Viktor János Bartók was born on 25 March 1881, while Paul Hindemith was born on 16 November 1895. Since 1881 is earlier than 1895, Bartók was born first.\n\nAnswer: Béla Bartók",
+     "prompt_tokens": 1721,
+     "completion_tokens": 511,
+     "seconds": 4.684260375041049,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 1823,
+     "completion_tokens": 533,
+     "seconds": 8.178940790996421,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 1823,
+     "completion_tokens": 533,
+     "seconds": 4.1026126249926165,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 1836,
+     "completion_tokens": 533,
+     "seconds": 4.5024662500363775,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a74a26a55429979e28829d6",
+   "repeat": 3,
+   "gold": "Béla Viktor János Bartók",
+   "predicted": "Béla Viktor János Bartók",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 8819,
+   "completion_tokens": 2753,
+   "total_tokens": 11572,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 23.980102208035532,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     null,
+     "béla viktor jános bartók",
+     "béla viktor jános bartók"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 2,
+    "chosen_index": 1
+   },
+   "text": "Béla Viktor János Bartók was born on 25 March 1881, while Paul Hindemith was born on 16 November 1895. Bartók was born 14 years earlier than Hindemith.\n\nAnswer: Béla Viktor János Bartók",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 1721,
+     "completion_tokens": 800,
+     "seconds": 6.547062792000361,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "Béla Viktor János Bartók was born on 25 March 1881, while Paul Hindemith was born on 16 November 1895. Bartók was born 14 years earlier than Hindemith.\n\nAnswer: Béla Viktor János Bartók",
+     "prompt_tokens": 1721,
+     "completion_tokens": 323,
+     "seconds": 2.8386877499870025,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Béla Viktor János Bartók was born on 25 March 1881, while Paul Hindemith was born on 16 November 1895, making Bartók the earlier-born composer.\n\nAnswer: Béla Viktor János Bartók",
+     "prompt_tokens": 1721,
+     "completion_tokens": 564,
+     "seconds": 4.259610834007617,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 1831,
+     "completion_tokens": 533,
+     "seconds": 4.812371917010751,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 1825,
+     "completion_tokens": 533,
+     "seconds": 5.346072749991436,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a74a26a55429979e28829d6",
+   "repeat": 4,
+   "gold": "Béla Viktor János Bartók",
+   "predicted": "Béla Viktor János Bartók",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 8801,
+   "completion_tokens": 2412,
+   "total_tokens": 11213,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 22.713127374998294,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "béla viktor jános bartók",
+     null,
+     "béla bartók"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 2,
+    "chosen_index": 0
+   },
+   "text": "Béla Viktor János Bartók (25 March 1881) was born earlier than Paul Hindemith (16 November 1895).\n\nAnswer: Béla Viktor János Bartók",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Béla Viktor János Bartók (25 March 1881) was born earlier than Paul Hindemith (16 November 1895).\n\nAnswer: Béla Viktor János Bartók",
+     "prompt_tokens": 1721,
+     "completion_tokens": 221,
+     "seconds": 1.9184634590055794,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "From document [2], Béla Viktor János Bartók was born on 25 March 1881. From document [10], Paul Hindemith was born",
+     "prompt_tokens": 1721,
+     "completion_tokens": 800,
+     "seconds": 6.286586582951713,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "Béla Viktor János Bartók was born on 25 March 1881, while Paul Hindemith was born on 16 November 1895. Therefore, Béla Bartók was born earlier.\n\nAnswer: Béla Bartók",
+     "prompt_tokens": 1721,
+     "completion_tokens": 325,
+     "seconds": 2.587184083997272,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 1814,
+     "completion_tokens": 533,
+     "seconds": 5.173590417020023,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 1824,
+     "completion_tokens": 533,
+     "seconds": 5.229211917030625,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a8db19d5542994ba4e3dd00",
+   "repeat": 0,
+   "gold": "yes",
+   "predicted": "yes",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 9191,
+   "completion_tokens": 3388,
+   "total_tokens": 12579,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 31.379393458017148,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "yes",
+     "yes",
+     "yes"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 3,
+    "chosen_index": 0
+   },
+   "text": "Yes, both Local H and For Against are from the United States. Local H was formed in Zion, Illinois, and For Against is from Lincoln, Nebraska.\n\nAnswer: yes",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Yes, both Local H and For Against are from the United States. Local H was formed in Zion, Illinois, and For Against is from Lincoln, Nebraska.\n\nAnswer: yes",
+     "prompt_tokens": 1480,
+     "completion_tokens": 533,
+     "seconds": 5.420441582973581,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Both Local H and For Against are explicitly described as American bands originating from Illinois and Nebraska, respectively. Document [5] identifies Local H as an American rock band formed in Zion, Illinois, and Document [7] identifies For Against as a United States post-punk/dream pop band from Lincoln, Nebraska. Both are confirmed to be from the United States.\n\nAnswer: yes",
+     "prompt_tokens": 1480,
+     "completion_tokens": 551,
+     "seconds": 4.7048135829973035,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Both Local H and For Against are explicitly described as American bands from U.S. cities. Local H formed in Zion, Illinois (Doc [5]), and For Against is from Lincoln, Nebraska (Doc [6]).  \nAnswer: yes",
+     "prompt_tokens": 1480,
+     "completion_tokens": 705,
+     "seconds": 6.138992708991282,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 1566,
+     "completion_tokens": 533,
+     "seconds": 4.703232500003651,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 1606,
+     "completion_tokens": 533,
+     "seconds": 5.731761875038501,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 1579,
+     "completion_tokens": 533,
+     "seconds": 4.653692166029941,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a8db19d5542994ba4e3dd00",
+   "repeat": 1,
+   "gold": "yes",
+   "predicted": "yes",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 9281,
+   "completion_tokens": 3525,
+   "total_tokens": 12806,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 32.10477308399277,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "yes",
+     "yes",
+     "yes"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 3,
+    "chosen_index": 0
+   },
+   "text": "Step 1: From Document [5], Local H is described as \"an American rock band originally formed... in Zion, Illinois in 1987.\"  \nStep 2: From Document [7], For Against is described as \"a United States post-punk/dream pop band from Lincoln, Nebraska.\"  \nStep 3: Both bands are explicitly identified as being from the United States (Illinois and Nebraska, respectively).  \nStep 4: Since both are U.S.-based, the answer to whether they are both from the United States is yes.\n\nAnswer: yes",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Step 1: From Document [5], Local H is described as \"an American rock band originally formed... in Zion, Illinois in 1987.\"  \nStep 2: From Document [7], For Against is described as \"a United States post-punk/dream pop band from Lincoln, Nebraska.\"  \nStep 3: Both bands are explicitly identified as being from the United States (Illinois and Nebraska, respectively).  \nStep 4: Since both are U.S.-based, the answer to whether they are both from the United States is yes.\n\nAnswer: yes",
+     "prompt_tokens": 1480,
+     "completion_tokens": 689,
+     "seconds": 6.908459666999988,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Both bands are explicitly identified as being from the United States. Document [5] describes Local H as an \"American rock band\" formed in Zion, Illinois. Document [7] identifies For Against as a \"United States post-punk/dream pop band from Lincoln, Nebraska.\"\n\nAnswer: yes",
+     "prompt_tokens": 1480,
+     "completion_tokens": 583,
+     "seconds": 5.218367624969687,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Both bands are explicitly identified as American in their respective document entries: Local H is described as an \"American rock band\" formed in Zion, Illinois ([5]), and For Against is called a \"United States post-punk/dream pop band\" from Lincoln, Nebraska ([7]). Therefore, both are from the United States.\n\nAnswer: yes",
+     "prompt_tokens": 1480,
+     "completion_tokens": 654,
+     "seconds": 5.686627041024622,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 1652,
+     "completion_tokens": 533,
+     "seconds": 5.43428116600262,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 1590,
+     "completion_tokens": 533,
+     "seconds": 4.186883707996458,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 1599,
+     "completion_tokens": 533,
+     "seconds": 4.643859750009142,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a8db19d5542994ba4e3dd00",
+   "repeat": 2,
+   "gold": "yes",
+   "predicted": "yes",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 9137,
+   "completion_tokens": 3213,
+   "total_tokens": 12350,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 35.01466987503227,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "yes",
+     "yes",
+     "yes"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 3,
+    "chosen_index": 0
+   },
+   "text": "Both Local H and For Against are explicitly identified as American bands from U.S. cities in the documents. Local H formed in Zion, Illinois, and For Against is from Lincoln, Nebraska.\n\nAnswer: yes",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Both Local H and For Against are explicitly identified as American bands from U.S. cities in the documents. Local H formed in Zion, Illinois, and For Against is from Lincoln, Nebraska.\n\nAnswer: yes",
+     "prompt_tokens": 1480,
+     "completion_tokens": 546,
+     "seconds": 5.827618167037144,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Yes\n\nAnswer: Yes",
+     "prompt_tokens": 1480,
+     "completion_tokens": 363,
+     "seconds": 3.0680486249621026,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Local H is explicitly described as an American rock band formed in Zion, Illinois (Doc [5]), and For Against is identified as a United States post-punk/dream pop band from Lincoln, Nebraska (Doc [7]). Both are confirmed to be from the United States.\n\nAnswer: Yes",
+     "prompt_tokens": 1480,
+     "completion_tokens": 705,
+     "seconds": 11.9771605420392,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 1572,
+     "completion_tokens": 533,
+     "seconds": 4.5006967499502935,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 1536,
+     "completion_tokens": 533,
+     "seconds": 5.015763166011311,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 1589,
+     "completion_tokens": 533,
+     "seconds": 4.602286249981262,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a8db19d5542994ba4e3dd00",
+   "repeat": 3,
+   "gold": "yes",
+   "predicted": "yes",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 9152,
+   "completion_tokens": 3086,
+   "total_tokens": 12238,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 28.13264404097572,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "yes",
+     "yes",
+     "yes"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 3,
+    "chosen_index": 0
+   },
+   "text": "Both bands are explicitly identified as American: Local H formed in Zion, Illinois, and For Against is from Lincoln, Nebraska. Both are described as United States bands in their respective documents.\n\nAnswer: yes",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Both bands are explicitly identified as American: Local H formed in Zion, Illinois, and For Against is from Lincoln, Nebraska. Both are described as United States bands in their respective documents.\n\nAnswer: yes",
+     "prompt_tokens": 1480,
+     "completion_tokens": 467,
+     "seconds": 4.1924582500359975,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Both bands are explicitly identified as U.S.-based in the documents. Local H formed in Zion, Illinois, and For Against is from Lincoln, Nebraska.\n\nAnswer: yes",
+     "prompt_tokens": 1480,
+     "completion_tokens": 437,
+     "seconds": 3.786590541014448,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Yes. Local H is an American rock band formed in Zion, Illinois (Doc [5]), and For Against is a United States post-punk/dream pop band from Lincoln, Nebraska (Doc [7]).\n\nAnswer: yes",
+     "prompt_tokens": 1480,
+     "completion_tokens": 583,
+     "seconds": 5.729796957981307,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 1571,
+     "completion_tokens": 533,
+     "seconds": 4.70385695900768,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 1565,
+     "completion_tokens": 533,
+     "seconds": 4.195009333023336,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 1576,
+     "completion_tokens": 533,
+     "seconds": 5.503319041978102,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a8db19d5542994ba4e3dd00",
+   "repeat": 4,
+   "gold": "yes",
+   "predicted": "yes",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 9139,
+   "completion_tokens": 2947,
+   "total_tokens": 12086,
+   "calls": 6,
+   "cached_calls": 0,
+   "wall_seconds": 29.207635500002652,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "yes",
+     "yes",
+     "yes"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 3,
+    "chosen_index": 0
+   },
+   "text": "Answer: yes",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Answer: yes",
+     "prompt_tokens": 1480,
+     "completion_tokens": 380,
+     "seconds": 4.421981833002064,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Local H is explicitly described as an \"American rock band\" formed in Zion, Illinois (Doc [5]), and For Against is described as a \"United States post-punk/dream pop band from Lincoln, Nebraska\" (Doc [6]). Both are confirmed to be from the United States.\n\nAnswer: Yes",
+     "prompt_tokens": 1480,
+     "completion_tokens": 528,
+     "seconds": 4.503964374947827,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Both bands are confirmed as U.S.-based in the documents. Local H formed in Zion, Illinois, and For Against is from Lincoln, Nebraska. Both are explicitly described as American bands.\n\nAnswer: yes",
+     "prompt_tokens": 1480,
+     "completion_tokens": 440,
+     "seconds": 5.626348958991002,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 1534,
+     "completion_tokens": 533,
+     "seconds": 5.1173060000292026,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 1593,
+     "completion_tokens": 533,
+     "seconds": 4.808449040981941,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 1572,
+     "completion_tokens": 533,
+     "seconds": 4.706362041993998,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a889d18554299206df2b310",
+   "repeat": 0,
+   "gold": "band",
+   "predicted": "punk rock band",
+   "correct": false,
+   "f1": 0.5,
+   "prompt_tokens": 8155,
+   "completion_tokens": 3218,
+   "total_tokens": 11373,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 34.81454870902235,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "punk rock band",
+     null,
+     "punk rock band"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 2,
+    "chosen_index": 0
+   },
+   "text": "Both Pinhead Gunpowder and Billie Joe Armstrong are associated with punk rock bands. Pinhead Gunpowder is explicitly called an \"American punk rock band\" in the documents, and Billie Joe Armstrong is described as the lead figure of the punk rock band Green Day and also a guitarist/vocalist for the punk rock band Pinhead Gunpowder. The shared category is \"punk rock band.\"\n\nAnswer: punk rock band",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Both Pinhead Gunpowder and Billie Joe Armstrong are associated with punk rock bands. Pinhead Gunpowder is explicitly called an \"American punk rock band\" in the documents, and Billie Joe Armstrong is described as the lead figure of the punk rock band Green Day and also a guitarist/vocalist for the punk rock band Pinhead Gunpowder. The shared category is \"punk rock band.\"\n\nAnswer: punk rock band",
+     "prompt_tokens": 1581,
+     "completion_tokens": 589,
+     "seconds": 4.396575958002359,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 1581,
+     "completion_tokens": 800,
+     "seconds": 11.87643395800842,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "Pinhead Gunpowder is explicitly called an \"American punk rock band\" in document [1], and document [10] confirms Billie Joe Armstrong is \"a guitarist and vocalist for the punk rock band Pinhead Gunpowder.\" Both are fundamentally associated with the same type of group.\n\nAnswer: punk rock band",
+     "prompt_tokens": 1581,
+     "completion_tokens": 763,
+     "seconds": 6.659080291050486,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 1717,
+     "completion_tokens": 533,
+     "seconds": 6.541119625035208,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 1695,
+     "completion_tokens": 533,
+     "seconds": 5.321135250036605,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a889d18554299206df2b310",
+   "repeat": 1,
+   "gold": "band",
+   "predicted": "punk rock band",
+   "correct": false,
+   "f1": 0.5,
+   "prompt_tokens": 6436,
+   "completion_tokens": 2675,
+   "total_tokens": 9111,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 23.34521845803829,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     null,
+     null,
+     "punk rock band"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 1,
+    "chosen_index": 2
+   },
+   "text": "Pinhead Gunpowder is explicitly described as an \"American punk rock band\" in Document 1, and Billie Joe Armstrong is best known as the lead vocalist of the \"punk rock band Green Day\" according to Document 10. Both are identified as punk rock bands.\n\nAnswer: punk rock band",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 1581,
+     "completion_tokens": 800,
+     "seconds": 7.983523582981434,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "Pinhead Gunpowder is described as an \"American punk rock band,\" and Billie Joe Armstrong is the lead vocalist of Green",
+     "prompt_tokens": 1581,
+     "completion_tokens": 800,
+     "seconds": 6.373347042012028,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "Pinhead Gunpowder is explicitly described as an \"American punk rock band\" in Document 1, and Billie Joe Armstrong is best known as the lead vocalist of the \"punk rock band Green Day\" according to Document 10. Both are identified as punk rock bands.\n\nAnswer: punk rock band",
+     "prompt_tokens": 1581,
+     "completion_tokens": 542,
+     "seconds": 4.878684333001729,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 1693,
+     "completion_tokens": 533,
+     "seconds": 4.092618833004963,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a889d18554299206df2b310",
+   "repeat": 2,
+   "gold": "band",
+   "predicted": "punk rock band",
+   "correct": false,
+   "f1": 0.5,
+   "prompt_tokens": 8114,
+   "completion_tokens": 3385,
+   "total_tokens": 11499,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 52.73410537495511,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     null,
+     "punk rock band",
+     "punk rock band"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 2,
+    "chosen_index": 1
+   },
+   "text": "Pinhead Gunpowder is described as an \"American punk rock band\" (Document [1]), and Billie Joe Armstrong is identified as the lead vocalist of the \"punk rock band Green Day\" (Document [9]). The common group type is \"punk rock band.\"\n\nAnswer: punk rock band",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Both Pinhead Gunpowder and Billie Joe Armstrong are associated with the same type of musical group. Pinhead Gunpowder is consistently described as an \"American punk rock band\" across multiple documents, and Billie Joe Armstrong is identified as a \"guitarist and vocalist for the punk rock band Pinhead Gunpowder\" (Doc 10),",
+     "prompt_tokens": 1581,
+     "completion_tokens": 800,
+     "seconds": 6.136912584013771,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "Pinhead Gunpowder is described as an \"American punk rock band\" (Document [1]), and Billie Joe Armstrong is identified as the lead vocalist of the \"punk rock band Green Day\" (Document [9]). The common group type is \"punk rock band.\"\n\nAnswer: punk rock band",
+     "prompt_tokens": 1581,
+     "completion_tokens": 790,
+     "seconds": 6.03939900000114,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "Pinhead Gunpowder is described as an \"American punk rock band,\" and Billie Joe Armstrong is the lead vocalist and guitarist of the punk rock band Green Day. The common group type is a punk rock band.\n\nAnswer: punk rock band",
+     "prompt_tokens": 1581,
+     "completion_tokens": 729,
+     "seconds": 5.935566833999474,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 1691,
+     "completion_tokens": 533,
+     "seconds": 5.243283082963899,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 1680,
+     "completion_tokens": 533,
+     "seconds": 29.360375832999125,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a889d18554299206df2b310",
+   "repeat": 3,
+   "gold": "band",
+   "predicted": "punk rock band",
+   "correct": false,
+   "f1": 0.5,
+   "prompt_tokens": 8129,
+   "completion_tokens": 3438,
+   "total_tokens": 11567,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 34.19686399999773,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "punk rock band",
+     "punk rock band",
+     null
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 2,
+    "chosen_index": 0
+   },
+   "text": "Pinhead Gunpowder is explicitly described as an \"American punk rock band\" (Document 1), and Billie Joe Armstrong is identified as the lead vocalist of Green Day, which is also called a \"punk rock band\" (Document 10). The common type of group they share is a punk rock band.\n\nAnswer: punk rock band",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Pinhead Gunpowder is explicitly described as an \"American punk rock band\" (Document 1), and Billie Joe Armstrong is identified as the lead vocalist of Green Day, which is also called a \"punk rock band\" (Document 10). The common type of group they share is a punk rock band.\n\nAnswer: punk rock band",
+     "prompt_tokens": 1581,
+     "completion_tokens": 784,
+     "seconds": 7.672022999962792,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "Pinhead Gunpowder is an American punk rock band, and Billie Joe Armstrong is also a guitarist and vocalist for that same band (as well as the lead vocalist of Green Day). Both are fundamentally associated with the punk rock band format.\n\nAnswer: punk rock band",
+     "prompt_tokens": 1581,
+     "completion_tokens": 788,
+     "seconds": 8.600210417003836,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 1581,
+     "completion_tokens": 800,
+     "seconds": 7.572850583004765,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 1701,
+     "completion_tokens": 533,
+     "seconds": 6.548672583012376,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 1685,
+     "completion_tokens": 533,
+     "seconds": 3.783250957960263,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a889d18554299206df2b310",
+   "repeat": 4,
+   "gold": "band",
+   "predicted": "punk rock band",
+   "correct": false,
+   "f1": 0.5,
+   "prompt_tokens": 8142,
+   "completion_tokens": 3032,
+   "total_tokens": 11174,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 38.398788291960955,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     "punk rock band",
+     null,
+     "punk rock band"
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 2,
+    "chosen_index": 0
+   },
+   "text": "Pinhead Gunpowder is described as an \"American punk rock band\" (Doc 1), and Billie Joe Armstrong is best known as part of Green Day, which is also a punk rock band (Doc 10). The common kind of group they share is a punk rock band.\n\nAnswer: punk rock band",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "Pinhead Gunpowder is described as an \"American punk rock band\" (Doc 1), and Billie Joe Armstrong is best known as part of Green Day, which is also a punk rock band (Doc 10). The common kind of group they share is a punk rock band.\n\nAnswer: punk rock band",
+     "prompt_tokens": 1581,
+     "completion_tokens": 565,
+     "seconds": 5.319136083999183,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 1581,
+     "completion_tokens": 800,
+     "seconds": 14.742184707953129,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "Pinhead Gunpowder is described as an \"American punk rock band\" in Document 1, and Billie Joe Armstrong is identified as the lead vocalist/guitarist of Green Day, which is also characterized as a \"punk rock band\" in Documents 2 and 10. The shared category is punk rock band.\n\nAnswer: punk rock band",
+     "prompt_tokens": 1581,
+     "completion_tokens": 601,
+     "seconds": 4.502526291995309,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "verifier_1",
+     "text": "",
+     "prompt_tokens": 1696,
+     "completion_tokens": 533,
+     "seconds": 4.091092916030902,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_3",
+     "text": "",
+     "prompt_tokens": 1703,
+     "completion_tokens": 533,
+     "seconds": 9.72660774999531,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae4957155429970de88d9bc",
+   "repeat": 0,
+   "gold": "Peter James Yates",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 3819,
+   "completion_tokens": 2400,
+   "total_tokens": 6219,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 22.112904167035595,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     null,
+     null,
+     null
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 0,
+    "chosen_index": 0
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 1273,
+     "completion_tokens": 800,
+     "seconds": 6.853306250006426,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 1273,
+     "completion_tokens": 800,
+     "seconds": 6.85957920801593,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 1273,
+     "completion_tokens": 800,
+     "seconds": 8.388373000023421,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae4957155429970de88d9bc",
+   "repeat": 1,
+   "gold": "Peter James Yates",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 3819,
+   "completion_tokens": 2400,
+   "total_tokens": 6219,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 20.13534699997399,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     null,
+     null,
+     null
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 0,
+    "chosen_index": 0
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 1273,
+     "completion_tokens": 800,
+     "seconds": 6.550752874987666,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 1273,
+     "completion_tokens": 800,
+     "seconds": 7.882034958049189,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 1273,
+     "completion_tokens": 800,
+     "seconds": 5.6891122499946505,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae4957155429970de88d9bc",
+   "repeat": 2,
+   "gold": "Peter James Yates",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 3819,
+   "completion_tokens": 2400,
+   "total_tokens": 6219,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 20.518162209016737,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     null,
+     null,
+     null
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 0,
+    "chosen_index": 0
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 1273,
+     "completion_tokens": 800,
+     "seconds": 6.0721797089790925,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 1273,
+     "completion_tokens": 800,
+     "seconds": 7.266723416978493,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 1273,
+     "completion_tokens": 800,
+     "seconds": 7.167410833004396,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae4957155429970de88d9bc",
+   "repeat": 3,
+   "gold": "Peter James Yates",
+   "predicted": "Peter James Yates",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 5193,
+   "completion_tokens": 2926,
+   "total_tokens": 8119,
+   "calls": 4,
+   "cached_calls": 0,
+   "wall_seconds": 27.640641167003196,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     null,
+     "peter james yates",
+     null
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 1,
+    "chosen_index": 1
+   },
+   "text": "Based on the documents, Peter James Yates is described as a \"film director and producer,\" while Jang Joon-hwan is described only as a \"film director.\" Therefore, Peter James Yates has the broader professional scope.\n\nAnswer: Peter James Yates",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 1273,
+     "completion_tokens": 800,
+     "seconds": 6.133280292036943,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "Based on the documents, Peter James Yates is described as a \"film director and producer,\" while Jang Joon-hwan is described only as a \"film director.\" Therefore, Peter James Yates has the broader professional scope.\n\nAnswer: Peter James Yates",
+     "prompt_tokens": 1273,
+     "completion_tokens": 793,
+     "seconds": 7.881310625001788,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 1273,
+     "completion_tokens": 800,
+     "seconds": 6.448933625011705,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "verifier_2",
+     "text": "",
+     "prompt_tokens": 1374,
+     "completion_tokens": 533,
+     "seconds": 7.162307124992367,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 533,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae4957155429970de88d9bc",
+   "repeat": 4,
+   "gold": "Peter James Yates",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 3819,
+   "completion_tokens": 2400,
+   "total_tokens": 6219,
+   "calls": 3,
+   "cached_calls": 0,
+   "wall_seconds": 26.00510274997214,
+   "cut_off_calls": 3,
+   "details": {
+    "n": 3,
+    "temperature": 0.7,
+    "verifier_share": 0.4,
+    "sample_answers": [
+     null,
+     null,
+     null
+    ],
+    "verifier_scores": [
+     null,
+     null,
+     null
+    ],
+    "verifier_parse_failures": 0,
+    "chosen_index": 0
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "sample_1",
+     "text": "",
+     "prompt_tokens": 1273,
+     "completion_tokens": 800,
+     "seconds": 6.956343290978111,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_2",
+     "text": "",
+     "prompt_tokens": 1273,
+     "completion_tokens": 800,
+     "seconds": 6.959160334023181,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "sample_3",
+     "text": "",
+     "prompt_tokens": 1273,
+     "completion_tokens": 800,
+     "seconds": 12.078362624975853,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  }
+ ]
+}

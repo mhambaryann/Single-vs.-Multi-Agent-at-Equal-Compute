@@ -1,0 +1,1919 @@
+{
+ "summary": {
+  "run_date": "2026-12-17T10:17:46+04:00",
+  "task": "math",
+  "task_options": {
+   "min_level": 3
+  },
+  "method": "debate",
+  "config": {
+   "rounds": 1
+  },
+  "completion_budget": 4000,
+  "temperature": 0.7,
+  "model_override": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "seed": 0,
+  "offset": 20,
+  "n_items": 5,
+  "repeats": 5,
+  "git_commit": "9879173",
+  "items_sha256": "c6f6f91cfde1d321b64b9accbd082218fd679442a815d377b4d8abc328d0b701",
+  "resolved_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "provider_fingerprint": "7ca1fa200f1e82535aa1c0528805a664662797e31b0bb80ac7ad72634c68fa27",
+  "sample_namespace": "heldout-v1/math/debate/b4000",
+  "finished": true,
+  "runs": 25,
+  "accuracy": 0.08,
+  "no_answer": 23,
+  "cut_off_calls": 117,
+  "runs_with_cut_off_calls": 25,
+  "prompt_tokens": 28988,
+  "completion_tokens": 99021,
+  "total_tokens": 128009,
+  "mean_total_tokens_per_run": 5120.36,
+  "runs_missing_token_counts": 0,
+  "calls": 125,
+  "cached_calls": 0,
+  "wall_clock_seconds": 923.14,
+  "models": [
+   "nvidia/nemotron-3.5-lightning-30b-a3b"
+  ]
+ },
+ "runs": [
+  {
+   "id": "test/intermediate_algebra/1111.json",
+   "repeat": 0,
+   "gold": "\\frac{20000}{\\pi}",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 1541,
+   "completion_tokens": 4000,
+   "total_tokens": 5541,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 37.657957957999315,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 295,
+     "completion_tokens": 800,
+     "seconds": 7.133928833995014,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 288,
+     "completion_tokens": 800,
+     "seconds": 6.1422532080323435,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 319,
+     "completion_tokens": 800,
+     "seconds": 6.817156541976146,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 319,
+     "completion_tokens": 800,
+     "seconds": 11.402578500041272,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 320,
+     "completion_tokens": 800,
+     "seconds": 6.138869083020836,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/intermediate_algebra/1111.json",
+   "repeat": 1,
+   "gold": "\\frac{20000}{\\pi}",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 1541,
+   "completion_tokens": 4000,
+   "total_tokens": 5541,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 35.531165040971246,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 295,
+     "completion_tokens": 800,
+     "seconds": 6.854979542025831,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 288,
+     "completion_tokens": 800,
+     "seconds": 6.343634707969613,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 319,
+     "completion_tokens": 800,
+     "seconds": 5.932436332979705,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 319,
+     "completion_tokens": 800,
+     "seconds": 9.825840124976821,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 320,
+     "completion_tokens": 800,
+     "seconds": 6.54895420797402,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/intermediate_algebra/1111.json",
+   "repeat": 2,
+   "gold": "\\frac{20000}{\\pi}",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 1541,
+   "completion_tokens": 4000,
+   "total_tokens": 5541,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 31.43125062499894,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 295,
+     "completion_tokens": 800,
+     "seconds": 5.520914583001286,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 288,
+     "completion_tokens": 800,
+     "seconds": 6.855611125007272,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 319,
+     "completion_tokens": 800,
+     "seconds": 7.083505916991271,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 319,
+     "completion_tokens": 800,
+     "seconds": 6.118889416044112,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 320,
+     "completion_tokens": 800,
+     "seconds": 5.830966959008947,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/intermediate_algebra/1111.json",
+   "repeat": 3,
+   "gold": "\\frac{20000}{\\pi}",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 1541,
+   "completion_tokens": 4000,
+   "total_tokens": 5541,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 34.503678208973724,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 295,
+     "completion_tokens": 800,
+     "seconds": 7.466291166958399,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 288,
+     "completion_tokens": 800,
+     "seconds": 6.397870708024129,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 319,
+     "completion_tokens": 800,
+     "seconds": 7.926405792008154,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 319,
+     "completion_tokens": 800,
+     "seconds": 5.834692208038177,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 320,
+     "completion_tokens": 800,
+     "seconds": 6.85491924994858,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/intermediate_algebra/1111.json",
+   "repeat": 4,
+   "gold": "\\frac{20000}{\\pi}",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 1541,
+   "completion_tokens": 4000,
+   "total_tokens": 5541,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 35.10730970802251,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 295,
+     "completion_tokens": 800,
+     "seconds": 8.695814832986798,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 288,
+     "completion_tokens": 800,
+     "seconds": 6.684002708992921,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 319,
+     "completion_tokens": 800,
+     "seconds": 6.722701249993406,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 319,
+     "completion_tokens": 800,
+     "seconds": 7.676934042014182,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 320,
+     "completion_tokens": 800,
+     "seconds": 5.306138042011298,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/number_theory/516.json",
+   "repeat": 0,
+   "gold": "2516_8",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 766,
+   "completion_tokens": 4000,
+   "total_tokens": 4766,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 38.61667533300351,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 140,
+     "completion_tokens": 800,
+     "seconds": 6.659525082970504,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 133,
+     "completion_tokens": 800,
+     "seconds": 7.7308149169548415,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 164,
+     "completion_tokens": 800,
+     "seconds": 6.700277124997228,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 164,
+     "completion_tokens": 800,
+     "seconds": 10.853504415950738,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 165,
+     "completion_tokens": 800,
+     "seconds": 6.650128667009994,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/number_theory/516.json",
+   "repeat": 1,
+   "gold": "2516_8",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 766,
+   "completion_tokens": 4000,
+   "total_tokens": 4766,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 40.135286166041624,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 140,
+     "completion_tokens": 800,
+     "seconds": 7.257202250009868,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 133,
+     "completion_tokens": 800,
+     "seconds": 6.917946917004883,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 164,
+     "completion_tokens": 800,
+     "seconds": 8.004209499980789,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 164,
+     "completion_tokens": 800,
+     "seconds": 7.7993104589986615,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 165,
+     "completion_tokens": 800,
+     "seconds": 10.133338749990799,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/number_theory/516.json",
+   "repeat": 2,
+   "gold": "2516_8",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 766,
+   "completion_tokens": 4000,
+   "total_tokens": 4766,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 32.45442020898918,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 140,
+     "completion_tokens": 800,
+     "seconds": 7.505403042014223,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 133,
+     "completion_tokens": 800,
+     "seconds": 6.326837333035655,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 164,
+     "completion_tokens": 800,
+     "seconds": 6.013795875012875,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 164,
+     "completion_tokens": 800,
+     "seconds": 6.784202040988021,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 165,
+     "completion_tokens": 800,
+     "seconds": 5.801850833988283,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/number_theory/516.json",
+   "repeat": 3,
+   "gold": "2516_8",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 766,
+   "completion_tokens": 4000,
+   "total_tokens": 4766,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 39.01470545801567,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 140,
+     "completion_tokens": 800,
+     "seconds": 7.462488290970214,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 133,
+     "completion_tokens": 800,
+     "seconds": 7.4461235830094665,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 164,
+     "completion_tokens": 800,
+     "seconds": 7.288455249974504,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 164,
+     "completion_tokens": 800,
+     "seconds": 6.121289665985387,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 165,
+     "completion_tokens": 800,
+     "seconds": 10.662510083988309,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/number_theory/516.json",
+   "repeat": 4,
+   "gold": "2516_8",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 766,
+   "completion_tokens": 4000,
+   "total_tokens": 4766,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 34.2927651660284,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 140,
+     "completion_tokens": 800,
+     "seconds": 6.13677637494402,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 133,
+     "completion_tokens": 800,
+     "seconds": 7.211523125006352,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 164,
+     "completion_tokens": 800,
+     "seconds": 7.7419524579891,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 164,
+     "completion_tokens": 800,
+     "seconds": 6.599810458952561,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 165,
+     "completion_tokens": 800,
+     "seconds": 6.580000666028354,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/precalculus/1146.json",
+   "repeat": 0,
+   "gold": "\\frac{35}{64}",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 946,
+   "completion_tokens": 4000,
+   "total_tokens": 4946,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 32.866171874979045,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 176,
+     "completion_tokens": 800,
+     "seconds": 7.772656625020318,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 169,
+     "completion_tokens": 800,
+     "seconds": 7.060328416991979,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 200,
+     "completion_tokens": 800,
+     "seconds": 5.438225499994587,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 200,
+     "completion_tokens": 800,
+     "seconds": 6.433688582968898,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 201,
+     "completion_tokens": 800,
+     "seconds": 6.140420208044816,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/precalculus/1146.json",
+   "repeat": 1,
+   "gold": "\\frac{35}{64}",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 946,
+   "completion_tokens": 4000,
+   "total_tokens": 4946,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 38.703228375001345,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 176,
+     "completion_tokens": 800,
+     "seconds": 6.951762459008023,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 169,
+     "completion_tokens": 800,
+     "seconds": 8.903951832966413,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 200,
+     "completion_tokens": 800,
+     "seconds": 6.548714750038926,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 200,
+     "completion_tokens": 800,
+     "seconds": 9.109301707998384,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 201,
+     "completion_tokens": 800,
+     "seconds": 7.165555540996138,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/precalculus/1146.json",
+   "repeat": 2,
+   "gold": "\\frac{35}{64}",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 946,
+   "completion_tokens": 4000,
+   "total_tokens": 4946,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 37.98498487495817,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 176,
+     "completion_tokens": 800,
+     "seconds": 7.77128620800795,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 169,
+     "completion_tokens": 800,
+     "seconds": 8.287615083972923,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 200,
+     "completion_tokens": 800,
+     "seconds": 5.832229749998078,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 200,
+     "completion_tokens": 800,
+     "seconds": 9.007841791026294,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 201,
+     "completion_tokens": 800,
+     "seconds": 7.062702458992135,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/precalculus/1146.json",
+   "repeat": 3,
+   "gold": "\\frac{35}{64}",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 946,
+   "completion_tokens": 4000,
+   "total_tokens": 4946,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 32.966913958021905,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 176,
+     "completion_tokens": 800,
+     "seconds": 6.037484625005163,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 169,
+     "completion_tokens": 800,
+     "seconds": 7.462291041039862,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 200,
+     "completion_tokens": 800,
+     "seconds": 5.668942749965936,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 200,
+     "completion_tokens": 800,
+     "seconds": 6.713204208004754,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 201,
+     "completion_tokens": 800,
+     "seconds": 7.059736833034549,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/precalculus/1146.json",
+   "repeat": 4,
+   "gold": "\\frac{35}{64}",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 946,
+   "completion_tokens": 4000,
+   "total_tokens": 4946,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 37.651158957974985,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 176,
+     "completion_tokens": 800,
+     "seconds": 9.408866584009957,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 169,
+     "completion_tokens": 800,
+     "seconds": 7.163097541953903,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 200,
+     "completion_tokens": 800,
+     "seconds": 7.777425500040408,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 200,
+     "completion_tokens": 800,
+     "seconds": 6.072864999994636,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 201,
+     "completion_tokens": 800,
+     "seconds": 7.204492459015455,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/intermediate_algebra/1837.json",
+   "repeat": 0,
+   "gold": "34",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 1479,
+   "completion_tokens": 3705,
+   "total_tokens": 5184,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 35.04127579199849,
+   "cut_off_calls": 4,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "The roots of \\(g(x) = f(x+5)\\) are the roots of \\(f(x)\\) shifted by \\(-5\\). For \\(f(x) = x^3 - 49x^2 + 623x - 2015\\), the sum of its roots by Vieta's formulas is \\(49\\). Shifting each root by \\(-5\\) subtracts \\(3\\) times \\(5\\) from the sum, giving \\(49 - 15 = 34\\).\n\nAnswer: 34",
+     "prompt_tokens": 175,
+     "completion_tokens": 505,
+     "seconds": 3.6007396249915473,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "solver_2",
+     "text": "The roots of \\(g(x) = f(x + 5)\\) are the values \\(x\\) such that \\(x + 5\\) is a root of \\(f\\). If \\(r_1, r_2, r_3\\) are the roots of \\(f(x) = x^3 - 49x^2 + 623x - 2015\\), then the roots of \\(g\\) are \\(r_1 - 5\\), \\(r_2 - 5\\), \\(r_3 - 5\\). By Vieta's formulas, the sum of the roots of \\(f\\) is \\(49\\). The sum of the roots of \\(g\\) is \\((r_1 + r_2 + r_3) - 3 \\",
+     "prompt_tokens": 168,
+     "completion_tokens": 800,
+     "seconds": 8.845424083003309,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 468,
+     "completion_tokens": 800,
+     "seconds": 6.9139721659594215,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 468,
+     "completion_tokens": 800,
+     "seconds": 7.574459458002821,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 200,
+     "completion_tokens": 800,
+     "seconds": 8.08496720797848,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/intermediate_algebra/1837.json",
+   "repeat": 1,
+   "gold": "34",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 1613,
+   "completion_tokens": 3756,
+   "total_tokens": 5369,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 39.5249778329744,
+   "cut_off_calls": 3,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "The function \\( g(x) = f(x + 5) \\) has roots that are 5 less than the roots of \\( f(x) \\).  \n\nFor \\( f(x) = x^3 - 49x^2 + 623x - 2015 \\), the sum of its roots is given by Vieta's formulas as 49.  \nThe roots of \\( g \\) are \\( r_1 - 5, r_2 - 5, r_3 - 5 \\), so their sum is \\( (r_1 + r_2 + r_3) - 15 = 49 - 15 = 34 \\).\n\nAnswer: 34",
+     "prompt_tokens": 175,
+     "completion_tokens": 591,
+     "seconds": 6.236024042009376,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "solver_2",
+     "text": "The roots of \\(g(x) = f(x+5)\\) are the roots of \\(f\\) shifted by \\(-5\\). The sum of the roots of \\(f(x) = x^3 - 49x^2 + 623x - 2015\\) is \\(49\\) by Vieta's formulas. Since \\(f\\) is cubic, the sum of the roots of \\(g\\) is \\(49 - 5 \\times 3 = 34\\). Alternatively, expanding \\(g(x)\\) gives a cubic with leading coefficient \\(1\\) and \\(x^2\\) coefficient \\(-34\\), so the sum of its roots is \\(34\\).\n\nAnswer: 34",
+     "prompt_tokens": 168,
+     "completion_tokens": 765,
+     "seconds": 5.936356250022072,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "The sum of the roots of \\(f(x) = x^3 - 49x^2 + 623x - 2015\\) is 49 by Vieta's formulas. Since \\(",
+     "prompt_tokens": 499,
+     "completion_tokens": 800,
+     "seconds": 8.764698249986395,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "The sum of the roots of \\(f(x) = x^3 - 49x^2 + 623",
+     "prompt_tokens": 499,
+     "completion_tokens": 800,
+     "seconds": 6.998152167012449,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 272,
+     "completion_tokens": 800,
+     "seconds": 11.567850749997888,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/intermediate_algebra/1837.json",
+   "repeat": 2,
+   "gold": "34",
+   "predicted": "34",
+   "correct": true,
+   "prompt_tokens": 1321,
+   "completion_tokens": 3655,
+   "total_tokens": 4976,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 35.21968137501972,
+   "cut_off_calls": 3,
+   "details": {
+    "rounds": 1
+   },
+   "text": "The roots of \\(g(x) = f(x+5)\\) are obtained by shifting the roots of \\(f(x)\\) left by 5. If the roots of \\(f(x) = x^3 - 49x^2 + 623x - 2015\\) are \\(r_1, r_2, r_3\\), then the roots of \\(g\\) are \\(r_1 - 5, r_2 - 5, r_3 - 5\\). By Vieta's formulas, the sum of the roots of \\(f\\) is \\(r_1 + r_2 + r_3 = 49\\) (since the coefficient of \\(x^2\\) is \\(-49\\)). Therefore, the sum of the roots of \\(g\\) is \\((r_1 - 5) + (r_2 - 5) + (r_3 - 5) = 49 - 15 = 34\\).\n\nAnswer: 34",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "The function \\( f(x) = x^3 - 49x^2 + 623x - 2015 \\) has roots \\( r_1, r_2, r_3 \\). By Vieta's formulas, the sum of the roots of \\( f \\) is \\( r_1 + r_2 + r_3 = 49 \\).\n\nThe function \\( g(x) = f(x + 5) \\) has roots \\( r_1 - 5, r_2 - 5, r_3 - 5 \\). Their sum is\n\\[\n(r_1 - 5) + (r_2 - 5) + (r_3 - 5) = (r_1 + r_2 + r_3) - 15 = 49 - 15 = 34.\n\\]\n\nAnswer: 34",
+     "prompt_tokens": 175,
+     "completion_tokens": 636,
+     "seconds": 4.696310583036393,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 168,
+     "completion_tokens": 800,
+     "seconds": 6.95932579197688,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 389,
+     "completion_tokens": 800,
+     "seconds": 10.644636292010546,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 389,
+     "completion_tokens": 800,
+     "seconds": 7.369046250008978,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "The roots of \\(g(x) = f(x+5)\\) are obtained by shifting the roots of \\(f(x)\\) left by 5. If the roots of \\(f(x) = x^3 - 49x^2 + 623x - 2015\\) are \\(r_1, r_2, r_3\\), then the roots of \\(g\\) are \\(r_1 - 5, r_2 - 5, r_3 - 5\\). By Vieta's formulas, the sum of the roots of \\(f\\) is \\(r_1 + r_2 + r_3 = 49\\) (since the coefficient of \\(x^2\\) is \\(-49\\)). Therefore, the sum of the roots of \\(g\\) is \\((r_1 - 5) + (r_2 - 5) + (r_3 - 5) = 49 - 15 = 34\\).\n\nAnswer: 34",
+     "prompt_tokens": 200,
+     "completion_tokens": 619,
+     "seconds": 5.526238457998261,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "test/intermediate_algebra/1837.json",
+   "repeat": 3,
+   "gold": "34",
+   "predicted": "34",
+   "correct": true,
+   "prompt_tokens": 1357,
+   "completion_tokens": 3907,
+   "total_tokens": 5264,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 32.759787415969186,
+   "cut_off_calls": 3,
+   "details": {
+    "rounds": 1
+   },
+   "text": "The function \\(f(x) = x^3 - 49x^2 + 623x - 2015\\) is a cubic polynomial. Its roots \\(r_1, r_2, r_3\\) satisfy, by Vieta's formulas,  \n\\[\nr_1 + r_2 + r_3 = 49.\n\\]\nThe function \\(g(x) = f(x+5)\\) has roots that are exactly the roots of \\(f\\) shifted by \\(-5\\): if \\(r_i\\) is a root of \\(f\\), then \\(x = r_i - 5\\) is a root of \\(g\\).  \nTherefore, the sum of the roots of \\(g\\) is  \n\\[\n(r_1 - 5) + (r_2 - 5) + (r_3 - 5) = (r_1 + r_2 + r_3) - 15 = 49 - 15 = 34.\n\\]\n\nAnswer: 34",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "The function \\( f(x) = x^3 - 49x^2 + 623x - ",
+     "prompt_tokens": 175,
+     "completion_tokens": 800,
+     "seconds": 6.1293775829835795,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "The function \\( g(x) = f(x+5) \\) is a cubic polynomial with leading coefficient 1. Shifting the input by 5 changes the roots of \\( f \\) by subtracting 5. The sum of the roots of \\( f(x) = x^3 - 49x^2 + 623x - 2015 \\) is \\( 49 \\) (since the sum of roots is the negative of the coefficient of \\( x^2 \\)). Therefore, the sum of the roots of \\( g \\) is \\( 49 - 5 \\times 3 = 49 - 15 = 34 \\). Alternatively, expanding \\( g(x) \\) gives the \\( x^2 \\) coefficient as \\( -34 \\), so the sum of roots is 34.\n\nAnswer: 34",
+     "prompt_tokens": 168,
+     "completion_tokens": 783,
+     "seconds": 6.756609667034354,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 407,
+     "completion_tokens": 800,
+     "seconds": 6.59976741700666,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 407,
+     "completion_tokens": 800,
+     "seconds": 7.930651624978054,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "The function \\(f(x) = x^3 - 49x^2 + 623x - 2015\\) is a cubic polynomial. Its roots \\(r_1, r_2, r_3\\) satisfy, by Vieta's formulas,  \n\\[\nr_1 + r_2 + r_3 = 49.\n\\]\nThe function \\(g(x) = f(x+5)\\) has roots that are exactly the roots of \\(f\\) shifted by \\(-5\\): if \\(r_i\\) is a root of \\(f\\), then \\(x = r_i - 5\\) is a root of \\(g\\).  \nTherefore, the sum of the roots of \\(g\\) is  \n\\[\n(r_1 - 5) + (r_2 - 5) + (r_3 - 5) = (r_1 + r_2 + r_3) - 15 = 49 - 15 = 34.\n\\]\n\nAnswer: 34",
+     "prompt_tokens": 200,
+     "completion_tokens": 724,
+     "seconds": 5.320127625018358,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "test/intermediate_algebra/1837.json",
+   "repeat": 4,
+   "gold": "34",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 1158,
+   "completion_tokens": 4000,
+   "total_tokens": 5158,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 51.50144879199797,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "The function \\( f(x) = x^3 - 49x^2 + 623x - 2015 \\) is a cubic polynomial with roots \\( r_1, r_2, r_3 \\). The sum of the roots of \\( f \\) is given by Vieta's formula as \\( 49 \\).\n\nThe function \\( g(x) = f(x+5) \\) has roots",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "The function \\(g(x) = f(x + 5)\\) has roots that are 5 less than the roots of \\(f\\). The sum of the roots of \\(f(x) = x^3 - 49x^2 + 623x - 2015\\) is 49 by Vieta's formulas. Shifting each root down by 5 reduces the sum by \\(3 \\times 5 = 15\\), giving \\(49 - 15 = 34\\). Alternatively,",
+     "prompt_tokens": 175,
+     "completion_tokens": 800,
+     "seconds": 6.74731729197083,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 168,
+     "completion_tokens": 800,
+     "seconds": 13.921082582965028,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 307,
+     "completion_tokens": 800,
+     "seconds": 7.164707665971946,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 308,
+     "completion_tokens": 800,
+     "seconds": 13.915323417051695,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "The function \\( f(x) = x^3 - 49x^2 + 623x - 2015 \\) is a cubic polynomial with roots \\( r_1, r_2, r_3 \\). The sum of the roots of \\( f \\) is given by Vieta's formula as \\( 49 \\).\n\nThe function \\( g(x) = f(x+5) \\) has roots",
+     "prompt_tokens": 200,
+     "completion_tokens": 800,
+     "seconds": 9.729000625025947,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/algebra/1078.json",
+   "repeat": 0,
+   "gold": "(-\\sqrt{3}, \\sqrt{3})",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 886,
+   "completion_tokens": 4000,
+   "total_tokens": 4886,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 40.659438957984094,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 146,
+     "completion_tokens": 800,
+     "seconds": 5.9950427080038935,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "The inequality is \\(-4 < x^4 + 4x^2 < 21\\). Since \\(x^4 + 4x^2 = x^2(x^2 + 4) \\ge ",
+     "prompt_tokens": 139,
+     "completion_tokens": 800,
+     "seconds": 7.09461933397688,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 215,
+     "completion_tokens": 800,
+     "seconds": 10.646947417000774,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 215,
+     "completion_tokens": 800,
+     "seconds": 6.239936708996538,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 171,
+     "completion_tokens": 800,
+     "seconds": 10.657023874984588,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/algebra/1078.json",
+   "repeat": 1,
+   "gold": "(-\\sqrt{3}, \\sqrt{3})",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 1100,
+   "completion_tokens": 4000,
+   "total_tokens": 5100,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 37.77096612501191,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "The expression \\(x^4 + 4x^2\\) can be rewritten by letting \\(t = x^2 \\ge 0\\), giving \\(t^2 + 4t\\). The inequality becomes \\(-4 < t^2 + 4t < 21\\) with \\(t \\ge 0\\).\n\nSince \\(t^2 + 4t \\ge 0\\) for all real \\(t\\), the left inequality \\(-4 < t^2 + 4t\\) holds automatically. We only need to solve \\(t^2 + 4t < 21\\):\n\\[\nt^2 + 4t - 21 < 0 \\quad\\Rightarrow\\quad (t+7)(t-3) <",
+     "prompt_tokens": 146,
+     "completion_tokens": 800,
+     "seconds": 7.453534875006881,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 139,
+     "completion_tokens": 800,
+     "seconds": 8.289411375008058,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 322,
+     "completion_tokens": 800,
+     "seconds": 7.678153082961217,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 322,
+     "completion_tokens": 800,
+     "seconds": 7.268533458001912,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 171,
+     "completion_tokens": 800,
+     "seconds": 7.0579937910079025,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/algebra/1078.json",
+   "repeat": 2,
+   "gold": "(-\\sqrt{3}, \\sqrt{3})",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 1371,
+   "completion_tokens": 3998,
+   "total_tokens": 5369,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 39.37791679200018,
+   "cut_off_calls": 4,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 146,
+     "completion_tokens": 800,
+     "seconds": 11.660595958004706,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "The inequality is \\(-4 < x^4 + 4x^2 < 21\\). Let \\(y = x^2 \\ge 0\\). Then the expression becomes \\(y^2 + 4y\\).\n\nFirst, \\(-4 < y^2 + 4y\\) simplifies to \\(y^2 + 4y + 4 > 0\\) or \\((y+2)^2 > 0\\), which is always true for all real \\(y\\) (and thus all real \\(x\\)).\n\nSecond, \\(y^2 + 4y < 21\\) becomes \\(y^2 + 4y - 21 < 0\\), factoring to \\((y+7)(y-3) < 0\\). The roots are \\(y = -7\\) and \\(y = 3\\). Since \\(y \\ge 0\\), the solution is \\(0 \\le y < 3\\).\n\nReplacing \\(y\\) with \\(x^2\\) gives \\(0 \\le x^2 < 3\\), so \\(x^2 < 3\\) yields \\(-\\sqrt{3} < x < \\sqrt{3}\\). The endpoints are excluded because at \\(x = \\pm\\sqrt{3}\\), \\(x^4 + 4x^2 = 21\\), violating the strict inequality.\n\nAnswer: \\(\\boxed{(-\\sqrt{3}, \\sqrt{3})}\\)",
+     "prompt_tokens": 139,
+     "completion_tokens": 798,
+     "seconds": 6.743811624997761,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 458,
+     "completion_tokens": 800,
+     "seconds": 6.766066708951257,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 457,
+     "completion_tokens": 800,
+     "seconds": 6.0367715419852175,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 171,
+     "completion_tokens": 800,
+     "seconds": 8.1458985839854,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/algebra/1078.json",
+   "repeat": 3,
+   "gold": "(-\\sqrt{3}, \\sqrt{3})",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 1470,
+   "completion_tokens": 4000,
+   "total_tokens": 5470,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 34.74751275003655,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "The inequality \\(-4 < x^4 + 4x^2 < 21\\) can be analyzed by noting that \\(x^4 + 4x^2 \\ge 0\\) for all real \\(x\\). The left inequality \\(-4 < x^4 + 4x^2\\) is always true, so we only need to solve the right part:\n\n\\[x^4 + 4x^2 < 21.\\]\n\nLet \\(y = x^2 \\ge 0\\). Then the inequality becomes \\(y^2 + 4y < 21\\), or \\(y^2 + 4y - 21 < 0\\). Factoring gives \\((y + 7)(y - 3) < 0\\), which holds for \\(-7 < y < 3\\). Since \\(y = x^2 \\ge 0\\), we have \\(0 \\le y < 3\\).\n\n",
+     "prompt_tokens": 146,
+     "completion_tokens": 800,
+     "seconds": 9.85823266702937,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "The inequality \\(-4 < x^4 + 4x^2 < 21\\) can be analyzed by noting that \\(x^4 + 4x^2 \\ge 0\\) for all real \\(x\\), so the left part \\(-4 < x^4 + 4x^2\\) is always true. The problem reduces to solving \\(x^4 + 4x^2 < 21\\). Let \\(y = x^2 \\ge 0\\), then \\(y^2 + 4y < 21\\), or \\(y^2 + 4y - 21 < 0\\). Factoring gives \\((y + 7)(y - 3) < 0\\),",
+     "prompt_tokens": 139,
+     "completion_tokens": 800,
+     "seconds": 6.345641500025522,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 507,
+     "completion_tokens": 800,
+     "seconds": 5.522645333025139,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 507,
+     "completion_tokens": 800,
+     "seconds": 6.659612832998391,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 171,
+     "completion_tokens": 800,
+     "seconds": 6.338407042028848,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "test/algebra/1078.json",
+   "repeat": 4,
+   "gold": "(-\\sqrt{3}, \\sqrt{3})",
+   "predicted": null,
+   "correct": false,
+   "prompt_tokens": 968,
+   "completion_tokens": 4000,
+   "total_tokens": 4968,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 37.47274587501306,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "The inequality is \\(-4 < x^4 + 4x^2 < 21\\). Since \\(x^4 + 4x^2 = x^2(x^2 + 4) \\ge 0\\) for all real \\(x\\), the left side \\(-4 < x^4 + 4x^2\\) is always satisfied. The right side gives \\(x^4 + 4x^",
+     "prompt_tokens": 146,
+     "completion_tokens": 800,
+     "seconds": 7.974121166043915,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 139,
+     "completion_tokens": 800,
+     "seconds": 7.573417500010692,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 256,
+     "completion_tokens": 800,
+     "seconds": 7.670014292001724,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 256,
+     "completion_tokens": 800,
+     "seconds": 6.957475374976639,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 171,
+     "completion_tokens": 800,
+     "seconds": 7.267019083024934,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  }
+ ]
+}

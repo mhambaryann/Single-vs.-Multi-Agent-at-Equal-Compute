@@ -1,0 +1,1943 @@
+{
+ "summary": {
+  "run_date": "2026-12-17T00:53:57+04:00",
+  "task": "hotpotqa",
+  "task_options": {},
+  "method": "debate",
+  "config": {
+   "rounds": 1
+  },
+  "completion_budget": 4000,
+  "temperature": 0.7,
+  "model_override": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "seed": 0,
+  "offset": 0,
+  "n_items": 5,
+  "repeats": 5,
+  "git_commit": "9879173",
+  "items_sha256": "3f4ec368da1813a54b3eea6e2e40d0f6a7fb11596c1eea5300753b2510fde265",
+  "resolved_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "provider_fingerprint": "7ca1fa200f1e82535aa1c0528805a664662797e31b0bb80ac7ad72634c68fa27",
+  "sample_namespace": "heldout-v1/hotpotqa/debate/b4000",
+  "finished": true,
+  "runs": 25,
+  "accuracy": 0.32,
+  "no_answer": 16,
+  "cut_off_calls": 85,
+  "runs_with_cut_off_calls": 24,
+  "prompt_tokens": 190609,
+  "completion_tokens": 91471,
+  "total_tokens": 282080,
+  "mean_total_tokens_per_run": 11283.2,
+  "runs_missing_token_counts": 0,
+  "calls": 125,
+  "cached_calls": 0,
+  "wall_clock_seconds": 844.79,
+  "models": [
+   "nvidia/nemotron-3.5-lightning-30b-a3b"
+  ],
+  "mean_f1": 0.3466666666666666
+ },
+ "runs": [
+  {
+   "id": "hotpotqa-5ae3f1bb5542995ad6573cbe",
+   "repeat": 0,
+   "gold": "Achimenes",
+   "predicted": "Achimenes",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 6450,
+   "completion_tokens": 3240,
+   "total_tokens": 9690,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 24.904382709006313,
+   "cut_off_calls": 1,
+   "details": {
+    "rounds": 1
+   },
+   "text": "Answer: Achimenes",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "Based on the provided documents, Brassia is described as \"a genus of orchids\" (Document [3]), while Achimenes is explicitly defined as \"a genus of about 25 species of tropical and subtropical rhizomatous perennial herbs\" (Document [7]). Therefore, Achimenes is the type of herb in question.\n\nAnswer: Achimenes",
+     "prompt_tokens": 1212,
+     "completion_tokens": 642,
+     "seconds": 4.705629292002413,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "solver_2",
+     "text": "Achimenes is explicitly described as \"a genus of about 25 species of tropical and subtropical rhizomatous perennial herbs,\" while Brassia is classified as a genus of orchids. Therefore, Achimenes is the type of herb.\n\nAnswer: Achimenes",
+     "prompt_tokens": 1205,
+     "completion_tokens": 740,
+     "seconds": 6.039731958007906,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1363,
+     "completion_tokens": 800,
+     "seconds": 5.807263166992925,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "Based on the provided documents, Achimenes is explicitly described as \"a genus of about 25 species of tropical and subtropical rhizomatous perennial herbs,\" while Brassia is classified strictly as \"a genus of orchids.\" Since the question asks which is a type of herb, Achimenes is the correct choice.\n\nAnswer: Achimenes",
+     "prompt_tokens": 1363,
+     "completion_tokens": 610,
+     "seconds": 4.6327681669499725,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "judge",
+     "text": "Answer: Achimenes",
+     "prompt_tokens": 1307,
+     "completion_tokens": 448,
+     "seconds": 3.6944809170090593,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae3f1bb5542995ad6573cbe",
+   "repeat": 1,
+   "gold": "Achimenes",
+   "predicted": "Achimenes",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 6510,
+   "completion_tokens": 2644,
+   "total_tokens": 9154,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 23.489028042007703,
+   "cut_off_calls": 0,
+   "details": {
+    "rounds": 1
+   },
+   "text": "Based on the provided documents, Achimenes is explicitly described as \"a genus of about 25 species of tropical and subtropical rhizomatous perennial herbs,\" while Brassia is classified as \"a genus of orchids.\" Since the question asks which is a type of herb, Achimenes is the correct choice.\n\nAnswer: Achimenes",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "Step 1: Identify the classification of Brassia.  \nFrom Document [3]: \"Brassia is a genus of orchids classified in the Oncidiinae subtribe.\" Orchids are not typically classified as herbs in this context.\n\nStep 2: Identify the classification of Achimenes.  \nFrom Document [7]: \"Achimenes is a genus of about 25 species of tropical and subtropical rhizomatous perennial herbs in the flowering plant family Gesneriaceae.\" The term \"herbs\" is explicitly used.\n\nStep 3: Compare the two.  \nAchimenes is directly described as a type of herb, while Brassia is described as an orchid genus.\n\nAnswer: Achimenes",
+     "prompt_tokens": 1212,
+     "completion_tokens": 712,
+     "seconds": 6.889957708015572,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "solver_2",
+     "text": "Answer: Achimenes",
+     "prompt_tokens": 1205,
+     "completion_tokens": 404,
+     "seconds": 2.614800875016954,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "Based on the provided documents, Achimenes is explicitly described as \"a genus of about 25 species of tropical and subtropical rhizomatous perennial herbs,\" while Brassia is classified as \"a genus of orchids.\" Since the question asks which is a type of herb, Achimenes is the correct choice.\n\nAnswer: Achimenes",
+     "prompt_tokens": 1391,
+     "completion_tokens": 627,
+     "seconds": 5.574355666991323,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "Answer: Achimenes",
+     "prompt_tokens": 1391,
+     "completion_tokens": 240,
+     "seconds": 1.9991555419983342,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "judge",
+     "text": "Based on the provided documents, Achimenes is explicitly described as \"a genus of about 25 species of tropical and subtropical rhizomatous perennial herbs,\" while Brassia is classified as \"a genus of orchids.\" Since the question asks which is a type of herb, Achimenes is the correct choice.\n\nAnswer: Achimenes",
+     "prompt_tokens": 1311,
+     "completion_tokens": 661,
+     "seconds": 5.007433708989993,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae3f1bb5542995ad6573cbe",
+   "repeat": 2,
+   "gold": "Achimenes",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 6268,
+   "completion_tokens": 3844,
+   "total_tokens": 10112,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 31.178846541035455,
+   "cut_off_calls": 4,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "Based on the provided documents, Achimenes is explicitly described as \"a genus of",
+     "prompt_tokens": 1212,
+     "completion_tokens": 800,
+     "seconds": 6.389435999968555,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "Achimenes is explicitly described as \"a genus of about 25 species of tropical and subtropical rhizomatous perennial herbs,\" while Brassia is classified as a genus of orchids. Therefore, Achimenes is the type of herb.\n\nAnswer: Achimenes",
+     "prompt_tokens": 1205,
+     "completion_tokens": 644,
+     "seconds": 4.581505374982953,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1307,
+     "completion_tokens": 800,
+     "seconds": 6.828940749983303,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1307,
+     "completion_tokens": 800,
+     "seconds": 6.039903458964545,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1237,
+     "completion_tokens": 800,
+     "seconds": 7.311802542011719,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae3f1bb5542995ad6573cbe",
+   "repeat": 3,
+   "gold": "Achimenes",
+   "predicted": "Achimenes",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 6252,
+   "completion_tokens": 3138,
+   "total_tokens": 9390,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 29.28810754098231,
+   "cut_off_calls": 2,
+   "details": {
+    "rounds": 1
+   },
+   "text": "Answer: Achimenes",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "Answer: Achimenes",
+     "prompt_tokens": 1212,
+     "completion_tokens": 505,
+     "seconds": 4.250939459016081,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "solver_2",
+     "text": "Achimenes is explicitly described in the documents as \"a genus of about 25 species of tropical and subtropical rhizomatous perennial herbs,\" while Brassia is classified as \"a genus of orchids.\" Therefore, Achimenes is the type of herb.\n\nAnswer: Achimenes",
+     "prompt_tokens": 1205,
+     "completion_tokens": 492,
+     "seconds": 4.430046290974133,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1299,
+     "completion_tokens": 800,
+     "seconds": 7.921143917017616,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1299,
+     "completion_tokens": 800,
+     "seconds": 5.962098166986834,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "Answer: Achimenes",
+     "prompt_tokens": 1237,
+     "completion_tokens": 541,
+     "seconds": 6.704124583979137,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae3f1bb5542995ad6573cbe",
+   "repeat": 4,
+   "gold": "Achimenes",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 6236,
+   "completion_tokens": 3786,
+   "total_tokens": 10022,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 29.667923583008815,
+   "cut_off_calls": 4,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 1212,
+     "completion_tokens": 800,
+     "seconds": 5.7670977499801666,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "Achimenes is explicitly described as \"a genus of about 25 species of tropical and subtropical rhizomatous perennial herbs,\" while Brassia is described as \"a genus of orchids.\" Therefore, Achimenes is the type of herb.\n\nAnswer: Achimenes",
+     "prompt_tokens": 1205,
+     "completion_tokens": 586,
+     "seconds": 3.989466833998449,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1291,
+     "completion_tokens": 800,
+     "seconds": 5.840337000030559,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1291,
+     "completion_tokens": 800,
+     "seconds": 7.9083479170221835,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1237,
+     "completion_tokens": 800,
+     "seconds": 6.137277540983632,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a8b56d655429949d91db557",
+   "repeat": 0,
+   "gold": "Nick on Sunset",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 5831,
+   "completion_tokens": 3924,
+   "total_tokens": 9755,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 35.389504291990306,
+   "cut_off_calls": 4,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 1152,
+     "completion_tokens": 800,
+     "seconds": 5.892379791999701,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 1145,
+     "completion_tokens": 800,
+     "seconds": 6.239118916972075,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1176,
+     "completion_tokens": 800,
+     "seconds": 5.728550208033994,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "Answer: Nickelodeon on Sunset",
+     "prompt_tokens": 1176,
+     "completion_tokens": 724,
+     "seconds": 7.281333542021457,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1182,
+     "completion_tokens": 800,
+     "seconds": 10.21882445801748,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a8b56d655429949d91db557",
+   "repeat": 1,
+   "gold": "Nick on Sunset",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 5826,
+   "completion_tokens": 4000,
+   "total_tokens": 9826,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 28.973380082985386,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 1152,
+     "completion_tokens": 800,
+     "seconds": 6.232602957985364,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 1145,
+     "completion_tokens": 800,
+     "seconds": 5.6698945829994045,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1176,
+     "completion_tokens": 800,
+     "seconds": 5.8970409170142375,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1176,
+     "completion_tokens": 800,
+     "seconds": 5.5301447919919156,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1177,
+     "completion_tokens": 800,
+     "seconds": 5.625361208978575,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a8b56d655429949d91db557",
+   "repeat": 2,
+   "gold": "Nick on Sunset",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 5826,
+   "completion_tokens": 4000,
+   "total_tokens": 9826,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 36.85649645800004,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 1152,
+     "completion_tokens": 800,
+     "seconds": 5.1536069579888135,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 1145,
+     "completion_tokens": 800,
+     "seconds": 7.134225957968738,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1176,
+     "completion_tokens": 800,
+     "seconds": 11.390538541018032,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1176,
+     "completion_tokens": 800,
+     "seconds": 6.808361417031847,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1177,
+     "completion_tokens": 800,
+     "seconds": 6.345577750005759,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a8b56d655429949d91db557",
+   "repeat": 3,
+   "gold": "Nick on Sunset",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 5826,
+   "completion_tokens": 4000,
+   "total_tokens": 9826,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 34.614126958011184,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 1152,
+     "completion_tokens": 800,
+     "seconds": 5.721695207990706,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 1145,
+     "completion_tokens": 800,
+     "seconds": 12.593144457961898,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1176,
+     "completion_tokens": 800,
+     "seconds": 6.139444375003222,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1176,
+     "completion_tokens": 800,
+     "seconds": 5.0227006250061095,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1177,
+     "completion_tokens": 800,
+     "seconds": 5.110900415980723,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a8b56d655429949d91db557",
+   "repeat": 4,
+   "gold": "Nick on Sunset",
+   "predicted": "Nickelodeon on Sunset",
+   "correct": false,
+   "f1": 0.6666666666666666,
+   "prompt_tokens": 5826,
+   "completion_tokens": 3962,
+   "total_tokens": 9788,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 29.17516591597814,
+   "cut_off_calls": 4,
+   "details": {
+    "rounds": 1
+   },
+   "text": "Answer: Nickelodeon on Sunset",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 1152,
+     "completion_tokens": 800,
+     "seconds": 5.295115542015992,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 1145,
+     "completion_tokens": 800,
+     "seconds": 5.44393054198008,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1176,
+     "completion_tokens": 800,
+     "seconds": 6.857908124977257,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1176,
+     "completion_tokens": 800,
+     "seconds": 5.90972341701854,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "Answer: Nickelodeon on Sunset",
+     "prompt_tokens": 1177,
+     "completion_tokens": 762,
+     "seconds": 5.6446691249730065,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae4a2e25542996836b02cee",
+   "repeat": 0,
+   "gold": "1860",
+   "predicted": "1860",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 10753,
+   "completion_tokens": 3158,
+   "total_tokens": 13911,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 25.787508375011384,
+   "cut_off_calls": 2,
+   "details": {
+    "rounds": 1
+   },
+   "text": "The county containing Milltown, Montana is Missoula County, which the provided documents state was founded in 1860.\n\nAnswer: 1860",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "The community of Milltown, Montana is located in Missoula County, as stated in document [5]. Document [4] explicitly states that Missoula County was founded in 1860.\n\nAnswer: 1860",
+     "prompt_tokens": 2103,
+     "completion_tokens": 446,
+     "seconds": 3.232015124987811,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "solver_2",
+     "text": "The community of Milltown, Montana is located in Missoula County, which was founded in 1860 according to the provided documents.\n\nAnswer: 1860",
+     "prompt_tokens": 2096,
+     "completion_tokens": 466,
+     "seconds": 5.548879041976761,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 2213,
+     "completion_tokens": 800,
+     "seconds": 6.09883054200327,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 2213,
+     "completion_tokens": 800,
+     "seconds": 5.973481042019557,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "The county containing Milltown, Montana is Missoula County, which the provided documents state was founded in 1860.\n\nAnswer: 1860",
+     "prompt_tokens": 2128,
+     "completion_tokens": 646,
+     "seconds": 4.909746708988678,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae4a2e25542996836b02cee",
+   "repeat": 1,
+   "gold": "1860",
+   "predicted": "1860",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 10794,
+   "completion_tokens": 3373,
+   "total_tokens": 14167,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 28.59727283299435,
+   "cut_off_calls": 2,
+   "details": {
+    "rounds": 1
+   },
+   "text": "The community of Milltown, Montana is in Missoula County (Document [5]), and Document [4] explicitly states that Missoula County was founded in 1860.\n\nAnswer: 1860",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "The community of Milltown, Montana is located in Missoula County, Montana (document [5]). Document [4] states that Missoula County was founded in 1860.\n\nAnswer: 1860",
+     "prompt_tokens": 2103,
+     "completion_tokens": 503,
+     "seconds": 3.6591265840106644,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "solver_2",
+     "text": "The community of Milltown, Montana is located in Missoula County (Document [5]), and Document [4] explicitly states that Missoula County was founded in 1860.\n\nAnswer: 1860",
+     "prompt_tokens": 2096,
+     "completion_tokens": 472,
+     "seconds": 2.9910056249937043,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 2221,
+     "completion_tokens": 800,
+     "seconds": 9.08679204096552,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "The community of Milltown, Montana is located in Missoula County (Document [5]), and Document [4] explicitly",
+     "prompt_tokens": 2221,
+     "completion_tokens": 800,
+     "seconds": 5.773465499980375,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "The community of Milltown, Montana is in Missoula County (Document [5]), and Document [4] explicitly states that Missoula County was founded in 1860.\n\nAnswer: 1860",
+     "prompt_tokens": 2153,
+     "completion_tokens": 798,
+     "seconds": 7.057262958027422,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae4a2e25542996836b02cee",
+   "repeat": 2,
+   "gold": "1860",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 10801,
+   "completion_tokens": 3253,
+   "total_tokens": 14054,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 28.01036675000796,
+   "cut_off_calls": 2,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "The community of Milltown, Montana is located in Missoula County (Document [5]), and Document [4] states that Missoula County was founded in 1860.\n\nAnswer: 1860",
+     "prompt_tokens": 2103,
+     "completion_tokens": 584,
+     "seconds": 4.8065010830177926,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "solver_2",
+     "text": "The community of Milltown, Montana is located in Missoula County, Montana. According to the provided documents, Missoula County was founded in 1860.\n\nAnswer: 1860",
+     "prompt_tokens": 2096,
+     "completion_tokens": 582,
+     "seconds": 5.402070292038843,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "The community of Milltown, Montana is in Missoula County, and Document [4] explicitly states that Missoula County was founded in 1860.\n\nAnswer: 1860",
+     "prompt_tokens": 2216,
+     "completion_tokens": 487,
+     "seconds": 4.18221966602141,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 2216,
+     "completion_tokens": 800,
+     "seconds": 6.438394833996426,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 2170,
+     "completion_tokens": 800,
+     "seconds": 7.1637156659853645,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae4a2e25542996836b02cee",
+   "repeat": 3,
+   "gold": "1860",
+   "predicted": "1860",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 10731,
+   "completion_tokens": 3388,
+   "total_tokens": 14119,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 37.587462791998405,
+   "cut_off_calls": 2,
+   "details": {
+    "rounds": 1
+   },
+   "text": "The community of Milltown, Montana is located in Missoula County (Document [5]), and Document [4] explicitly states that Missoula County was founded in 1860.\n\nAnswer: 1860",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "The community of Milltown, Montana is located in Missoula County, Montana. According to the provided documents, Missoula County was founded in 1860.\n\nAnswer: 1860",
+     "prompt_tokens": 2103,
+     "completion_tokens": 530,
+     "seconds": 5.533835750014987,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "solver_2",
+     "text": "The community of Milltown, Montana is located in Missoula County, which was founded in 1860.\n\nAnswer: 1860",
+     "prompt_tokens": 2096,
+     "completion_tokens": 489,
+     "seconds": 5.3173037089873105,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 2202,
+     "completion_tokens": 800,
+     "seconds": 8.047937290975824,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 2202,
+     "completion_tokens": 800,
+     "seconds": 5.718881540989969,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "The community of Milltown, Montana is located in Missoula County (Document [5]), and Document [4] explicitly states that Missoula County was founded in 1860.\n\nAnswer: 1860",
+     "prompt_tokens": 2128,
+     "completion_tokens": 769,
+     "seconds": 12.945650374982506,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae4a2e25542996836b02cee",
+   "repeat": 4,
+   "gold": "1860",
+   "predicted": "1860",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 10779,
+   "completion_tokens": 3128,
+   "total_tokens": 13907,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 33.58236895798473,
+   "cut_off_calls": 2,
+   "details": {
+    "rounds": 1
+   },
+   "text": "The community of Milltown, Montana is located in Missoula County (Document [5]), and Missoula County was founded in 1860 (Document [4]).\n\nAnswer: 1860",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "The community of Milltown, Montana is located in Missoula County, as stated in document [5]. Document [4] explicitly states that Missoula County \"was founded in 1860.\"\n\nAnswer: 1860",
+     "prompt_tokens": 2103,
+     "completion_tokens": 506,
+     "seconds": 5.041983500006609,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "solver_2",
+     "text": "The community of Milltown, Montana is located in Missoula County, as stated in document [5]. Document [4] explicitly states that Missoula County was founded in 1860.\n\nAnswer: 1860",
+     "prompt_tokens": 2096,
+     "completion_tokens": 487,
+     "seconds": 4.259678124974016,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 2226,
+     "completion_tokens": 800,
+     "seconds": 7.503507207962684,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 2226,
+     "completion_tokens": 800,
+     "seconds": 11.73591187497368,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "The community of Milltown, Montana is located in Missoula County (Document [5]), and Missoula County was founded in 1860 (Document [4]).\n\nAnswer: 1860",
+     "prompt_tokens": 2128,
+     "completion_tokens": 535,
+     "seconds": 5.01294379105093,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae6316d5542996de7b71b87",
+   "repeat": 0,
+   "gold": "Ricard Rubio i Vives",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 9696,
+   "completion_tokens": 4000,
+   "total_tokens": 13696,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 60.18595287500648,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 1926,
+     "completion_tokens": 800,
+     "seconds": 6.45367154100677,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 1919,
+     "completion_tokens": 800,
+     "seconds": 9.921195834001992,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1950,
+     "completion_tokens": 800,
+     "seconds": 6.341356999997515,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1950,
+     "completion_tokens": 800,
+     "seconds": 5.858497792039998,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1951,
+     "completion_tokens": 800,
+     "seconds": 31.587190833990462,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae6316d5542996de7b71b87",
+   "repeat": 1,
+   "gold": "Ricard Rubio i Vives",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 9696,
+   "completion_tokens": 4000,
+   "total_tokens": 13696,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 41.4265261249966,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 1926,
+     "completion_tokens": 800,
+     "seconds": 11.815944917034358,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 1919,
+     "completion_tokens": 800,
+     "seconds": 6.208228416973725,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1950,
+     "completion_tokens": 800,
+     "seconds": 7.386543166008778,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1950,
+     "completion_tokens": 800,
+     "seconds": 8.238131041987799,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1951,
+     "completion_tokens": 800,
+     "seconds": 7.750937667035032,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae6316d5542996de7b71b87",
+   "repeat": 2,
+   "gold": "Ricard Rubio i Vives",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 9696,
+   "completion_tokens": 4000,
+   "total_tokens": 13696,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 45.00599095795769,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 1926,
+     "completion_tokens": 800,
+     "seconds": 7.432073250005487,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 1919,
+     "completion_tokens": 800,
+     "seconds": 12.574835042003542,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1950,
+     "completion_tokens": 800,
+     "seconds": 7.139460125006735,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1950,
+     "completion_tokens": 800,
+     "seconds": 11.898105417029,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1951,
+     "completion_tokens": 800,
+     "seconds": 5.935892041947227,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae6316d5542996de7b71b87",
+   "repeat": 3,
+   "gold": "Ricard Rubio i Vives",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 9696,
+   "completion_tokens": 4000,
+   "total_tokens": 13696,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 35.46128724998562,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 1926,
+     "completion_tokens": 800,
+     "seconds": 6.298582375049591,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 1919,
+     "completion_tokens": 800,
+     "seconds": 7.611547708045691,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1950,
+     "completion_tokens": 800,
+     "seconds": 8.475844500004314,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1950,
+     "completion_tokens": 800,
+     "seconds": 6.7336890419828705,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1951,
+     "completion_tokens": 800,
+     "seconds": 6.32112983398838,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5ae6316d5542996de7b71b87",
+   "repeat": 4,
+   "gold": "Ricard Rubio i Vives",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 9696,
+   "completion_tokens": 4000,
+   "total_tokens": 13696,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 33.134017750038765,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 1926,
+     "completion_tokens": 800,
+     "seconds": 6.400997374963481,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 1919,
+     "completion_tokens": 800,
+     "seconds": 6.350446291035041,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1950,
+     "completion_tokens": 800,
+     "seconds": 7.075319041963667,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1950,
+     "completion_tokens": 800,
+     "seconds": 6.872258833027445,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1951,
+     "completion_tokens": 800,
+     "seconds": 6.404804374964442,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a75377c55429929fddd8514",
+   "repeat": 0,
+   "gold": "Adelaide Lightning",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 5344,
+   "completion_tokens": 4000,
+   "total_tokens": 9344,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 37.47691791696707,
+   "cut_off_calls": 5,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "The documents explicitly",
+     "prompt_tokens": 1052,
+     "completion_tokens": 800,
+     "seconds": 9.593968708009925,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "",
+     "prompt_tokens": 1045,
+     "completion_tokens": 800,
+     "seconds": 8.256401874998119,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "Based on the provided documents, Document [5] states that",
+     "prompt_tokens": 1079,
+     "completion_tokens": 800,
+     "seconds": 6.9850511670229025,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1079,
+     "completion_tokens": 800,
+     "seconds": 5.965086915995926,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1089,
+     "completion_tokens": 800,
+     "seconds": 6.651926708989777,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a75377c55429929fddd8514",
+   "repeat": 1,
+   "gold": "Adelaide Lightning",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 5415,
+   "completion_tokens": 3680,
+   "total_tokens": 9095,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 30.64052775001619,
+   "cut_off_calls": 3,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 1052,
+     "completion_tokens": 800,
+     "seconds": 7.4578877500025555,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "Answer: Adelaide Lightning",
+     "prompt_tokens": 1045,
+     "completion_tokens": 672,
+     "seconds": 7.37558158300817,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "The question asks which Australian professional women's basketball team has an American playing in it. Document [5] states that Colleen Planeta, an American professional basketball player, currently plays for the Adelaide Lightning in the WNBL. Document [6] confirms Adelaide Lightning as an Australian professional women's basketball team in the WNBL. Therefore, the Adelaide Lightning has an American player.\n\nAnswer: Adelaide Lightning",
+     "prompt_tokens": 1080,
+     "completion_tokens": 608,
+     "seconds": 4.423336833016947,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1080,
+     "completion_tokens": 800,
+     "seconds": 5.584034957981203,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1158,
+     "completion_tokens": 800,
+     "seconds": 5.783225415972993,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a75377c55429929fddd8514",
+   "repeat": 2,
+   "gold": "Adelaide Lightning",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 5672,
+   "completion_tokens": 3825,
+   "total_tokens": 9497,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 39.79478654201375,
+   "cut_off_calls": 4,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "Step-by-step reasoning:\n- The question asks which Australian professional women's basketball team has an American player.\n- Reviewing the documents, [5] states: \"Colleen Planeta (born September 3, 1988) is an American professional basketball player. She currently plays for the Adelaide Lightning in the WNBL.\"\n- Document [6] confirms: \"The Adelaide Lightning are an Australian professional women's basketball team competing in the Women's National Basketball League (WNBL).\"\n- No other document links an American player to an Australian WNBL team.\n- Therefore, the",
+     "prompt_tokens": 1052,
+     "completion_tokens": 800,
+     "seconds": 5.626068374956958,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "The documents state that Colleen Planeta, an American professional basketball player, currently plays for the Adelaide Lightning in the WNBL. No other Australian professional women's basketball team in the provided list is mentioned to have an American player.\n\nAnswer: Adelaide Lightning",
+     "prompt_tokens": 1045,
+     "completion_tokens": 625,
+     "seconds": 4.835027375025675,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1249,
+     "completion_tokens": 800,
+     "seconds": 13.565507624996826,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1249,
+     "completion_tokens": 800,
+     "seconds": 8.83237287501106,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1077,
+     "completion_tokens": 800,
+     "seconds": 6.912674582970794,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a75377c55429929fddd8514",
+   "repeat": 3,
+   "gold": "Adelaide Lightning",
+   "predicted": null,
+   "correct": false,
+   "f1": 0.0,
+   "prompt_tokens": 5547,
+   "completion_tokens": 3674,
+   "total_tokens": 9221,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 29.595808541984297,
+   "cut_off_calls": 2,
+   "details": {
+    "rounds": 1
+   },
+   "text": "",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "",
+     "prompt_tokens": 1052,
+     "completion_tokens": 800,
+     "seconds": 5.723108375037555,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "solver_2",
+     "text": "The documents explicitly state that Colleen Planeta, an American professional basketball player, currently plays for the Adelaide Lightning in the WNBL. The Adelaide Lightning is described as an Australian professional women's basketball team. No other team in the provided list is mentioned to have an American player.\n\nAnswer: Adelaide Lightning",
+     "prompt_tokens": 1045,
+     "completion_tokens": 713,
+     "seconds": 5.831368292041589,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "The documents identify Colleen Planeta, an American professional basketball player, as currently playing for the Adelaide Lightning in the WNBL. Document [6] confirms the Adelaide Lightning as an Australian professional women's basketball team. No other team listed is mentioned to have an American player.\n\nAnswer: Adelaide Lightning",
+     "prompt_tokens": 1137,
+     "completion_tokens": 689,
+     "seconds": 4.910657208994962,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "Based on the provided documents, the only Australian professional women's basketball team explicitly mentioned to have an American player is the Adelaide Lightning, which features American player Colleen Planeta.\n\nAnswer: Adelaide Lightning",
+     "prompt_tokens": 1137,
+     "completion_tokens": 672,
+     "seconds": 7.39526883297367,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "judge",
+     "text": "",
+     "prompt_tokens": 1176,
+     "completion_tokens": 800,
+     "seconds": 5.715505999978632,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    }
+   ]
+  },
+  {
+   "id": "hotpotqa-5a75377c55429929fddd8514",
+   "repeat": 4,
+   "gold": "Adelaide Lightning",
+   "predicted": "Adelaide Lightning",
+   "correct": true,
+   "f1": 1.0,
+   "prompt_tokens": 5442,
+   "completion_tokens": 3454,
+   "total_tokens": 8896,
+   "calls": 5,
+   "cached_calls": 0,
+   "wall_seconds": 34.80127308302326,
+   "cut_off_calls": 2,
+   "details": {
+    "rounds": 1
+   },
+   "text": "Answer: Adelaide Lightning",
+   "trace": [
+    {
+     "role": "solver_1",
+     "text": "The documents mention Colleen Planeta, an American professional basketball player who currently plays for the Adelaide Lightning in the Women's National Basketball League (WNBL). The Adelaide Lightning is an Australian professional women's basketball team based in Adelaide, South Australia.\n\nAnswer: Adelaide Lightning",
+     "prompt_tokens": 1052,
+     "completion_tokens": 639,
+     "seconds": 5.725334041984752,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "solver_2",
+     "text": "Answer: Adelaide Lightning",
+     "prompt_tokens": 1045,
+     "completion_tokens": 669,
+     "seconds": 6.4961845420184545,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    },
+    {
+     "role": "debater_1_round_1",
+     "text": "",
+     "prompt_tokens": 1134,
+     "completion_tokens": 800,
+     "seconds": 7.612946708977688,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "debater_2_round_1",
+     "text": "",
+     "prompt_tokens": 1134,
+     "completion_tokens": 800,
+     "seconds": 8.501348958001472,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "length"
+    },
+    {
+     "role": "judge",
+     "text": "Answer: Adelaide Lightning",
+     "prompt_tokens": 1077,
+     "completion_tokens": 546,
+     "seconds": 6.442869124992285,
+     "cached": false,
+     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "max_tokens": 800,
+     "finish_reason": "stop"
+    }
+   ]
+  }
+ ]
+}
