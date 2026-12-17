@@ -1,466 +1,314 @@
 # Single vs. Multi-Agent at Equal Compute
 
-AUA NLP course final project (Project E, group of 3). Multi-agent LLM systems (debate, orchestrator with sub-agents, critic-refiner) are popular, but their gains shrink when single-agent baselines get the same token budget. This project measures **when multi-agent designs actually help** at equal compute.
+**American University of Armenia · Introduction to Natural Language Processing · Project E**
 
-## Status
+This project investigates when multi-agent LLM reasoning helps or hurts relative to strong single-agent baselines under comparable computational constraints. We implement six reasoning methods, evaluate them on mathematical reasoning and multi-hop question answering, and compare accuracy, actual token usage, model calls, latency, and generation failures. We additionally study architecture ablations, adaptive escalation, and adversarial-agent robustness.
 
-- **Done:**
-  - model-call layer (`llm.py`)
-  - three tasks with programmatic graders: GSM8K, a harder MATH-500 subset, HotpotQA (distractor setting, EM and F1)
-  - chain-of-thought pilot on GSM8K (20/20)
-  - three single-agent baselines (`baselines/`): chain-of-thought, self-consistency@N, best-of-N with a verifier
-  - three multi-agent designs in LangGraph (`agents/`): debate with a judge, orchestrator with parallel workers, solver-critic-refiner, with settings for the ablations
-  - experiment runner (`run_experiment.py`): any method on any task, with accuracy, tokens, calls, wall-clock time and run date
-  - chain-of-thought pilots on MATH-500 (levels 3-5, then level 5) and HotpotQA, on OpenRouter and the NVIDIA API
-  - a 3-item check of all six methods on HotpotQA and MATH level 5 with the real model
-  - cut-off replies are recorded (`finish_reason`) and counted in every results file
-  - analysis (`scripts/analyze.py`): 95% bootstrap confidence intervals, comparisons with chain-of-thought on the same items, accuracy-vs-tokens plots
-  - 174 unit tests, none of which call a model
-- **Next:**
-  - decide the token budget and how to match tokens across methods (see the six-method check below: at 8,000 tokens the multi-call methods are cut off on MATH level 5)
-  - NeMo Gym evaluation
-  - full runs of all methods, then ablation runs
-  - report figures and tables from `python -m scripts.analyze`
+## 1. Project status and evaluation scope
 
-## Setup
+The integrated implementation passed **264 automated pytest tests** before the final NeMo Gym documentation update. The primary benchmark uses our custom evaluation harness; the optional NeMo Gym bridge is described separately below.
 
-Requires Python 3.13 and [uv](https://docs.astral.sh/uv/).
+| Campaign | Unique questions | Executions per question per method | Observations | Purpose |
+|---|---:|---:|---:|---|
+| Historical evaluation | 33 (11 MATH, 22 HotpotQA) | 1 | 198 | Initial comparison and exploratory evidence |
+| Budget calibration | 10 (5 per task) | 1 at each of 2 budgets | 120 | Select budgets using token cost only |
+| Held-out evaluation (verified snapshot) | 50 (25 per task) | 5 | 1,500 | Primary controlled comparison, batches 1–5 |
+| Held-out evaluation (planned full campaign) | 60 (30 per task) | 5 | 1,800 | All six balanced batches |
+
+**Results status:** the quantitative results below are the verified five-batch snapshot of December 17, 2026. The sixth batch is not included in these numbers. The historical, calibration, and held-out observations are separate campaigns and are not pooled for primary inference. The final submission must identify one frozen held-out snapshot and use it consistently in the README, report, and figures.
+
+## 2. Reasoning architectures
+
+All methods use the same model-call interface in `llm.py`. The three multi-agent workflows are implemented using LangGraph.
+
+| Family | Method | Mechanism | Logical calls per execution |
+|---|---|---|---:|
+| Single | `cot` | One chain-of-thought answer | 1 |
+| Single | `self_consistency` | Independent candidate solutions and normalized majority vote | k |
+| Single | `best_of_n` | Candidate generation followed by model-based verification and selection | k to 2k |
+| Multi | `debate` | Two solvers, synchronous debate revisions, final judge | 3 + 2 × rounds |
+| Multi | `orchestrator` | Planner, parallel-capable workers, final synthesis | workers + 2 |
+| Multi | `critic_refiner` | Solver, critic, and refiner | 3 |
+
+The completion-token budget is divided between calls. CoT receives the whole budget; Self-Consistency splits it among samples; Best-of-N assigns separate shares to candidates and verifiers; Debate and Orchestrator split it across their calls; Critic–Refiner uses a 40/20/40 split. Gold answers are reserved for programmatic evaluation, not model-based candidate selection.
+
+See [agent documentation](agents/README.md) and the implementations in `agents/` and `baselines/`.
+
+## 3. Data and scoring
+
+| Dataset | Source and split | Role | Scoring |
+|---|---|---|---|
+| GSM8K | `openai/gsm8k`, test | Initial 20-question CoT pilot | Numeric answer matching |
+| MATH-500 | `HuggingFaceH4/MATH-500`, test; difficulty levels 3–5 in the primary campaign | Mathematical reasoning | Extracted final answer, normalization and numeric equivalence where supported |
+| HotpotQA | `hotpotqa/hotpot_qa`, distractor, validation | Multi-hop QA with supplied context documents | Normalized exact match (EM) and token F1 |
+
+The GSM8K pilot achieved 20/20 correct, motivating a harder mathematical benchmark. Earlier pilot data and historical comparisons are retained as separate artifacts. A fraction-normalization defect in the MATH grader was corrected; the historical primary results use regraded copies, while original inference files are preserved.
+
+The primary evaluation uses the committed [dataset manifest](results/finalization/dataset_manifest.json), with seed 0, five calibration and 30 held-out questions per task. The manifest records excluded historical question IDs. The calibration and held-out sets are disjoint from each other and from the recorded historical questions and excluded pilot slices.
+
+## 4. Compute matching and experimental design
+
+We use **realized prompt + completion tokens** as a proxy for computational consumption, not as an exact measure of FLOPs. A common nominal completion budget does not ensure equal actual compute, especially when architectures repeat context or exchange intermediate responses.
+
+### Calibration
+
+- Model: `nvidia/nemotron-3.5-lightning-30b-a3b` (NVIDIA hosted API).
+- Temperature: 0.7 for every architecture in the new campaign.
+- Calibration grid: 4,000 and 8,000 completion tokens, all six methods, five questions per task, one execution per configuration and question.
+- Candidate configurations: 24; observations: 120.
+- Matching criterion: `abs(mean_multi_tokens - mean_single_tokens) / mean_single_tokens <= 0.10`.
+- Budget selection enumerates one budget per architecture and prioritizes coverage of matched multi-agent methods, then single-agent methods, then matched pairs, followed by gap and budget tie-breakers. Accuracy is not used to choose budgets.
+
+The resulting frozen configuration is:
+
+| Method | MATH completion budget | HotpotQA completion budget |
+|---|---:|---:|
+| CoT | 8,000 | 4,000 |
+| Self-Consistency (k=3) | 8,000 | 8,000 |
+| Best-of-N (k=3, verifier share=0.4) | 8,000 | 4,000 |
+| Debate (1 round) | 4,000 | 4,000 |
+| Orchestrator (2 workers, concurrency=1) | 4,000 | 8,000 |
+| Critic–Refiner (standard critic) | 8,000 | 4,000 |
+
+### Held-out repeated sampling
+
+Each balanced batch contains five questions per task, six methods and five executions of each full method per question (300 observations). Distinct sample namespaces and repetition IDs prevent unintended cache reuse. All methods use the same questions within a task. The full design contains six batches (1,800 observations, at most 6,600 logical calls).
+
+Checkpoints are saved atomically after each completed execution. Resume validation checks the dataset fingerprint, method configuration, model, provider, sample namespace, Git commit and expected sequence of question/repetition IDs. The plan also records hashes of the dataset manifest and calibration summary. Only a contiguous prefix of complete balanced batches enters the primary analysis.
+
+### Statistical analysis
+
+The primary analysis reports accuracy, HotpotQA F1, token counts, logical calls, cached calls, wall-clock time, missing answers and truncation. Confidence intervals use a percentile bootstrap with 10,000 resamples and seed 0. The question is the resampling unit: all five repeats are kept together. Paired differences are calculated on shared questions, then bootstrapped at question level. Pairwise intervals are unadjusted for multiple comparisons.
+
+All nine cross-family comparisons per task are reported. Calibration-selected matches that remain within tolerance on held-out data are distinguished from exploratory matches found afterward. Missing token counts are not imputed as zero. A confidence interval containing zero is not evidence of equivalence.
+
+## 5. Primary results — five-batch snapshot
+
+The verified snapshot contains **1,500 observations, 5,219 logical calls, 0 cached calls, 9,908,915 total tokens, and 50 unique questions**. Accumulated recorded job wall time is 50,031.27 seconds (13.90 hours), not measured accelerator time.
+
+### MATH-500 (levels 3–5)
+
+| Method | Accuracy / EM (95% CI) | F1 | Mean total tokens | Truncated executions |
+|---|---:|---:|---:|---:|
+| CoT | 85.6% (71.2%–97.6%) | — | 2,358 | 11/125 |
+| Self-Consistency | 84.0% (68.0%–96.0%) | — | 4,788 | 37/125 |
+| Best-of-N | 76.0% (60.0%–90.4%) | — | 6,448 | 105/125 |
+| Debate | 17.6% (8.0%–28.0%) | — | 5,083 | 115/125 |
+| Orchestrator | 29.6% (15.2%–44.8%) | — | 4,727 | 125/125 |
+| Critic–Refiner | 68.0% (53.6%–81.6%) | — | 5,903 | 70/125 |
+
+### HotpotQA (distractor)
+
+| Method | Accuracy / EM (95% CI) | F1 | Mean total tokens | Truncated executions |
+|---|---:|---:|---:|---:|
+| CoT | 61.6% (44.8%–77.6%) | 0.803 | 2,376 | 5/125 |
+| Self-Consistency | 62.4% (45.6%–78.4%) | 0.815 | 7,101 | 12/125 |
+| Best-of-N | 55.2% (38.4%–72.0%) | 0.677 | 10,193 | 124/125 |
+| Debate | 18.4% (8.0%–29.6%) | 0.222 | 11,298 | 120/125 |
+| Orchestrator | 56.0% (36.8%–74.4%) | 0.733 | 11,323 | 103/125 |
+| Critic–Refiner | 41.6% (25.6%–58.4%) | 0.512 | 7,672 | 117/125 |
+
+### Approximately token-matched comparisons
+
+Three of five calibration-selected matches persisted on the held-out snapshot; four of 18 cross-family comparisons were within the realized 10% tolerance, including one exploratory match.
+
+| Task | Single vs. multi | Realized token gap | Accuracy change (multi minus single), pp | 95% paired CI, pp | Match status |
+|---|---|---:|---:|---|---|
+| MATH | Self-Consistency vs. Debate | 6.2% | −66.4 | [−80.8, −51.2] | Confirmed calibration match |
+| MATH | Self-Consistency vs. Orchestrator | 1.3% | −54.4 | [−71.2, −36.8] | Confirmed calibration match |
+| MATH | Best-of-N vs. Critic–Refiner | 8.4% | −8.0 | [−19.2, +1.6] | Confirmed calibration match |
+| HotpotQA | Self-Consistency vs. Critic–Refiner | 8.0% | −20.8 | [−31.2, −11.2] | Exploratory match |
+
+No realized matched comparison established an advantage for a multi-agent method in this snapshot. CoT achieved the highest observed MATH accuracy and lowest average token consumption on both tasks. Self-Consistency slightly exceeded CoT in HotpotQA EM and F1, at substantially higher token consumption. These are findings about the tested model, tasks and configurations, not universal claims about multi-agent reasoning.
+
+### Budget fragmentation and failure analysis
+
+The role-level analysis examines allocated and consumed completion tokens, known finish reasons, truncation and answer extraction. Across the snapshot, accuracy was 82.4% without truncation (458/556) and 38.3% with at least one truncated call (362/944). All 481 missing-answer executions had at least one truncated call. MATH Debate was correct in 10/10 non-truncated executions but only 12/115 truncated executions. MATH Orchestrator had at least one truncated call in every execution. Best-of-N verifiers also exhibited frequent truncation.
+
+These descriptive associations suggest that splitting a constrained generation budget across multiple calls can be disadvantageous. They do not establish a causal effect of truncation; question difficulty, call count, prompts and allocation strategy may also contribute.
+
+## 6. Architectural ablations
+
+Six historical exploratory comparisons were run on HotpotQA at a nominal 8,000-token completion allowance, with shared question IDs and matched temperatures within each comparison.
+
+| Change | Shared questions | Accuracy before → after | Realized token change |
+|---|---:|---:|---:|
+| Self-Consistency samples: 3 → 5 | 10 | 80% → 70% | +59.04% |
+| Debate rounds: 1 → 2 | 3 | 100% → 100% | +48.51% |
+| Orchestrator workers: 2 → 3 | 3 | 100% → 100% | +14.46% |
+| Critic strictness: standard → strict | 3 | 100% → 100% | −1.84% |
+| Best-of-N verifier share: 40% → 25% | 3 | 100% → 100% | −7.24% |
+| Debate judge: Lightning → Ultra | 3 | 100% → 100% | −3.42% |
+
+These ablations are exploratory. Most use only three questions with baseline accuracy at ceiling; strict-critic and mixed-model conditions reused some cached calls. Token counts for different model sizes do not establish equal compute. See [paired ablation results](results/ablation_analysis/paired_ablations.csv).
+
+## 7. Innovation
+
+### Adaptive gating
+
+A single-agent attempt is followed by multi-agent escalation only when observable failure or uncertainty signals warrant it. The gate does not use the reference answer or correctness reward. Both stages' costs are counted. See [adaptive gating methodology](docs/adaptive_gating.md).
+
+The historical offline simulation used compatible CoT and Critic–Refiner responses from the historical evaluation:
+
+| Task | Questions | CoT accuracy | Critic–Refiner accuracy | Gating accuracy | Gating mean tokens | Savings vs. Critic–Refiner |
+|---|---:|---:|---:|---:|---:|---:|
+| MATH | 11 | 72.73% | 54.55% | 72.73% | 5,806 | 14.99% |
+| HotpotQA | 22 | 68.18% | 72.73% | 72.73% | 2,885 | 66.70% |
+
+CoT remained more token-efficient on MATH. These are counterfactual results using saved responses, not evidence from a live adaptive workflow. See [summary](results/innovation/gating_summary.csv), [predictions](results/innovation/gating_predictions.json), and [comparison plot](results/innovation/gating_comparison.png).
+
+### Adversarial-agent robustness
+
+Debate supports an optional adversarial solver and an optional robust judge. The implementation includes mocked tests, judge diagnostics, cost accounting and controlled pilot scripts. Normal and adversarial configurations use distinct identities, and the adversarial solver is not given the gold answer. Live empirical results are not yet included in this snapshot. See [robustness methodology](docs/adversarial_robustness.md).
+
+## 8. Installation and environment
+
+Run commands from the repository root. Use Python 3.13 and `uv`. Dependencies are pinned in `requirements.txt`.
 
 ```bash
 uv venv --python 3.13 .venv
 source .venv/bin/activate
 uv pip install -r requirements.txt
+python -m pytest
+```
+
+Offline analysis and ordinary mocked tests do not require an API key. For **live inference only**, create a local configuration if one does not exist:
+
+```bash
 cp .env.example .env
 ```
 
-Fill in `.env` (git-ignored; never commit it or put its values in code):
+Set the following values in `.env` (replace the key placeholder locally):
 
-| Variable | Meaning | Examples |
-|---|---|---|
-| `BASE_URL` | OpenAI-compatible endpoint | `https://integrate.api.nvidia.com/v1`, `https://openrouter.ai/api/v1`, `http://localhost:11434/v1` (Ollama) |
-| `MODEL_ID` | exact model name at that endpoint | an OpenRouter `:free` model, or `qwen3:4b` on Ollama |
-| `API_KEY` | key for that endpoint | any non-empty text for Ollama |
-| `REQUEST_TIMEOUT` | optional: seconds before a request times out (default 120) | `600` for a slow local model |
+```dotenv
+BASE_URL=https://integrate.api.nvidia.com/v1
+MODEL_ID=nvidia/nemotron-3.5-lightning-30b-a3b
+API_KEY=<your-authorized-NVIDIA-key>
+REQUESTS_PER_MINUTE=20
+REQUEST_TIMEOUT=180
+```
 
-The uv venv has no `pip`: install packages with `uv pip install ...`. Dependency versions are pinned in `requirements.txt`.
+The request rate is configurable; the example rate is a project setting, not a guaranteed provider quota. Provider limits and model availability may change. Use authorized credentials and do not commit `.env`, keys, virtual environments or caches. Environment variables take precedence over `.env`. Every model call goes through `llm.chat()`, with caching and retries for supported transient failures. The call log records logical calls including cache hits; actual HTTP attempts may differ from logical call counts.
 
-## Usage
+## 9. Reproducing the results
 
-Run everything from the project root. The scripts in `scripts/` are run as modules (`python -m ...`), so they can import `llm` and `tasks`.
+### A. Offline reproduction from saved checkpoints (recommended)
+
+Use the integrated submission code. The raw results and frozen plan must be available under `results/finalization/` or at an explicitly provided source path. They are still being collected in the evaluation worktree at the time of this README snapshot and must be copied into the final submission before release.
 
 ```bash
-python -m scripts.smoke          # one test call; run it twice to see the cache
-pytest                           # all unit tests (model calls are faked: no network, no quota)
-python -m scripts.pilot_cot      # chain-of-thought pilot on the first 20 GSM8K items
-python -m scripts.pilot_cot 5    # ... or on the first 5
+python -m pytest
+python -m scripts.ablation_analysis
+
+python -m scripts.analyze_heldout \
+  --source results/finalization \
+  --out results/reproduced_heldout \
+  --max-batches 5
+
+python -m scripts.analyze_failures \
+  --source results/finalization \
+  --out results/reproduced_failures \
+  --coverage results/reproduced_heldout/evaluation_coverage.json
 ```
 
-`scripts/pilot_cot.py` prints accuracy, tokens, calls and wall-clock time, and saves everything to `results/pilot_cot.json`.
+The example above reproduces the five-batch snapshot. Change `--max-batches` to 6 only when reproducing the confirmed six-batch release. Use a new output directory each time; the analysis scripts refuse to overwrite existing analysis directories. The failure analyzer verifies that its included checkpoint hashes agree with the primary analysis coverage manifest.
 
-### Analyzing results
+The primary analyzer generates `method_summary.csv`, `paired_comparisons.csv`, `token_matching.csv`, `truncation_analysis.csv`, `evaluation_coverage.json`, `RESEARCH_FINDINGS.md` and five plots. The failure analyzer generates `role_summary.csv`, `failure_strata.csv`, `execution_failures.csv`, `evaluation_coverage.json` and `FAILURE_FINDINGS.md`.
 
-`scripts/analyze.py` turns the results files into the numbers and figures for the report. It makes no model calls.
+Reproduce historical gating with `python -m scripts.evaluate_gating` in a disposable copy of the repository, as the script writes to the existing `results/innovation/` output paths. The historical analysis and regrading scripts are retained for historical reproduction, not for consolidation of the new primary campaign.
+
+### B. Live reproduction (expensive; not needed to check saved results)
+
+The original calibration was executed on commit `ec5ee40`; the original held-out run was executed on commit `9879173`. Preserve these commits for exact source provenance. The integrated submission branch contains later innovation and analysis work and must not be used to resume the original checkpoints. For a fresh campaign, use a separate clean checkout/worktree at the appropriate source revision, and preserve the committed dataset manifest. Do not regenerate the manifest after the benchmark has started: the preparation script scans existing result IDs, so rerunning it can select different questions.
+
+At the calibration source revision, with the original committed manifest and a configured authorized API key:
 
 ```bash
-python -m scripts.analyze                       # every finished file in results/runs/
-python -m scripts.analyze --include-unfinished  # also runs that stopped early (e.g. on a quota limit)
+python -m scripts.calibrate_budgets --dry-run
+python -u -m scripts.calibrate_budgets
 ```
 
-It writes to `results/analysis/`:
-
-| File | Contents |
-|---|---|
-| `summary.md`, `summary.csv` | one row per condition (task, method, options, budget, model): accuracy and F1 with 95% CIs, mean total tokens per run with 95% CI, calls per run, cut-off calls, no-answer runs, wall-clock time |
-| `paired.md`, `paired.csv` | each method minus chain-of-thought on the same items, with a 95% CI and a verdict (better, worse, or no clear difference) |
-| `accuracy_vs_tokens_<task>_<model>.png` | the main figure: accuracy against tokens per run, single-agent vs multi-agent, 95% CIs on both axes (plus `f1_vs_tokens_...` for HotpotQA) |
-
-Confidence intervals are percentile bootstraps (10,000 resamples, seed 0) that resample items, keeping all repeats of an item together. Files of the same condition are merged; MATH runs with different `--min-level` are kept apart, and so are different models.
-
-After a grader fix, re-grade saved results without any model calls:
+To reproduce the original held-out protocol from the saved calibration, use commit `9879173` and the matching `calibration_summary.csv` and dataset manifest; use the saved frozen plan for the original campaign. For new inference, use a separate clean results directory/worktree and do not mix new results with the published checkpoints.
 
 ```bash
-python -m scripts.regrade results/runs/<file>.json
+python -m scripts.run_heldout_evaluation --dry-run
+python -u -m scripts.run_heldout_evaluation --batches 6
 ```
 
-### Running experiments
+On macOS, prefix the second command with `caffeinate -i` to prevent idle sleep. To resume an interrupted original job, run the same command in its original checkout with unchanged Git commit, dataset, calibration, provider, model and options. `--batches` is a cumulative prefix, not the number of additional batches. Do not rerun calibration or overwrite the plan while held-out checkpoints exist. New hosted inference is stochastic and is not guaranteed to reproduce the same responses.
 
-`run_experiment.py` runs one method on one task and saves the results to `results/runs/<date>_<task>_<method config>.json`. Every method gets the same items, the same completion-token budget (`--budget`, default 3000) and the same answer-format instruction.
+For one-off experiments, see `python run_experiment.py --help`. The runner supports `--resume`, `--out-dir`, `--sample-namespace`, `--repeats`, method-specific arguments and model overrides.
+
+### C. Innovation pilots
+
+Dry runs do not call a model:
 
 ```bash
-python run_experiment.py --task gsm8k    --method cot --n 20
-python run_experiment.py --task math     --method self_consistency --k 5 --n 50
-python run_experiment.py --task math     --method best_of_n --k 5 --n 50
-python run_experiment.py --task hotpotqa --method debate --rounds 1 --n 20
-python run_experiment.py --task hotpotqa --method orchestrator --workers 3
-python run_experiment.py --task math     --method critic_refiner --strictness strict
-python run_experiment.py --help          # all options
+python -m scripts.run_innovation_pilot --experiment gating --dry-run
+python -m scripts.run_innovation_pilot --experiment adversarial --dry-run
 ```
 
-| Option | Meaning |
-|---|---|
-| `--task` | `gsm8k`, `math` (MATH-500) or `hotpotqa` |
-| `--method` | `cot`, `self_consistency`, `best_of_n`, `debate`, `orchestrator`, `critic_refiner` |
-| `--n`, `--offset` | which items of the task's fixed evaluation pool to run (default: the first 20) |
-| `--repeats` | independent runs per item (use with `--temperature` above 0) |
-| `--budget` | completion-token budget per run, split across the method's calls |
-| `--temperature` | default 0.7 for `self_consistency` and `best_of_n`, 0 for the others |
-| `--model` | model override (default: `MODEL_ID` from `.env`) |
-| `--min-level` | `math` only: lowest MATH difficulty level, 1-5 (default 3) |
-| `--k`, `--verifier-share` | samples for self-consistency and best-of-N; best-of-N budget share for the verifier (default 0.25) |
-| `--rounds`, `--workers`, `--concurrency`, `--strictness` | debate rounds; orchestrator workers and parallelism (1 or 2); critic strictness |
+See the corresponding methodology documents for the live pilot commands and their limitations. Run live pilots only with authorized API access, separate output identities and sufficient quota. Do not mix pilot results with primary evaluation observations.
 
-The summary at the top of each results file has the run date, configuration, accuracy (plus mean F1 for HotpotQA), number of runs with no extractable answer, prompt/completion/total tokens, model calls (and how many were cached), wall-clock time, the models used and the git commit. Below it, one entry per run has the prediction, its grade, its cost and the full trace of every call. The file is saved after every item, so a crash keeps what was done. A re-run is cheap because calls are cached.
+## 10. NeMo Gym integration
 
-The multi-agent designs can also be called from Python: see [agents/README.md](agents/README.md).
+The `nemo_gym_integration/` directory contains a resource-server verifier, scoring bridge, adapter for the six methods, smoke checks and saved-response replay. The bridge invokes the existing programmatic graders in the primary project Python environment. The historical integration uses a separate Python 3.12 environment with NeMo Gym 0.4.0.
 
-## Tasks and methods
+Existing evidence includes a successful live CoT smoke test and an offline replay of 198 historical observations, with **198/198 scoring agreements and zero mismatches**. This is integration consistency using the same underlying scorers, not independent verification of accuracy. Seven verifier checks and twelve mocked adapter checks were previously performed. These are separate from the regular pytest suite.
 
-| Task | Data | Pool | Grading |
-|---|---|---|---|
-| `gsm8k` | GSM8K test (`openai/gsm8k`) | 300 items | number after the last `Answer:` equals the gold number |
-| `math` | MATH-500 (`HuggingFaceH4/MATH-500`), levels 3-5 by default | 300 items (fewer for `--min-level` 4 or 5) | final answer (last `Answer:` line or `\boxed{}`) equals the gold answer after LaTeX normalization, or has the same numeric value |
-| `hotpotqa` | HotpotQA distractor, validation split (`hotpotqa/hotpot_qa`) | 150 items | exact match (accuracy) and token F1, official HotpotQA normalization |
-
-Each task samples its pool with a fixed seed, so every method and every teammate gets the same items. The first 20 GSM8K items are the pilot items.
-
-| Method | Calls per run | How the budget is used |
-|---|---|---|
-| `cot` | 1 | the whole budget is the call's `max_tokens` |
-| `self_consistency` | k | k samples (temperature 0.7) with budget/k tokens each, majority vote on the final answer |
-| `best_of_n` | k + up to k | k samples get 75% of the budget, k verifier calls get 25%; the verifier (a model call, never the gold answer) scores each answer 0-10 and the best one wins |
-| `debate` | 3 + 2 x rounds | budget split evenly across calls |
-| `orchestrator` | workers + 2 | budget split evenly across calls |
-| `critic_refiner` | 3 | 40% solver, 20% critic, 40% refiner |
-
-The budget limits completion tokens only. Prompt tokens differ between methods (multi-agent prompts repeat earlier answers, HotpotQA prompts contain 10 documents), so compare methods by the measured total tokens in the results, not by the budget.
-
-## Project structure
-
-```
-llm.py                   # chat(): the only way to call a model
-scripts/
-  smoke.py               # one test call through chat()
-  pilot_cot.py           # chain-of-thought pilot
-  regrade.py             # re-grade saved results with the current grader (no model calls)
-  analyze.py             # 95% bootstrap CIs, paired comparisons, accuracy-vs-tokens plots
-run_experiment.py        # runs any method on any task, saves results to results/runs/
-tasks/
-  math_task.py           # Task 1: GSM8K loader and grader
-  math_hard.py           # Task 1, harder: MATH-500 loader and LaTeX-aware grader
-  hotpot_task.py         # Task 2: HotpotQA loader, EM and F1
-  common.py              # answer-line extraction shared by the graders
-  registry.py            # get_task(name): one interface for all tasks
-baselines/               # single-agent baselines
-  cot.py                 # chain-of-thought
-  self_consistency.py    # self-consistency@N (majority vote)
-  best_of_n.py           # best-of-N with a model verifier
-  common.py              # call_model(): one call through llm.chat()
-agents/                  # multi-agent designs (LangGraph); see agents/README.md
-  common.py              # call_agent(), budget split, run summary (tokens, calls, time)
-  debate.py              # two solvers, N debate rounds, judge
-  orchestrator.py        # planner, parallel workers, synthesizer
-  critic_refiner.py      # solver, critic (lenient/standard/strict), refiner
-tests/                   # pytest cases (one file per module)
-results/                 # calls.jsonl (call log), pilot_cot.json, runs/ (experiment results), analysis/
-cache/                   # cached model responses (git-ignored)
-```
-
-## Model calls
-
-Every model call goes through `chat()` in `llm.py`:
-
-```python
-from llm import chat
-
-r = chat(messages, tag="gsm8k/debate/judge", sample_id=0)
-r.text, r.prompt_tokens, r.completion_tokens, r.seconds, r.cached
-```
-
-- **Cache:** responses are stored in `cache/` by a hash of the request and `sample_id`. Use different `sample_id` values for independent samples of the same prompt (self-consistency, best-of-N).
-- **Throttling and retries:** requests are spaced to stay under about 37 per minute. Rate-limit, connection and timeout errors are retried with exponential backoff.
-- **Call log:** one line per call in `results/calls.jsonl` (date, tag, model, cached, tokens, seconds). Cached calls keep their original token counts, so budgets stay correct when experiments are re-run.
-- **Overrides:** `model=` (for mixed-model ablations) and extra API parameters can be passed per call.
-
-## Results so far
-
-Chain-of-thought pilot on GSM8K (2026-12-12, `results/pilot_cot.json`):
-
-| Model | Items | Accuracy | Mean completion tokens | Total tokens |
-|---|---|---|---|---|
-| `nvidia/nemotron-3-ultra-550b-a55b:free` | 20 | 100% (20/20) | 309.8 | 8,499 |
-
-The brief's rule: above 90% on the pilot, GSM8K leaves no room to see differences between methods. Next step: a harder MATH subset for Task 1.
-
-Chain-of-thought pilots on MATH-500 (2026-12-14, same model, 20 items each, `results/runs/`):
-
-| Items | Budget | Accuracy | Wrong answers | Cut off, no answer | Total tokens | Tokens per item | Wall-clock |
-|---|---|---|---|---|---|---|---|
-| levels 3-5 | 3,000 | 90% (18/20) | 0 | 2 | 26,005 | 1,300 | 676 s |
-| level 5 | 8,000 | 85% (17/20) | 0 | 3 | 58,209 | 2,910 | 1,662 s |
-
-- The level-5 accuracy is after re-grading with the set-aware grader (one answer, `\{-2, 1+\sqrt{5}, 1-\sqrt{5}\}`, was first marked wrong).
-- The model gave no wrong answer in either pilot: every failure is a reply that used the whole budget and never wrote an answer. On level 5, solved problems needed at most about 4,100 completion tokens (median about 1,300); the 3 failures used all 8,000.
-- So on hard problems, accuracy depends mostly on whether a reply finishes within its token limit. Methods that split the budget across several calls (self-consistency, best-of-N, all multi-agent designs) give each call a smaller limit, which matters for how the budget is set.
-- Level 5 (134 problems) is below the 90% limit. With fewer than 300 problems, the brief asks for at least 5 samples per item (`--repeats 5` with a temperature above 0).
-
-Repeat on the NVIDIA API (2026-12-15, `nvidia/nemotron-3-ultra-550b-a55b`, same model without `:free`, 20 items each, `results/runs/`):
-
-| Task | Budget | Accuracy | Mean F1 | Cut off, no answer | Total tokens | Tokens per item | Wall-clock |
-|---|---|---|---|---|---|---|---|
-| MATH level 5 | 8,000 | 85% (17/20) | - | 3 | 63,525 | 3,176 | 1,390 s |
-| HotpotQA (distractor) | 3,000 | 65% (13/20) | 0.764 | 1 | 38,910 | 1,946 | 286 s |
-
-- MATH level 5 gives the same result as on OpenRouter: the same 3 problems are cut off at 8,000 tokens, and there are no wrong answers.
-- HotpotQA: of the 7 exact-match misses, 4 are right in substance (the gold is cut short or is a sentence, e.g. "Colt Express is a railway-themed", "was a rock band"), 2 are wrong (Mozart instead of Spontini; "The Ansonia" for "The Ansonia Hotel" is a partial match) and 1 is cut off. Use F1 as the main HotpotQA metric.
-- About 72% of HotpotQA tokens are prompt tokens (the 10 documents), so prompt tokens matter when comparing methods on it.
-
-Check of all six methods on 3 items (2026-12-15, NVIDIA, default settings; tables and plots in `results/analysis/`). This checks that the code runs end to end; 3 items say nothing about which method is better.
-
-| Method | HotpotQA b3000: accuracy, tokens per run, cut-off calls | MATH L5 b8000: accuracy, tokens per run, cut-off calls |
-|---|---|---|
-| CoT | 3/3, 1,762, 0 | 2/3, 5,589, 1 |
-| Self-consistency k=5 | 3/3, 9,157, 2 | 0/3, 9,217, 15 of 15 |
-| Best-of-N k=5 | 3/3, 14,458, 14 | 0/3, 7,217, 15 of 15 |
-| Debate r=1 | 2/3, 9,879, 6 | 0/3, 9,413, 15 of 15 |
-| Orchestrator w=2 | 3/3, 7,689, 0 | 1/3, 9,171, 11 of 12 |
-| Critic-refiner | 2/3, 6,329, 2 | 0/3, 8,825, 9 of 9 |
-
-What this shows:
-
-- Every method runs and records tokens, calls, wall-clock time and cut-offs. Self-consistency votes, debate rounds, the orchestrator planner (JSON on HotpotQA; the fallback subtasks when the planner reply is cut off on MATH) and the critic all work on real replies.
-- **On MATH level 5, a budget of 8,000 split across calls is too small.** Each call gets 1,200 to 3,200 tokens, while one level-5 solution needs up to about 4,100 completion tokens. Almost every call is cut off before it writes an answer, so these methods score near 0 here. This is a budget-setting problem, not a sign that the methods are bad. The full experiment needs a larger total budget for multi-call methods, fewer calls per method (e.g. k=3), or easier problems (levels 3-5).
-- **Best-of-N's verifier gets 25% of the budget, which here is 150 tokens per verifier call.** The model thinks before it answers, so every verifier reply was cut off before its `Score:` line and no score was parsed; best-of-N then fell back to the majority answer. Give the verifier more (e.g. `--verifier-share 0.4` or a larger budget) and check `verifier_parse_failures` in the results file.
-- The model sometimes writes only the answer without `Answer:` (e.g. "Richard Strauss"). Those samples count as no answer, which lowers agreement in self-consistency and best-of-N.
-
-## Project rules
-
-- Base URL, model ID and API key come from `.env`, never from code.
-- Every model call goes through `llm.chat()`.
-- Package versions and exact model IDs are pinned; every run records its date.
-- Model-call concurrency stays at 1 or 2.
-- Every experiment reports tokens, number of model calls and wall-clock time.
-- Free APIs only (NVIDIA about 40 requests/min, OpenRouter `:free` 50 requests/day per account); local Ollama for debugging; public data only.
-
-## Known issues
-
-- Local `qwen3:4b` on Ollama (CPU only) writes about 6.5 tokens per second, so a long reply takes over 2 minutes: set `REQUEST_TIMEOUT=600`. Use the hosted APIs for real runs.
-- OpenRouter `:free` allows about 50 requests per day per account (the HotpotQA pilot stopped at 14/20 on this limit; that unfinished file is skipped by the analysis). The full experiments need thousands of calls: use the NVIDIA API (`BASE_URL=https://integrate.api.nvidia.com/v1`, `MODEL_ID=nvidia/nemotron-3-ultra-550b-a55b`, about 40 requests per minute), with `REQUEST_TIMEOUT=600` for long MATH replies.
-- Settings in the environment win over `.env`, so one run can use another endpoint without editing it, e.g. `BASE_URL=http://localhost:11434/v1 MODEL_ID=qwen3:4b API_KEY=ollama REQUEST_TIMEOUT=600 python run_experiment.py ...`.
-- The 20 pilot items are part of the 300-item evaluation sample. Do not use them to tune prompts.
-- Debate: in `role_models`, `solver_1` and `solver_2` apply only to the first answers. The debate rounds use the roles `debater_1_round_<n>` and `debater_2_round_<n>`, which fall back to the default model unless they are listed too.
-- Replies cut off by `max_tokens` are common on hard problems (see the MATH pilots). They are recorded: `finish_reason` is `"length"` for each such call, and every results file counts `cut_off_calls`. Check that count before trusting a comparison. Entries cached before 2026-12-14 have no `finish_reason`.
-
-# Final experimental evaluation — December 16, 2026
-
-## Evaluation coverage
-
-The completed deadline-limited evaluation contains:
-
-- 6 reasoning architectures
-- 22 unique HotpotQA questions
-- 11 unique MATH-500 questions (difficulty level 3+)
-- 33 unique questions in total
-- 198 main method-question observations
-- 24 main experiment files
-- 6 additional architectural ablations
-- 188 passing automated software tests
-
-The main evaluation uses:
-
-- Model: `nvidia/nemotron-3.5-lightning-30b-a3b`
-- Nominal completion-token budget: 8000
-- Dataset seed: 0
-- Identical questions across methods within each task
-
-The original 300-item evaluation remains the planned
-larger-scale benchmark, not the completed sample size.
-
-## Final results
-
-### HotpotQA
-
-| Method | Accuracy | F1 | Mean total tokens |
-|---|---:|---:|---:|
-| Chain-of-Thought | 68.2% | 0.833 | 2483 |
-| Self-Consistency | 77.3% | 0.871 | 7153 |
-| Best-of-N | 81.8% | 0.894 | 13904 |
-| Debate | 72.7% | 0.833 | 13000 |
-| Orchestrator | 81.8% | 0.894 | 11371 |
-| Critic-Refiner | 72.7% | 0.873 | 8662 |
-
-### MATH-500 (Level 3+)
-
-| Method | Accuracy | Mean total tokens |
-|---|---:|---:|
-| Chain-of-Thought | 72.7% | 3409 |
-| Self-Consistency | 63.6% | 5851 |
-| Best-of-N | 54.5% | 6337 |
-| Debate | 45.5% | 7971 |
-| Orchestrator | 54.5% | 7980 |
-| Critic-Refiner | 54.5% | 6830 |
-
-## Approximately matched compute
-
-Realized prompt and completion tokens are used as a proxy
-for computational consumption. Cross-family comparisons
-are considered approximately token-matched when their
-mean token difference is within 10% relative to the
-single-agent baseline.
-
-| Task | Single-agent | Multi-agent | Token gap | Accuracy |
-|---|---|---|---:|---|
-| HotpotQA | Best-of-N | Debate | 6.5% | 81.8% vs 72.7% |
-| MATH | Best-of-N | Critic-Refiner | 7.78% | 54.5% vs 54.5% |
-
-The HotpotQA Best-of-N versus Debate comparison produced:
-
-- Accuracy difference: +9.09 percentage points
-- Paired bootstrap 95% CI: [-9.09, 27.27]
-- Exact McNemar p-value: 0.625
-
-The observed difference is not statistically significant.
-
-## Main findings
-
-- CoT achieved the highest observed MATH accuracy while
-  consuming the fewest tokens.
-- Best-of-N and Orchestrator achieved the highest observed
-  HotpotQA accuracy.
-- Additional architectural complexity did not consistently
-  improve accuracy in the ablation experiments.
-- Strong single-agent baselines remained competitive in
-  approximately token-matched comparisons.
-- No method established a statistically significant
-  accuracy advantage over CoT in the reported paired
-  bootstrap comparisons.
-
-## NeMo Gym integration
-
-The `nemo_gym_integration/` directory contains:
-
-- Resource-server verifier
-- Benchmark scoring bridge
-- Agent adapter for the existing reasoning methods
-- Verifier and agent smoke tests
-- Live NVIDIA inference smoke test
-- Offline experiment replay
-
-The final replay verified all 198 main observations:
-
-- Matching observations: 198
-- Mismatches: 0
-- Scoring agreement: 100%
-
-This establishes scoring consistency between the original
-benchmark evaluator and the NeMo Gym verifier integration.
-It is not a measure of model accuracy.
-
-A full native NeMo Gym benchmark campaign was not run.
-
-### NeMo Gym environment
-
-NeMo Gym 0.4.0 was installed separately using Python 3.12
-to avoid conflicts with the project's primary environment.
-
-With Python 3.12 and uv available:
+Optional setup, on a separate environment (do not install into the main `.venv`):
 
 ```bash
 uv venv --python 3.12 "$HOME/nemo-gym-env"
-
-uv pip install \
-  --python "$HOME/nemo-gym-env/bin/python" \
-  "nemo-gym==0.4.0"
+uv pip install --python "$HOME/nemo-gym-env/bin/python" "nemo-gym==0.4.0"
+"$HOME/nemo-gym-env/bin/python" -m nemo_gym_integration.smoke_verify
+"$HOME/nemo-gym-env/bin/python" -m nemo_gym_integration.smoke_agent
 ```
 
-Run the following from the repository root, with the
-primary project environment already configured:
+The existing bridge expects `.venv/bin/python` at the project root. The smoke checks above are offline; `smoke_live` would require an API key and live inference. The historical replay script accepts the experiment JSON paths listed in the historical evaluation manifest and writes into `results/nemo_gym/`; preserve those artifacts or replay in a disposable checkout.
 
-```bash
-"$HOME/nemo-gym-env/bin/python" \
-  -m nemo_gym_integration.smoke_verify
+The primary evaluation is not a full native NeMo Gym benchmark. The native YAML configuration still contains placeholder dataset paths, and the live adapter uses historical method-specific temperatures rather than the common held-out temperature. Final re-verification and additional replay evidence are pending integration at the time of this README snapshot.
 
-"$HOME/nemo-gym-env/bin/python" \
-  -m nemo_gym_integration.smoke_agent
+## 11. Repository structure and artifacts
+
+```text
+agents/                       LangGraph workflows and adaptive gating
+baselines/                    CoT, Self-Consistency, Best-of-N
+tasks/                        Dataset loaders and programmatic graders
+llm.py                        Hosted API interface, cache, throttling
+run_experiment.py             Resumable experiment runner
+scripts/                      Calibration, evaluation and offline analysis
+nemo_gym_integration/         Optional verification and agent bridge
+docs/                         Innovation methodology
+tests/                       Offline automated tests
+results/
+  final/                      Historical evaluation (198 observations)
+  math_regraded/              Corrected historical MATH grades
+  ablation_analysis/          Six paired historical ablations
+  innovation/                 Historical gating results and pilot artifacts
+  finalization/               Frozen manifest, calibration and held-out checkpoints
 ```
 
-The live inference smoke test requires a configured
-NVIDIA API endpoint and credentials:
+Existing historical artifacts:
+- [Historical findings](results/final/RESEARCH_FINDINGS.md)
+- [Historical experiment manifest](results/final/evaluation_manifest.json)
+- [Historical NeMo Gym summary](results/final/nemo_verification_summary.json)
+- [MATH grading audit](results/math_regraded/regrading_audit.json)
 
-```bash
-"$HOME/nemo-gym-env/bin/python" \
-  -m nemo_gym_integration.smoke_live
-```
+The final submission should contain the following additional artifacts, to be copied from the original evaluation workspace and the analysis workspace after verification:
 
-## Reproducing the final analysis
+- `results/finalization/calibration/`, `calibration_summary.csv`, `calibration_pairs.csv`, `heldout_plan.json`, and the completed `heldout/` checkpoints used in the frozen snapshot.
+- `results/heldout_analysis_final/` — primary statistical tables, coverage manifest and figures.
+- `results/failure_analysis_final/` — role-level and execution-level failure analysis from the same snapshot.
 
-The saved experimental responses can be analyzed without
-making new model inference requests.
+## 12. Limitations and conclusion
 
-From the primary project environment:
+- The repeated-sampling design has substantially more executions than the historical campaign, but only 25 unique questions per task in the verified snapshot (30 per task planned). Repetitions are not additional independent benchmark items.
+- Only a subset of cross-family comparisons is approximately token-matched; the match criterion operates on means, not per-question compute. Total tokens are not measured FLOPs or monetary cost.
+- A single primary model, two tasks, two calibration budgets and specific architectural configurations constrain generalizability.
+- The historical and held-out campaigns have different temperatures and questions; their results are not directly pooled.
+- Small ablations, cache reuse and heterogeneous model sizes limit conclusions. The bootstrap intervals are unadjusted for multiple comparisons.
+- Truncation associations are observational; offline gating is not live validation. Adversarial robustness has been implemented and tested, but live results are pending in this snapshot.
+- Native end-to-end NeMo Gym benchmarking was not completed; the custom harness is the primary evaluation engine.
 
-```bash
-python -m pytest tests -q
-
-python -m scripts.ablation_analysis
-
-python -m scripts.final_math_analysis
-
-python -m scripts.finalize_results
-```
-
-The final consolidation command also requires the
-separate NeMo Gym environment described above.
-
-These analysis commands use existing experiment files
-and the corrected MATH result copies.
-
-## Evaluation integrity
-
-A LaTeX fraction normalization defect was corrected.
-The regression-tested correction recognizes equivalent
-fraction representations.
-
-- 25 completed MATH experiment files audited
-- 148 observations regraded
-- 6 incorrect grades corrected
-- Original experiment files preserved
-- Original inference metrics preserved
-
-Corrected copies are stored under `results/math_regraded/`.
-
-One extended MATH Critic-Refiner experiment failed due
-to a provider HTTP 502 error and was successfully retried.
-The successful retry is included in the final evaluation
-manifest.
-
-## Research artifacts
-
-- [Final research findings](results/final/RESEARCH_FINDINGS.md)
-- [Evaluation manifest](results/final/evaluation_manifest.json)
-- [NeMo Gym verification](results/final/nemo_verification_summary.json)
-- [MATH combined results](results/math_combined/)
-- [HotpotQA combined results](results/hotpotqa_combined/)
-- [HotpotQA token matching](results/token_matching_combined/)
-- [MATH token matching](results/token_matching_math/)
-- [Paired ablations](results/ablation_analysis/paired_ablations.csv)
-- [Final error analysis](results/final/error_analysis/)
-- [Regrading audit](results/math_regraded/regrading_audit.json)
-
-## Limitations
-
-This is an exploratory, deadline-limited evaluation.
-
-- The completed sample is smaller than the planned benchmark.
-- Combined results include calibration questions.
-- Most ablations contain only three questions.
-- Sampling temperatures differ between methods.
-- Equal allocated completion budgets do not guarantee
-  equal actual token consumption.
-- Token consumption is not an exact FLOP measurement.
-- Mixed-model experiments introduce model-size confounding.
-- Only two cross-family comparisons meet the chosen
-  approximate token-matching tolerance.
-- Full native NeMo Gym evaluation remains future work.
-
-The results motivate larger controlled experiments rather
-than establishing universal architectural superiority.
+The verified results show that additional agent interactions do not automatically improve reasoning under comparable realized token consumption. Strong single-agent baselines can outperform multi-agent alternatives, particularly when the generation budget is fragmented across multiple calls. Adaptive escalation and improved budget allocation motivate further study.
