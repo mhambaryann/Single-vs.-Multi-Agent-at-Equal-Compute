@@ -265,7 +265,7 @@ uv pip install --python "$HOME/nemo-gym-env/bin/python" "nemo-gym==0.4.0"
 "$HOME/nemo-gym-env/bin/python" -m nemo_gym_integration.smoke_agent
 ```
 
-The existing bridge expects `.venv/bin/python` at the project root. The smoke checks above are offline; `smoke_live` would require an API key and live inference. The historical replay script accepts the experiment JSON paths listed in the historical evaluation manifest and writes into `results/nemo_gym/`; preserve those artifacts or replay in a disposable checkout.
+The bridge expects `.venv/bin/python` at the project root; set `EQUAL_COMPUTE_PYTHON` to use another project interpreter. The smoke checks above are offline; `smoke_live` would require an API key and live inference. Saved responses are replayed without inference via `python -m nemo_gym_integration.replay_results` with `--manifest results/final/evaluation_manifest.json` (historical) or `--heldout-source <snapshot>` (complete held-out batches only), each with its own `--out`; an existing summary is never overwritten without `--overwrite`. A dated re-run of the historical replay (198/198, 0 mismatches) is in `results/nemo_gym_historical_rerun/`. Full setup, verification rules, commands and limitations: [`docs/nemo_gym.md`](docs/nemo_gym.md).
 
 The primary evaluation is not a full native NeMo Gym benchmark. The native YAML configuration still contains placeholder dataset paths, and the live adapter uses historical method-specific temperatures rather than the common held-out temperature. Final re-verification and additional replay evidence are pending integration at the time of this README snapshot.
 

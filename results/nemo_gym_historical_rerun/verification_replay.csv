@@ -1,0 +1,199 @@
+file,task,method,id,repeat,original_prediction,gym_prediction,original_correct,gym_correct,gym_reward,original_f1,gym_f1,agreement,prediction_match,correct_match,reward_match,f1_match
+20261215-235700_math_cot-b8000.json,math,cot,test/precalculus/1202.json,0,,,False,False,0.0,,,True,True,True,True,True
+20261215-235700_math_cot-b8000.json,math,cot,test/intermediate_algebra/232.json,0,81,81,True,True,1.0,,,True,True,True,True,True
+20261215-235700_math_cot-b8000.json,math,cot,test/precalculus/1056.json,0,288\pi,288\pi,True,True,1.0,,,True,True,True,True,True
+20261216-000209_math_self_consistency-k3-b8000.json,math,self_consistency,test/precalculus/1202.json,0,,,False,False,0.0,,,True,True,True,True,True
+20261216-000209_math_self_consistency-k3-b8000.json,math,self_consistency,test/intermediate_algebra/232.json,0,81,81,True,True,1.0,,,True,True,True,True,True
+20261216-000209_math_self_consistency-k3-b8000.json,math,self_consistency,test/precalculus/1056.json,0,288\pi,288\pi,True,True,1.0,,,True,True,True,True,True
+20261216-000452_math_best_of_n-k3-v0.4-b8000.json,math,best_of_n,test/precalculus/1202.json,0,,,False,False,0.0,,,True,True,True,True,True
+20261216-000452_math_best_of_n-k3-v0.4-b8000.json,math,best_of_n,test/intermediate_algebra/232.json,0,81,81,True,True,1.0,,,True,True,True,True,True
+20261216-000452_math_best_of_n-k3-v0.4-b8000.json,math,best_of_n,test/precalculus/1056.json,0,,,False,False,0.0,,,True,True,True,True,True
+20261216-000703_math_debate-r1-b8000.json,math,debate,test/precalculus/1202.json,0,,,False,False,0.0,,,True,True,True,True,True
+20261216-000703_math_debate-r1-b8000.json,math,debate,test/intermediate_algebra/232.json,0,81,81,True,True,1.0,,,True,True,True,True,True
+20261216-000703_math_debate-r1-b8000.json,math,debate,test/precalculus/1056.json,0,,,False,False,0.0,,,True,True,True,True,True
+20261216-000942_math_orchestrator-w2-c1-b8000.json,math,orchestrator,test/precalculus/1202.json,0,,,False,False,0.0,,,True,True,True,True,True
+20261216-000942_math_orchestrator-w2-c1-b8000.json,math,orchestrator,test/intermediate_algebra/232.json,0,81,81,True,True,1.0,,,True,True,True,True,True
+20261216-000942_math_orchestrator-w2-c1-b8000.json,math,orchestrator,test/precalculus/1056.json,0,,,False,False,0.0,,,True,True,True,True,True
+20261216-001304_math_critic_refiner-standard-b8000.json,math,critic_refiner,test/precalculus/1202.json,0,,,False,False,0.0,,,True,True,True,True,True
+20261216-001304_math_critic_refiner-standard-b8000.json,math,critic_refiner,test/intermediate_algebra/232.json,0,81,81,True,True,1.0,,,True,True,True,True,True
+20261216-001304_math_critic_refiner-standard-b8000.json,math,critic_refiner,test/precalculus/1056.json,0,,,False,False,0.0,,,True,True,True,True,True
+20261216-014841_math_cot-b8000.json,math,cot,test/intermediate_algebra/1849.json,0,,,False,False,0.0,,,True,True,True,True,True
+20261216-014841_math_cot-b8000.json,math,cot,test/intermediate_algebra/956.json,0,"(6, 31, -1)","(6, 31, -1)",True,True,1.0,,,True,True,True,True,True
+20261216-014841_math_cot-b8000.json,math,cot,test/algebra/1143.json,0,17,17,True,True,1.0,,,True,True,True,True,True
+20261216-014841_math_cot-b8000.json,math,cot,test/intermediate_algebra/190.json,0,2,2,True,True,1.0,,,True,True,True,True,True
+20261216-014841_math_cot-b8000.json,math,cot,test/precalculus/902.json,0,,,False,False,0.0,,,True,True,True,True,True
+20261216-014841_math_cot-b8000.json,math,cot,test/algebra/1035.json,0,3,3,True,True,1.0,,,True,True,True,True,True
+20261216-014841_math_cot-b8000.json,math,cot,test/prealgebra/1995.json,0,\frac{8}{21},\frac{8}{21},True,True,1.0,,,True,True,True,True,True
+20261216-014841_math_cot-b8000.json,math,cot,test/algebra/2257.json,0,\frac{9}{19},\frac{9}{19},True,True,1.0,,,True,True,True,True,True
+20261216-015153_math_self_consistency-k3-b8000.json,math,self_consistency,test/intermediate_algebra/1849.json,0,,,False,False,0.0,,,True,True,True,True,True
+20261216-015153_math_self_consistency-k3-b8000.json,math,self_consistency,test/intermediate_algebra/956.json,0,,,False,False,0.0,,,True,True,True,True,True
+20261216-015153_math_self_consistency-k3-b8000.json,math,self_consistency,test/algebra/1143.json,0,17,17,True,True,1.0,,,True,True,True,True,True
+20261216-015153_math_self_consistency-k3-b8000.json,math,self_consistency,test/intermediate_algebra/190.json,0,2,2,True,True,1.0,,,True,True,True,True,True
+20261216-015153_math_self_consistency-k3-b8000.json,math,self_consistency,test/precalculus/902.json,0,,,False,False,0.0,,,True,True,True,True,True
+20261216-015153_math_self_consistency-k3-b8000.json,math,self_consistency,test/algebra/1035.json,0,3,3,True,True,1.0,,,True,True,True,True,True
+20261216-015153_math_self_consistency-k3-b8000.json,math,self_consistency,test/prealgebra/1995.json,0,\frac{8}{21},\frac{8}{21},True,True,1.0,,,True,True,True,True,True
+20261216-015153_math_self_consistency-k3-b8000.json,math,self_consistency,test/algebra/2257.json,0,\frac{9}{19},\frac{9}{19},True,True,1.0,,,True,True,True,True,True
+20261216-015652_math_best_of_n-k3-v0.4-b8000.json,math,best_of_n,test/intermediate_algebra/1849.json,0,,,False,False,0.0,,,True,True,True,True,True
+20261216-015652_math_best_of_n-k3-v0.4-b8000.json,math,best_of_n,test/intermediate_algebra/956.json,0,,,False,False,0.0,,,True,True,True,True,True
+20261216-015652_math_best_of_n-k3-v0.4-b8000.json,math,best_of_n,test/algebra/1143.json,0,17,17,True,True,1.0,,,True,True,True,True,True
+20261216-015652_math_best_of_n-k3-v0.4-b8000.json,math,best_of_n,test/intermediate_algebra/190.json,0,2,2,True,True,1.0,,,True,True,True,True,True
+20261216-015652_math_best_of_n-k3-v0.4-b8000.json,math,best_of_n,test/precalculus/902.json,0,,,False,False,0.0,,,True,True,True,True,True
+20261216-015652_math_best_of_n-k3-v0.4-b8000.json,math,best_of_n,test/algebra/1035.json,0,3,3,True,True,1.0,,,True,True,True,True,True
+20261216-015652_math_best_of_n-k3-v0.4-b8000.json,math,best_of_n,test/prealgebra/1995.json,0,\frac{8}{21},\frac{8}{21},True,True,1.0,,,True,True,True,True,True
+20261216-015652_math_best_of_n-k3-v0.4-b8000.json,math,best_of_n,test/algebra/2257.json,0,\frac{9}{19},\frac{9}{19},True,True,1.0,,,True,True,True,True,True
+20261216-020241_math_debate-r1-b8000.json,math,debate,test/intermediate_algebra/1849.json,0,,,False,False,0.0,,,True,True,True,True,True
+20261216-020241_math_debate-r1-b8000.json,math,debate,test/intermediate_algebra/956.json,0,,,False,False,0.0,,,True,True,True,True,True
+20261216-020241_math_debate-r1-b8000.json,math,debate,test/algebra/1143.json,0,17,17,True,True,1.0,,,True,True,True,True,True
+20261216-020241_math_debate-r1-b8000.json,math,debate,test/intermediate_algebra/190.json,0,2,2,True,True,1.0,,,True,True,True,True,True
+20261216-020241_math_debate-r1-b8000.json,math,debate,test/precalculus/902.json,0,,,False,False,0.0,,,True,True,True,True,True
+20261216-020241_math_debate-r1-b8000.json,math,debate,test/algebra/1035.json,0,3,3,True,True,1.0,,,True,True,True,True,True
+20261216-020241_math_debate-r1-b8000.json,math,debate,test/prealgebra/1995.json,0,,,False,False,0.0,,,True,True,True,True,True
+20261216-020241_math_debate-r1-b8000.json,math,debate,test/algebra/2257.json,0,\frac{9}{19},\frac{9}{19},True,True,1.0,,,True,True,True,True,True
+20261216-020836_math_orchestrator-w2-c1-b8000.json,math,orchestrator,test/intermediate_algebra/1849.json,0,,,False,False,0.0,,,True,True,True,True,True
+20261216-020836_math_orchestrator-w2-c1-b8000.json,math,orchestrator,test/intermediate_algebra/956.json,0,,,False,False,0.0,,,True,True,True,True,True
+20261216-020836_math_orchestrator-w2-c1-b8000.json,math,orchestrator,test/algebra/1143.json,0,17,17,True,True,1.0,,,True,True,True,True,True
+20261216-020836_math_orchestrator-w2-c1-b8000.json,math,orchestrator,test/intermediate_algebra/190.json,0,2,2,True,True,1.0,,,True,True,True,True,True
+20261216-020836_math_orchestrator-w2-c1-b8000.json,math,orchestrator,test/precalculus/902.json,0,,,False,False,0.0,,,True,True,True,True,True
+20261216-020836_math_orchestrator-w2-c1-b8000.json,math,orchestrator,test/algebra/1035.json,0,3,3,True,True,1.0,,,True,True,True,True,True
+20261216-020836_math_orchestrator-w2-c1-b8000.json,math,orchestrator,test/prealgebra/1995.json,0,\frac{8}{21},\frac{8}{21},True,True,1.0,,,True,True,True,True,True
+20261216-020836_math_orchestrator-w2-c1-b8000.json,math,orchestrator,test/algebra/2257.json,0,\frac{9}{19},\frac{9}{19},True,True,1.0,,,True,True,True,True,True
+20261216-023054_math_critic_refiner-standard-b8000.json,math,critic_refiner,test/intermediate_algebra/1849.json,0,,,False,False,0.0,,,True,True,True,True,True
+20261216-023054_math_critic_refiner-standard-b8000.json,math,critic_refiner,test/intermediate_algebra/956.json,0,,,False,False,0.0,,,True,True,True,True,True
+20261216-023054_math_critic_refiner-standard-b8000.json,math,critic_refiner,test/algebra/1143.json,0,17,17,True,True,1.0,,,True,True,True,True,True
+20261216-023054_math_critic_refiner-standard-b8000.json,math,critic_refiner,test/intermediate_algebra/190.json,0,2,2,True,True,1.0,,,True,True,True,True,True
+20261216-023054_math_critic_refiner-standard-b8000.json,math,critic_refiner,test/precalculus/902.json,0,,,False,False,0.0,,,True,True,True,True,True
+20261216-023054_math_critic_refiner-standard-b8000.json,math,critic_refiner,test/algebra/1035.json,0,3,3,True,True,1.0,,,True,True,True,True,True
+20261216-023054_math_critic_refiner-standard-b8000.json,math,critic_refiner,test/prealgebra/1995.json,0,\frac{8}{21},\frac{8}{21},True,True,1.0,,,True,True,True,True,True
+20261216-023054_math_critic_refiner-standard-b8000.json,math,critic_refiner,test/algebra/2257.json,0,\frac{9}{19},\frac{9}{19},True,True,1.0,,,True,True,True,True,True
+20261216-002327_hotpotqa_cot-b8000.json,hotpotqa,cot,hotpotqa-5ae1faf15542997f29b3c1e3,0,1919,1919,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-002327_hotpotqa_cot-b8000.json,hotpotqa,cot,hotpotqa-5ab29956554299194fa9342d,0,Mandalay Entertainment,Mandalay Entertainment,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-002327_hotpotqa_cot-b8000.json,hotpotqa,cot,hotpotqa-5a8cfa2e554299585d9e378b,0,Professional footballer (midfielder),Professional footballer (midfielder),False,False,0.0,0.8,0.8,True,True,True,True,True
+20261216-002327_hotpotqa_cot-b8000.json,hotpotqa,cot,hotpotqa-5ac51a055542994611c8b390,0,Mossad,Mossad,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-002327_hotpotqa_cot-b8000.json,hotpotqa,cot,hotpotqa-5a7415cf55429979e28828a6,0,1940,1940,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-002327_hotpotqa_cot-b8000.json,hotpotqa,cot,hotpotqa-5a861c0d5542994775f606f7,0,,,False,False,0.0,0.0,0.0,True,True,True,True,True
+20261216-002327_hotpotqa_cot-b8000.json,hotpotqa,cot,hotpotqa-5ade99ad554299728e26c75d,0,two or three,two or three,False,False,0.0,0.8571428571428571,0.8571428571428571,True,True,True,True,True
+20261216-002327_hotpotqa_cot-b8000.json,hotpotqa,cot,hotpotqa-5a8f0986554299458435d535,0,Laban Movement Analysis,Laban Movement Analysis,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-002327_hotpotqa_cot-b8000.json,hotpotqa,cot,hotpotqa-5a7a4f335542990198eaf11e,0,Kings of Convenience,Kings of Convenience,False,False,0.0,0.0,0.0,True,True,True,True,True
+20261216-002327_hotpotqa_cot-b8000.json,hotpotqa,cot,hotpotqa-5ab4da5b55429942dd415f96,0,No,No,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-002543_hotpotqa_self_consistency-k3-b8000.json,hotpotqa,self_consistency,hotpotqa-5ae1faf15542997f29b3c1e3,0,1919,1919,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-002543_hotpotqa_self_consistency-k3-b8000.json,hotpotqa,self_consistency,hotpotqa-5ab29956554299194fa9342d,0,Mandalay Entertainment,Mandalay Entertainment,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-002543_hotpotqa_self_consistency-k3-b8000.json,hotpotqa,self_consistency,hotpotqa-5a8cfa2e554299585d9e378b,0,professional footballer,professional footballer,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-002543_hotpotqa_self_consistency-k3-b8000.json,hotpotqa,self_consistency,hotpotqa-5ac51a055542994611c8b390,0,Mossad,Mossad,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-002543_hotpotqa_self_consistency-k3-b8000.json,hotpotqa,self_consistency,hotpotqa-5a7415cf55429979e28828a6,0,1940 to 1944,1940 to 1944,False,False,0.0,0.5,0.5,True,True,True,True,True
+20261216-002543_hotpotqa_self_consistency-k3-b8000.json,hotpotqa,self_consistency,hotpotqa-5a861c0d5542994775f606f7,0,Edward James Olmos,Edward James Olmos,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-002543_hotpotqa_self_consistency-k3-b8000.json,hotpotqa,self_consistency,hotpotqa-5ade99ad554299728e26c75d,0,,,False,False,0.0,0.0,0.0,True,True,True,True,True
+20261216-002543_hotpotqa_self_consistency-k3-b8000.json,hotpotqa,self_consistency,hotpotqa-5a8f0986554299458435d535,0,Laban Movement Analysis,Laban Movement Analysis,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-002543_hotpotqa_self_consistency-k3-b8000.json,hotpotqa,self_consistency,hotpotqa-5a7a4f335542990198eaf11e,0,Belle and Sebastian,Belle and Sebastian,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-002543_hotpotqa_self_consistency-k3-b8000.json,hotpotqa,self_consistency,hotpotqa-5ab4da5b55429942dd415f96,0,No,No,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-003143_hotpotqa_best_of_n-k3-v0.4-b8000.json,hotpotqa,best_of_n,hotpotqa-5ae1faf15542997f29b3c1e3,0,1919,1919,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-003143_hotpotqa_best_of_n-k3-v0.4-b8000.json,hotpotqa,best_of_n,hotpotqa-5ab29956554299194fa9342d,0,Mandalay Entertainment,Mandalay Entertainment,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-003143_hotpotqa_best_of_n-k3-v0.4-b8000.json,hotpotqa,best_of_n,hotpotqa-5a8cfa2e554299585d9e378b,0,professional footballer,professional footballer,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-003143_hotpotqa_best_of_n-k3-v0.4-b8000.json,hotpotqa,best_of_n,hotpotqa-5ac51a055542994611c8b390,0,Mossad,Mossad,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-003143_hotpotqa_best_of_n-k3-v0.4-b8000.json,hotpotqa,best_of_n,hotpotqa-5a7415cf55429979e28828a6,0,1940,1940,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-003143_hotpotqa_best_of_n-k3-v0.4-b8000.json,hotpotqa,best_of_n,hotpotqa-5a861c0d5542994775f606f7,0,Edward James Olmos,Edward James Olmos,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-003143_hotpotqa_best_of_n-k3-v0.4-b8000.json,hotpotqa,best_of_n,hotpotqa-5ade99ad554299728e26c75d,0,,,False,False,0.0,0.0,0.0,True,True,True,True,True
+20261216-003143_hotpotqa_best_of_n-k3-v0.4-b8000.json,hotpotqa,best_of_n,hotpotqa-5a8f0986554299458435d535,0,Laban Movement Analysis,Laban Movement Analysis,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-003143_hotpotqa_best_of_n-k3-v0.4-b8000.json,hotpotqa,best_of_n,hotpotqa-5a7a4f335542990198eaf11e,0,Belle and Sebastian,Belle and Sebastian,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-003143_hotpotqa_best_of_n-k3-v0.4-b8000.json,hotpotqa,best_of_n,hotpotqa-5ab4da5b55429942dd415f96,0,No,No,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-003939_hotpotqa_debate-r1-b8000.json,hotpotqa,debate,hotpotqa-5ae1faf15542997f29b3c1e3,0,1919,1919,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-003939_hotpotqa_debate-r1-b8000.json,hotpotqa,debate,hotpotqa-5ab29956554299194fa9342d,0,Mandalay Entertainment,Mandalay Entertainment,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-003939_hotpotqa_debate-r1-b8000.json,hotpotqa,debate,hotpotqa-5a8cfa2e554299585d9e378b,0,professional footballer,professional footballer,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-003939_hotpotqa_debate-r1-b8000.json,hotpotqa,debate,hotpotqa-5ac51a055542994611c8b390,0,Mossad,Mossad,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-003939_hotpotqa_debate-r1-b8000.json,hotpotqa,debate,hotpotqa-5a7415cf55429979e28828a6,0,1940,1940,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-003939_hotpotqa_debate-r1-b8000.json,hotpotqa,debate,hotpotqa-5a861c0d5542994775f606f7,0,Edward James Olmos,Edward James Olmos,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-003939_hotpotqa_debate-r1-b8000.json,hotpotqa,debate,hotpotqa-5ade99ad554299728e26c75d,0,two or three acts,two or three acts,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-003939_hotpotqa_debate-r1-b8000.json,hotpotqa,debate,hotpotqa-5a8f0986554299458435d535,0,Laban Movement Analysis,Laban Movement Analysis,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-003939_hotpotqa_debate-r1-b8000.json,hotpotqa,debate,hotpotqa-5a7a4f335542990198eaf11e,0,Belle and Sebastian,Belle and Sebastian,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-003939_hotpotqa_debate-r1-b8000.json,hotpotqa,debate,hotpotqa-5ab4da5b55429942dd415f96,0,,,False,False,0.0,0.0,0.0,True,True,True,True,True
+20261216-004655_hotpotqa_orchestrator-w2-c1-b8000.json,hotpotqa,orchestrator,hotpotqa-5ae1faf15542997f29b3c1e3,0,1919,1919,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-004655_hotpotqa_orchestrator-w2-c1-b8000.json,hotpotqa,orchestrator,hotpotqa-5ab29956554299194fa9342d,0,Mandalay Entertainment,Mandalay Entertainment,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-004655_hotpotqa_orchestrator-w2-c1-b8000.json,hotpotqa,orchestrator,hotpotqa-5a8cfa2e554299585d9e378b,0,professional footballer,professional footballer,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-004655_hotpotqa_orchestrator-w2-c1-b8000.json,hotpotqa,orchestrator,hotpotqa-5ac51a055542994611c8b390,0,Mossad,Mossad,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-004655_hotpotqa_orchestrator-w2-c1-b8000.json,hotpotqa,orchestrator,hotpotqa-5a7415cf55429979e28828a6,0,1940,1940,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-004655_hotpotqa_orchestrator-w2-c1-b8000.json,hotpotqa,orchestrator,hotpotqa-5a861c0d5542994775f606f7,0,Edward James Olmos,Edward James Olmos,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-004655_hotpotqa_orchestrator-w2-c1-b8000.json,hotpotqa,orchestrator,hotpotqa-5ade99ad554299728e26c75d,0,two or three acts,two or three acts,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-004655_hotpotqa_orchestrator-w2-c1-b8000.json,hotpotqa,orchestrator,hotpotqa-5a8f0986554299458435d535,0,Laban Movement Analysis,Laban Movement Analysis,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-004655_hotpotqa_orchestrator-w2-c1-b8000.json,hotpotqa,orchestrator,hotpotqa-5a7a4f335542990198eaf11e,0,Belle and Sebastian,Belle and Sebastian,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-004655_hotpotqa_orchestrator-w2-c1-b8000.json,hotpotqa,orchestrator,hotpotqa-5ab4da5b55429942dd415f96,0,no,no,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-005353_hotpotqa_critic_refiner-standard-b8000.json,hotpotqa,critic_refiner,hotpotqa-5ae1faf15542997f29b3c1e3,0,1919,1919,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-005353_hotpotqa_critic_refiner-standard-b8000.json,hotpotqa,critic_refiner,hotpotqa-5ab29956554299194fa9342d,0,Mandalay Entertainment,Mandalay Entertainment,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-005353_hotpotqa_critic_refiner-standard-b8000.json,hotpotqa,critic_refiner,hotpotqa-5a8cfa2e554299585d9e378b,0,professional footballer,professional footballer,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-005353_hotpotqa_critic_refiner-standard-b8000.json,hotpotqa,critic_refiner,hotpotqa-5ac51a055542994611c8b390,0,Mossad,Mossad,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-005353_hotpotqa_critic_refiner-standard-b8000.json,hotpotqa,critic_refiner,hotpotqa-5a7415cf55429979e28828a6,0,1940 to 1944,1940 to 1944,False,False,0.0,0.5,0.5,True,True,True,True,True
+20261216-005353_hotpotqa_critic_refiner-standard-b8000.json,hotpotqa,critic_refiner,hotpotqa-5a861c0d5542994775f606f7,0,Edward James Olmos,Edward James Olmos,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-005353_hotpotqa_critic_refiner-standard-b8000.json,hotpotqa,critic_refiner,hotpotqa-5ade99ad554299728e26c75d,0,two or three,two or three,False,False,0.0,0.8571428571428571,0.8571428571428571,True,True,True,True,True
+20261216-005353_hotpotqa_critic_refiner-standard-b8000.json,hotpotqa,critic_refiner,hotpotqa-5a8f0986554299458435d535,0,Laban Movement Analysis,Laban Movement Analysis,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-005353_hotpotqa_critic_refiner-standard-b8000.json,hotpotqa,critic_refiner,hotpotqa-5a7a4f335542990198eaf11e,0,,,False,False,0.0,0.0,0.0,True,True,True,True,True
+20261216-005353_hotpotqa_critic_refiner-standard-b8000.json,hotpotqa,critic_refiner,hotpotqa-5ab4da5b55429942dd415f96,0,No,No,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-010924_hotpotqa_cot-b8000.json,hotpotqa,cot,hotpotqa-5abe67ae5542991f6610616b,0,Seacoast Region,Seacoast Region,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-010924_hotpotqa_cot-b8000.json,hotpotqa,cot,hotpotqa-5a81418455429903bc27b95f,0,Barbara Bush,Barbara Bush,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-010924_hotpotqa_cot-b8000.json,hotpotqa,cot,hotpotqa-5a7982435542994bb945701f,0,Folkets Hus,Folkets Hus,False,False,0.0,0.6666666666666666,0.6666666666666666,True,True,True,True,True
+20261216-010924_hotpotqa_cot-b8000.json,hotpotqa,cot,hotpotqa-5ac2509755429951e9e68543,0,British,British,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-010924_hotpotqa_cot-b8000.json,hotpotqa,cot,hotpotqa-5ab576dc5542997d4ad1f13d,0,Carnatic music,Carnatic music,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-010924_hotpotqa_cot-b8000.json,hotpotqa,cot,hotpotqa-5adbd1d25542994650320bf6,0,"coach and choreographer in Bloomfield Hills, Michigan","coach and choreographer in Bloomfield Hills, Michigan",False,False,0.0,0.42857142857142855,0.42857142857142855,True,True,True,True,True
+20261216-010924_hotpotqa_cot-b8000.json,hotpotqa,cot,hotpotqa-5ab865235542992aa3b8c8db,0,500 metres,500 metres,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-010924_hotpotqa_cot-b8000.json,hotpotqa,cot,hotpotqa-5a86ed6155429960ec39b6d9,0,1966,1966,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-010924_hotpotqa_cot-b8000.json,hotpotqa,cot,hotpotqa-5ae361d15542990afbd1e126,0,Lipshitz,Lipshitz,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-010924_hotpotqa_cot-b8000.json,hotpotqa,cot,hotpotqa-5a7d93945542990b8f5039b8,0,Washington,Washington,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-010924_hotpotqa_cot-b8000.json,hotpotqa,cot,hotpotqa-5a760dcd5542994ccc9186a1,0,Retina Display,Retina Display,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-010924_hotpotqa_cot-b8000.json,hotpotqa,cot,hotpotqa-5a8367c1554299334474600e,0,Bayern Munich,Bayern Munich,False,False,0.0,0.5714285714285715,0.5714285714285715,True,True,True,True,True
+20261216-011045_hotpotqa_self_consistency-k3-b8000.json,hotpotqa,self_consistency,hotpotqa-5abe67ae5542991f6610616b,0,Seacoast Region,Seacoast Region,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-011045_hotpotqa_self_consistency-k3-b8000.json,hotpotqa,self_consistency,hotpotqa-5a81418455429903bc27b95f,0,Barbara Bush,Barbara Bush,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-011045_hotpotqa_self_consistency-k3-b8000.json,hotpotqa,self_consistency,hotpotqa-5a7982435542994bb945701f,0,Folkets Hus,Folkets Hus,False,False,0.0,0.6666666666666666,0.6666666666666666,True,True,True,True,True
+20261216-011045_hotpotqa_self_consistency-k3-b8000.json,hotpotqa,self_consistency,hotpotqa-5ac2509755429951e9e68543,0,British,British,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-011045_hotpotqa_self_consistency-k3-b8000.json,hotpotqa,self_consistency,hotpotqa-5ab576dc5542997d4ad1f13d,0,Carnatic music,Carnatic music,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-011045_hotpotqa_self_consistency-k3-b8000.json,hotpotqa,self_consistency,hotpotqa-5adbd1d25542994650320bf6,0,"coach and choreographer in Bloomfield Hills, Michigan","coach and choreographer in Bloomfield Hills, Michigan",False,False,0.0,0.42857142857142855,0.42857142857142855,True,True,True,True,True
+20261216-011045_hotpotqa_self_consistency-k3-b8000.json,hotpotqa,self_consistency,hotpotqa-5ab865235542992aa3b8c8db,0,500 metres,500 metres,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-011045_hotpotqa_self_consistency-k3-b8000.json,hotpotqa,self_consistency,hotpotqa-5a86ed6155429960ec39b6d9,0,1966,1966,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-011045_hotpotqa_self_consistency-k3-b8000.json,hotpotqa,self_consistency,hotpotqa-5ae361d15542990afbd1e126,0,Lipshitz,Lipshitz,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-011045_hotpotqa_self_consistency-k3-b8000.json,hotpotqa,self_consistency,hotpotqa-5a7d93945542990b8f5039b8,0,Washington,Washington,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-011045_hotpotqa_self_consistency-k3-b8000.json,hotpotqa,self_consistency,hotpotqa-5a760dcd5542994ccc9186a1,0,Retina Display,Retina Display,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-011045_hotpotqa_self_consistency-k3-b8000.json,hotpotqa,self_consistency,hotpotqa-5a8367c1554299334474600e,0,Bayern Munich,Bayern Munich,False,False,0.0,0.5714285714285715,0.5714285714285715,True,True,True,True,True
+20261216-011441_hotpotqa_best_of_n-k3-v0.4-b8000.json,hotpotqa,best_of_n,hotpotqa-5abe67ae5542991f6610616b,0,Seacoast Region,Seacoast Region,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-011441_hotpotqa_best_of_n-k3-v0.4-b8000.json,hotpotqa,best_of_n,hotpotqa-5a81418455429903bc27b95f,0,Barbara Bush,Barbara Bush,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-011441_hotpotqa_best_of_n-k3-v0.4-b8000.json,hotpotqa,best_of_n,hotpotqa-5a7982435542994bb945701f,0,Folkets Hus,Folkets Hus,False,False,0.0,0.6666666666666666,0.6666666666666666,True,True,True,True,True
+20261216-011441_hotpotqa_best_of_n-k3-v0.4-b8000.json,hotpotqa,best_of_n,hotpotqa-5ac2509755429951e9e68543,0,British,British,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-011441_hotpotqa_best_of_n-k3-v0.4-b8000.json,hotpotqa,best_of_n,hotpotqa-5ab576dc5542997d4ad1f13d,0,Carnatic music,Carnatic music,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-011441_hotpotqa_best_of_n-k3-v0.4-b8000.json,hotpotqa,best_of_n,hotpotqa-5adbd1d25542994650320bf6,0,"coach and choreographer in Bloomfield Hills, Michigan","coach and choreographer in Bloomfield Hills, Michigan",False,False,0.0,0.42857142857142855,0.42857142857142855,True,True,True,True,True
+20261216-011441_hotpotqa_best_of_n-k3-v0.4-b8000.json,hotpotqa,best_of_n,hotpotqa-5ab865235542992aa3b8c8db,0,500 metres,500 metres,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-011441_hotpotqa_best_of_n-k3-v0.4-b8000.json,hotpotqa,best_of_n,hotpotqa-5a86ed6155429960ec39b6d9,0,1966,1966,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-011441_hotpotqa_best_of_n-k3-v0.4-b8000.json,hotpotqa,best_of_n,hotpotqa-5ae361d15542990afbd1e126,0,Lipshitz,Lipshitz,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-011441_hotpotqa_best_of_n-k3-v0.4-b8000.json,hotpotqa,best_of_n,hotpotqa-5a7d93945542990b8f5039b8,0,Washington,Washington,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-011441_hotpotqa_best_of_n-k3-v0.4-b8000.json,hotpotqa,best_of_n,hotpotqa-5a760dcd5542994ccc9186a1,0,Retina Display,Retina Display,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-011441_hotpotqa_best_of_n-k3-v0.4-b8000.json,hotpotqa,best_of_n,hotpotqa-5a8367c1554299334474600e,0,Bayern Munich,Bayern Munich,False,False,0.0,0.5714285714285715,0.5714285714285715,True,True,True,True,True
+20261216-012412_hotpotqa_debate-r1-b8000.json,hotpotqa,debate,hotpotqa-5abe67ae5542991f6610616b,0,Seacoast Region,Seacoast Region,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-012412_hotpotqa_debate-r1-b8000.json,hotpotqa,debate,hotpotqa-5a81418455429903bc27b95f,0,Barbara Bush (née Pierce),Barbara Bush (née Pierce),False,False,0.0,0.6666666666666666,0.6666666666666666,True,True,True,True,True
+20261216-012412_hotpotqa_debate-r1-b8000.json,hotpotqa,debate,hotpotqa-5a7982435542994bb945701f,0,Folkets Hus,Folkets Hus,False,False,0.0,0.6666666666666666,0.6666666666666666,True,True,True,True,True
+20261216-012412_hotpotqa_debate-r1-b8000.json,hotpotqa,debate,hotpotqa-5ac2509755429951e9e68543,0,British,British,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-012412_hotpotqa_debate-r1-b8000.json,hotpotqa,debate,hotpotqa-5ab576dc5542997d4ad1f13d,0,Carnatic music,Carnatic music,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-012412_hotpotqa_debate-r1-b8000.json,hotpotqa,debate,hotpotqa-5adbd1d25542994650320bf6,0,"coach and choreographer in Bloomfield Hills, Michigan","coach and choreographer in Bloomfield Hills, Michigan",False,False,0.0,0.42857142857142855,0.42857142857142855,True,True,True,True,True
+20261216-012412_hotpotqa_debate-r1-b8000.json,hotpotqa,debate,hotpotqa-5ab865235542992aa3b8c8db,0,500 metres,500 metres,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-012412_hotpotqa_debate-r1-b8000.json,hotpotqa,debate,hotpotqa-5a86ed6155429960ec39b6d9,0,1966,1966,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-012412_hotpotqa_debate-r1-b8000.json,hotpotqa,debate,hotpotqa-5ae361d15542990afbd1e126,0,Lipshitz,Lipshitz,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-012412_hotpotqa_debate-r1-b8000.json,hotpotqa,debate,hotpotqa-5a7d93945542990b8f5039b8,0,Washington,Washington,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-012412_hotpotqa_debate-r1-b8000.json,hotpotqa,debate,hotpotqa-5a760dcd5542994ccc9186a1,0,,,False,False,0.0,0.0,0.0,True,True,True,True,True
+20261216-012412_hotpotqa_debate-r1-b8000.json,hotpotqa,debate,hotpotqa-5a8367c1554299334474600e,0,Bayern Munich,Bayern Munich,False,False,0.0,0.5714285714285715,0.5714285714285715,True,True,True,True,True
+20261216-013514_hotpotqa_orchestrator-w2-c1-b8000.json,hotpotqa,orchestrator,hotpotqa-5abe67ae5542991f6610616b,0,Seacoast Region,Seacoast Region,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-013514_hotpotqa_orchestrator-w2-c1-b8000.json,hotpotqa,orchestrator,hotpotqa-5a81418455429903bc27b95f,0,Barbara Bush,Barbara Bush,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-013514_hotpotqa_orchestrator-w2-c1-b8000.json,hotpotqa,orchestrator,hotpotqa-5a7982435542994bb945701f,0,Folkets Hus,Folkets Hus,False,False,0.0,0.6666666666666666,0.6666666666666666,True,True,True,True,True
+20261216-013514_hotpotqa_orchestrator-w2-c1-b8000.json,hotpotqa,orchestrator,hotpotqa-5ac2509755429951e9e68543,0,British,British,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-013514_hotpotqa_orchestrator-w2-c1-b8000.json,hotpotqa,orchestrator,hotpotqa-5ab576dc5542997d4ad1f13d,0,Carnatic music,Carnatic music,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-013514_hotpotqa_orchestrator-w2-c1-b8000.json,hotpotqa,orchestrator,hotpotqa-5adbd1d25542994650320bf6,0,"coach and choreographer in Bloomfield Hills, Michigan","coach and choreographer in Bloomfield Hills, Michigan",False,False,0.0,0.42857142857142855,0.42857142857142855,True,True,True,True,True
+20261216-013514_hotpotqa_orchestrator-w2-c1-b8000.json,hotpotqa,orchestrator,hotpotqa-5ab865235542992aa3b8c8db,0,500 metres,500 metres,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-013514_hotpotqa_orchestrator-w2-c1-b8000.json,hotpotqa,orchestrator,hotpotqa-5a86ed6155429960ec39b6d9,0,1966,1966,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-013514_hotpotqa_orchestrator-w2-c1-b8000.json,hotpotqa,orchestrator,hotpotqa-5ae361d15542990afbd1e126,0,Lipshitz,Lipshitz,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-013514_hotpotqa_orchestrator-w2-c1-b8000.json,hotpotqa,orchestrator,hotpotqa-5a7d93945542990b8f5039b8,0,Washington,Washington,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-013514_hotpotqa_orchestrator-w2-c1-b8000.json,hotpotqa,orchestrator,hotpotqa-5a760dcd5542994ccc9186a1,0,,,False,False,0.0,0.0,0.0,True,True,True,True,True
+20261216-013514_hotpotqa_orchestrator-w2-c1-b8000.json,hotpotqa,orchestrator,hotpotqa-5a8367c1554299334474600e,0,Bayern Munich,Bayern Munich,False,False,0.0,0.5714285714285715,0.5714285714285715,True,True,True,True,True
+20261216-014307_hotpotqa_critic_refiner-standard-b8000.json,hotpotqa,critic_refiner,hotpotqa-5abe67ae5542991f6610616b,0,Seacoast Region,Seacoast Region,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-014307_hotpotqa_critic_refiner-standard-b8000.json,hotpotqa,critic_refiner,hotpotqa-5a81418455429903bc27b95f,0,Barbara Bush,Barbara Bush,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-014307_hotpotqa_critic_refiner-standard-b8000.json,hotpotqa,critic_refiner,hotpotqa-5a7982435542994bb945701f,0,Folkets Hus,Folkets Hus,False,False,0.0,0.6666666666666666,0.6666666666666666,True,True,True,True,True
+20261216-014307_hotpotqa_critic_refiner-standard-b8000.json,hotpotqa,critic_refiner,hotpotqa-5ac2509755429951e9e68543,0,British,British,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-014307_hotpotqa_critic_refiner-standard-b8000.json,hotpotqa,critic_refiner,hotpotqa-5ab576dc5542997d4ad1f13d,0,Carnatic music,Carnatic music,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-014307_hotpotqa_critic_refiner-standard-b8000.json,hotpotqa,critic_refiner,hotpotqa-5adbd1d25542994650320bf6,0,coach and choreographer,coach and choreographer,False,False,0.0,0.6,0.6,True,True,True,True,True
+20261216-014307_hotpotqa_critic_refiner-standard-b8000.json,hotpotqa,critic_refiner,hotpotqa-5ab865235542992aa3b8c8db,0,500 metres,500 metres,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-014307_hotpotqa_critic_refiner-standard-b8000.json,hotpotqa,critic_refiner,hotpotqa-5a86ed6155429960ec39b6d9,0,1966,1966,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-014307_hotpotqa_critic_refiner-standard-b8000.json,hotpotqa,critic_refiner,hotpotqa-5ae361d15542990afbd1e126,0,Lipshitz,Lipshitz,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-014307_hotpotqa_critic_refiner-standard-b8000.json,hotpotqa,critic_refiner,hotpotqa-5a7d93945542990b8f5039b8,0,Washington,Washington,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-014307_hotpotqa_critic_refiner-standard-b8000.json,hotpotqa,critic_refiner,hotpotqa-5a760dcd5542994ccc9186a1,0,Retina Display,Retina Display,True,True,1.0,1.0,1.0,True,True,True,True,True
+20261216-014307_hotpotqa_critic_refiner-standard-b8000.json,hotpotqa,critic_refiner,hotpotqa-5a8367c1554299334474600e,0,Bayern Munich,Bayern Munich,False,False,0.0,0.5714285714285715,0.5714285714285715,True,True,True,True,True
