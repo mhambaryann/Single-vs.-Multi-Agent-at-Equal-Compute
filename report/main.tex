@@ -1,0 +1,245 @@
+\documentclass[11pt]{article}
+
+% "final" = non-anonymous camera-ready layout of the ACL style.
+\usepackage[final]{acl}
+
+\usepackage{times}
+\usepackage{latexsym}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+% \usepackage{microtype}  % optional per ACL template; enable on Overleaf
+\usepackage{inconsolata}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{amsmath}
+
+\newcommand{\B}{\ensuremath{B}}
+\newcommand{\pp}{\,pp}
+
+\setlength\titlebox{6.2cm}
+
+\title{Single- versus Multi-Agent LLM Reasoning\\at Approximately Equal Token Cost}
+
+\author{Margarita Hambaryan \and Serine Poghosyan \and Elena Melkonyan \\
+  American University of Armenia \\
+  Natural Language Processing (DS233) --- Final Project \\
+  Instructor: Dr.\ Erik Arakelyan}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Multi-agent large language model (LLM) systems are frequently reported to improve reasoning, but they also consume more model calls and tokens, so their gains are hard to separate from additional compute. We compare three single-agent methods (Chain-of-Thought, Self-Consistency, Best-of-N with a model verifier) with three LangGraph multi-agent architectures (Debate with a judge, Orchestrator with workers, Solver--Critic--Refiner) using one model (NVIDIA Nemotron 3.5 Lightning 30B-A3B), a common sampling temperature of 0.7, and realized prompt-plus-completion tokens as a compute proxy. Per-method completion budgets were frozen on a disjoint calibration set using token cost only. The held-out evaluation comprises 30 MATH-500 (levels 3--5) and 30 HotpotQA questions, six methods and five executions per question (1,800 observations, 6,265 model calls, 12.0\,M tokens). Chain-of-Thought had the highest observed MATH accuracy (84.0\%, 95\% CI 70.7--95.3\%) and tied Self-Consistency on HotpotQA exact match (65.3\%) while using the fewest tokens on both tasks. Six of 18 cross-family pairs were token-matched within 10\%; in four, the paired 95\% question-level bootstrap interval favoured the single-agent method (e.g., Debate $-$ Self-Consistency on MATH: $-60.0$\pp\ [$-74.0$, $-45.3$]), and in none did a multi-agent method show an advantage. Failure analysis associates the deficit with budget fragmentation: 49.3\% of calls hit their token limit and accuracy was 82.0\% without and 38.4\% with truncation. A NeMo Gym verification bridge reproduced all 1,998 saved scores. Conclusions are limited to one model, two tasks, 60 questions and the tested budget allocations.
+\end{abstract}
+
+\section{Introduction}
+
+Multi-agent LLM systems---debates between solvers, planner--worker pipelines and critique-and-revise loops---are often reported to outperform a single model \citep[e.g.,][]{du2024debate}. These systems, however, issue several calls per question, and each call re-reads the question and, frequently, the other agents' outputs. An observed improvement may therefore stem from additional inference compute rather than from collaboration itself. Single-agent methods can also convert compute into accuracy, by sampling and voting \citep{wang2023selfconsistency} or by sampling and verifying, so a fair comparison must hold compute approximately constant \citep{smit2024mad}.
+
+We ask: \textbf{RQ1.} At approximately equal realized token cost, do multi-agent architectures achieve higher accuracy than single-agent baselines on mathematical reasoning and multi-hop question answering? \textbf{RQ2.} Where they do not, which observable mechanisms are associated with the difference? \textbf{RQ3.} Can the evaluation be reproduced through a standard verification interface (NVIDIA NeMo Gym)? We did not pre-register a directional hypothesis.
+
+Our contributions are: (i) a common implementation of six methods behind one cached, throttled and token-logged model interface; (ii) a token-only calibration procedure that freezes per-method budgets before held-out evaluation; (iii) a repeated-sampling held-out evaluation (1,800 observations) with question-level bootstrap inference and explicit reporting of which comparisons are actually token-matched; (iv) a role-level failure analysis; and (v) a NeMo Gym bridge that re-scores saved responses. Exploratory ablations, an adaptive-gating mechanism and an adversarial-debate extension are reported separately with their validation status.
+
+\section{Background and Related Work}
+
+\paragraph{Single-agent test-time compute.} Chain-of-Thought (CoT) prompting elicits intermediate reasoning steps before the answer. Self-Consistency (SC) samples several reasoning paths and takes a majority vote over final answers \citep{wang2023selfconsistency}. Best-of-N with a verifier samples candidates, scores them with a verifier and selects the best one.
+
+\paragraph{Multi-agent reasoning.} Multi-agent debate lets several model instances exchange answers over rounds before a final decision, which \citet{du2024debate} report improves factuality and reasoning. Critique-and-revise pipelines apply a similar idea with distinct solver, critic and refiner roles. In a controlled comparison, \citet{smit2024mad} find that debate systems in their default form do not reliably outperform Self-Consistency or ensembling at comparable cost. Our study follows this line of controlled comparison, with token-calibrated budgets, repeated sampling and an explicit failure analysis.
+
+\paragraph{Tools and benchmarks.} The multi-agent workflows are LangGraph state graphs. MATH-500 is a widely used 500-problem subset of the MATH competition benchmark. HotpotQA contains multi-hop questions; in the distractor setting, gold paragraphs are mixed with distractors. NVIDIA NeMo Gym provides resource servers that verify model outputs and return rewards.
+
+\section{Methodology}
+
+\subsection{Common infrastructure}
+
+Every model call passes through a single function, \texttt{llm.chat()}, which provides an on-disk cache keyed on the full request and a sample identifier, request throttling, retry with exponential backoff, and per-call logging of prompt tokens, completion tokens and the finish reason. A call whose finish reason is \texttt{length} is defined as \emph{truncated}. Each method receives a total \textbf{completion budget} \B, divided among its calls as described below; prompt tokens are not capped. All prompts ask for a final line \texttt{Answer: \ldots}. Reference answers are used only by the programmatic graders, never by any model role.
+
+\subsection{Architectures}
+
+Figure~\ref{fig:arch} summarizes the six methods as implemented in \texttt{baselines/} and \texttt{agents/}.
+
+\begin{itemize}\setlength\itemsep{0pt}
+\item \textbf{CoT}: one call with \texttt{max\_tokens} $=\B$.
+\item \textbf{Self-Consistency} ($k=3$): three independent samples with $\B/3$ each; majority vote over normalized answers.
+\item \textbf{Best-of-N} (BoN; $k=3$, verifier share 0.4): three samples share 60\% of \B; for each sample with an extractable answer, a verifier call (temperature 0) scores the candidate using the remaining 40\% split evenly. Selection maximizes verifier score, then vote count, so an execution makes 3--6 calls.
+\item \textbf{Debate} (1 round): two independent solvers, one synchronous revision round in which each debater sees both previous solutions, and a judge that produces the final answer; five calls of $\B/5$.
+\item \textbf{Orchestrator} (2 workers): a planner decomposes the question into subtasks (JSON, with a deterministic fallback plan), two workers solve them on parallel LangGraph branches (executed with concurrency 1), and a synthesizer produces the answer; four calls of $\B/4$.
+\item \textbf{Solver--Critic--Refiner} (standard strictness): solver, critic and refiner receive 40\%, 20\% and 40\% of \B.
+\end{itemize}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{report_figures/fig1_architectures.pdf}
+\caption{The six reasoning methods. Single-agent baselines (blue) and LangGraph multi-agent architectures (orange); \B\ is the method's total completion-token budget.}
+\label{fig:arch}
+\end{figure*}
+
+\subsection{Compute accounting and matching}
+
+We use \textbf{realized tokens} (prompt + completion, summed over all calls of an execution) as the compute proxy; this is not a measurement of FLOPs or latency. Nominal budgets do not equalize realized cost, because multi-agent roles re-read the question, the HotpotQA context and other agents' outputs. A single--multi pair is \textbf{token-matched} when
+\begin{equation}
+\frac{|\bar{T}_{\text{multi}}-\bar{T}_{\text{single}}|}{\bar{T}_{\text{single}}}\le 0.10,
+\end{equation}
+where $\bar{T}$ is the method's mean realized tokens per execution.
+
+\subsection{Scoring}
+
+MATH answers are extracted from the last \texttt{Answer:} line (or the last \verb|\boxed{}|), LaTeX-normalized and compared by string, exact-fraction numeric and set-canonical equivalence; a defect in fraction normalization was corrected before the final campaign. HotpotQA answers are scored by normalized exact match (EM; reported as accuracy) and token F1, following the standard HotpotQA evaluation. A missing answer is incorrect.
+
+\section{Experimental Setup}
+
+\paragraph{Model and data.} All roles use \texttt{nvidia/nemotron-3.5-lightning-30b-a3b} through the NVIDIA hosted API at temperature 0.7 (Best-of-N verifiers at 0). With seed 0, a fixed manifest samples, per task, 5 calibration and 30 held-out questions that are disjoint from each other and from all earlier pilot and historical questions: MATH-500 test problems of levels 3--5 (8/10/12 problems of levels 3/4/5) and HotpotQA distractor validation questions (24 bridge, 6 comparison).
+
+\paragraph{Calibration.} All six methods were run at $\B\in\{4{,}000, 8{,}000\}$ on the calibration questions (24 configurations, 120 observations). One budget per method and task was then chosen to maximize the number of multi-agent methods with a token-matched single-agent partner, using realized tokens only and never accuracy. The frozen budgets are shown in Table~\ref{tab:main}.
+
+\paragraph{Held-out evaluation.} Six batches of five questions per task were run; every method executed each question five times with distinct sample identifiers (0 cache hits). Each saved result file records the dataset fingerprint, method configuration, model, API provider and code version that produced it. Before analysis, every file was checked against the frozen experimental plan and for the expected sequence of questions and repetitions, and any mixture of code versions or providers would have been rejected. All six batches passed these checks and were complete (1,800 observations).
+
+\paragraph{Statistics.} For each method we report accuracy with a 95\% percentile bootstrap interval (10,000 resamples, seed 0) that resamples questions and keeps each question's five repetitions together. For each pair, the per-question difference of mean accuracy is bootstrapped in the same way. The 18 pairwise intervals are not adjusted for multiple comparisons. Repetitions of a question are not independent items, so the effective sample size is 30 questions per task.
+
+\section{Results}
+
+\subsection{Accuracy and cost}
+
+\begin{table*}[t]
+\centering
+\small
+\begin{tabular}{llrlrrrrr}
+\toprule
+Task & Method & \B & Accuracy [95\% CI] & F1 & Mean tokens & Calls & Truncated & No answer \\
+\midrule
+MATH & CoT & 8k & \textbf{84.0} [70.7, 95.3] & -- & 2,467 & 150 & 12 & 12 \\
+ & Self-Consistency & 8k & 78.0 [63.3, 91.3] & -- & 4,970 & 450 & 47 & 26 \\
+ & Best-of-N & 8k & 70.0 [54.0, 84.7] & -- & 6,509 & 724 & 128 & 40 \\
+ & Debate & 4k & 18.0 [8.0, 28.7] & -- & 5,132 & 750 & 137 & 122 \\
+ & Orchestrator & 4k & 28.0 [14.7, 42.7] & -- & 4,809 & 600 & 150 & 108 \\
+ & Critic--Refiner & 8k & 63.3 [49.3, 76.7] & -- & 6,053 & 450 & 86 & 52 \\
+\midrule
+HotpotQA & CoT & 4k & \textbf{65.3} [50.0, 80.0] & 0.828 & 2,352 & 150 & 5 & 5 \\
+ & Self-Consistency & 8k & \textbf{65.3} [50.0, 80.0] & 0.833 & 7,038 & 450 & 12 & 3 \\
+ & Best-of-N & 4k & 59.3 [43.3, 74.7] & 0.716 & 10,418 & 741 & 149 & 26 \\
+ & Debate & 4k & 18.0 [8.7, 28.0] & 0.215 & 11,366 & 750 & 144 & 114 \\
+ & Orchestrator & 8k & 60.0 [43.3, 76.7] & 0.770 & 11,230 & 600 & 117 & 15 \\
+ & Critic--Refiner & 4k & 46.7 [31.3, 62.0] & 0.557 & 7,668 & 450 & 141 & 56 \\
+\bottomrule
+\end{tabular}
+\caption{Held-out results (30 questions $\times$ 5 executions $=$ 150 per row). Accuracy is EM for HotpotQA; brackets give 95\% question-level bootstrap CIs. Tokens are mean realized prompt + completion tokens per execution; calls, truncated executions and executions without an extractable answer are counted over 150 executions.}
+\label{tab:main}
+\end{table*}
+
+The campaign used 6,265 calls and 12,001,743 tokens (5,633,281 prompt; 6,368,462 completion) over 61,089\,s of accumulated job wall time. On both tasks the cheapest method, CoT, achieved the highest or joint-highest accuracy (Table~\ref{tab:main}, Figure~\ref{fig:acc}). Among multi-agent methods, Critic--Refiner was strongest on MATH (63.3\%) and Orchestrator on HotpotQA (60.0\%, F1 0.770); Debate was weakest on both (18.0\%). On HotpotQA the multi-agent methods consumed 7.7k--11.4k tokens per execution, 3.3--4.8$\times$ CoT, largely because of repeated context: prompt tokens were 67\% of Debate's total.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{report_figures/fig2_accuracy_vs_tokens.pdf}
+\caption{Accuracy versus mean realized tokens per execution, with 95\% bootstrap CIs on both axes; labels give the frozen completion budget.}
+\label{fig:acc}
+\end{figure*}
+
+\subsection{Equal-compute comparisons and statistical analysis}
+
+All five calibration-selected matches remained within the 10\% tolerance on held-out data, and one further pair matched by chance (HotpotQA Critic--Refiner vs.\ Self-Consistency, 9.0\%). Of the 18 cross-family pairs, the remaining 12 differ in realized cost by 21--383\% and are not equal-compute comparisons. Table~\ref{tab:pairs} and Figure~\ref{fig:pairs} report all matched pairs.
+
+\begin{table*}[t]
+\centering
+\small
+\begin{tabular}{llrrll}
+\toprule
+Task & Single vs.\ multi & Gap & $\Delta$ accuracy & 95\% bootstrap CI & Selection \\
+\midrule
+MATH & SC vs.\ Debate & 3.2\% & $-60.0$ & [$-74.0$, $-45.3$] & calibration \\
+MATH & SC vs.\ Orchestrator & 3.2\% & $-50.0$ & [$-66.0$, $-34.0$] & calibration \\
+MATH & BoN vs.\ Critic--Refiner & 7.0\% & $-6.7$ & [$-16.7$, $+2.0$] & calibration \\
+HotpotQA & SC vs.\ Critic--Refiner & 9.0\% & $-18.7$ & [$-27.3$, $-10.7$] & exploratory \\
+HotpotQA & BoN vs.\ Debate & 9.1\% & $-41.3$ & [$-53.3$, $-29.3$] & calibration \\
+HotpotQA & BoN vs.\ Orchestrator & 7.8\% & $+0.7$ & [$-6.7$, $+8.0$] & calibration \\
+\bottomrule
+\end{tabular}
+\caption{Token-matched pairs (multi $-$ single, percentage points). Gap is the realized token difference relative to the single-agent method. CIs are 95\% paired percentile bootstrap intervals (10,000 resamples of questions, repetitions kept together).}
+\label{tab:pairs}
+\end{table*}
+
+In four of six matched pairs the interval excludes zero in favour of the single-agent method. The other two (MATH Best-of-N vs.\ Critic--Refiner; HotpotQA Best-of-N vs.\ Orchestrator) are inconclusive: their intervals include zero, which is not evidence of equivalence, and their widths (about $\pm$7--9\pp) leave practically relevant differences in either direction compatible with the data. With respect to RQ1, no token-matched comparison shows a multi-agent advantage. Large effects ($-41$ to $-60$\pp) are also practically significant; the $-6.7$ and $+0.7$\pp\ point estimates are not distinguishable from zero with 30 questions. The intervals are percentile intervals for question-level means and assume the 30 questions are exchangeable draws from the task distribution; they do not account for model or prompt variation.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{report_figures/fig3_paired_differences.pdf}
+\caption{Paired accuracy differences (multi $-$ single) with 95\% paired bootstrap CIs for all 18 cross-family pairs. Dark markers: token-matched pairs; right margin: realized token gap.}
+\label{fig:pairs}
+\end{figure*}
+
+\section{Failure Analysis: Budget Fragmentation}
+
+Truncation is the dominant observable failure (Figure~\ref{fig:trunc}). Of 6,265 calls, 3,086 (49.3\%) stopped at their token limit. Executions with no truncated call were correct in 82.0\% of cases (551/672), versus 38.4\% (433/1,128) with at least one; all 579 missing answers occurred in truncated executions.
+
+The pattern is strongest where a budget is split across many calls. MATH Debate (4k over five calls, $\approx$800 tokens each) was correct in 13/13 non-truncated but 14/137 truncated executions. In MATH Orchestrator every execution was truncated, and the planner and first worker each hit their 1,000-token limit in 144/150 calls. HotpotQA Best-of-N verifiers were truncated in 92/97 issued calls and the HotpotQA critic in 141/150. By contrast, MATH CoT used on average 2,289 of its 8,000 completion tokens.
+
+These are observational associations: truncation co-varies with question difficulty and with method design, and the calibration rule selected low budgets for some multi-agent methods precisely because their realized cost was already high. The finding is nevertheless consistent with \emph{budget fragmentation}---splitting a fixed budget into calls too short for a reasoning model to finish---as a principal mechanism behind the multi-agent deficit (RQ2).
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{report_figures/fig4_truncation.pdf}
+\caption{Share of executions with at least one truncated call (solid) and with no extractable answer (hatched), by method and frozen budget.}
+\label{fig:trunc}
+\end{figure*}
+
+\section{Ablations, Adaptive Gating and Adversarial Debate}
+
+\paragraph{Ablations (exploratory, historical).} Six single-factor changes were run on HotpotQA at $\B=8{,}000$ with shared questions (Table~\ref{tab:abl}). Five use only three questions at 100\% baseline accuracy, so they can reveal token-cost changes but not accuracy effects; strict-critic and mixed-model runs partly reused cached calls, and token counts of different model sizes do not indicate equal compute.
+
+\begin{table}[t]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrcr}
+\toprule
+Change & $n$ & Acc.\ (\%) & Tokens \\
+\midrule
+SC samples $3\to5$ & 10 & $80\to70$ & $+59.0\%$ \\
+Debate rounds $1\to2$ & 3 & $100\to100$ & $+48.5\%$ \\
+Orch. workers $2\to3$ & 3 & $100\to100$ & $+14.5\%$ \\
+Critic standard $\to$ strict & 3 & $100\to100$ & $-1.8\%$ \\
+BoN verifier $40\to25\%$ & 3 & $100\to100$ & $-7.2\%$ \\
+Debate judge $\to$ Ultra 550B & 3 & $100\to100$ & $-3.4\%$ \\
+\bottomrule
+\end{tabular}
+\caption{Historical ablations (HotpotQA, $\B=8{,}000$): shared questions ($n$), accuracy before $\to$ after and realized token change.}
+\label{tab:abl}
+\end{table}
+
+\paragraph{Adaptive gating (implemented; evaluated offline only).} The gate runs CoT and escalates to Critic--Refiner only if the CoT answer is missing or truncated; it never uses reference answers. Re-using saved historical responses (11 MATH, 22 HotpotQA questions), the counterfactual gate escalated 27.3\% (MATH) and 4.5\% (HotpotQA) of questions. It matched CoT accuracy on MATH (72.7\%) at 1.7$\times$ CoT tokens (5,806 vs.\ 3,409) and matched Critic--Refiner on HotpotQA (72.7\%, one question above CoT) at 2,885 tokens, 66.7\% fewer than Critic--Refiner. This is a simulation on a small historical sample with the historical temperatures, not a live evaluation.
+
+\paragraph{Adversarial debate (implemented; not experimentally validated).} Debate supports an adversarial solver and a robustness-oriented judge, covered by mocked tests and a verified dry run. No live robustness experiment was executed, so no robustness claim is made.
+
+\section{NeMo Gym Integration and Verification}
+
+A NeMo Gym 0.4.0 resource server (Python 3.12) exposes \texttt{/verify} for both tasks and returns the extracted answer, correctness, a binary reward (1 if correct) and HotpotQA F1. To avoid re-implementing the graders, it invokes the project's own scoring functions in the primary Python 3.13 environment. An agent adapter (\texttt{/run}) executes any of the six methods with the reference answer removed from the model input and returns token, call and truncation metadata.
+
+The integration passed 7/7 offline endpoint checks, 12/12 mocked adapter checks (six methods $\times$ two tasks) and one live CoT smoke test (one arithmetic question, correct, 638 tokens). Replaying saved responses through \texttt{/verify} without new inference reproduced the custom harness on all 198 historical observations and on all \textbf{1,800 held-out observations} (0 mismatches in extracted answer, correctness, reward or F1; 51\,s). Because both paths use the same graders, this establishes interface consistency, not independent evidence of model accuracy. The benchmark itself was run with the custom harness; no native NeMo Gym campaign was run, the native YAML configuration still contains placeholder dataset paths, and the live adapter uses the historical per-method temperatures (0.7 for SC and BoN, 0 otherwise) rather than 0.7 throughout.
+
+\section{Discussion}
+
+Under the tested conditions, additional agents did not buy accuracy at matched token cost; the best single-agent method was at least as accurate as every multi-agent method on both tasks. The two non-negative matched results (Orchestrator $\approx$ Best-of-N on HotpotQA; Critic--Refiner $-6.7$\pp\ vs.\ Best-of-N on MATH) involve the multi-agent designs that give each call the largest share of the budget, whereas Debate and the MATH Orchestrator, which split 4,000 tokens over four or five calls, failed mostly through truncation. The results therefore concern \emph{allocation} as much as \emph{architecture}: matching realized tokens forced the expensive multi-agent methods onto the smaller budget, which is where they broke down.
+
+A notable discrepancy illustrates this. In the earlier historical evaluation (22 HotpotQA questions, $\B=8{,}000$ for all methods, temperature 0 for multi-agent roles), Debate reached 72.7\%, against 18.0\% held-out; the two campaigns differ in budget, temperature and questions, so the change cannot be attributed to a single factor, and the campaigns are not pooled. The strong CoT result also indicates that a reasoning-tuned model with a long single budget is a demanding baseline, in agreement with \citet{smit2024mad}. What cannot be concluded is that multi-agent reasoning is inferior in general: with larger per-call budgets, other models or tasks that require tool use or genuine division of labour, the ranking may differ.
+
+\section{Future Work and Conclusion}
+
+Immediate extensions are a budget sweep that gives every call a fixed minimum (e.g., $\ge$2,000 tokens) to separate fragmentation from architecture, more held-out questions for power, and a live evaluation of adaptive gating and of the adversarial-debate condition. Longer-term directions include compute measures beyond tokens (latency, price, FLOPs), heterogeneous agent models and tasks with tools or long documents where division of labour is natural.
+
+We compared six reasoning methods under token-calibrated budgets on 1,800 held-out observations. CoT was the most token-efficient method and achieved the highest or joint-highest accuracy on both tasks; among six token-matched pairs, four favoured the single-agent method and two were inconclusive, with none favouring a multi-agent method. The deficits coincided with heavy truncation when a fixed budget was divided across many calls. The evaluation is reproducible offline from saved checkpoints and was re-verified through NeMo Gym. These findings are specific to one model, two tasks and the tested allocations; they argue for compute-aware baselines and per-call budget design rather than a general verdict on multi-agent reasoning.
+
+\section*{Limitations}
+
+\paragraph{Scale and power.} There are 30 questions per task; CIs span roughly $\pm$12--16\pp\ for single methods, so moderate differences are undetectable. Repetitions measure sampling variability, not new items.
+
+\paragraph{Matching.} Only 6 of 18 pairs are token-matched, matching is on method-level means, and tokens are a proxy for compute (no FLOP, latency or price normalization). Budgets were restricted to $\{4\text{k}, 8\text{k}\}$.
+
+\paragraph{Confounding.} Budget per call, call count, prompt design and question difficulty co-vary; the truncation analysis is descriptive.
+
+\paragraph{Generalizability.} One model family through one hosted API, two English benchmarks and fixed prompts and hyperparameters ($k=3$, one debate round, two workers); hosted inference is not bit-reproducible.
+
+\paragraph{Secondary experiments.} Ablations are historical and small, gating is an offline counterfactual, and adversarial robustness was not tested live. NeMo Gym agreement reflects shared graders.
+
+\bibliography{custom}
+
+\end{document}

@@ -1,0 +1,19 @@
+\begin{thebibliography}{3}
+\providecommand{\natexlab}[1]{#1}
+
+\bibitem[{Du et~al.(2024)Du, Li, Torralba, Tenenbaum, and Mordatch}]{du2024debate}
+Yilun Du, Shuang Li, Antonio Torralba, Joshua~B. Tenenbaum, and Igor Mordatch. 2024.
+\newblock Improving factuality and reasoning in language models through multiagent debate.
+\newblock In \emph{Proceedings of the 41st International Conference on Machine Learning}, volume 235 of \emph{Proceedings of Machine Learning Research}.
+
+\bibitem[{Smit et~al.(2024)Smit, Grinsztajn, Duckworth, Barrett, and Pretorius}]{smit2024mad}
+Andries Smit, Nathan Grinsztajn, Paul Duckworth, Thomas~D. Barrett, and Arnu Pretorius. 2024.
+\newblock Should we be going {MAD}? {A} look at multi-agent debate strategies for {LLM}s.
+\newblock In \emph{Proceedings of the 41st International Conference on Machine Learning}, volume 235 of \emph{Proceedings of Machine Learning Research}, pages 45883--45905.
+
+\bibitem[{Wang et~al.(2023)Wang, Wei, Schuurmans, Le, Chi, Narang, Chowdhery, and Zhou}]{wang2023selfconsistency}
+Xuezhi Wang, Jason Wei, Dale Schuurmans, Quoc Le, Ed~Chi, Sharan Narang, Aakanksha Chowdhery, and Denny Zhou. 2023.
+\newblock Self-consistency improves chain of thought reasoning in language models.
+\newblock In \emph{International Conference on Learning Representations}.
+
+\end{thebibliography}
