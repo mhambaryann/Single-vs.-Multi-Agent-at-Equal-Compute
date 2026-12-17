@@ -6,7 +6,7 @@ This project investigates when multi-agent LLM reasoning helps or hurts relative
 
 ## 1. Project status and evaluation scope
 
-The integrated implementation passed **264 automated pytest tests** before the final NeMo Gym documentation update. The primary benchmark uses our custom evaluation harness; the optional NeMo Gym bridge is described separately below.
+The integrated implementation passed **267 automated pytest tests** on December 17, 2026 (193 original finalization tests, 12 analysis tests, 59 innovation tests, and 3 NeMo Gym checkpoint-selection tests). Separately, the NeMo Gym environment passed 7 verifier checks and 12 mocked agent-adapter checks. The primary benchmark uses our custom evaluation harness; the optional NeMo Gym bridge is described in Section 10.
 
 | Campaign | Unique questions | Executions per question per method | Observations | Purpose |
 |---|---:|---:|---:|---|
@@ -117,7 +117,7 @@ All five calibration-selected matches persisted on the complete held-out dataset
 | MATH | Self-Consistency vs. Orchestrator | 3.2% | −50.0 | [−66.0, −34.0] | Confirmed calibration match |
 | MATH | Best-of-N vs. Critic–Refiner | 7.0% | −6.7 | [−16.7, +2.0] | Confirmed calibration match |
 | HotpotQA | Self-Consistency vs. Critic–Refiner | 9.0% | −18.7 | [−27.3, −10.7] | Exploratory match |
-| HotpotQA | Best-of-N vs. Debate | 9.1% | −41.3 | [−53.4, −29.3] | Confirmed calibration match |
+| HotpotQA | Best-of-N vs. Debate | 9.1% | −41.3 | [−53.3, −29.3] | Confirmed calibration match |
 | HotpotQA | Best-of-N vs. Orchestrator | 7.8% | +0.7 | [−6.7, +8.0] | Confirmed calibration match |
 
 Four of the six matched comparisons have unadjusted paired 95% confidence intervals entirely favoring the single-agent method (three of five calibration-selected matches and the exploratory match). The remaining two intervals include zero. No matched comparison establishes a multi-agent accuracy advantage. CoT achieved the highest observed MATH accuracy and tied Self-Consistency in HotpotQA EM while consuming the fewest tokens on both tasks. Self-Consistency had a slightly higher HotpotQA F1. These are findings about the tested model, tasks and configurations, not universal claims.
@@ -160,7 +160,7 @@ CoT remained more token-efficient on MATH. These are counterfactual results usin
 
 ### Adversarial-agent robustness
 
-Debate supports an optional adversarial solver and an optional robust judge. The implementation includes mocked tests, judge diagnostics, cost accounting and controlled pilot scripts. Normal and adversarial configurations use distinct identities, and the adversarial solver is not given the gold answer. Live empirical results are not yet included in this snapshot. See [robustness methodology](docs/adversarial_robustness.md).
+Debate supports an optional adversarial solver and an optional robust judge. The implementation includes mocked tests, judge diagnostics, cost accounting and controlled pilot scripts. Normal and adversarial configurations use distinct identities, and the adversarial solver is not given the gold answer. The adversarial and robust-judge conditions are implemented and tested with mocked inference, but no live robustness results are included in this submission snapshot. See [robustness methodology](docs/adversarial_robustness.md).
 
 ## 8. Installation and environment
 
@@ -195,7 +195,7 @@ The request rate is configurable; the example rate is a project setting, not a g
 
 ### A. Offline reproduction from saved checkpoints (recommended)
 
-Use the integrated submission code. The raw results and frozen plan must be available under `results/finalization/` or at an explicitly provided source path. The completed files have been copied to the submission workspace and validated there; include them in the submitted repository.
+Use the integrated submission code. The completed raw checkpoints, calibration results, dataset manifest and frozen plan are included under `results/finalization/` in the repository and have been validated by the offline analyzers. No API key is required to reproduce statistics from these saved files.
 
 ```bash
 python -m pytest
@@ -212,7 +212,7 @@ python -m scripts.analyze_failures \
   --coverage results/reproduced_heldout/evaluation_coverage.json
 ```
 
-The example above reproduces the full six-batch evaluation. Use a new output directory each time; the analysis scripts refuse to overwrite existing analysis directories. The failure analyzer verifies that its included checkpoint hashes agree with the primary analysis coverage manifest.
+The example above reproduces the statistical and failure analyses of the saved six-batch evaluation without generating new model responses. Use a new output directory each time; the analysis scripts refuse to overwrite existing analysis directories. The failure analyzer verifies that its included checkpoint hashes agree with the primary analysis coverage manifest.
 
 The primary analyzer generates `method_summary.csv`, `paired_comparisons.csv`, `token_matching.csv`, `truncation_analysis.csv`, `evaluation_coverage.json`, `RESEARCH_FINDINGS.md` and five plots. The failure analyzer generates `role_summary.csv`, `failure_strata.csv`, `execution_failures.csv`, `evaluation_coverage.json` and `FAILURE_FINDINGS.md`.
 
@@ -253,11 +253,26 @@ See the corresponding methodology documents for the live pilot commands and thei
 
 ## 10. NeMo Gym integration
 
-The `nemo_gym_integration/` directory contains a resource-server verifier, scoring bridge, adapter for the six methods, smoke checks and saved-response replay. The bridge invokes the existing programmatic graders in the primary project Python environment. The historical integration uses a separate Python 3.12 environment with NeMo Gym 0.4.0.
+The `nemo_gym_integration/` directory contains an optional resource-server verifier, scoring bridge, agent adapter for all six primary methods, smoke checks and saved-response replay. NeMo Gym 0.4.0 runs in a separate Python 3.12 environment and invokes the existing programmatic graders in the primary Python 3.13 environment. Gold answers are separated from generation; the verifier returns an extracted answer, correctness, binary reward and HotpotQA F1.
 
-Existing evidence includes a successful live CoT smoke test and an offline replay of 198 historical observations, with **198/198 scoring agreements and zero mismatches**. This is integration consistency using the same underlying scorers, not independent verification of accuracy. Seven verifier checks and twelve mocked adapter checks were previously performed. These are separate from the regular pytest suite.
+### Completed verification
 
-Optional setup, on a separate environment (do not install into the main `.venv`):
+| Verification | Result |
+|---|---:|
+| Regular integrated project tests | 267/267 passed |
+| NeMo Gym verifier endpoint checks | 7/7 passed |
+| NeMo Gym mocked agent-adapter checks | 12/12 passed |
+| Historical saved-response replay (re-run December 17) | 198/198 scoring agreements |
+| Historical replay mismatches (prediction, correctness, reward, F1) | 0 in each field |
+| Historical live inference smoke test | 1 CoT arithmetic question, correct |
+| Full held-out replay (1,800 observations) | Supported, not performed in this submission snapshot |
+| Full native NeMo Gym benchmark | Not performed |
+
+The 19 NeMo Gym smoke checks are separate from the regular pytest suite. The historical replay confirms interface consistency with the custom harness using the same grading functions; it is not independent verification of answer correctness or a claim of 100% model accuracy. The historical re-run used no model calls or inference tokens.
+
+### Setup and reproduction
+
+See [the complete NeMo Gym guide](docs/nemo_gym.md) for architecture, scoring rules, setup and reproduction details. With the primary project environment already installed, create a separate environment for NeMo Gym:
 
 ```bash
 uv venv --python 3.12 "$HOME/nemo-gym-env"
@@ -266,9 +281,28 @@ uv pip install --python "$HOME/nemo-gym-env/bin/python" "nemo-gym==0.4.0"
 "$HOME/nemo-gym-env/bin/python" -m nemo_gym_integration.smoke_agent
 ```
 
-The existing bridge expects `.venv/bin/python` at the project root. The smoke checks above are offline; `smoke_live` would require an API key and live inference. The historical replay script accepts the experiment JSON paths listed in the historical evaluation manifest and writes into `results/nemo_gym/`; preserve those artifacts or replay in a disposable checkout.
+The scoring bridge defaults to `.venv/bin/python` at the repository root. Set `EQUAL_COMPUTE_PYTHON` to the absolute path of the primary project interpreter if it is elsewhere. Run the commands from the repository root. Do not install NeMo Gym into the primary environment.
 
-The primary evaluation is not a full native NeMo Gym benchmark. The native YAML configuration still contains placeholder dataset paths, and the live adapter uses historical method-specific temperatures rather than the common held-out temperature. Final re-verification and additional replay evidence are pending integration at the time of this README snapshot.
+To reproduce the historical saved-response replay without inference:
+
+```bash
+"$HOME/nemo-gym-env/bin/python" -m nemo_gym_integration.replay_results \
+  --manifest results/final/evaluation_manifest.json \
+  --out results/nemo_gym_historical_reproduced
+```
+
+The saved [historical re-run summary](results/nemo_gym_historical_rerun/verification_summary.json) and per-observation CSV are included in the repository. The replay script also supports the complete held-out campaign as an optional offline check:
+
+```bash
+"$HOME/nemo-gym-env/bin/python" -m nemo_gym_integration.replay_results \
+  --heldout-source results/finalization \
+  --out results/nemo_gym_heldout \
+  --max-batches 6
+```
+
+This optional command selects only the validated complete balanced batches and verifies checkpoint SHA-256 hashes. Use a new output directory to preserve existing verification artifacts. The held-out replay was not required for the primary custom-harness analysis and is not claimed as completed. The new 1,800-observation campaign was instead validated directly by the custom harness and offline analysis scripts.
+
+The native YAML configuration still contains placeholder dataset paths and is not a verified native benchmark configuration. The live adapter uses historical method-specific temperatures rather than the common held-out temperature of 0.7. The optional `smoke_live` command requires an authorized API key and overwrites the historical smoke artifact, so use a disposable checkout if repeating it.
 
 ## 11. Repository structure and artifacts
 
@@ -280,7 +314,7 @@ llm.py                        Hosted API interface, cache, throttling
 run_experiment.py             Resumable experiment runner
 scripts/                      Calibration, evaluation and offline analysis
 nemo_gym_integration/         Optional verification and agent bridge
-docs/                         Innovation methodology
+docs/                         Innovation and NeMo Gym methodology
 tests/                       Offline automated tests
 results/
   final/                      Historical evaluation (198 observations)
@@ -288,15 +322,20 @@ results/
   ablation_analysis/          Six paired historical ablations
   innovation/                 Historical gating results and pilot artifacts
   finalization/               Frozen manifest, calibration and held-out checkpoints
+  heldout_analysis_final/     Primary statistical tables, figures and coverage
+  failure_analysis_final/     Role-level and execution-level failure analysis
+  nemo_gym_historical_rerun/  Reproduced historical NeMo Gym verification
 ```
 
 Existing historical artifacts:
 - [Historical findings](results/final/RESEARCH_FINDINGS.md)
 - [Historical experiment manifest](results/final/evaluation_manifest.json)
 - [Historical NeMo Gym summary](results/final/nemo_verification_summary.json)
+- [Reproduced historical NeMo Gym verification](results/nemo_gym_historical_rerun/verification_summary.json)
+- [NeMo Gym methodology and reproduction instructions](docs/nemo_gym.md)
 - [MATH grading audit](results/math_regraded/regrading_audit.json)
 
-Final held-out artifacts (include these in the submission commit):
+Final held-out artifacts (included in the repository):
 
 - `results/finalization/calibration/`, `calibration_summary.csv`, `calibration_pairs.csv`, `heldout_plan.json`, and the completed `heldout/` checkpoints used in the frozen snapshot.
 - `results/heldout_analysis_final/` — primary statistical tables, coverage manifest and figures.
@@ -309,7 +348,7 @@ Final held-out artifacts (include these in the submission commit):
 - A single primary model, two tasks, two calibration budgets and specific architectural configurations constrain generalizability.
 - The historical and held-out campaigns have different temperatures and questions; their results are not directly pooled.
 - Small ablations, cache reuse and heterogeneous model sizes limit conclusions. The bootstrap intervals are unadjusted for multiple comparisons.
-- Truncation associations are observational; offline gating is not live validation. Adversarial robustness has been implemented and tested, but live results are pending in this snapshot.
-- Native end-to-end NeMo Gym benchmarking was not completed; the custom harness is the primary evaluation engine.
+- Truncation associations are observational; offline gating is not live validation. Adversarial robustness has been implemented and tested, but live robustness effects are not established by the included evidence.
+- Native end-to-end NeMo Gym benchmarking was not completed; the custom harness is the primary evaluation engine. Historical replay verified scoring consistency on 198 observations, while the optional replay of the 1,800 held-out observations is not included. Both interfaces share the same underlying graders.
 
 The verified results show that additional agent interactions do not automatically improve reasoning under comparable realized token consumption. Strong single-agent baselines can outperform multi-agent alternatives, particularly when the generation budget is fragmented across multiple calls. Adaptive escalation and improved budget allocation motivate further study.
