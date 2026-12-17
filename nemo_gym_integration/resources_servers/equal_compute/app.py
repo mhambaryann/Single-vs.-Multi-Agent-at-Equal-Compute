@@ -14,6 +14,7 @@
 # limitations under the License.
 import asyncio
 import json
+import os
 import subprocess
 from pathlib import Path
 from typing import Literal
@@ -27,7 +28,11 @@ from nemo_gym.base_resources_server import (
 
 
 ROOT = Path(__file__).resolve().parents[3]
-PROJECT_PYTHON = ROOT / ".venv/bin/python"
+# Primary project interpreter (Python 3.13). Override with EQUAL_COMPUTE_PYTHON
+# when the project environment is not at <repo>/.venv.
+PROJECT_PYTHON = Path(
+    os.environ.get("EQUAL_COMPUTE_PYTHON", ROOT / ".venv/bin/python")
+)
 
 
 class EqualComputeResourcesServerConfig(
@@ -59,7 +64,7 @@ def extract_text(response):
         if item.role != "assistant":
             continue
 
-        return "\\n".join(
+        return "\n".join(
             part.text
             for part in item.content
             if part.type == "output_text"

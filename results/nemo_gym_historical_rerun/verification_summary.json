@@ -1,0 +1,208 @@
+{
+  "verified_observations": 198,
+  "matching_observations": 198,
+  "mismatches": 0,
+  "agreement_rate": 1.0,
+  "tasks": [
+    "hotpotqa",
+    "math"
+  ],
+  "methods": [
+    "best_of_n",
+    "cot",
+    "critic_refiner",
+    "debate",
+    "orchestrator",
+    "self_consistency"
+  ],
+  "observations_by_task": {
+    "hotpotqa": 132,
+    "math": 66
+  },
+  "field_mismatches": {
+    "prediction": 0,
+    "correct": 0,
+    "reward": 0,
+    "f1": 0
+  },
+  "reward_one_observations": 138,
+  "skipped_unfinished_files": 0,
+  "model_calls": 0,
+  "total_tokens": 0,
+  "run_date_utc": "2026-12-17T11:54:05+00:00",
+  "wall_clock_seconds": 5.3,
+  "input_kind": "manifest",
+  "manifest": "results/final/evaluation_manifest.json",
+  "manifest_sha256": "8d7ab443e6cb9dd26a9033a4e5b248799979a865f3ebb0ada0d5caa8065493a9",
+  "files": [
+    {
+      "path": "results/math_regraded/20261215-235700_math_cot-b8000.json",
+      "sha256": "81a130025b7625addfb295c05d11a20845ab5a9e30b25dd7ee8bf7bb442c3a5b",
+      "task": "math",
+      "method": "cot",
+      "rows": 3
+    },
+    {
+      "path": "results/math_regraded/20261216-000209_math_self_consistency-k3-b8000.json",
+      "sha256": "923dc6321abcd196d5c8984d3be2fc965ce48b3594b90613771d3a63252ad9c0",
+      "task": "math",
+      "method": "self_consistency",
+      "rows": 3
+    },
+    {
+      "path": "results/math_regraded/20261216-000452_math_best_of_n-k3-v0.4-b8000.json",
+      "sha256": "e9d99128c3ea6a4230ee042970c6890255cb1a0bce4980a94a88b8985bb69b4f",
+      "task": "math",
+      "method": "best_of_n",
+      "rows": 3
+    },
+    {
+      "path": "results/math_regraded/20261216-000703_math_debate-r1-b8000.json",
+      "sha256": "64301b49f24e795e3c4c3f1502cd055e946b55049e60a62de35fd20b6e87116c",
+      "task": "math",
+      "method": "debate",
+      "rows": 3
+    },
+    {
+      "path": "results/math_regraded/20261216-000942_math_orchestrator-w2-c1-b8000.json",
+      "sha256": "08b1542165e0666b6945ab830aff3adc241180b7c827b6f64d23c261fb42fbc8",
+      "task": "math",
+      "method": "orchestrator",
+      "rows": 3
+    },
+    {
+      "path": "results/math_regraded/20261216-001304_math_critic_refiner-standard-b8000.json",
+      "sha256": "c19dc09cc2b3aa28d265181ace8179b5a9b8f5077fe4b9d2f36ab5627de8b079",
+      "task": "math",
+      "method": "critic_refiner",
+      "rows": 3
+    },
+    {
+      "path": "results/math_regraded/20261216-014841_math_cot-b8000.json",
+      "sha256": "1e6173664e6595f2b843dc93e003b378edb415eddc9fee3c522cac6d1f8cf4ec",
+      "task": "math",
+      "method": "cot",
+      "rows": 8
+    },
+    {
+      "path": "results/math_regraded/20261216-015153_math_self_consistency-k3-b8000.json",
+      "sha256": "229fc4e85f2e3f9f16f5554f0d07af1b67320ba088ddb12f6d5e1d3084ad1399",
+      "task": "math",
+      "method": "self_consistency",
+      "rows": 8
+    },
+    {
+      "path": "results/math_regraded/20261216-015652_math_best_of_n-k3-v0.4-b8000.json",
+      "sha256": "de21438f187b7c07bde49bbe9e29c6d6d8fa220fe195e129ab89ec84e0d11da5",
+      "task": "math",
+      "method": "best_of_n",
+      "rows": 8
+    },
+    {
+      "path": "results/math_regraded/20261216-020241_math_debate-r1-b8000.json",
+      "sha256": "2918404472e46f6798e858941d6345a23c6f50201b8a1420523b04c3fda7dc10",
+      "task": "math",
+      "method": "debate",
+      "rows": 8
+    },
+    {
+      "path": "results/math_regraded/20261216-020836_math_orchestrator-w2-c1-b8000.json",
+      "sha256": "2afd7357bad8ed11eea68c01c0d0d8d13727afa1f376523d607f3424564eef02",
+      "task": "math",
+      "method": "orchestrator",
+      "rows": 8
+    },
+    {
+      "path": "results/math_regraded/20261216-023054_math_critic_refiner-standard-b8000.json",
+      "sha256": "05a17bcce8a0c963beefabb99436796b03ae5109dc3b559b885832ab3df9b8f3",
+      "task": "math",
+      "method": "critic_refiner",
+      "rows": 8
+    },
+    {
+      "path": "results/runs/20261216-002327_hotpotqa_cot-b8000.json",
+      "sha256": "605f2341ccc4769a33355b2aa4e3a19e95ed3b185981803a42747e0c0b52654a",
+      "task": "hotpotqa",
+      "method": "cot",
+      "rows": 10
+    },
+    {
+      "path": "results/runs/20261216-002543_hotpotqa_self_consistency-k3-b8000.json",
+      "sha256": "a9b203ccc8e11ac553456ce5a1fcc0f74de1d2cfeb119e401cdd50fe32b0fc19",
+      "task": "hotpotqa",
+      "method": "self_consistency",
+      "rows": 10
+    },
+    {
+      "path": "results/runs/20261216-003143_hotpotqa_best_of_n-k3-v0.4-b8000.json",
+      "sha256": "f720545c5688f12ad68653b449fe5cabad3d33c81778eae02bc5c06ee41b5cb0",
+      "task": "hotpotqa",
+      "method": "best_of_n",
+      "rows": 10
+    },
+    {
+      "path": "results/runs/20261216-003939_hotpotqa_debate-r1-b8000.json",
+      "sha256": "a62ac4982a182c233de1ea96e33f1b2933b197ef29d093cfba7de52c1852383f",
+      "task": "hotpotqa",
+      "method": "debate",
+      "rows": 10
+    },
+    {
+      "path": "results/runs/20261216-004655_hotpotqa_orchestrator-w2-c1-b8000.json",
+      "sha256": "ddce605daa7ace58200ec448ab2897a339cdfd62a812301b4180804773538a72",
+      "task": "hotpotqa",
+      "method": "orchestrator",
+      "rows": 10
+    },
+    {
+      "path": "results/runs/20261216-005353_hotpotqa_critic_refiner-standard-b8000.json",
+      "sha256": "2bd7ff36ee3b36f5d41dff14f2f836b79dd1fbe55470d2be13a9df8ea1e771d2",
+      "task": "hotpotqa",
+      "method": "critic_refiner",
+      "rows": 10
+    },
+    {
+      "path": "results/runs/20261216-010924_hotpotqa_cot-b8000.json",
+      "sha256": "cd7b72cdb9aaa8029587e05f1cb9431b62db2dfefc9181ef3cbd7b00dd36b53f",
+      "task": "hotpotqa",
+      "method": "cot",
+      "rows": 12
+    },
+    {
+      "path": "results/runs/20261216-011045_hotpotqa_self_consistency-k3-b8000.json",
+      "sha256": "728e0e4dc5a6ee8696a919a9a4f0c9cb293bd8c534bf6a01122e3c73f54b3b90",
+      "task": "hotpotqa",
+      "method": "self_consistency",
+      "rows": 12
+    },
+    {
+      "path": "results/runs/20261216-011441_hotpotqa_best_of_n-k3-v0.4-b8000.json",
+      "sha256": "9b40a22029178b379f738a1a7df2c52589b67ba5be579204c83527f2388cf4a2",
+      "task": "hotpotqa",
+      "method": "best_of_n",
+      "rows": 12
+    },
+    {
+      "path": "results/runs/20261216-012412_hotpotqa_debate-r1-b8000.json",
+      "sha256": "bd9cebd29dbc6ba08da60bb5269e9767133009793c07dad1f0ca81798a712e1a",
+      "task": "hotpotqa",
+      "method": "debate",
+      "rows": 12
+    },
+    {
+      "path": "results/runs/20261216-013514_hotpotqa_orchestrator-w2-c1-b8000.json",
+      "sha256": "9910e2633d6085294867e0e5fd4beaa433060cef31d8e114e9c5363ead16e803",
+      "task": "hotpotqa",
+      "method": "orchestrator",
+      "rows": 12
+    },
+    {
+      "path": "results/runs/20261216-014307_hotpotqa_critic_refiner-standard-b8000.json",
+      "sha256": "048a9fab2c759c2f92f0f13a4ea92c7fadcb92ccf67aaffe6d61e4a885fbc996",
+      "task": "hotpotqa",
+      "method": "critic_refiner",
+      "rows": 12
+    }
+  ],
+  "note": "Scoring agreement between the NeMo Gym verifier and the custom harness (same underlying graders). It measures integration consistency, not model accuracy."
+}

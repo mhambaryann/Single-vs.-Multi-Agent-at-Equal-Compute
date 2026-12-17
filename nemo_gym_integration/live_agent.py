@@ -22,6 +22,7 @@ from nemo_gym.openai_utils import (
 )
 
 from nemo_gym_integration.resources_servers.equal_compute.app import (
+    PROJECT_PYTHON,
     EqualComputeResourcesServer,
     EqualComputeResourcesServerConfig,
     EqualComputeVerifyRequest,
@@ -29,7 +30,6 @@ from nemo_gym_integration.resources_servers.equal_compute.app import (
 )
 
 ROOT = Path(__file__).resolve().parents[1]
-PROJECT_PYTHON = ROOT / ".venv/bin/python"
 
 Method = Literal[
     "cot",
